@@ -16,8 +16,8 @@
   "result": {
     "all": {
       "n": 1832,
-      "hits": 878,
-      "rate": 0.479
+      "hits": 879,
+      "rate": 0.48
     },
     "high": {
       "n": 164,
@@ -29,37 +29,37 @@
       "n": 294,
       "hits": 205,
       "rate": 0.697,
-      "lift": 1.46
+      "lift": 1.45
     },
     "low": {
       "n": 1374,
-      "hits": 548,
-      "rate": 0.399,
+      "hits": 549,
+      "rate": 0.4,
       "lift": 0.83
     }
   },
   "recent": {
     "all": {
       "n": 570,
-      "hits": 252,
-      "rate": 0.442
+      "hits": 253,
+      "rate": 0.444
     },
     "high": {
       "n": 33,
       "hits": 26,
       "rate": 0.788,
-      "lift": 1.78
+      "lift": 1.77
     },
     "medium": {
       "n": 73,
       "hits": 50,
       "rate": 0.685,
-      "lift": 1.55
+      "lift": 1.54
     },
     "low": {
       "n": 464,
-      "hits": 176,
-      "rate": 0.379,
+      "hits": 177,
+      "rate": 0.381,
       "lift": 0.86
     },
     "years": [
@@ -70,12 +70,12 @@
   "rejected_rule": {
     "name": "Opening stocks at or below 75% of the country's own norm",
     "result": {
-      "n": 404,
-      "hits": 199,
-      "rate": 0.493,
+      "n": 405,
+      "hits": 200,
+      "rate": 0.494,
       "lift": 1.03
     },
-    "base": 0.477
+    "base": 0.478
   },
   "caveat": "Uses USDA's revised figures, not the estimates available at the time."
 }
