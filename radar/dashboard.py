@@ -31,7 +31,7 @@ def build(snap, out=ROOT, history=None):
             bs = snap["black_sea"]
             page["black_sea"] = {"latest": bs.get("latest"), "chokepoints": bs.get("chokepoints", []),
                                  "groups": [g for g in bs.get("groups", []) if g["key"].startswith("ua")],
-                                 "alerts": bs.get("alerts", [])}
+                                 "alerts": bs.get("alerts", []), "read": bs.get("read")}
         html = ctpl.replace("__NAME__", c["name"].replace("<", "")).replace("__DATA__", _embed(page))
         (site / "c" / f"{c['iso3']}.html").write_text(html)
     (site / ".nojekyll").write_text("")

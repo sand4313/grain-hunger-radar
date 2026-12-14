@@ -17,9 +17,9 @@ from pathlib import Path
 import pycountry
 import yaml
 
-from radar import backtest, brief, changes, dashboard, offers, score, store, universe
+from radar import backtest, blacksea, brief, changes, dashboard, offers, score, store, universe
 from radar.http import session
-from radar.sources import enso, fao, fx, hapi, news, portwatch, reliefweb, usda, wbincome, worldbank
+from radar.sources import enso, fao, fx, hapi, minagro, news, portwatch, reliefweb, usda, wbincome, worldbank
 
 ROOT = Path(__file__).resolve().parent
 FIX = ROOT / "tests" / "fixtures"
@@ -136,6 +136,18 @@ def main():
               f"chokepoints {[c['name'] for c in black_sea.get('chokepoints', [])]}, "
               f"{len(black_sea['news'])} headlines")
 
+    # --- Ukraine's official grain exports (ministry / customs) ---------------------
+    if args.offline:
+        ua_hist = minagro.read_history(FIX / "ukraine_exports.csv")
+        log.status["minagro"] = "ok (fixture)"
+    else:
+        ua_recs = log.run("minagro", lambda: minagro.fetch(sess, as_of, log=print))
+        ua_hist = minagro.add_records(store.DATA / "ukraine_exports.csv", ua_recs, as_of)
+        if not ua_recs:
+            log.status["minagro"] = (log.status.get("minagro") or "") + f" (showing figures to {ua_hist[-1]['date'] if ua_hist else 'none'})"
+        print("Ukraine exports:", ua_hist[-1] if ua_hist else None)
+    exp = fixture("exporters") if args.offline else blacksea.exporters(psd_all, psd_names)
+
     if g_fx:
         store.append_fx(as_of, g_fx["rates"])
         if not args.offline:  # fill any missing days of the last 5 weeks so 7/30-day moves work
@@ -185,7 +197,12 @@ def main():
     # --- what changed, who to sell to, tender log ----------------------------
     snaps = changes.load_snapshots(store.DATA / "snapshots")
     alerts, movers, base_date = changes.apply(rows, snaps, as_of)
-    alerts = (black_sea.get("alerts") or []) + alerts  # shipping alerts are daily, show them first
+    bs_cfg = yaml.safe_load((ROOT / "config" / "blacksea.yaml").read_text()) or {}
+    note = {"text": bs_cfg["note"], "date": bs_cfg.get("note_date")} if bs_cfg.get("note") else None
+    read = blacksea.assess(black_sea, ua_hist, exp, rows, (g_wb or {}).get("series", {}), as_of, note)
+    bs_hist, status_alert = blacksea.record(store.DATA / "blacksea_history.csv", read, black_sea)
+    black_sea.update(read=read, exporters=exp, ukraine_history=ua_hist[-40:], status_history=bs_hist[-120:])
+    alerts = ([status_alert] if status_alert else []) + (black_sea.get("alerts") or []) + alerts  # Black Sea first
     hist = changes.history(snaps, rows, as_of)
     opps = offers.rank(rows)
     tenders = store.read_tenders(ROOT / "config" / "tenders.csv")

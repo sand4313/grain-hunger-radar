@@ -19,8 +19,8 @@
 </div></header>
 <nav class="tabs" aria-label="Sections"><div class="wrap" role="tablist">
   <button role="tab" data-tab="overview" aria-selected="true">Overview</button>
-  <button role="tab" data-tab="watch">Watchlist</button>
   <button role="tab" data-tab="blacksea">Black Sea</button>
+  <button role="tab" data-tab="watch">Watchlist</button>
   <button role="tab" data-tab="opps">Export opportunities</button>
   <button role="tab" data-tab="prices">Prices</button>
   <button role="tab" data-tab="tenders">Tenders</button>
@@ -32,6 +32,7 @@
 <div id="sample"></div>
 
 <section role="tabpanel" id="overview">
+  <div id="bsbanner"></div>
   <div class="hero">
     <div class="mapbox">
       <svg id="map" viewBox="0 0 960 470" role="img" aria-label="World map coloured by food and grain risk"></svg>
@@ -68,6 +69,16 @@
 </section>
 
 <section role="tabpanel" id="blacksea" hidden>
+  <div id="bsread"></div>
+  <h2>Ukraine's grain exports</h2>
+  <p class="lede">Official figures from Ukraine's Ministry of Agrarian Policy, based on State Customs data, season from July. Updated about twice a week.</p>
+  <div class="two" id="bsua"></div>
+  <h2>Where buyers can turn</h2>
+  <p class="lede">The main competing exporters and how much they expect to sell this season, from USDA forecasts. Above 0% means more than their five-year average.</p>
+  <div class="tablewrap"><table id="bsexp"><thead><tr><th>Origin</th><th>Route to the Middle East and Africa</th><th class="n">Wheat exports, Mt</th><th class="n">Against average</th><th class="n">Corn exports, Mt</th><th class="n">Against average</th><th>Live signal</th></tr></thead><tbody></tbody></table></div>
+  <h2>Buyers to watch</h2>
+  <p class="lede">Countries that normally buy Black Sea grain and that the radar expects to import more than usual. With Ukrainian supply short, they need other origins.</p>
+  <div class="tablewrap"><table id="bsbuy"><thead><tr><th>Country</th><th>Tender signal</th><th class="n">Wheat and corn imports, kt</th><th class="n">Currency, 30 days</th><th>Main buyer</th></tr></thead><tbody></tbody></table></div>
   <h2>Black Sea shipping</h2>
   <p class="lede" id="bslede"></p>
   <ul class="plain bsalerts" id="bsalerts"></ul>
@@ -333,6 +344,70 @@ $('enso').innerHTML = S.enso ? `<b>${esc(S.enso.phase)}</b>, Oceanic Niño Index
 const BS = S.black_sea || {};
 const day = d => d ? new Date(d + 'T00:00:00Z').toLocaleDateString(undefined, {day: 'numeric', month: 'short', timeZone: 'UTC'}) : '—';
 const chg = (x, d=0) => x == null ? '<span class="muted">—</span>' : `<span class="${x <= -0.15 ? 'bad' : x >= 0.15 ? 'ok' : 'muted'}">${pct(x, d)}</span>`;
+const safeUrl = u => /^https:\/\//i.test(String(u || '')) ? esc(u) : '#';
+const R = BS.read;
+const LV = ['lvl0', 'lvl1', 'lvl2', 'lvl3'];
+function since(hist, status) {
+  let d = null;
+  for (let i = (hist || []).length - 1; i >= 0 && hist[i].status === status; i--) d = hist[i].date;
+  return d;
+}
+const keyHtml = k => `<div class="k${k.bad ? ' bad' : ''}"><span class="muted small">${esc(k.label)}</span><b>${esc(k.value)}</b><span class="muted small">${esc(k.sub)}</span></div>`;
+if (R) {
+  const from = since(BS.status_history, R.status);
+  const chip = `<span class="bsstatus">${esc(R.status)}</span>${from && from !== S.as_of ? ` <span class="muted small">since ${esc(from)}</span>` : ''}`;
+  const note = R.note ? `<p class="bsnote"><b>Editor's note${R.note.date ? ', ' + esc(R.note.date) : ''}:</b> ${esc(R.note.text)}</p>` : '';
+  $('bsbanner').innerHTML = `<div class="bsbanner ${LV[R.level] || ''}"><div>
+      <div>${chip} <span class="muted small">Black Sea read for ${esc(R.as_of)}</span></div>
+      <h2>${esc(R.headline)}</h2>${note}
+      ${R.paragraphs.slice(0, 2).map(p => `<p>${esc(p)}</p>`).join('')}
+      <p><a href="#blacksea">Read the full Black Sea analysis</a></p></div>
+    <div class="kgrid">${R.key_numbers.map(keyHtml).join('')}</div></div>`;
+  $('bsread').innerHTML = `<div class="bsbanner ${LV[R.level] || ''}"><div>
+      <div>${chip} <span class="muted small">Updated every morning. Read for ${esc(R.as_of)}</span></div>
+      <h2>${esc(R.headline)}</h2>${note}
+      ${R.paragraphs.map(p => `<p>${esc(p)}</p>`).join('')}</div>
+    <div class="kgrid">${R.key_numbers.map(keyHtml).join('')}</div></div>`;
+}
+const UA = R && R.ukraine;
+if (UA) {
+  const crop = (n, v) => v ? `<tr><td>${n}</td><td class="n">${num(v)}</td></tr>` : '';
+  const UH = (BS.ukraine_history || []).filter(h => h.total_kt);
+  let chart = '';
+  if (UH.length > 1) {
+    const W = 460, H = 120, xs = UH.map(h => +new Date(h.date)), x0 = Math.min(...xs), x1 = Math.max(...xs);
+    const ly = UH.map(h => h.yoy != null ? h.total_kt / (1 + h.yoy) : null), all = UH.map(h => h.total_kt).concat(ly.filter(v => v));
+    const hi = Math.max(...all) * 1.03, lo = Math.min(...all) * 0.97, X = t => 10 + (t - x0) / ((x1 - x0) || 1) * (W - 20), Y = v => H - 18 - (v - lo) / ((hi - lo) || 1) * (H - 28);
+    const path = vals => vals.map((v, i) => v == null ? '' : `${i && vals[i-1] != null ? 'L' : 'M'}${X(xs[i]).toFixed(1)},${Y(v).toFixed(1)}`).join('');
+    chart = `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Ukraine's season exports, this season against last">
+      <path d="${path(ly)}" fill="none" stroke="var(--muted)" stroke-dasharray="4 3" stroke-width="1.5"/>
+      <path d="${path(UH.map(h => h.total_kt))}" fill="none" stroke="var(--r3)" stroke-width="2.2"/>
+      <text x="10" y="${H-3}" font-size="11" fill="var(--muted)">${esc(UH[0].date)}</text><text x="${W-10}" y="${H-3}" font-size="11" fill="var(--muted)" text-anchor="end">${esc(UH.at(-1).date)}</text></svg>
+      <p class="muted small"><span style="color:var(--r3)">Solid</span>: this season since July. Dashed: last season at the same dates.</p>`;
+  }
+  $('bsua').innerHTML = `<div class="panel"><h3>Since July, to ${esc(UA.date)}</h3>
+      <p><b style="font-size:28px">${(UA.total_kt / 1000).toFixed(2)} Mt</b> <span class="muted">grain and pulses</span></p>
+      <p>${UA.yoy != null ? `<span class="bad">${pct(UA.yoy, 0)}</span> on last season${UA.ly_total_kt ? `, when it was ${(UA.ly_total_kt / 1000).toFixed(2)} Mt` : ''}.` : ''}</p>
+      <div class="tablewrap"><table><thead><tr><th>Crop</th><th class="n">Exported, kt</th></tr></thead><tbody>${crop('Wheat', UA.wheat_kt)}${crop('Corn', UA.corn_kt)}${crop('Barley', UA.barley_kt)}</tbody></table></div>
+      ${UA.source ? `<p class="muted small">Source: Ministry of Agrarian Policy figures, as published <a href="${safeUrl(UA.source)}" target="_blank" rel="noopener nofollow">here</a>.</p>` : ''}</div>
+    <div class="panel"><h3>Pace</h3>
+      ${UA.mtd_kt != null ? `<p><b style="font-size:28px">${num(UA.mtd_kt)} kt</b> <span class="muted">shipped so far this month${UA.ly_mtd_kt ? `, against ${num(UA.ly_mtd_kt)} kt by the same point last year` : ''}</span></p>` : ''}
+      ${UA.pace_kt_week != null ? `<p><b>${num(UA.pace_kt_week)} kt a week</b> <span class="muted">in the ${UA.pace_days} days to ${esc(UA.date)}${UA.ratio_basis === 'week' ? `, ${Math.round(UA.ratio * 100)}% of last season's pace` : ''}</span></p>` : ''}
+      ${chart || '<p class="muted small">The chart of this season against last fills in as new figures arrive.</p>'}</div>`;
+}
+const RU = (BS.groups || []).find(g => g.key === 'ru'), ROU = (BS.groups || []).find(g => g.key === 'ro');
+const live = e => e.code === 'RS' ? (RU && RU.fading ? 'Ships increasingly untracked' : RU && RU.export_t ? `Ports ${pct(RU.export_t.vs_base, 0)} against norm` : '—')
+  : e.code === 'E4' ? (ROU && ROU.export_t ? `Romanian ports ${pct(ROU.export_t.vs_base, 0)} against norm` : '—')
+  : e.code === 'UP' ? `${R && R.status ? esc(R.status) : '—'}` : '—';
+const mt = v => v == null ? '—' : (v / 1000).toFixed(1);
+$('bsexp').tBodies[0].innerHTML = (BS.exporters || []).slice().sort((a, b) => (b.wheat_kt || 0) - (a.wheat_kt || 0)).map(e => `<tr${e.code === 'UP' ? ' class="hl"' : ''}><td>${esc(e.name)}</td><td>${esc(e.route)}</td>
+  <td class="n">${mt(e.wheat_kt)}</td><td class="n">${e.wheat_vs_avg != null ? chg(e.wheat_vs_avg - 1) : '—'}</td>
+  <td class="n">${mt(e.corn_kt)}</td><td class="n">${e.corn_vs_avg != null ? chg(e.corn_vs_avg - 1) : '—'}</td><td>${live(e)}</td></tr>`).join('')
+  || '<tr><td colspan="7" class="muted">USDA forecasts did not load in this run.</td></tr>';
+$('bsbuy').tBodies[0].innerHTML = ((R || {}).buyers || []).map(b => `<tr><td><a href="c/${esc(b.iso3)}.html">${esc(b.name)}</a></td><td>${esc(b.tender)}</td>
+  <td class="n">${num(b.imports_kt)}</td><td class="n">${pct(b.fx_change_30d)}</td><td>${esc(b.buyer)}</td></tr>`).join('')
+  || '<tr><td colspan="5" class="muted">No natural Black Sea buyer shows a strong tender signal today.</td></tr>';
+
 function bsCard(title, unit, s, extra='') {
   if (!s) return '';
   return `<div class="panel price"><div class="muted">${esc(title)}</div><b>${num(s.last7 * 7)}</b> <span class="muted">${esc(unit)} in the week</span>
@@ -369,7 +444,6 @@ if (BS.groups && BS.groups.length) {
   $('bslede').textContent = 'Ship-tracking data has not loaded yet. The source is busy at times; it is retried every day.';
 }
 $('bsalerts').innerHTML = (BS.alerts || []).map(a => `<li class="note">⚓ <b>${esc(a.country)}</b>: ${esc(a.text)}</li>`).join('');
-const safeUrl = u => /^https:\/\//i.test(String(u || '')) ? esc(u) : '#';
 $('bsnews').innerHTML = (BS.news || []).map(n => `<li><a href="${safeUrl(n.url)}" target="_blank" rel="noopener nofollow">${esc(n.title)}</a> <span class="muted">${esc(n.source)}, ${esc(n.date)}</span></li>`).join('')
   || '<li class="muted">No headlines in this run.</li>';
 

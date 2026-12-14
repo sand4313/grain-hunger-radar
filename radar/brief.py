@@ -22,6 +22,13 @@ def build(snap, out=ROOT):
     if snap["mode"] != "live":
         lines += ["> SAMPLE DATA — offline test run, not real figures.", ""]
 
+    rd = (snap.get("black_sea") or {}).get("read")
+    if rd:
+        lines += [f"## Black Sea: {rd['status'].lower()}", "", f"**{rd['headline']}.**", ""]
+        if rd.get("note"):
+            lines += [f"> Editor's note{', ' + rd['note']['date'] if rd['note'].get('date') else ''}: {rd['note']['text']}", ""]
+        for p in rd["paragraphs"]:
+            lines += [p, ""]
     lines += [f"_Watching {len(rows)} countries._", "", "## Top risks this week", ""]
     for r in scored[:5]:
         ipc = r.get("ipc") or {}
@@ -52,7 +59,7 @@ def build(snap, out=ROOT):
 
     bs = snap.get("black_sea") or {}
     if bs.get("groups") or bs.get("news"):
-        lines += ["## Black Sea", ""]
+        lines += ["## Black Sea ports and straits", ""]
         if bs.get("latest"):
             lines += [f"_Week to {bs['latest']}, from IMF PortWatch ship tracking. Change against the 90-day norm, "
                       f"then against the same week last year._", ""]

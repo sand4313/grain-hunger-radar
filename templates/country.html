@@ -101,7 +101,13 @@ $('bal').tBodies[0].innerHTML = crops.map(k => { const b = psd[k] || {}; return 
 const BS = D.black_sea;
 if (BS && (BS.groups || []).length) {
   const chg = x => x == null ? '—' : `<span class="${x <= -0.15 ? 'bad' : x >= 0.15 ? 'ok' : 'muted'}">${pct(x)}</span>`;
-  $('bsbox').innerHTML = `<h2>Ports and shipping</h2>
+  const RD = BS.read || {}, U = RD.ukraine;
+  const official = U ? `<h2>Grain exports, official</h2>
+    <div class="panel"><p><span class="chip b-${RD.level >= 3 ? 'Severe' : RD.level == 2 ? 'Elevated' : RD.level == 1 ? 'Watch' : 'Low'}">${esc(RD.status)}</span></p>
+    <p><b style="font-size:26px">${(U.total_kt / 1000).toFixed(2)} Mt</b> of grain and pulses since July, ${pct(U.yoy)} on last season (to ${esc(U.date)}).
+    ${U.mtd_kt != null && U.ly_mtd_kt ? ` This month so far: ${num(U.mtd_kt)} kt, against ${num(U.ly_mtd_kt)} kt a year ago.` : ''}</p>
+    <p class="muted small">Ministry of Agrarian Policy, from State Customs data. <a href="../#blacksea">Full Black Sea analysis</a></p></div>` : '';
+  $('bsbox').innerHTML = official + `<h2>Ports and shipping</h2>
     <p class="lede">Week to ${esc(BS.latest)}, from IMF PortWatch satellite ship tracking. <a href="../#blacksea">Full Black Sea monitor</a></p>
     ${(BS.alerts || []).map(a => `<div class="note">⚓ <b>${esc(a.country)}</b>: ${esc(a.text)}</div>`).join('')}
     <div class="tablewrap"><table><thead><tr><th>Ports</th><th class="n">Grain-ship calls</th><th class="n">Against 90-day norm</th><th class="n">Against last year</th><th class="n">Exports, kt</th><th class="n">Against 90-day norm</th></tr></thead><tbody>
