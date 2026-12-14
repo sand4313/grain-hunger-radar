@@ -59,7 +59,8 @@ def build(snap, out=ROOT):
         for c in bs.get("chokepoints") or []:
             d = c.get("dry_bulk") or {}
             if d:
-                lines.append(f"- **{c['name']}**: {d['last7'] * 7:,.0f} dry-bulk transits ({pct(d['vs_base'])}, {pct(d['vs_last_year'])}).")
+                fade = " Tracking signals here are fading, so read with care." if c.get("fading") else ""
+                lines.append(f"- **{c['name']}**: {d['last7'] * 7:,.0f} dry-bulk transits ({pct(d['vs_base'])}, {pct(d['vs_last_year'])}).{fade}")
         for g in bs.get("groups") or []:
             d, e = g.get("dry_bulk_calls") or {}, g.get("export_t") or {}
             if g.get("no_signal"):

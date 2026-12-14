@@ -182,6 +182,23 @@ def test_headline_filter():
     assert all(news.relevant(t) for t in keep) and not any(news.relevant(t) for t in drop)
 
 
+def test_headlines_deduplicated_across_outlets():
+    from radar.sources import news
+
+    class R:
+        status_code = 200
+        def json(self):
+            t = "Weak Australian dollar and Black Sea issues buoy grain prices"
+            return {"articles": [{"title": f"{t} | The Land", "url": "https://a/1", "domain": "a", "seendate": "20261201T000000Z"},
+                                 {"title": f"{t} | North Queensland Register", "url": "https://b/1", "domain": "b", "seendate": "20261201T000000Z"}]}
+    news.requests.get, real = (lambda *a, **k: R()), news.requests.get
+    try:
+        out = news.fetch(type("S", (), {"headers": {}})())
+    finally:
+        news.requests.get = real
+    assert len(out) == 1 and out[0]["title"].endswith("grain prices")
+
+
 def test_no_signal_group_flagged():
     out = pw.build(pw.black_sea_ports(PORTS_DB), trade(), [], [])
     assert all(not g["no_signal"] for g in out["groups"])

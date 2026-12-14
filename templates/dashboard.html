@@ -345,9 +345,10 @@ if (BS.groups && BS.groups.length) {
     Latest day in the data: <b>${day(BS.latest)}</b>. PortWatch updates once a week and runs about a week behind real time.
     Satellites only count ships that broadcast their position. Ships serving Ukraine's sea ports keep this switched off for security, and more ships serving Russian ports now do too, so those rows show missing data, not real traffic.
     The Bosphorus and the Romanian, Bulgarian and Georgian ports are well covered.${BS.fetched && BS.fetched !== S.as_of ? ` Last downloaded ${esc(BS.fetched)}; the source was busy today.` : ''}`;
+  const cfade = c => c.fading ? '<p class="muted small">Tracked transits are a fraction of last year\'s. Part of the fall is ships switching tracking off, so read with care.</p>' : '';
   $('bschoke').innerHTML = (BS.chokepoints || []).flatMap(c => [
-    bsCard(`${c.name}: dry-bulk ships`, 'transits', c.dry_bulk),
-    bsCard(`${c.name}: tankers`, 'transits', c.tanker)]).join('') || '<p class="muted">No strait data in this run.</p>';
+    bsCard(`${c.name}: dry-bulk ships`, 'transits', c.dry_bulk, cfade(c)),
+    bsCard(`${c.name}: tankers`, 'transits', c.tanker, cfade(c))]).join('') || '<p class="muted">No strait data in this run.</p>';
   $('bsgroups').innerHTML = BS.groups.map(g => {
     if (g.no_signal) return `<div class="panel price"><div class="muted">${esc(g.label)}</div><b class="nosig">No tracked ship calls</b>
       <p class="muted small">Ships here usually sail with their tracking signal (AIS) switched off for security, so satellites cannot count them. Read this as missing data, not a closed port.</p>

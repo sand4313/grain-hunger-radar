@@ -251,7 +251,9 @@ def build(ports, trade_records, choke_records, choke_names):
         if not recs:
             continue
         s = daily(recs, CHOKE_FIELDS)
+        tot = summarize(s, "n_total")
         chokes.append({"name": name,
+                       "fading": bool(tot and tot["last_year"]) and tot["base90"] < 0.25 * tot["last_year"],
                        "dry_bulk": summarize(s, "n_dry_bulk"),
                        "tanker": summarize(s, "n_tanker"),
                        "total": summarize(s, "n_total"),

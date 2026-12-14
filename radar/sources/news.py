@@ -47,8 +47,8 @@ def fetch(sess, limit=12, timespan="14d"):
         raise RuntimeError(f"GDELT: {why}")
     out, seen = [], set()
     for a in arts:
-        title = (a.get("title") or "").strip()
-        key = title.lower()[:70]
+        title = re.split(r"\s+\|\s+", (a.get("title") or "").strip())[0].strip()  # drop " | Outlet name"
+        key = re.sub(r"\W+", " ", title.lower())[:70]
         url = a.get("url") or ""
         if not title or key in seen or not url.startswith("https://") or not relevant(title):
             continue
