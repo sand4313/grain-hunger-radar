@@ -10,7 +10,7 @@
     "worldbank": "ok",
     "fao": "ok",
     "portwatch": "ok",
-    "news": "ok",
+    "news": "failed: RuntimeError: GDELT: HTTP 429",
     "minagro": "ok (showing figures to 2026-12-04)",
     "fx_history": "ok",
     "reliefweb": "ok",
@@ -18495,7 +18495,7 @@
       "level": 3,
       "headline": "Ukrainian grain exports are severely disrupted",
       "paragraphs": [
-        "So far this month Ukraine has shipped 187 kt of grain, against 452 kt by the same point last year (41%). Since July: 8.43 Mt of grain and pulses, -34% on last season (customs data to 2026-12-04).",
+        "In November Ukraine shipped 1.31 Mt of grain, against 2.76 Mt a year earlier (48%). The first days of this month look no better: 187 kt against 452 kt. Since July: 8.43 Mt of grain and pulses, -34% on last season (customs data to 2026-12-04).",
         "Satellite tracking cannot confirm sailings from the Odesa ports, because ships there keep their tracking switched off; the customs figures above are the reliable measure.",
         "Romanian ports (Constan\u021ba and the Danube) shipped 256 kt in the week to 2026-12-04, -54% against their 90-day norm and Bulgarian and Georgian ports 272 kt (-14%). Romania is not making up for Ukraine: part of Constan\u021ba's grain is Ukrainian cargo brought down the Danube, so it falls when Ukraine's exports fall.",
         "Grain-type (dry-bulk) ships through the Bosphorus: 57 in the week to 2026-12-06, -61% on a year ago. The whole Black Sea is shipping much less grain, not only Ukraine.",
@@ -18512,7 +18512,7 @@
         },
         {
           "label": "Current shipping pace",
-          "value": "41%",
+          "value": "48%",
           "sub": "of last season's pace",
           "bad": true
         },
@@ -18540,8 +18540,14 @@
         "ly_mtd_kt": 452.0,
         "source": "https://agrotimes.ua/agromarket/eksport-zerna-majzhe-dosyagnuv-85-mln-tonn/",
         "ly_total_kt": 12818,
-        "ratio": 0.41,
-        "ratio_basis": "month"
+        "last_month": {
+          "month": "November",
+          "kt": 1313.0,
+          "ly_kt": 2758.0,
+          "ratio": 0.48
+        },
+        "ratio": 0.48,
+        "ratio_basis": "last month"
       },
       "buyers": [
         {
@@ -18713,6 +18719,18 @@
     ],
     "ukraine_history": [
       {
+        "date": "2026-11-30",
+        "source": "https://dia.dp.gov.ua/eksport-ukra%D1%97nskogo-zerna-u-2026-27-mr-perevishhiv-8-mln-tonn/",
+        "fetched": "2026-12-14",
+        "total_kt": 8075.0,
+        "yoy": -0.3347,
+        "wheat_kt": 4495.0,
+        "corn_kt": 2789.0,
+        "barley_kt": 555.0,
+        "mtd_kt": 1313.0,
+        "ly_mtd_kt": 2758.0
+      },
+      {
         "date": "2026-12-02",
         "source": "https://my.ua/uk/news/cluster/2026-12-02-za-pershi-piat-misiatsiv-sezonu-ukrayina-eksportuvala-trokhi-menshe-83-mln-tonn-zerna",
         "fetched": "2026-12-14",
@@ -18743,7 +18761,7 @@
         "level": 3,
         "ua_total_kt": 8434.0,
         "ua_yoy": -0.342,
-        "ua_pace_ratio": 0.41,
+        "ua_pace_ratio": 0.48,
         "ua_data_date": "2026-12-04",
         "bosphorus_dry_7d": 57,
         "bosphorus_vs_ly": -0.61,
