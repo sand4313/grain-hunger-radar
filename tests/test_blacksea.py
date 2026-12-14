@@ -166,3 +166,26 @@ def test_straits_from_hdx_file():
     out = pw.fetch(s, "2026-12-14", None, log=lambda m: None)
     assert [c["name"] for c in out["chokepoints"]] == ["Bosporus Strait"] and out["choke_note"] is None
     assert out["chokepoints"][0]["dry_bulk"]["last7"] == 40
+
+
+def test_headline_filter():
+    from radar.sources import news
+    keep = ["Traffic at Sea of Azov Ports Has Collapsed Due to Ukrainian Strikes",
+            "Ambrey Warns of Hazard from Drifting USVs and More Ukrainian Attacks",
+            "Bulgaria Proceeds with Salvage Plan After Tanker Owners Failed to Respond",
+            "Drone hits grain ship near Odesa"]
+    drop = ["Kyiv car bomb kills a senior Ukrainian commander",
+            "UN Security Council prepares 11th vote to choose Guterres successor",
+            "Moment cargo ship crew are pulled to safety by rope",
+            "Peoria-based nonprofit delivers 124th emergency vehicle to Ukraine",
+            "Ukraine support package agreed"]
+    assert all(news.relevant(t) for t in keep) and not any(news.relevant(t) for t in drop)
+
+
+def test_no_signal_group_flagged():
+    out = pw.build(pw.black_sea_ports(PORTS_DB), trade(), [], [])
+    assert all(not g["no_signal"] for g in out["groups"])
+    rows = [{"portid": "port1", "date": (END - timedelta(days=i)).isoformat(), "portcalls": 0} for i in range(400)]
+    rows += [{"portid": "port3", "date": (END - timedelta(days=i)).isoformat(), "portcalls": 5 if i > 300 else 0} for i in range(400)]
+    g = {x["key"]: x for x in pw.build(pw.black_sea_ports(PORTS_DB), rows, [], [])["groups"]}
+    assert g["ua_sea"]["no_signal"] and not g["ru"]["no_signal"] and g["ru"]["fading"]

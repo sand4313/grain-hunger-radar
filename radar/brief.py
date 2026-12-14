@@ -62,9 +62,13 @@ def build(snap, out=ROOT):
                 lines.append(f"- **{c['name']}**: {d['last7'] * 7:,.0f} dry-bulk transits ({pct(d['vs_base'])}, {pct(d['vs_last_year'])}).")
         for g in bs.get("groups") or []:
             d, e = g.get("dry_bulk_calls") or {}, g.get("export_t") or {}
+            if g.get("no_signal"):
+                lines.append(f"- **{g['label']}**: no tracked ship calls. Ships there sail with tracking off, so this is missing data, not a closed port.")
+                continue
             if d:
                 ex = f"; {e['last7'] * 7 / 1000:,.0f} kt exported ({pct(e['vs_base'])})" if e else ""
-                lines.append(f"- **{g['label']}**: {d['last7'] * 7:,.0f} grain-ship calls ({pct(d['vs_base'])}, {pct(d['vs_last_year'])}){ex}.")
+                fade = " Tracking signals here are fading, so read with care." if g.get("fading") else ""
+                lines.append(f"- **{g['label']}**: {d['last7'] * 7:,.0f} grain-ship calls ({pct(d['vs_base'])}, {pct(d['vs_last_year'])}){ex}.{fade}")
         for n in (bs.get("news") or [])[:5]:
             lines.append(f"- [{n['title']}]({n['url']}) ({n['source']}, {n['date']})")
         lines += ["", "_Ship data: UN Global Platform; IMF PortWatch (portwatch.imf.org)._", ""]

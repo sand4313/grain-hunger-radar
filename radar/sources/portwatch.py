@@ -224,10 +224,14 @@ def build(ports, trade_records, choke_records, choke_names):
         if not recs:
             continue
         s = daily(recs, PORT_FIELDS)
+        calls = summarize(s, "portcalls", latest)
         groups.append({
             "key": key, "label": label, "ports": [p["name"] for p in members if by_port.get(p["portid"])],
             "dry_bulk_calls": summarize(s, "portcalls_dry_bulk", latest),
-            "calls": summarize(s, "portcalls", latest),
+            "calls": calls,
+            # nothing tracked for months: ships here sail with AIS off, so this is missing data, not zero traffic
+            "no_signal": not calls["base90"] and not calls["last_year"],
+            "fading": bool(calls["last_year"]) and calls["base90"] < 0.25 * calls["last_year"],
             "export_t": summarize(s, "export", latest),
             "export_dry_bulk_t": summarize(s, "export_dry_bulk", latest),
         })

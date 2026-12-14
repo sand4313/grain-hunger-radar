@@ -105,7 +105,7 @@ if (BS && (BS.groups || []).length) {
     <p class="lede">Week to ${esc(BS.latest)}, from IMF PortWatch satellite ship tracking. <a href="../#blacksea">Full Black Sea monitor</a></p>
     ${(BS.alerts || []).map(a => `<div class="note">⚓ <b>${esc(a.country)}</b>: ${esc(a.text)}</div>`).join('')}
     <div class="tablewrap"><table><thead><tr><th>Ports</th><th class="n">Grain-ship calls</th><th class="n">Against 90-day norm</th><th class="n">Against last year</th><th class="n">Exports, kt</th><th class="n">Against 90-day norm</th></tr></thead><tbody>
-    ${BS.groups.map(g => { const s = g.dry_bulk_calls || {}, e = g.export_t || {}; return `<tr><td>${esc(g.label)}</td><td class="n">${num(s.last7 * 7)}</td><td class="n">${chg(s.vs_base)}</td><td class="n">${chg(s.vs_last_year)}</td><td class="n">${num(e.last7 * 7 / 1000)}</td><td class="n">${chg(e.vs_base)}</td></tr>`; }).join('')}
+    ${BS.groups.map(g => { const s = g.dry_bulk_calls || {}, e = g.export_t || {}; return g.no_signal ? `<tr><td>${esc(g.label)}</td><td colspan="5" class="muted">No tracked ship calls: ships here sail with tracking off, so this is missing data</td></tr>` : `<tr><td>${esc(g.label)}</td><td class="n">${num(s.last7 * 7)}</td><td class="n">${chg(s.vs_base)}</td><td class="n">${chg(s.vs_last_year)}</td><td class="n">${num(e.last7 * 7 / 1000)}</td><td class="n">${chg(e.vs_base)}</td></tr>`; }).join('')}
     ${(BS.chokepoints || []).map(k => { const s = k.dry_bulk || {}; return `<tr><td>${esc(k.name)}, dry-bulk transits</td><td class="n">${num(s.last7 * 7)}</td><td class="n">${chg(s.vs_base)}</td><td class="n">${chg(s.vs_last_year)}</td><td class="n">—</td><td class="n">—</td></tr>`; }).join('')}
     </tbody></table></div>`;
 }
