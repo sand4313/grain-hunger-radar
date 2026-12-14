@@ -1,5 +1,10 @@
 """Black Sea shipping monitor, from IMF PortWatch (satellite AIS data, free, no key).
 
+Port figures come from PortWatch's per-country daily files on HDX (data.humdata.org),
+which are static downloads with no rate limit. Strait transits come from the PortWatch
+ArcGIS service, which caps requests per minute for all its users together and is often
+busy; the caller keeps the last good copy for those days.
+
 What it watches, every day:
   - Ukrainian sea ports (Odesa, Chornomorsk, Pivdennyi) and Danube ports (Izmail, Reni...)
   - Russian Black Sea and Azov ports, Romanian ports (Constanta, Danube), other Black Sea ports
@@ -11,6 +16,7 @@ week last year. Dry-bulk ships are the ones that carry grain.
 PortWatch usually lags real time by about a week; the latest date is always shown.
 Citation required by the source: "Sources: UN Global Platform; IMF PortWatch (portwatch.imf.org)".
 """
+import csv
 import time
 from datetime import date, datetime, timedelta, timezone
 
@@ -24,9 +30,13 @@ BOX = {"lat": (40.5, 48.0), "lon": (27.0, 42.5)}
 COUNTRIES = ("UKR", "RUS", "ROU", "BGR", "GEO")
 CHOKEPOINT_WORDS = ("bosporus", "bosphorus", "kerch", "dardanelles")
 
+HDX = "https://data.humdata.org/api/3/action"
+
 GROUPS = [  # order = order on the dashboard
     ("ua_sea", "Greater Odesa ports (Ukraine)"),
     ("ua_danube", "Danube ports (Ukraine)"),
+    ("ua_south", "Mykolaiv & Kherson ports (Ukraine)"),
+    ("ua_occupied", "Ports in occupied Ukraine (Crimea & Azov)"),
     ("ru", "Black Sea & Azov ports (Russia)"),
     ("ro", "Constanța & Danube ports (Romania)"),
     ("other", "Bulgarian & Georgian ports"),
@@ -53,14 +63,14 @@ class Throttled(RuntimeError):
     pass
 
 
-def _call(sess, url, params, tries=9):
+def _call(sess, url, params, tries=7):
     """GET with patience: the PortWatch service caps requests per minute and answers 429 inside the JSON."""
     for i in range(tries):
         r = sess.get(url, params=params, timeout=120)
         j = r.json() if r.status_code in (200, 429) else None
         err = (j or {}).get("error") if isinstance(j, dict) else None
         if r.status_code == 429 or (err and err.get("code") == 429):
-            time.sleep(65)
+            time.sleep(60.5 - time.time() % 60)  # the cap is per minute: try again just after it resets
             continue
         r.raise_for_status()
         if err:
@@ -100,21 +110,44 @@ def date_where(fields, start, end):
 
 
 def day_of(rec):
-    """A record's date as YYYY-MM-DD (epoch ms, ISO text, or year/month/day fields)."""
-    y, m, d = _get(rec, "year"), _get(rec, "month"), _get(rec, "day")
-    if y and m and d:
-        return f"{int(y):04d}-{int(m):02d}-{int(d):02d}"
-    v = _get(rec, "date")
-    if isinstance(v, (int, float)):
-        return datetime.fromtimestamp(v / 1000, tz=timezone.utc).date().isoformat()
-    return str(v)[:10] if v else None
+    """A record's date as YYYY-MM-DD (epoch ms, ISO text, or year/month/day fields); None if unreadable."""
+    try:
+        y, m, d = _get(rec, "year"), _get(rec, "month"), _get(rec, "day")
+        if y and m and d:
+            return f"{int(float(y)):04d}-{int(float(m)):02d}-{int(float(d)):02d}"
+        v = _get(rec, "date")
+        if isinstance(v, (int, float)):
+            return datetime.fromtimestamp(v / 1000, tz=timezone.utc).date().isoformat()
+        v = str(v or "")[:10].replace("/", "-")
+        date.fromisoformat(v)
+        return v
+    except (TypeError, ValueError):
+        return None
+
+
+def occupied(lat, lon):
+    """Crimea, and the occupied Azov coast (Mariupol, Berdiansk, Henichesk...)."""
+    crimea = 44.3 <= lat <= 46.25 and 32.4 <= lon <= 36.7
+    azov = 46.2 <= lat <= 47.3 and 34.8 <= lon <= 38.25
+    return crimea or azov
 
 
 def group_of(port):
-    iso, lon = port["iso3"], port.get("lon") or 0
+    iso, lat, lon = port["iso3"], port["lat"], port["lon"]
+    if iso in ("UKR", "RUS") and occupied(lat, lon):
+        return "ua_occupied"  # shown as Ukraine (occupied), whatever country the source files it under
     if iso == "UKR":
-        return "ua_danube" if lon < 29.6 else "ua_sea"
+        if lon < 29.9:
+            return "ua_danube"
+        return "ua_sea" if lon <= 31.2 else "ua_south"
     return {"RUS": "ru", "ROU": "ro"}.get(iso, "other")
+
+
+def _float(x):
+    try:
+        return float(x)
+    except (TypeError, ValueError):
+        return None
 
 
 def black_sea_ports(rows):
@@ -122,7 +155,7 @@ def black_sea_ports(rows):
     out = []
     for p in rows:
         iso = (_get(p, "ISO3", "iso3") or "").upper()
-        lat, lon = _get(p, "lat", "latitude"), _get(p, "lon", "longitude")
+        lat, lon = _float(_get(p, "lat", "latitude")), _float(_get(p, "lon", "longitude"))
         if iso not in COUNTRIES or lat is None or lon is None:
             continue
         if not (BOX["lat"][0] <= lat <= BOX["lat"][1] and BOX["lon"][0] <= lon <= BOX["lon"][1]):
@@ -203,7 +236,7 @@ def build(ports, trade_records, choke_records, choke_names):
                 continue
             ps = daily(pr, PORT_FIELDS)
             db, ex = summarize(ps, "portcalls_dry_bulk", latest), summarize(ps, "export", latest)
-            port_rows.append({"name": p["name"], "iso3": p["iso3"], "group": key,
+            port_rows.append({"name": p["name"], "iso3": "UKR" if key == "ua_occupied" else p["iso3"], "group": key,
                               "dry_bulk_calls_7d": db["last7"], "dry_bulk_vs_base": db["vs_base"],
                               "export_t_7d": ex["last7"], "export_vs_base": ex["vs_base"]})
 
@@ -228,7 +261,7 @@ def alerts(groups, chokes):
     out = []
     for g in groups:
         s = g.get("dry_bulk_calls") or {}
-        if g["key"].startswith("ua") and s.get("vs_base") is not None and s["vs_base"] <= DROP_ALERT and s["base90"] >= 1:
+        if g["key"] in ("ua_sea", "ua_danube") and s.get("vs_base") is not None and s["vs_base"] <= DROP_ALERT and s["base90"] >= 1:
             out.append({"iso3": "UKR", "country": g["label"], "kind": "blacksea",
                         "text": f"grain-ship calls {s['vs_base'] * 100:+.0f}% against the 90-day norm (week to {s['latest']})"})
     for c in chokes:
@@ -239,39 +272,85 @@ def alerts(groups, chokes):
     return out
 
 
-def fetch(sess, today=None):
-    today = date.fromisoformat(today) if today else date.today()
-    try:  # server-side filter first; fall back to the whole table if the field name differs
-        raw = query(sess, PORTS_DB, "ISO3 IN (%s)" % ",".join(f"'{c}'" for c in COUNTRIES))
-    except Throttled:
-        raise
-    except Exception:
-        raw = query(sess, PORTS_DB, "1=1")
-    ports = black_sea_ports(raw)
-    if not ports:
-        raise RuntimeError("PortWatch: no Black Sea ports found in the ports database")
+# --- HDX downloads ---------------------------------------------------------------
+def hdx_csv(sess, name=None, iso3=None):
+    """Download URL of a PortWatch CSV on HDX, by dataset name or by country."""
+    if name:
+        res = sess.get(f"{HDX}/package_show", params={"id": name}, timeout=60).json()["result"]
+        pkgs = [res]
+    else:
+        q = {"fq": f"organization:portwatch AND groups:{iso3.lower()}", "rows": 50}
+        pkgs = [p for p in sess.get(f"{HDX}/package_search", params=q, timeout=60).json()["result"]["results"]
+                if "daily-port-activity" in p["name"]]
+    for p in pkgs:
+        for r in p.get("resources", []):
+            if (r.get("format") or "").upper() == "CSV" or (r.get("url") or "").lower().endswith(".csv"):
+                return r.get("download_url") or r["url"]
+    raise RuntimeError(f"HDX: no PortWatch CSV for {name or iso3}")
 
-    # Only the days the maths needs: the last ~130 days, and the same weeks a year earlier.
-    windows = [((today - timedelta(days=170)).isoformat(), today.isoformat()),
-               ((today - timedelta(days=390)).isoformat(), (today - timedelta(days=355)).isoformat())]
-    tf = fields_of(sess, TRADE)
-    want = ("date", "year", "month", "day", "portid") + PORT_FIELDS
-    t_out = ",".join(n for n in tf if n.lower() in want) or "*"
-    ids = ",".join(f"'{p['portid']}'" for p in ports)
-    trade = []
-    for a, b in windows:
-        trade += query(sess, TRADE, f"portid IN ({ids}) AND {date_where(tf, a, b)}", t_out)
 
+def read_csv(sess, url, keep=lambda row: True):
+    r = sess.get(url, timeout=300, stream=True)
+    r.raise_for_status()
+    r.encoding = r.encoding or "utf-8"
+    rows = csv.DictReader(line for line in r.iter_lines(decode_unicode=True) if line is not None)
+    return [row for row in rows if keep(row)]
+
+
+def windows_for(today):
+    """The days the maths needs: the last ~170 days, and the same weeks a year earlier."""
+    return [((today - timedelta(days=170)).isoformat(), today.isoformat()),
+            ((today - timedelta(days=390)).isoformat(), (today - timedelta(days=355)).isoformat())]
+
+
+def fetch_chokepoints(sess, today):
     cf = fields_of(sess, CHOKE)
     want = ("date", "year", "month", "day", "portid", "portname") + CHOKE_FIELDS
     c_out = ",".join(n for n in cf if n.lower() in want) or "*"
     like = " OR ".join(f"portname LIKE '%{w[:6].capitalize()}%'" for w in CHOKEPOINT_WORDS)
     choke = []
-    for a, b in windows:
+    for a, b in windows_for(today):
         choke += query(sess, CHOKE, f"({like}) AND {date_where(cf, a, b)}", c_out)
-    names = sorted({_get(r, "portname") for r in choke if _get(r, "portname")})
+    return choke, sorted({_get(r, "portname") for r in choke if _get(r, "portname")})
+
+
+def fetch(sess, today=None, cached=None, log=print):
+    today = date.fromisoformat(today) if today else date.today()
+    ports = black_sea_ports(read_csv(sess, hdx_csv(sess, name="ports")))
+    if not ports:
+        raise RuntimeError("PortWatch: no Black Sea ports found in the ports database")
+    ids = {p["portid"] for p in ports}
+    wins = windows_for(today)
+
+    def keep(row):
+        if _get(row, "portid") not in ids:
+            return False
+        d = day_of(row)
+        return bool(d) and any(a <= d <= b for a, b in wins)
+
+    trade, fields = [], set()
+    for iso in COUNTRIES:
+        try:
+            rows = read_csv(sess, hdx_csv(sess, iso3=iso), keep)
+        except Exception as e:  # one missing country should not sink the rest
+            log(f"PortWatch {iso}: {e!r}"[:300])
+            continue
+        trade += rows
+        fields |= set(rows[0]) if rows else set()
+
+    try:
+        choke, names = fetch_chokepoints(sess, today)
+        choke_note = None
+    except Exception as e:
+        log(f"PortWatch straits: {e!r}"[:300])
+        choke, names, choke_note = [], [], "busy"
 
     out = build(ports, trade, choke, names)
+    if not out["chokepoints"] and (cached or {}).get("chokepoints"):
+        out["chokepoints"] = cached["chokepoints"]
+        out["chokepoints_from"] = cached.get("chokepoints_from") or cached.get("fetched")
+        out["alerts"] = alerts(out["groups"], out["chokepoints"])
     out["n_ports"] = len(ports)
-    out["fields_seen"] = {"trade": tf, "chokepoints": sorted(cf)}  # to check the feed's schema in the log
+    out["fields_seen"] = sorted(fields)
+    out["choke_note"] = choke_note
     return out

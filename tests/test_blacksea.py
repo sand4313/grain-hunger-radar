@@ -90,3 +90,66 @@ def test_exporter_scored_on_hunger_and_currency_only():
     s, parts = score.risk(c)
     assert set(parts) - {"coverage", "confidence"} == {"fx"} and parts["coverage"] == "1/4"
     assert score.tender_signal(c) == "Exporter"
+
+
+def test_occupied_ports_are_ukraine_not_russia():
+    rows = [{"portid": "a", "portname": "Sevastopol", "ISO3": "RUS", "lat": "44.62", "lon": "33.53"},
+            {"portid": "b", "portname": "Mariupol", "ISO3": "UKR", "lat": "47.1", "lon": "37.55"},
+            {"portid": "c", "portname": "Mykolaiv", "ISO3": "UKR", "lat": "46.95", "lon": "31.99"},
+            {"portid": "d", "portname": "Chornomorsk", "ISO3": "UKR", "lat": "46.30", "lon": "30.66"},
+            {"portid": "e", "portname": "Reni", "ISO3": "UKR", "lat": "45.45", "lon": "28.28"},
+            {"portid": "f", "portname": "Tuapse", "ISO3": "RUS", "lat": "44.09", "lon": "39.07"},
+            {"portid": "g", "portname": "Kherson", "ISO3": "UKR", "lat": "46.63", "lon": "32.60"}]
+    g = {p["name"]: p["group"] for p in pw.black_sea_ports(rows)}
+    assert g == {"Sevastopol": "ua_occupied", "Mariupol": "ua_occupied", "Mykolaiv": "ua_south",
+                 "Chornomorsk": "ua_sea", "Reni": "ua_danube", "Tuapse": "ru", "Kherson": "ua_south"}
+    out = pw.build(pw.black_sea_ports(rows), [{"portid": "a", "date": "2026-12-01", "portcalls_dry_bulk": "2"}], [], [])
+    assert out["ports"][0]["iso3"] == "UKR" and out["groups"][0]["key"] == "ua_occupied"
+
+
+class FakeResp:
+    def __init__(self, data=None, text=None, status=200):
+        self._d, self.text, self.status_code, self.encoding = data, text, status, "utf-8"
+
+    def json(self):
+        return self._d
+
+    def raise_for_status(self):
+        pass
+
+    def iter_lines(self, decode_unicode=True):
+        return iter(self.text.splitlines())
+
+
+class FakeSess:
+    """HDX answers from memory; the ArcGIS strait service is 'busy'."""
+    def __init__(self):
+        self.headers = {}
+        ports = "portid,portname,ISO3,lat,lon\n#x,#y,#z,#a,#b\nport1,Odesa,UKR,46.49,30.74\nport3,Novorossiysk,RUS,44.72,37.79\n"
+        days = "\n".join(f"{(END - timedelta(days=i)).isoformat()},port1,Odesa,{4 if i >= 7 else 1},90000"
+                         for i in range(400))
+        self.files = {"ports.csv": ports, "ukr.csv": "date,portid,portname,portcalls_dry_bulk,export\n#date,#id,#n,#c,#e\n" + days}
+
+    def get(self, url, params=None, timeout=None, stream=False):
+        if url.endswith("package_show"):
+            return FakeResp({"result": {"resources": [{"format": "CSV", "url": "https://x/ports.csv"}]}})
+        if url.endswith("package_search"):
+            iso = params["fq"].split("groups:")[1]
+            res = [{"name": f"{iso}-daily-port-activity-data-and-shipment-estimates",
+                    "resources": [{"format": "CSV", "url": f"https://x/{iso}.csv"}]}] if iso == "ukr" else []
+            return FakeResp({"result": {"results": res}})
+        if url.startswith("https://x/"):
+            return FakeResp(text=self.files[url.split("/")[-1]])
+        raise RuntimeError("busy")  # ArcGIS
+
+
+def test_fetch_from_hdx_with_cached_straits():
+    cached = {"fetched": "2026-12-01", "chokepoints": [{"name": "Bosporus Strait",
+              "dry_bulk": {"last7": 30, "base90": 40, "vs_base": -0.25, "latest": "2026-11-24"}}]}
+    logs = []
+    out = pw.fetch(FakeSess(), "2026-12-14", cached, log=logs.append)
+    g = out["groups"][0]
+    assert g["key"] == "ua_sea" and g["dry_bulk_calls"]["vs_base"] == -0.75 and out["latest"] == "2026-12-07"
+    assert out["chokepoints_from"] == "2026-12-01" and out["choke_note"] == "busy"
+    assert [a["country"] for a in out["alerts"]] == ["Greater Odesa ports (Ukraine)", "Bosporus Strait"]
+    assert any("straits" in m for m in logs)

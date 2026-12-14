@@ -117,7 +117,7 @@ def main():
     else:
         bs_cache = store.DATA / "blacksea.json"
         cached = json.loads(bs_cache.read_text()) if bs_cache.exists() else {}
-        black_sea = log.run("portwatch", lambda: portwatch.fetch(sess, as_of))
+        black_sea = log.run("portwatch", lambda: portwatch.fetch(sess, as_of, cached))
         if black_sea:
             print("PortWatch fields:", black_sea.pop("fields_seen", None))
             black_sea["fetched"] = as_of

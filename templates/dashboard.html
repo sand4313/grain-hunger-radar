@@ -72,6 +72,7 @@
   <p class="lede" id="bslede"></p>
   <ul class="plain bsalerts" id="bsalerts"></ul>
   <h3 class="bshead">Bosphorus and straits</h3>
+  <p class="muted small" id="bschnote"></p>
   <div class="grid bsgrid" id="bschoke"></div>
   <h3 class="bshead">Ports</h3>
   <div class="grid bsgrid" id="bsgroups"></div>
@@ -82,7 +83,7 @@
   </tr></thead><tbody></tbody></table></div>
   <h2>Headlines</h2>
   <div class="panel"><ul class="plain news" id="bsnews"></ul></div>
-  <p class="muted small">Ship data: UN Global Platform; IMF PortWatch (portwatch.imf.org), estimated from satellite ship tracking (AIS). Headlines via the GDELT Project, each linking to the original article.</p>
+  <p class="muted small">Ship data: UN Global Platform; IMF PortWatch (portwatch.imf.org), estimated from satellite ship tracking (AIS); port files via HDX. Ports in Crimea and on the occupied Azov coast are shown as occupied Ukraine. Headlines via the GDELT Project, each linking to the original article.</p>
 </section>
 
 <section role="tabpanel" id="opps" hidden>
@@ -352,7 +353,8 @@ if (BS.groups && BS.groups.length) {
   }).join('');
   const NAME = {UKR: 'Ukraine', RUS: 'Russia', ROU: 'Romania', BGR: 'Bulgaria', GEO: 'Georgia'};
   const P = (BS.ports || []).filter(p => p.dry_bulk_calls_7d > 0 || p.export_t_7d > 0).sort((a, b) => b.export_t_7d - a.export_t_7d);
-  $('bstbl').tBodies[0].innerHTML = P.map(p => `<tr><td>${esc(p.name)}</td><td>${NAME[p.iso3] || esc(p.iso3)}</td>
+  $('bschnote').textContent = BS.chokepoints_from ? `Strait figures from the download of ${BS.chokepoints_from}; the strait service was busy today.` : '';
+  $('bstbl').tBodies[0].innerHTML = P.map(p => `<tr><td>${esc(p.name)}</td><td>${p.group === 'ua_occupied' ? 'Ukraine (occupied)' : NAME[p.iso3] || esc(p.iso3)}</td>
     <td class="n">${num(p.dry_bulk_calls_7d * 7)}</td><td class="n">${chg(p.dry_bulk_vs_base)}</td>
     <td class="n">${num(p.export_t_7d * 7 / 1000)}</td><td class="n">${chg(p.export_vs_base)}</td></tr>`).join('')
     || '<tr><td colspan="6" class="muted">No port calls in the period.</td></tr>';
