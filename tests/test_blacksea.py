@@ -128,7 +128,7 @@ class FakeSess:
         ports = "portid,portname,ISO3,lat,lon\n#x,#y,#z,#a,#b\nport1,Odesa,UKR,46.49,30.74\nport3,Novorossiysk,RUS,44.72,37.79\n"
         days = "\n".join(f"{(END - timedelta(days=i)).isoformat()},port1,Odesa,{4 if i >= 7 else 1},90000"
                          for i in range(400))
-        self.files = {"ports.csv": ports, "choke.csv": "date,portname,n_dry_bulk\n2026-12-07,Suez Canal,50\n",
+        self.files = {"ports.csv": ports, "choke.csv": "date,portname,n_dry_bulk\n2026-12-07,Dover Strait,50\n",
                       "ukr.csv": "date,portid,portname,portcalls_dry_bulk,export\n#date,#id,#n,#c,#e\n" + days
                       + "\n2026-12-07,port9,Elsewhere,1,90000,overflow-cell"}
 
@@ -162,9 +162,9 @@ def test_fetch_from_hdx_with_cached_straits():
 def test_straits_from_hdx_file():
     s = FakeSess()
     s.files["choke.csv"] = "date,portname,n_dry_bulk,n_tanker,n_total\n" + "\n".join(
-        f"{(END - timedelta(days=i)).isoformat()},{n},40,20,100" for i in range(400) for n in ("Bosporus Strait", "Suez Canal"))
+        f"{(END - timedelta(days=i)).isoformat()},{n},40,20,100" for i in range(400) for n in ("Bosporus Strait", "Suez Canal", "Dover Strait"))
     out = pw.fetch(s, "2026-12-14", None, log=lambda m: None)
-    assert [c["name"] for c in out["chokepoints"]] == ["Bosporus Strait"] and out["choke_note"] is None
+    assert [c["name"] for c in out["chokepoints"]] == ["Bosporus Strait", "Suez Canal"] and out["choke_note"] is None
     assert out["chokepoints"][0]["dry_bulk"]["last7"] == 40
 
 
@@ -193,7 +193,7 @@ def test_headlines_deduplicated_across_outlets():
                                  {"title": f"{t} | North Queensland Register", "url": "https://b/1", "domain": "b", "seendate": "20261201T000000Z"}]}
     news.requests.get, real = (lambda *a, **k: R()), news.requests.get
     try:
-        out = news.fetch(type("S", (), {"headers": {}})())
+        out = news.fetch(type("S", (), {"headers": {}})(), queries=["q"])
     finally:
         news.requests.get = real
     assert len(out) == 1 and out[0]["title"].endswith("grain prices")

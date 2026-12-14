@@ -13,10 +13,10 @@ import csv
 from datetime import date
 from pathlib import Path
 
-from . import offers
+from . import corridors, offers
 
 EXPORTERS = [  # (USDA code, name, route to the Middle East and North Africa)
-    ("RS", "Russia", "Black Sea"),
+    ("RS", "Russia", "Black Sea and Baltic"),
     ("E4", "European Union", "Black Sea and Europe"),
     ("KZ", "Kazakhstan", "Overland and Caspian"),
     ("US", "United States", "Long haul"),
@@ -128,7 +128,15 @@ def buyers_to_watch(rows, n=6):
 
 
 # --- the read -----------------------------------------------------------------------------
-def assess(bs, ua_hist, exp, rows, prices, as_of, note=None):
+def _corr(corr, cid):
+    return next((c for c in (corr or {}).get("corridors") or [] if c["id"] == cid), None)
+
+
+def _low(s):
+    return s[0].lower() + s[1:] if s else s
+
+
+def assess(bs, ua_hist, exp, rows, prices, as_of, note=None, corr=None):
     ua = ukraine_pace(ua_hist)
     lvl = level_of((ua or {}).get("ratio"))
     para, keys = [], []
@@ -161,10 +169,14 @@ def assess(bs, ua_hist, exp, rows, prices, as_of, note=None):
         if ua.get("ratio") is not None and ua.get("ratio_basis") != "season":
             keys.append({"label": "Current shipping pace", "value": f"{ua['ratio'] * 100:.0f}%",
                          "sub": "of last season's pace", "bad": ua["ratio"] < 0.8})
-        sea = _group(bs, "ua_sea")
-        if sea and sea.get("no_signal"):
-            para.append("Satellite tracking cannot confirm sailings from the Odesa ports, because ships there keep their "
-                        "tracking switched off; the customs figures above are the reliable measure.")
+        routes = corridors.summary_sentence(corr)
+        if routes:
+            para.append(routes)
+        else:
+            sea = _group(bs, "ua_sea")
+            if sea and sea.get("no_signal"):
+                para.append("Satellite tracking cannot confirm sailings from the Odesa ports, because ships there keep their "
+                            "tracking switched off; the customs figures above are the reliable measure.")
     else:
         status = "Unknown"
         para.append("Ukraine's official export figures have not loaded yet.")
@@ -214,17 +226,24 @@ def assess(bs, ua_hist, exp, rows, prices, as_of, note=None):
         up = [e["name"] for e in rivals if (e.get("wheat_vs_avg") or 0) >= 1.05]
         if up:
             s += f" Selling more than usual: {_names(up)}."
-        rs = next((e for e in rivals if e["code"] == "RS"), None)
-        if rs and _group(bs, "ru") and _group(bs, "ru").get("fading"):
-            s += " Russia is the nearest substitute, but more of its ships now sail with tracking off, which makes its flows harder to follow."
+        ru, rub = _corr(corr, "ru_black_sea"), _corr(corr, "ru_baltic")
+        if ru and ru["status"] in ("stopped", "closed", "disrupted"):
+            s += f" Russia is no easy substitute. Its Black Sea ports: {_low(ru['status_note'])}"
+            s += f"; its Baltic route: {_low(rub['status_note'])}." if rub else "."
         para.append(s)
 
     # 5. buyers to watch
     buyers = buyers_to_watch(rows)
     if buyers:
+        ru = _corr(corr, "ru_black_sea")
+        alt = "EU, Romanian and long-haul origins" if ru and ru["status"] in ("stopped", "closed") else "Russian, EU or Romanian origin, or longer-haul grain"
         para.append("Buyers to watch: " + _names([b["name"] for b in buyers]) + ". They normally buy Black Sea grain and "
-                    "the radar expects them to import more than usual; with Ukrainian supply short they are likely to turn "
-                    "to Russian, EU or Romanian origin, or pay more for longer-haul grain.")
+                    "the radar expects them to import more than usual; with Black Sea supply short they are likely to turn "
+                    f"to {alt}, at a higher delivered cost.")
+    lanes = [(_corr(corr, k), n) for k, n in (("hormuz", "Hormuz"), ("suez_red_sea", "Suez and the Red Sea"), ("panama", "Panama"))]
+    lanes = [f"{n}: {_low(c['status_note'])}." for c, n in lanes if c]
+    if lanes:
+        para.append("Sea lanes. " + " ".join(lanes))
 
     # 6. prices
     w = (prices or {}).get("Wheat, US HRW") or []

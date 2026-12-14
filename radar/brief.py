@@ -63,7 +63,7 @@ def build(snap, out=ROOT):
         if bs.get("latest"):
             lines += [f"_Week to {bs['latest']}, from IMF PortWatch ship tracking. Change against the 90-day norm, "
                       f"then against the same week last year._", ""]
-        for c in bs.get("chokepoints") or []:
+        for c in [c for c in bs.get("chokepoints") or [] if "bospor" in c["name"].lower() or "kerch" in c["name"].lower()]:
             d = c.get("dry_bulk") or {}
             if d:
                 fade = " Tracking signals here are fading, so read with care." if c.get("fading") else ""
@@ -80,6 +80,14 @@ def build(snap, out=ROOT):
         for n in (bs.get("news") or [])[:5]:
             lines.append(f"- [{n['title']}]({n['url']}) ({n['source']}, {n['date']})")
         lines += ["", "_Ship data: UN Global Platform; IMF PortWatch (portwatch.imf.org)._", ""]
+
+    co = snap.get("corridors") or {}
+    if co.get("corridors"):
+        lines += ["## Corridors", "", "| Corridor | Status | Why |", "|---|---|---|"]
+        for c in co["corridors"]:
+            flag = " (flagged for re-check)" if c.get("flags") else ""
+            lines.append(f"| {c['name']} | {c['label']}{flag} | {c['status_note']} |")
+        lines += ["", "_Every status links to its sources on the corridor map._", ""]
 
     bt = (snap.get("backtest") or {}).get("result") or {}
     lines += ["## Tender watch", ""]

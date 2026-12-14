@@ -17,7 +17,7 @@ from pathlib import Path
 import pycountry
 import yaml
 
-from radar import backtest, blacksea, brief, changes, dashboard, offers, score, store, universe
+from radar import backtest, blacksea, brief, changes, corridors, dashboard, offers, score, store, universe
 from radar.http import session
 from radar.sources import enso, fao, fx, hapi, minagro, news, portwatch, reliefweb, usda, wbincome, worldbank
 
@@ -199,10 +199,12 @@ def main():
     alerts, movers, base_date = changes.apply(rows, snaps, as_of)
     bs_cfg = yaml.safe_load((ROOT / "config" / "blacksea.yaml").read_text()) or {}
     note = {"text": bs_cfg["note"], "date": bs_cfg.get("note_date")} if bs_cfg.get("note") else None
-    read = blacksea.assess(black_sea, ua_hist, exp, rows, (g_wb or {}).get("series", {}), as_of, note)
+    corr = corridors.build(yaml.safe_load((ROOT / "config" / "corridors.yaml").read_text()), black_sea, as_of)
+    corr_alerts = corridors.record(store.DATA / "corridors_history.csv", corr)
+    read = blacksea.assess(black_sea, ua_hist, exp, rows, (g_wb or {}).get("series", {}), as_of, note, corr)
     bs_hist, status_alert = blacksea.record(store.DATA / "blacksea_history.csv", read, black_sea)
     black_sea.update(read=read, exporters=exp, ukraine_history=ua_hist[-40:], status_history=bs_hist[-120:])
-    alerts = ([status_alert] if status_alert else []) + (black_sea.get("alerts") or []) + alerts  # Black Sea first
+    alerts = ([status_alert] if status_alert else []) + corr_alerts + (black_sea.get("alerts") or []) + alerts  # Black Sea first
     hist = changes.history(snaps, rows, as_of)
     opps = offers.rank(rows)
     tenders = store.read_tenders(ROOT / "config" / "tenders.csv")
@@ -234,6 +236,7 @@ def main():
         "opportunities": opps,
         "tenders": tenders,
         "black_sea": black_sea,
+        "corridors": corr,
         "backtest": bt,
         "sanity": backtest.sanity(rows),
     }

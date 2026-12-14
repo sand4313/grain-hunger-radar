@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Grain corridors: what is moving and what is not</title>
+<meta name="description" content="Every grain export route out of Ukraine, Russia's routes and the straits between them: status, the factors behind it, sources, and live ship counts.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#08202D;--panel:#0E3347;--panel2:#0B2C3D;--line:#1D4356;--line2:#2F6178;--text:#EAF2F5;--muted:#A3BCC8;--soft:#C8D8E0;
+  --open:#F2C14E;--limited:#E39B3A;--disrupted:#F27B45;--stopped:#FF6B6B;--closed:#C9A3AA;--land:#1A4053;--ua:#24546B}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.45 'Schibsted Grotesk',system-ui,sans-serif;font-variant-numeric:tabular-nums}
+a{color:var(--text)}a:hover{color:var(--open)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--open);outline-offset:2px}
+.wrap{max-width:1400px;margin:0 auto;padding:0 24px}
+header.top{display:flex;flex-wrap:wrap;align-items:center;gap:12px 28px;padding:14px 0}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;text-decoration:none}
+nav.top{display:flex;flex-wrap:wrap;gap:4px;font-weight:600;font-size:15px}
+nav.top a{padding:8px 14px;border-radius:999px;color:var(--soft);text-decoration:none}
+nav.top a[aria-current]{background:var(--text);color:var(--bg)}
+.stamp{margin-left:auto;color:var(--muted);font-size:13px}
+h1{font-size:44px;line-height:1.04;letter-spacing:-.02em;margin:10px 0 8px;max-width:900px}
+.lede{color:var(--soft);max-width:760px;margin:0 0 18px}
+.counts{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+.count{display:inline-flex;align-items:center;gap:8px;background:var(--panel);border-radius:999px;padding:6px 14px;font-weight:600}
+.count b{font-size:20px}
+.dot{width:12px;height:12px;border-radius:6px;flex:none;display:inline-block}
+.s-open{--c:var(--open)}.s-limited{--c:var(--limited)}.s-disrupted{--c:var(--disrupted)}.s-stopped{--c:var(--stopped)}.s-closed{--c:var(--closed)}
+.dot{background:var(--c)}
+.chip{display:inline-flex;align-items:center;gap:6px;background:var(--c);color:#10161A;font-weight:800;font-size:13px;border-radius:999px;padding:3px 11px;white-space:nowrap}
+.trend{font-size:13px;color:var(--muted);white-space:nowrap}
+.grid{display:flex;flex-wrap:wrap;gap:20px}
+.mapbox{flex:3 1 640px;min-width:0;background:var(--panel2);border-radius:16px;overflow:hidden;position:relative;align-self:flex-start}
+.mapbar{display:flex;flex-wrap:wrap;gap:8px;padding:12px 14px;border-bottom:1px solid var(--line)}
+.mapbar button{min-height:40px;padding:0 16px;border-radius:999px;border:2px solid var(--line2);background:none;color:var(--text);font:inherit;font-weight:700;font-size:14px;cursor:pointer}
+.mapbar button[aria-pressed=true]{background:var(--text);color:var(--bg);border-color:var(--text)}
+.mapbox svg{display:block;width:100%;height:auto}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;padding:12px 16px;font-size:13px;color:var(--soft);border-top:1px solid var(--line)}
+.legend span{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.tip{position:absolute;pointer-events:none;background:#061822;border:1px solid var(--line2);border-radius:8px;padding:6px 10px;font-size:13px;max-width:260px;display:none}
+.board{flex:1 1 320px;min-width:0;background:var(--panel);border-radius:16px;padding:16px 8px 8px;align-self:flex-start}
+.board h2{font-size:18px;margin:0 10px 8px}
+.board h3{font-size:12px;color:var(--muted);font-weight:600;margin:12px 10px 4px}
+.brow{display:flex;align-items:center;gap:10px;width:100%;text-align:left;background:none;border:0;color:inherit;font:inherit;padding:8px 10px;border-radius:8px;cursor:pointer;min-height:40px}
+.brow:hover,.brow.on{background:#123C52}
+.brow .n{flex:1;min-width:0;font-weight:600;font-size:14px}
+.brow .l{font-size:13px;color:var(--soft);white-space:nowrap}
+.flagdot{width:8px;height:8px;border-radius:4px;background:var(--open);display:inline-block;margin-left:6px;vertical-align:middle}
+h2.sec{font-size:30px;letter-spacing:-.01em;margin:44px 0 6px}
+.sub{color:var(--muted);margin:0 0 16px;max-width:760px}
+.drivers{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.drv{background:var(--panel);border-radius:14px;padding:16px 18px}
+.drv h3{margin:0 0 4px;font-size:18px}
+.dir{font-size:12px;font-weight:800;border-radius:4px;padding:2px 7px;margin-left:6px;vertical-align:2px}
+.dir.worsening{background:#4A2328;color:#FFB3B3}.dir.improving{background:#1F4A36;color:#A8F0C6}.dir.steady{background:#203F50;color:var(--soft)}
+.drv .state{font-weight:600;margin:6px 0 8px}
+.facts{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px;font-size:14px;color:var(--soft)}
+.src{color:var(--muted);font-size:12px;white-space:nowrap}
+.src a{color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(420px,1fr));gap:16px}
+.card{background:var(--panel);border-radius:16px;padding:18px 20px;display:flex;flex-direction:column;gap:10px;border:2px solid transparent;scroll-margin-top:16px}
+.card.on{border-color:var(--c)}
+.card h3{margin:0;font-size:20px;line-height:1.2}
+.card .head{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.card .note{font-weight:600;margin:0}
+.card .meta{font-size:13px;color:var(--muted);margin:0}
+.sigs{display:flex;flex-wrap:wrap;gap:8px}
+.sig{background:var(--panel2);border-radius:10px;padding:8px 12px;min-width:140px}
+.sig .v{font-weight:800;font-size:18px}
+.sig .k{font-size:12px;color:var(--muted)}
+.sig .t{font-size:12px;color:var(--soft)}
+.sig.bad .t{color:#FF9C9C}.sig.ok .t{color:#A8F0C6}
+.flags{background:#3B2F14;border-radius:10px;padding:8px 12px;font-size:14px;color:#FFE3A3}
+.heads{margin:0;padding:0;list-style:none;font-size:14px;display:flex;flex-direction:column;gap:6px}
+details summary{cursor:pointer;color:var(--soft);font-size:14px;font-weight:600}
+footer{color:var(--muted);font-size:13px;padding:40px 0 60px;max-width:900px}
+@media (max-width:700px){h1{font-size:32px}.cards{grid-template-columns:1fr}.wrap{padding:0 14px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M3 20 C 9 4, 17 4, 23 20" fill="none" stroke="#F2C14E" stroke-width="2.6" stroke-linecap="round"/><circle cx="3" cy="20" r="2.6" fill="#F2C14E"/><circle cx="23" cy="20" r="2.6" fill="none" stroke="#EAF2F5" stroke-width="2"/></svg>Grain Radar</a>
+  <nav class="top" aria-label="Pages"><a href="./">Dashboard</a><a href="./#blacksea">Black Sea</a><a href="corridors.html" aria-current="page">Corridors</a></nav>
+  <span class="stamp" id="stamp"></span>
+</header>
+
+<h1>Grain corridors: what is moving and what is not</h1>
+<p class="lede">Every grain route out of Ukraine, Russia's routes, and the straits in between. Each status comes from sourced reporting, with its date, and is checked every morning against live ship counts and the news. A flag means the live data no longer fits and a person needs to re-check.</p>
+<div class="counts" id="counts"></div>
+
+<div class="grid">
+  <div class="mapbox" id="mapbox">
+    <div class="mapbar" role="group" aria-label="Map view"><button type="button" id="vAll" aria-pressed="true">Whole region</button><button type="button" id="vUa" aria-pressed="false">Ukraine and the Black Sea</button></div>
+    <svg id="map" viewBox="0 0 1000 780" role="img" aria-label="Map of grain corridors coloured by status"></svg>
+    <div class="tip" id="tip"></div>
+    <div class="legend" id="legend"></div>
+  </div>
+  <aside class="board" aria-label="Status board"><h2>Status board</h2><div id="board"></div></aside>
+</div>
+
+<h2 class="sec">What is changing</h2>
+<p class="sub">The forces that move several corridors at once.</p>
+<div class="drivers" id="drivers"></div>
+
+<div id="groups"></div>
+
+<footer>
+  <p><b>How this page works.</b> Statuses and factors are set from the reporting linked under each corridor, and the date a person last verified them is shown. Each morning the robot adds ship counts from IMF PortWatch (UN Global Platform; IMF PortWatch, portwatch.imf.org), Ukraine's official export figures and matching headlines from the GDELT Project, and flags any corridor where these no longer fit its status or that has not been re-checked for three weeks. A flag never changes a status by itself.</p>
+  <p>Not investment or trading advice. Check the original sources before you trade, lend or ship.</p>
+</footer>
+</div>
+
+<script src="vendor/d3.min.js"></script>
+<script src="vendor/topojson-client.min.js"></script>
+<script>
+const D = __DATA__;
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const safeUrl = u => /^https:\/\//i.test(String(u || '')) ? esc(u) : '#';
+const $ = id => document.getElementById(id);
+const C = D.corridors || [];
+const ORDER = ['open', 'limited', 'disrupted', 'stopped', 'closed'];
+const LABEL = {open: 'Open', limited: 'Limited', disrupted: 'Disrupted', stopped: 'All but stopped', closed: 'Closed'};
+const STYLE = {open: {c: '#F2C14E', w: 3.2, dash: null}, limited: {c: '#E39B3A', w: 3, dash: null},
+  disrupted: {c: '#F27B45', w: 3, dash: '9 5'}, stopped: {c: '#FF6B6B', w: 3, dash: '3 6'}, closed: {c: '#C9A3AA', w: 2.6, dash: '1 7'}};
+const TREND = {improving: '▲ improving', steady: '■ steady', worsening: '▼ worsening'};
+const fmtDate = d => !d ? 'undated' : d.length === 7 ? new Date(d + '-01T00:00:00Z').toLocaleDateString('en-GB', {month: 'short', year: 'numeric', timeZone: 'UTC'})
+  : new Date(d + 'T00:00:00Z').toLocaleDateString('en-GB', {day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC'});
+
+$('stamp').textContent = `Checked ${fmtDate(D.as_of)}`;
+$('counts').innerHTML = ORDER.map(s => `<span class="count s-${s}"><span class="dot"></span><b>${D.counts[s] || 0}</b> ${LABEL[s]}</span>`).join('');
+$('legend').innerHTML = ORDER.map(s => `<span><svg width="34" height="10" aria-hidden="true"><line x1="2" y1="5" x2="32" y2="5" stroke="${STYLE[s].c}" stroke-width="3" stroke-linecap="round" ${STYLE[s].dash ? `stroke-dasharray="${STYLE[s].dash}"` : ''}/></svg>${LABEL[s]}</span>`).join('')
+  + '<span>Ukraine shaded</span>';
+
+/* status board */
+const groups = [...new Set(C.map(c => c.group))];
+$('board').innerHTML = groups.map(g => `<h3>${esc(g)}</h3>` + C.filter(c => c.group === g).map(c =>
+  `<button class="brow s-${c.status}" data-id="${esc(c.id)}" type="button"><span class="dot"></span><span class="n">${esc(c.name)}${c.flags.length ? '<span class="flagdot" title="Flagged for re-check"></span>' : ''}</span><span class="l">${LABEL[c.status]}</span></button>`).join('')).join('');
+
+/* drivers */
+$('drivers').innerHTML = (D.drivers || []).map(d => `<div class="drv"><h3>${esc(d.title)}<span class="dir ${esc(d.direction)}">${esc(d.direction)}</span></h3>
+  <p class="state">${esc(d.state)}</p><ul class="facts">${d.facts.map(f => `<li>${esc(f.text)} <span class="src"><a href="${safeUrl(f.url)}" target="_blank" rel="noopener nofollow">${esc(f.source)}</a>, ${fmtDate(f.date)}</span></li>`).join('')}</ul></div>`).join('');
+
+/* corridor cards */
+$('groups').innerHTML = groups.map(g => `<h2 class="sec">${esc(g)}</h2><div class="cards">` + C.filter(c => c.group === g).map(c => `
+  <article class="card s-${c.status}" id="c-${esc(c.id)}">
+    <div class="head"><h3>${esc(c.name)}</h3><span class="chip">${LABEL[c.status]}</span></div>
+    <p class="note">${esc(c.status_note)}</p>
+    <p class="meta">${esc(c.mode)}. ${esc(c.route)}${c.capacity ? `. Capacity: ${esc(c.capacity)}` : ''}. <span class="trend">${TREND[c.trend] || ''}</span></p>
+    ${c.signals.length ? `<div class="sigs">${c.signals.map(s => `<div class="sig ${esc(s.tone)}"><div class="k">${esc(s.label)}</div><div class="v">${esc(s.value)}</div><div class="t">${esc(s.note)}</div></div>`).join('')}</div>` : ''}
+    ${c.flags.length ? `<div class="flags">${c.flags.map(esc).join('<br>')}</div>` : ''}
+    ${c.factors.length ? `<ul class="facts">${c.factors.map(f => `<li>${esc(f.text)} <span class="src"><a href="${safeUrl(f.url)}" target="_blank" rel="noopener nofollow">${esc(f.source)}</a>, ${fmtDate(f.date)}</span></li>`).join('')}</ul>` : '<p class="meta">Watched with live ship counts; no current disruption reported.</p>'}
+    ${c.headlines.length ? `<details><summary>${c.headlines.length} recent headline${c.headlines.length > 1 ? 's' : ''}${c.attacks_7d ? `, ${c.attacks_7d} reporting attacks this week` : ''}</summary><ul class="heads">${c.headlines.map(n => `<li><a href="${safeUrl(n.url)}" target="_blank" rel="noopener nofollow">${esc(n.title)}</a> <span class="src">${esc(n.source)}, ${esc(n.date)}</span></li>`).join('')}</ul></details>` : ''}
+    <p class="meta">Status verified ${fmtDate(c.verified)}${c.offmap ? '. Not shown on the map' : ''}.</p>
+  </article>`).join('') + '</div>').join('');
+
+/* selection, shared by map, board and cards */
+function select(id, scroll) {
+  document.querySelectorAll('.brow, .card').forEach(el => el.classList.toggle('on', el.dataset.id === id || el.id === 'c-' + id));
+  d3.selectAll('path.route').attr('stroke-width', d => d.id === id ? STYLE[d.status].w + 3 : STYLE[d.status].w).attr('opacity', d => !id || d.id === id ? 1 : .35);
+  if (scroll) { const el = $('c-' + id); if (el) el.scrollIntoView({block: 'start'}); }
+}
+document.querySelectorAll('.brow').forEach(b => b.addEventListener('click', () => select(b.dataset.id, true)));
+
+/* map */
+const VIEWS = {all: [[-12, 9], [62, 62]], ua: [[16, 40.2], [42.5, 56.2]]};
+let world = null;
+async function draw(view) {
+  if (!window.d3 || !window.topojson) { $('map').outerHTML = '<p class="lede" style="padding:16px">Map unavailable.</p>'; return; }
+  world = world || await d3.json('vendor/countries-110m.json');
+  const countries = topojson.feature(world, world.objects.countries).features;
+  const W = 1000, H = 780;
+  const proj = d3.geoMercator().fitExtent([[0, 0], [W, H]], {type: 'MultiPoint', coordinates: VIEWS[view]});
+  const path = d3.geoPath(proj);
+  const svg = d3.select('#map');
+  svg.selectAll('*').remove();
+  svg.append('rect').attr('width', W).attr('height', H).attr('fill', '#0B2C3D');
+  svg.append('g').selectAll('path').data(countries).join('path').attr('d', path)
+    .attr('fill', d => d.id === '804' ? 'var(--ua)' : 'var(--land)').attr('stroke', '#2F6178').attr('stroke-width', .6);
+  const lines = C.filter(c => !c.offmap && c.lines && c.lines.length).sort((a, b) => ORDER.indexOf(a.status) - ORDER.indexOf(b.status));
+  const tip = $('tip'), box = $('mapbox');
+  const k = view === 'ua' ? 1.35 : 1;
+  svg.append('g').attr('fill', 'none').attr('stroke-linecap', 'round').attr('stroke-linejoin', 'round')
+    .selectAll('path').data(lines).join('path').attr('class', 'route')
+    .attr('d', d => path({type: 'MultiLineString', coordinates: d.lines}))
+    .attr('stroke', d => STYLE[d.status].c).attr('stroke-width', d => STYLE[d.status].w * k)
+    .attr('stroke-dasharray', d => STYLE[d.status].dash);
+  svg.append('g').attr('fill', 'none').attr('stroke', 'transparent').attr('stroke-width', 16)
+    .selectAll('path').data(lines).join('path').attr('d', d => path({type: 'MultiLineString', coordinates: d.lines}))
+    .style('cursor', 'pointer')
+    .on('mousemove', (ev, d) => { const r = box.getBoundingClientRect(); tip.style.display = 'block';
+      tip.style.left = Math.min(ev.clientX - r.left + 12, r.width - 270) + 'px'; tip.style.top = (ev.clientY - r.top + 12) + 'px';
+      tip.innerHTML = `<b>${esc(d.name)}</b><br>${LABEL[d.status]}. ${esc(d.status_note)}`; })
+    .on('mouseleave', () => { tip.style.display = 'none'; })
+    .on('click', (ev, d) => select(d.id, true))
+    .append('title').text(d => `${d.name}: ${LABEL[d.status]}`);
+  const L = view === 'ua'
+    ? [[30.74, 46.48, 'Odesa', 'end'], [28.84, 45.35, 'Izmail', 'end'], [28.65, 44.17, 'Constanța', 'end'], [29.05, 41.15, 'Bosphorus', 'start'],
+       [37.79, 44.72, 'Novorossiysk', 'start'], [39.7, 47.2, 'Rostov', 'start'], [31.99, 46.95, 'Mykolaiv', 'start'], [36.5, 45.35, 'Kerch', 'start'],
+       [30.5, 50.45, 'Kyiv', 'start'], [24.03, 49.84, 'Lviv', 'start'], [18.65, 54.35, 'Gdańsk', 'end'], [22.15, 48.45, 'Chop', 'start'],
+       [19.04, 47.5, 'Budapest', 'end'], [17.1, 48.15, 'Bratislava', 'end'], [27.56, 53.9, 'Minsk', 'start'],
+       [21.13, 55.71, 'Klaipėda', 'end'], [29.66, 45.16, 'Sulina', 'start']]
+    : [[30.74, 46.48, 'Odesa', 'end'], [29.05, 41.15, 'Bosphorus', 'start'], [37.79, 44.72, 'Novorossiysk', 'start'],
+       [30.5, 50.45, 'Kyiv', 'start'], [18.65, 54.35, 'Gdańsk', 'end'], [21.13, 55.71, 'Klaipėda', 'end'], [28.4, 59.68, 'Ust-Luga', 'start'],
+       [19.04, 47.5, 'Budapest', 'end'], [32.55, 29.95, 'Suez', 'start'], [43.4, 12.6, 'Bab el-Mandeb', 'end'],
+       [56.3, 26.6, 'Hormuz', 'start'], [-5.6, 35.95, 'Gibraltar', 'start']];
+  svg.append('g').attr('font-size', view === 'ua' ? 16 : 14).attr('font-weight', 700).attr('fill', '#EAF2F5')
+    .attr('paint-order', 'stroke').attr('stroke', '#0B2C3D').attr('stroke-width', 4).attr('stroke-linejoin', 'round')
+    .selectAll('text').data(L).join('text')
+    .attr('x', d => proj([d[0], d[1]])[0] + (d[3] === 'start' ? 8 : -8)).attr('y', d => proj([d[0], d[1]])[1] - 6)
+    .attr('text-anchor', d => d[3]).text(d => d[2]);
+  const on = document.querySelector('.card.on');
+  if (on) select(on.id.slice(2), false);
+}
+function setView(v) { $('vAll').setAttribute('aria-pressed', v === 'all'); $('vUa').setAttribute('aria-pressed', v === 'ua'); draw(v); }
+$('vAll').addEventListener('click', () => setView('all'));
+$('vUa').addEventListener('click', () => setView('ua'));
+draw('all');
+</script>
+</body>
+</html>

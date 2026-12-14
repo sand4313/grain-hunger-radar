@@ -22,6 +22,8 @@ def build(snap, out=ROOT, history=None):
 
     (site / "index.html").write_text((TPL / "dashboard.html").read_text().replace("__DATA__", _embed(snap)))
     (site / "data.json").write_text(json.dumps(snap, indent=2, default=str))
+    if snap.get("corridors"):
+        (site / "corridors.html").write_text((TPL / "corridors.html").read_text().replace("__DATA__", _embed(snap["corridors"])))
 
     ctpl = (TPL / "country.html").read_text()
     for c in snap["countries"]:

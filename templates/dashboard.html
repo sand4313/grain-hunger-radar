@@ -15,6 +15,7 @@
 <header class="mast"><div class="wrap">
   <a class="brand" href="./">Grain <b>&amp;</b> Hunger Radar</a>
   <span class="asof" id="asof"></span>
+  <a class="mastlink" href="corridors.html">Corridor map</a>
   <a class="mastlink" href="https://s-newsletter-769f65.beehiiv.com/subscribe" target="_blank" rel="noopener">Get the weekly brief</a>
 </div></header>
 <nav class="tabs" aria-label="Sections"><div class="wrap" role="tablist">
@@ -239,9 +240,9 @@ $('facts').innerHTML = [
   [S.enso ? S.enso.phase : '—', S.enso ? `ONI ${S.enso.latest.anom.toFixed(1)}` : 'El Niño status'],
 ].map(([b, s]) => `<div class="fact"><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join('');
 
-const AL = {band_up:'▲', tender:'●', fx:'▼', new:'+', blacksea:'⚓'};
+const AL = {band_up:'▲', tender:'●', fx:'▼', new:'+', blacksea:'⚓', corridor:'⇄'};
 $('alerts').innerHTML = (S.alerts || []).slice(0, 12).map(a =>
-  `<li>${AL[a.kind] || ''} <a href="${a.kind === 'blacksea' ? '#blacksea' : `c/${a.iso3}.html`}">${esc(a.country)}</a>: ${esc(a.text)}</li>`).join('')
+  `<li>${AL[a.kind] || ''} <a href="${a.kind === 'blacksea' ? '#blacksea' : a.kind === 'corridor' ? 'corridors.html' : `c/${a.iso3}.html`}">${esc(a.country)}</a>: ${esc(a.text)}</li>`).join('')
   || `<li class="muted">${S.compared_with ? 'Nothing crossed a threshold since ' + esc(S.compared_with) + '.' : 'Alerts start once a week of history has built up.'}</li>`;
 const mv = (list, cls) => list.map(m => `<li><a href="c/${m.iso3}.html">${esc(m.name)}</a> <span class="${cls}">${m.change > 0 ? '+' : ''}${m.change}</span> <span class="muted">now ${m.risk}</span></li>`).join('');
 $('mUp').innerHTML = mv((S.movers || {}).up || [], 'up') || '<li class="muted">No change data yet.</li>';
@@ -361,12 +362,13 @@ if (R) {
       <div>${chip} <span class="muted small">Black Sea read for ${esc(R.as_of)}</span></div>
       <h2>${esc(R.headline)}</h2>${note}
       ${R.paragraphs.slice(0, 2).map(p => `<p>${esc(p)}</p>`).join('')}
-      <p><a href="#blacksea">Read the full Black Sea analysis</a></p></div>
+      <p><a href="#blacksea">Read the full Black Sea analysis</a> or <a href="corridors.html">open the corridor map</a></p></div>
     <div class="kgrid">${R.key_numbers.map(keyHtml).join('')}</div></div>`;
   $('bsread').innerHTML = `<div class="bsbanner ${LV[R.level] || ''}"><div>
       <div>${chip} <span class="muted small">Updated every morning. Read for ${esc(R.as_of)}</span></div>
       <h2>${esc(R.headline)}</h2>${note}
-      ${R.paragraphs.map(p => `<p>${esc(p)}</p>`).join('')}</div>
+      ${R.paragraphs.map(p => `<p>${esc(p)}</p>`).join('')}
+      <p><a href="corridors.html">Open the corridor map: every route, its status and sources</a></p></div>
     <div class="kgrid">${R.key_numbers.map(keyHtml).join('')}</div></div>`;
 }
 const UA = R && R.ukraine;
@@ -397,7 +399,8 @@ if (UA) {
       ${chart || '<p class="muted small">The chart of this season against last fills in as new figures arrive.</p>'}</div>`;
 }
 const RU = (BS.groups || []).find(g => g.key === 'ru'), ROU = (BS.groups || []).find(g => g.key === 'ro');
-const live = e => e.code === 'RS' ? (RU && RU.fading ? 'Ships increasingly untracked' : RU && RU.export_t ? `Ports ${pct(RU.export_t.vs_base, 0)} against norm` : '—')
+const CORR = Object.fromEntries(((S.corridors || {}).corridors || []).map(c => [c.id, c]));
+const live = e => e.code === 'RS' ? (CORR.ru_black_sea ? `Black Sea: ${esc(CORR.ru_black_sea.status_note.toLowerCase())}` : RU && RU.export_t ? `Ports ${pct(RU.export_t.vs_base, 0)} against norm` : '—')
   : e.code === 'E4' ? (ROU && ROU.export_t ? `Romanian ports ${pct(ROU.export_t.vs_base, 0)} against norm` : '—')
   : e.code === 'UP' ? `${R && R.status ? esc(R.status) : '—'}` : '—';
 const mt = v => v == null ? '—' : (v / 1000).toFixed(1);
@@ -419,19 +422,19 @@ function bsCard(title, unit, s, extra='') {
 if (BS.groups && BS.groups.length) {
   $('bslede').innerHTML = `Ship traffic at Black Sea ports and through the Bosphorus, estimated from satellite ship tracking. Dry-bulk ships are the ones that carry grain.
     Latest day in the data: <b>${day(BS.latest)}</b>. PortWatch updates once a week and runs about a week behind real time.
-    Satellites only count ships that broadcast their position. Ships serving Ukraine's sea ports keep this switched off for security, and more ships serving Russian ports now do too, so those rows show missing data, not real traffic.
+    Satellites only count ships that broadcast their position. Ships serving Ukraine's sea ports keep it switched off, so those rows show missing data. Russia's Black Sea and Azov ports show a real collapse: strikes have virtually halted their grain exports.
     The Bosphorus and the Romanian, Bulgarian and Georgian ports are well covered.${BS.fetched && BS.fetched !== S.as_of ? ` Last downloaded ${esc(BS.fetched)}; the source was busy today.` : ''}`;
   const cfade = c => c.fading ? '<p class="muted small">Tracked transits are a fraction of last year\'s. Part of the fall is ships switching tracking off, so read with care.</p>' : '';
-  $('bschoke').innerHTML = (BS.chokepoints || []).flatMap(c => [
+  $('bschoke').innerHTML = (BS.chokepoints || []).filter(c => /bospor|kerch|dardanel/i.test(c.name)).flatMap(c => [
     bsCard(`${c.name}: dry-bulk ships`, 'transits', c.dry_bulk, cfade(c)),
     bsCard(`${c.name}: tankers`, 'transits', c.tanker, cfade(c))]).join('') || '<p class="muted">No strait data in this run.</p>';
   $('bsgroups').innerHTML = BS.groups.map(g => {
     if (g.no_signal) return `<div class="panel price"><div class="muted">${esc(g.label)}</div><b class="nosig">No tracked ship calls</b>
-      <p class="muted small">Ships here usually sail with their tracking signal (AIS) switched off for security, so satellites cannot count them. Read this as missing data, not a closed port.</p>
+      <p class="muted small">Satellites cannot count ships here: they sail with their tracking signal (AIS) switched off. See the <a href="corridors.html">corridor map</a> for what is actually moving.</p>
       <div class="muted small">${esc(g.ports.join(', '))}</div></div>`;
     const e = g.export_t;
     const ex = e ? `<div class="bsex"><b>${num(e.last7 * 7 / 1000)} kt</b> <span class="muted">exported in the week,</span> ${chg(e.vs_base)} <span class="muted">against norm</span></div>` : '';
-    const fade = g.fading ? '<p class="muted small">Tracked calls are a fraction of last year\'s. Part of the fall is ships switching tracking off, so read these numbers with care.</p>' : '';
+    const fade = g.fading ? '<p class="muted small">Tracked calls are a fraction of last year\'s: a real collapse after strikes on ports and ships, and some ships also sail untracked.</p>' : '';
     return bsCard(`${g.label}: grain-ship calls`, 'calls', g.dry_bulk_calls, ex + fade);
   }).join('');
   const NAME = {UKR: 'Ukraine', RUS: 'Russia', ROU: 'Romania', BGR: 'Bulgaria', GEO: 'Georgia'};

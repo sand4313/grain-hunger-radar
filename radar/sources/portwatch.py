@@ -28,7 +28,7 @@ CHOKE = f"{BASE}/Daily_Chokepoints_Data/FeatureServer/0/query"
 # Black Sea, Sea of Azov and the lower Danube
 BOX = {"lat": (40.5, 48.0), "lon": (27.0, 42.5)}
 COUNTRIES = ("UKR", "RUS", "ROU", "BGR", "GEO")
-CHOKEPOINT_WORDS = ("bosporus", "bosphorus", "kerch", "dardanelles")
+CHOKEPOINT_WORDS = ("bosporus", "bosphorus", "kerch", "dardanelles", "suez", "mandeb", "hormuz", "gibraltar", "panama")
 
 HDX = "https://data.humdata.org/api/3/action"
 HDX_CHOKEPOINTS = "daily-chokepoint-transit-calls-and-shipment-volume-estimates"
@@ -273,6 +273,8 @@ def alerts(groups, chokes):
                         "text": f"grain-ship calls {s['vs_base'] * 100:+.0f}% against the 90-day norm (week to {s['latest']})"})
     for c in chokes:
         s = c.get("dry_bulk") or {}
+        if "bospor" not in c["name"].lower():
+            continue  # other straits are tracked on the corridors page
         if s.get("vs_base") is not None and s["vs_base"] <= BOSPHORUS_ALERT and s["base90"] >= 1:
             out.append({"iso3": "TUR", "country": c["name"], "kind": "blacksea",
                         "text": f"dry-bulk transits {s['vs_base'] * 100:+.0f}% against the 90-day norm (week to {s['latest']})"})
