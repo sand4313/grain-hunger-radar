@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>Grain corridors: what is moving and what is not</title>
+<title>Grain corridors: what is moving and what is not | Grain Radar</title>
 <meta name="description" content="Every grain export route out of Ukraine, Russia's routes and the straits between them: status, the factors behind it, sources, and live ship counts.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -18,12 +18,15 @@ body{margin:0;background:var(--bg);color:var(--text);font:16px/1.45 'Schibsted G
 a{color:var(--text)}a:hover{color:var(--open)}
 a:focus-visible,button:focus-visible{outline:3px solid var(--open);outline-offset:2px}
 .wrap{max-width:1400px;margin:0 auto;padding:0 24px}
-header.top{display:flex;flex-wrap:wrap;align-items:center;gap:12px 28px;padding:14px 0}
-.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;text-decoration:none}
-nav.top{display:flex;flex-wrap:wrap;gap:4px;font-weight:600;font-size:15px}
-nav.top a{padding:8px 14px;border-radius:999px;color:var(--soft);text-decoration:none}
-nav.top a[aria-current]{background:var(--text);color:var(--bg)}
-.stamp{margin-left:auto;color:var(--muted);font-size:13px}
+.hwrap{display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px;padding:14px 0 10px}
+.brand{display:inline-flex;align-items:center;gap:10px;font-weight:800;font-size:20px;color:var(--text);text-decoration:none}
+.pages{display:flex;flex-wrap:wrap;gap:4px;font-weight:600;font-size:15px}
+.pages a{padding:8px 14px;border-radius:999px;color:var(--soft);text-decoration:none}
+.pages a:hover{background:#123C52;color:var(--text)}
+.pages a[aria-current]{background:var(--text);color:var(--bg)}
+.asof{margin-left:auto;color:var(--muted);font-size:13px}
+.mastlink{display:inline-flex;align-items:center;min-height:40px;padding:0 18px;border-radius:999px;background:var(--open);color:#10161A;font-weight:800;font-size:14px;text-decoration:none}
+.mastlink:hover{background:#FFD36B;color:#10161A}
 h1{font-size:44px;line-height:1.04;letter-spacing:-.02em;margin:10px 0 8px;max-width:900px}
 .lede{color:var(--soft);max-width:760px;margin:0 0 18px}
 .counts{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
@@ -80,16 +83,18 @@ h2.sec{font-size:30px;letter-spacing:-.01em;margin:44px 0 6px}
 details summary{cursor:pointer;color:var(--soft);font-size:14px;font-weight:600}
 footer{color:var(--muted);font-size:13px;padding:40px 0 60px;max-width:900px}
 @media (max-width:700px){h1{font-size:32px}.cards{grid-template-columns:1fr}.wrap{padding:0 14px}}
+@media (max-width:640px){.hwrap{gap:8px 10px;padding-top:10px}.brand{order:1}.mastlink{order:2;margin-left:auto;min-height:38px;padding:0 14px}.pages{order:3;width:100%}.asof{display:none}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 <div class="wrap">
-<header class="top">
-  <a class="brand" href="./"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M3 20 C 9 4, 17 4, 23 20" fill="none" stroke="#F2C14E" stroke-width="2.6" stroke-linecap="round"/><circle cx="3" cy="20" r="2.6" fill="#F2C14E"/><circle cx="23" cy="20" r="2.6" fill="none" stroke="#EAF2F5" stroke-width="2"/></svg>Grain Radar</a>
-  <nav class="top" aria-label="Pages"><a href="./">Dashboard</a><a href="./#blacksea">Black Sea</a><a href="corridors.html" aria-current="page">Corridors</a></nav>
-  <span class="stamp" id="stamp"></span>
-</header>
+<header class="mast"><div class="hwrap">
+  <a class="brand" href="./"><svg width="28" height="28" viewBox="0 0 26 26" aria-hidden="true"><path d="M3 20 C 9 4, 17 4, 23 20" fill="none" stroke="#F2C14E" stroke-width="2.6" stroke-linecap="round"/><circle cx="3" cy="20" r="2.6" fill="#F2C14E"/><circle cx="23" cy="20" r="2.6" fill="none" stroke="#EAF2F5" stroke-width="2"/></svg>Grain Radar</a>
+  <nav class="pages" aria-label="Pages"><a href="./">Dashboard</a><a href="./#blacksea">Black Sea</a><a href="./corridors.html" aria-current="page">Corridors</a></nav>
+  <span class="asof" id="asof"></span>
+  <a class="mastlink" href="https://s-newsletter-769f65.beehiiv.com/subscribe" target="_blank" rel="noopener">Get the brief</a>
+</div></header>
 
 <h1>Grain corridors: what is moving and what is not</h1>
 <p class="lede">Every grain route out of Ukraine, Russia's routes, and the straits in between. Each status comes from sourced reporting, with its date, and is checked every morning against live ship counts and the news. A flag means the live data no longer fits and a person needs to re-check.</p>
@@ -133,7 +138,7 @@ const TREND = {improving: '▲ improving', steady: '■ steady', worsening: '▼
 const fmtDate = d => !d ? 'undated' : d.length === 7 ? new Date(d + '-01T00:00:00Z').toLocaleDateString('en-GB', {month: 'short', year: 'numeric', timeZone: 'UTC'})
   : new Date(d + 'T00:00:00Z').toLocaleDateString('en-GB', {day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC'});
 
-$('stamp').textContent = `Checked ${fmtDate(D.as_of)}`;
+$('asof').textContent = `Checked ${fmtDate(D.as_of)}`;
 $('counts').innerHTML = ORDER.map(s => `<span class="count s-${s}"><span class="dot"></span><b>${D.counts[s] || 0}</b> ${LABEL[s]}</span>`).join('');
 $('legend').innerHTML = ORDER.map(s => `<span><svg width="34" height="10" aria-hidden="true"><line x1="2" y1="5" x2="32" y2="5" stroke="${STYLE[s].c}" stroke-width="3" stroke-linecap="round" ${STYLE[s].dash ? `stroke-dasharray="${STYLE[s].dash}"` : ''}/></svg>${LABEL[s]}</span>`).join('')
   + '<span>Ukraine shaded</span>';
