@@ -29,8 +29,6 @@ SOURCES = [
     "https://www.apk-inform.com/uk/rss",
     "https://zn.ua/rss/full.rss",
     "https://censor.net/includes/news_uk.xml",
-    # GDELT finds older articles once they have dropped off the feeds
-    "https://api.gdeltproject.org/api/v2/doc/doc?query=%D0%9C%D1%96%D0%BD%D0%B0%D0%B3%D1%80%D0%BE%D0%BF%D0%BE%D0%BB%D1%96%D1%82%D0%B8%D0%BA%D0%B8%20%D0%B5%D0%BA%D1%81%D0%BF%D0%BE%D1%80%D1%82&mode=artlist&format=json&sort=datedesc&maxrecords=50&timespan=21d",
 ]
 FIELDS = ["date", "total_kt", "yoy", "wheat_kt", "corn_kt", "barley_kt", "mtd_kt", "ly_mtd_kt", "source", "fetched"]
 
