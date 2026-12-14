@@ -36,10 +36,10 @@ feeds:
   - {id: bloomberg_markets, name: Bloomberg, url: "https://feeds.bloomberg.com/markets/news.rss", weight: 1.5}
   - {id: economist_finance, name: The Economist, url: "https://www.economist.com/finance-and-economics/rss.xml", weight: 1.3}
   - {id: real_agriculture, name: RealAgriculture, url: "https://www.realagriculture.com/feed/", weight: 0.9, desk: markets}
-  - {id: agriland, name: Agriland, url: "https://www.agriland.ie/feed/", weight: 0.8, desk: markets}
+  - {id: agriland, name: Agriland, url: "https://www.agriland.ie/feed/", weight: 0.7}
   - {id: food_dive, name: Food Dive, url: "https://www.fooddive.com/feeds/news/", weight: 0.9, desk: food}
-  - {id: feedstuffs, name: Feedstuffs, url: "https://www.feedstuffs.com/rss.xml", weight: 0.9, desk: markets}
-  - {id: farm_progress, name: Farm Progress, url: "https://www.farmprogress.com/rss.xml", weight: 0.9, desk: markets}
+  - {id: feedstuffs, name: Feedstuffs, url: "https://www.feedstuffs.com/rss.xml", weight: 0.6}
+  - {id: farm_progress, name: Farm Progress, url: "https://www.farmprogress.com/rss.xml", weight: 0.6}
   - {id: nasdaq_commodities, name: Nasdaq, url: "https://www.nasdaq.com/feed/rssoutbound?category=Commodities", weight: 1.0, desk: markets}
   - {id: investing_commodities, name: Investing.com, url: "https://www.investing.com/rss/news_11.rss", weight: 1.0, desk: markets}
   - {id: oilprice, name: OilPrice.com, url: "https://oilprice.com/rss/main", weight: 0.8, desk: markets}

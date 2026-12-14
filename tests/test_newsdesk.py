@@ -45,11 +45,17 @@ def test_tokens_merge_word_forms():
 def test_classify_and_filter():
     sc = nd.classify("India bans wheat exports")
     assert sc["markets"] >= 3 and sc["politics"] >= 3
-    text = "Gold drifts lower on hawkish Fed signals"
-    assert not nd.relevant(text, nd.classify(text, "markets"))
-    text = "Celebrity chef opens new restaurant in London"
-    assert not nd.relevant(text, nd.classify(text))
+    for text, hint in [("Gold drifts lower on hawkish Fed signals", "markets"),
+                       ("Celebrity chef opens new restaurant in London", None),
+                       ("Grab a bar napkin: 5 key numbers for any farm business", "markets"),
+                       ("Opinion: Reflections on World Soil Day 2026", "markets"),
+                       ("Hapag-Lloyd sweetens $4.2bn ZIM deal with German state backing", "blacksea")]:
+        assert not nd.relevant(text, "", nd.classify(text, "", hint), hint), text
+    text = "UK cereal output hits lowest level in four decades"
+    assert nd.relevant(text, "", nd.classify(text, "", "markets"), "markets")
     assert nd.pick_desk(nd.classify("Drone attack damages grain terminal at Izmail port on the Danube")) == "blacksea"
+    sc = nd.classify("Pakistan holds rates, sees inflation returning to target", "Food inflation eased in November.")
+    assert sc["food"] < 3
 
 
 def test_build_groups_ranks_and_filters():

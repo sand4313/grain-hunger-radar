@@ -2,8 +2,10 @@ name: News desk
 
 on:
   schedule:
-    # every three hours; the 02:25 UTC run is the morning edition (06:25 Dubai, 04:25 Kyiv)
-    - cron: "25 2,5,8,11,14,17,20,23 * * *"
+    # every three hours; the 02:25 UTC run is the morning edition (06:25 Dubai, 04:25 Kyiv).
+    # 05:45 rather than 05:25 so it never queues behind the daily run (05:17) and pushes it out of the lane.
+    - cron: "25 2,8,11,14,17,20,23 * * *"
+    - cron: "45 5 * * *"
   workflow_dispatch: {}
   push:
     branches: [main]
@@ -68,6 +70,7 @@ jobs:
         run: |
           git config user.name "radar-bot"
           git config user.email "radar-bot@users.noreply.github.com"
+          mkdir -p data/news/debug && gzip -c .cache/news_pool.json > data/news/debug/pool.json.gz   # temporary: a sample for tuning
           git add data/news briefs/daily site/news.html
           git diff --cached --quiet && exit 0
           git commit -m "News $(date -u +'%F %H:%M')"

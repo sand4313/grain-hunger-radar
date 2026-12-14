@@ -12,7 +12,7 @@ import sys
 
 import requests
 
-MODEL = os.environ.get("NEWS_MODEL", "claude-sonnet-5-5")
+MODEL = os.environ.get("NEWS_MODEL") or "claude-sonnet-5-5"
 URL = "https://api.anthropic.com/v1/messages"
 
 EDITOR = """You are the morning editor of Grain Radar, a short daily news brief on food, farming, commodities,
