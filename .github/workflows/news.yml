@@ -17,7 +17,7 @@ permissions:
   id-token: write
 
 concurrency:
-  group: radar          # shares the queue with the daily run, so the two never push at once
+  group: radar-news     # its own lane: GitHub keeps only one waiting run per lane, so sharing one would cancel the daily run
   cancel-in-progress: false
 
 jobs:
@@ -28,6 +28,8 @@ jobs:
       url: ${{ steps.deploy.outputs.page_url || steps.deploy2.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # a queued run starts from the newest data, not from the commit that queued it
 
       - uses: actions/setup-python@v5
         with:
@@ -60,22 +62,14 @@ jobs:
           path: .cache/news_pool.json
           key: news-pool-${{ github.run_id }}
 
-      - uses: actions/upload-artifact@v4
-        with:
-          name: news-pool
-          path: .cache/news_pool.json
-          retention-days: 2
-
       - name: Commit the edition
         run: |
           git config user.name "radar-bot"
           git config user.email "radar-bot@users.noreply.github.com"
-          mkdir -p data/news/debug && gzip -c .cache/news_pool.json > data/news/debug/pool.json.gz   # temporary: a sample for tuning
           git add data/news briefs/daily site/news.html
           git diff --cached --quiet && exit 0
           git commit -m "News $(date -u +'%F %H:%M')"
-          git pull --rebase -q
-          git push
+          for i in 1 2 3; do git pull --rebase -X theirs -q && git push -q && break; sleep 10; done
 
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3

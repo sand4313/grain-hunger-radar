@@ -63,8 +63,12 @@ def looks_english(title):
     return not CYRILLIC.search(title) and len(NOT_ENGLISH.findall(title)) < 2
 
 
+LEADING_JUNK = re.compile(r"^[^\w\"'‘“(]+", re.U)
+
+
 def tidy_title(title, source=""):
-    """Drops the ' - Outlet' or ' | Outlet' tail many feeds and GDELT add."""
+    """Drops emoji in front and the ' - Outlet' or ' | Outlet' tail many feeds and GDELT add."""
+    title = LEADING_JUNK.sub("", title)
     t = re.split(r"\s+[|–—-]\s+(?=[^|–—-]{2,40}$)", title.strip())
     if len(t) > 1 and len(t[-1]) <= 40 and (not source or source.lower()[:5] in t[-1].lower() or len(t[-1].split()) <= 4):
         title = " - ".join(t[:-1]) if len(t) > 2 else t[0]
@@ -125,6 +129,10 @@ RULES = {
 REGION = re.compile(r"ukrain|russia|china|india|iran|israel|gaza|yemen|sudan|egypt|turkey|türkiye|saudi|gulf|"
                     r"united states|\bus\b|\bu\.s\.|trump|brazil|argentina|indonesia|\beu\b|europe|syria|lebanon|"
                     r"pakistan|bangladesh|nigeria|ethiopia|kazakhstan|black sea|middle east", re.I)
+TRADE = re.compile(r"\btrade\b|tariff|sanction|embargo|export|import|\bdeal\b|\bwto\b|subsid|farm", re.I)
+THEATRE = re.compile(r"ukrain|russia|kremlin|putin|zelensk|black sea|crimea|iran|hormuz|gulf|red sea|yemen|houthi|"
+                     r"saudi|kuwait|qatar|\buae\b|emirat|iraq|sudan|egypt|suez|china|taiwan|india|pakistan|turkey|türkiye|"
+                     r"\bg20\b|\bg7\b|\bopec|\bwto\b|tariff|sanction", re.I)
 STRONG_FOOD = re.compile(r"\bwheat\b|\bcorn\b|maize|\bsoy|\brice\b|\bgrain|fertili[sz]|food|famine|hunger|harvest|"
                          r"sunflower|oilseed|\bcrops?\b|cocoa|coffee|\bsugar\b|farm", re.I)
 NOISE = re.compile(r"\bgold\b|\bsilver\b|copper|lithium|platinum|bitcoin|crypto|nasdaq composite|s&p 500|dow jones|"
@@ -148,8 +156,8 @@ def classify(title, teaser="", hint=None):
             elif teaser and rx.search(teaser):
                 sc += w / 2
         scores[desk] = sc
-    if REGION.search(title) and scores["politics"] >= 2:
-        scores["politics"] += 1
+    if scores["politics"] >= 2:  # conflict and politics count most where they touch supply routes and big producers
+        scores["politics"] += 1.5 if THEATRE.search(title) else (0.5 if REGION.search(title) else 0)
     if hint in scores:
         scores[hint] += 1
     return scores
@@ -171,7 +179,11 @@ def relevant(title, teaser, scores, hint=None):
         return False
     if hint == "blacksea" and not SHIP_MATTERS.search(title):
         return False  # container-line deals, ship recycling and the like
-    return max(scores.values()) >= 3
+    if max(scores.values()) < 3:
+        return False
+    if max(scores["markets"], scores["blacksea"], scores["food"]) < 3 and not (THEATRE.search(title) or TRADE.search(title)):
+        return False  # politics that touches no supply route, big producer or trade measure
+    return True
 
 
 def pick_desk(scores):
