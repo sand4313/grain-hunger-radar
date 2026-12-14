@@ -1,0 +1,88 @@
+name: News desk
+
+on:
+  schedule:
+    # every three hours; the 02:25 UTC run is the morning edition (06:25 Dubai, 04:25 Kyiv)
+    - cron: "25 2,5,8,11,14,17,20,23 * * *"
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: ["radar/newsdesk.py", "radar/newsout.py", "radar/writer.py", "templates/news.html", ".github/workflows/news.yml"]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: radar          # shares the queue with the daily run, so the two never push at once
+  cancel-in-progress: false
+
+jobs:
+  news:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url || steps.deploy2.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Tests
+        run: python -m pytest -q tests/test_newsdesk.py
+
+      # stories seen in the last 48 hours, kept between runs without committing them
+      - uses: actions/cache/restore@v4
+        with:
+          path: .cache/news_pool.json
+          key: news-pool-${{ github.run_id }}
+          restore-keys: news-pool-
+
+      - name: Read the news and build the edition
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          NEWS_MODEL: ${{ vars.NEWS_MODEL }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python -m radar.newsdesk
+
+      - uses: actions/cache/save@v4
+        if: always()
+        with:
+          path: .cache/news_pool.json
+          key: news-pool-${{ github.run_id }}
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: news-pool
+          path: .cache/news_pool.json
+          retention-days: 2
+
+      - name: Commit the edition
+        run: |
+          git config user.name "radar-bot"
+          git config user.email "radar-bot@users.noreply.github.com"
+          git add data/news briefs/daily site/news.html
+          git diff --cached --quiet && exit 0
+          git commit -m "News $(date -u +'%F %H:%M')"
+          git pull --rebase -q
+          git push
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+      - if: steps.deploy.outcome == 'failure'
+        run: sleep 60
+      - id: deploy2
+        if: steps.deploy.outcome == 'failure'
+        uses: actions/deploy-pages@v4

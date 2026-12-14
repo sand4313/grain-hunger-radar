@@ -243,6 +243,12 @@ def main():
     store.write_snapshot(snap)
     dashboard.build(snap, out, history=hist)
     brief.build(snap, out)
+    if not args.offline:
+        try:  # the dashboard build clears the site folder; put the latest news page back with today's Radar box
+            from radar import newsout
+            newsout.rebuild_from_disk()
+        except Exception as e:
+            print(f"news page not rebuilt: {e}")
 
     print(json.dumps(log.status, indent=2))
     print(f"Wrote {out.name}/data/latest.json, {out.name}/site/index.html, {out.name}/briefs/{as_of}.md")
