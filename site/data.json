@@ -21573,9 +21573,9 @@
         ],
         "signals": [
           {
-            "label": "Exports, last 7 days",
+            "label": "Exports by ship tracking, last 7 days",
             "value": "1 kt",
-            "note": "-53% against the 90-day norm",
+            "note": "-53% against the 90-day norm; seagoing ships only; river barges are not counted",
             "tone": "bad"
           }
         ],
@@ -21675,9 +21675,9 @@
         ],
         "signals": [
           {
-            "label": "Exports, last 7 days",
+            "label": "Exports by ship tracking, last 7 days",
             "value": "256 kt",
-            "note": "-54% against the 90-day norm",
+            "note": "-54% against the 90-day norm; all Romanian ports and all origins, not only Ukrainian grain",
             "tone": "bad"
           }
         ],
@@ -22161,7 +22161,7 @@
         ],
         "signals": [
           {
-            "label": "Exports, last 7 days",
+            "label": "Exports by ship tracking, last 7 days",
             "value": "0 kt",
             "note": "-100% against the 90-day norm",
             "tone": "bad"
