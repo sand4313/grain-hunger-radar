@@ -129,3 +129,17 @@ footer p{margin:0 0 8px;max-width:90ch}
 .bsbox h2:first-child{margin-top:30px}
 [role=tabpanel]{scroll-margin-top:56px}
 .price b.nosig{font-size:18px}
+
+/* black sea read */
+.bsbanner{--lvl:var(--muted);display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:22px;background:var(--card);border:1px solid var(--line);border-left:6px solid var(--lvl);border-radius:12px;padding:16px 20px;margin:0 0 20px}
+.bsbanner.lvl3{--lvl:var(--r4)}.bsbanner.lvl2{--lvl:var(--r3)}.bsbanner.lvl1{--lvl:var(--r2)}.bsbanner.lvl0{--lvl:var(--good)}
+.bsbanner h2{font-size:22px;letter-spacing:-.01em;margin:8px 0 8px}
+.bsbanner p{margin:0 0 8px;max-width:72ch}
+.bsstatus{display:inline-block;background:var(--lvl);color:#fff;font-weight:800;font-size:13px;padding:3px 10px;border-radius:999px}
+.bsnote{background:var(--paper);border-radius:8px;padding:8px 10px}
+.kgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-content:start}
+.k{border-top:2px solid var(--line);padding-top:8px;display:flex;flex-direction:column;gap:2px}
+.k b{font-size:24px;letter-spacing:-.02em;line-height:1.15}
+.k.bad{border-top-color:var(--lvl)}.k.bad b{color:var(--r3)}
+tr.hl td{background:var(--paper);font-weight:600}
+@media (max-width:760px){.bsbanner{grid-template-columns:1fr}}

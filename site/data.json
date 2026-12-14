@@ -11,6 +11,7 @@
     "fao": "ok",
     "portwatch": "ok",
     "news": "ok",
+    "minagro": "ok (showing figures to 2026-12-04)",
     "fx_history": "ok",
     "reliefweb": "ok",
     "backtest": "ok"
@@ -18487,7 +18488,269 @@
         "date": "2026-12-01"
       }
     ],
-    "news_fetched": "2026-12-14"
+    "news_fetched": "2026-12-14",
+    "read": {
+      "as_of": "2026-12-14",
+      "status": "Severely disrupted",
+      "level": 3,
+      "headline": "Ukrainian grain exports are severely disrupted",
+      "paragraphs": [
+        "So far this month Ukraine has shipped 187 kt of grain, against 452 kt by the same point last year (41%). Since July: 8.43 Mt of grain and pulses, -34% on last season (customs data to 2026-12-04).",
+        "Satellite tracking cannot confirm sailings from the Odesa ports, because ships there keep their tracking switched off; the customs figures above are the reliable measure.",
+        "Romanian ports (Constan\u021ba and the Danube) shipped 256 kt in the week to 2026-12-04, -54% against their 90-day norm and Bulgarian and Georgian ports 272 kt (-14%). Romania is not making up for Ukraine: part of Constan\u021ba's grain is Ukrainian cargo brought down the Danube, so it falls when Ukraine's exports fall.",
+        "Grain-type (dry-bulk) ships through the Bosphorus: 57 in the week to 2026-12-06, -61% on a year ago. The whole Black Sea is shipping much less grain, not only Ukraine.",
+        "Biggest wheat sellers this season (USDA): Russia 38.0 Mt (-17% on their 5-year average), European Union 32.5 Mt (-1% on their 5-year average), Canada 30.5 Mt (+22% on their 5-year average) and Australia 24.5 Mt (-2% on their 5-year average). Selling more than usual: Canada and Argentina. Russia is the nearest substitute, but more of its ships now sail with tracking off, which makes its flows harder to follow.",
+        "Buyers to watch: Vietnam, Kenya, Israel, Sudan, Tanzania and Senegal. They normally buy Black Sea grain and the radar expects them to import more than usual; with Ukrainian supply short they are likely to turn to Russian, EU or Romanian origin, or pay more for longer-haul grain.",
+        "World wheat (US HRW) averaged $281/t in 2026-11, -11% on the month."
+      ],
+      "key_numbers": [
+        {
+          "label": "Ukraine's grain exports since July",
+          "value": "8.43 Mt",
+          "sub": "-34% on last season, to 2026-12-04",
+          "bad": true
+        },
+        {
+          "label": "Current shipping pace",
+          "value": "41%",
+          "sub": "of last season's pace",
+          "bad": true
+        },
+        {
+          "label": "Romanian ports, exports in the week",
+          "value": "256 kt",
+          "sub": "-54% against the 90-day norm",
+          "bad": true
+        },
+        {
+          "label": "Dry-bulk ships through the Bosphorus",
+          "value": "57 a week",
+          "sub": "-61% on a year ago",
+          "bad": true
+        }
+      ],
+      "ukraine": {
+        "date": "2026-12-04",
+        "total_kt": 8434.0,
+        "yoy": -0.342,
+        "wheat_kt": 4651.0,
+        "corn_kt": 2970.0,
+        "barley_kt": 575.0,
+        "mtd_kt": 187.0,
+        "ly_mtd_kt": 452.0,
+        "source": "https://agrotimes.ua/agromarket/eksport-zerna-majzhe-dosyagnuv-85-mln-tonn/",
+        "ly_total_kt": 12818,
+        "ratio": 0.41,
+        "ratio_basis": "month"
+      },
+      "buyers": [
+        {
+          "iso3": "VNM",
+          "name": "Vietnam",
+          "tender": "High",
+          "imports_kt": 21000,
+          "buyer": "",
+          "fx_change_30d": 0.0132,
+          "risk": 42
+        },
+        {
+          "iso3": "KEN",
+          "name": "Kenya",
+          "tender": "High",
+          "imports_kt": 4400,
+          "buyer": "Private millers",
+          "fx_change_30d": 0.0019,
+          "risk": 53
+        },
+        {
+          "iso3": "ISR",
+          "name": "Israel",
+          "tender": "High",
+          "imports_kt": 3850,
+          "buyer": "",
+          "fx_change_30d": 0.0367,
+          "risk": 29
+        },
+        {
+          "iso3": "SDN",
+          "name": "Sudan",
+          "tender": "High",
+          "imports_kt": 2700,
+          "buyer": "Private importers / aid",
+          "fx_change_30d": -0.032,
+          "risk": 78
+        },
+        {
+          "iso3": "TZA",
+          "name": "Tanzania",
+          "tender": "High",
+          "imports_kt": 1630,
+          "buyer": "",
+          "fx_change_30d": 0.0139,
+          "risk": 40
+        },
+        {
+          "iso3": "SEN",
+          "name": "Senegal",
+          "tender": "High",
+          "imports_kt": 1500,
+          "buyer": "",
+          "fx_change_30d": 0.0231,
+          "risk": 43
+        }
+      ],
+      "note": null
+    },
+    "exporters": [
+      {
+        "code": "RS",
+        "name": "Russia",
+        "route": "Black Sea",
+        "market_year": 2026,
+        "wheat_kt": 38000.0,
+        "wheat_vs_avg": 0.828,
+        "corn_kt": 3200.0,
+        "corn_vs_avg": 0.681,
+        "wheat_stocks_kt": 21088.0,
+        "harvest_vs_avg": 1.022
+      },
+      {
+        "code": "E4",
+        "name": "European Union",
+        "route": "Black Sea and Europe",
+        "market_year": 2026,
+        "wheat_kt": 32500.0,
+        "wheat_vs_avg": 0.987,
+        "corn_kt": 1600.0,
+        "corn_vs_avg": 0.406,
+        "wheat_stocks_kt": 12031.0,
+        "harvest_vs_avg": 0.992
+      },
+      {
+        "code": "KZ",
+        "name": "Kazakhstan",
+        "route": "Overland and Caspian",
+        "market_year": 2026,
+        "wheat_kt": 9500.0,
+        "wheat_vs_avg": 0.972,
+        "corn_kt": 225.0,
+        "corn_vs_avg": 1.647,
+        "wheat_stocks_kt": 2284.0,
+        "harvest_vs_avg": 1.01
+      },
+      {
+        "code": "US",
+        "name": "United States",
+        "route": "Long haul",
+        "market_year": 2026,
+        "wheat_kt": 20412.0,
+        "wheat_vs_avg": 0.938,
+        "corn_kt": 80649.0,
+        "corn_vs_avg": 1.251,
+        "wheat_stocks_kt": 20353.0,
+        "harvest_vs_avg": 0.846
+      },
+      {
+        "code": "CA",
+        "name": "Canada",
+        "route": "Long haul",
+        "market_year": 2026,
+        "wheat_kt": 30500.0,
+        "wheat_vs_avg": 1.217,
+        "corn_kt": 2800.0,
+        "corn_vs_avg": 1.227,
+        "wheat_stocks_kt": 5285.0,
+        "harvest_vs_avg": 1.116
+      },
+      {
+        "code": "AR",
+        "name": "Argentina",
+        "route": "Long haul",
+        "market_year": 2026,
+        "wheat_kt": 17500.0,
+        "wheat_vs_avg": 1.451,
+        "corn_kt": 40000.0,
+        "corn_vs_avg": 1.168,
+        "wheat_stocks_kt": 2867.0,
+        "harvest_vs_avg": 1.238
+      },
+      {
+        "code": "AS",
+        "name": "Australia",
+        "route": "Long haul",
+        "market_year": 2026,
+        "wheat_kt": 24500.0,
+        "wheat_vs_avg": 0.977,
+        "corn_kt": 80.0,
+        "corn_vs_avg": 1.023,
+        "wheat_stocks_kt": 5153.0,
+        "harvest_vs_avg": 0.94
+      },
+      {
+        "code": "BR",
+        "name": "Brazil",
+        "route": "Long haul",
+        "market_year": 2026,
+        "wheat_kt": 1700.0,
+        "wheat_vs_avg": 0.692,
+        "corn_kt": 43000.0,
+        "corn_vs_avg": 0.974,
+        "wheat_stocks_kt": 1526.0,
+        "harvest_vs_avg": 0.594
+      },
+      {
+        "code": "UP",
+        "name": "Ukraine",
+        "route": "Black Sea",
+        "market_year": 2026,
+        "wheat_kt": 10500.0,
+        "wheat_vs_avg": 0.622,
+        "corn_kt": 19000.0,
+        "corn_vs_avg": 0.755,
+        "wheat_stocks_kt": 8300.0,
+        "harvest_vs_avg": 1.06
+      }
+    ],
+    "ukraine_history": [
+      {
+        "date": "2026-12-02",
+        "source": "https://my.ua/uk/news/cluster/2026-12-02-za-pershi-piat-misiatsiv-sezonu-ukrayina-eksportuvala-trokhi-menshe-83-mln-tonn-zerna",
+        "fetched": "2026-12-14",
+        "total_kt": 8317.0,
+        "yoy": -0.352,
+        "wheat_kt": 4604.0,
+        "barley_kt": 574.0,
+        "mtd_kt": 70.0,
+        "ly_mtd_kt": 452.0
+      },
+      {
+        "date": "2026-12-04",
+        "source": "https://agrotimes.ua/agromarket/eksport-zerna-majzhe-dosyagnuv-85-mln-tonn/",
+        "fetched": "2026-12-14",
+        "total_kt": 8434.0,
+        "yoy": -0.342,
+        "wheat_kt": 4651.0,
+        "corn_kt": 2970.0,
+        "barley_kt": 575.0,
+        "mtd_kt": 187.0,
+        "ly_mtd_kt": 452.0
+      }
+    ],
+    "status_history": [
+      {
+        "date": "2026-12-14",
+        "status": "Severely disrupted",
+        "level": 3,
+        "ua_total_kt": 8434.0,
+        "ua_yoy": -0.342,
+        "ua_pace_ratio": 0.41,
+        "ua_data_date": "2026-12-04",
+        "bosphorus_dry_7d": 57,
+        "bosphorus_vs_ly": -0.61,
+        "ro_export_kt_7d": 256,
+        "ro_vs_base": -0.539
+      }
+    ]
   },
   "backtest": {
     "question": "Did the country import 10%+ more than its own 5-year average that year?",
