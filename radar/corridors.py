@@ -52,8 +52,9 @@ def live_signals(c, bs):
         else:
             e, d = g.get("export_t") or {}, g.get("dry_bulk_calls") or {}
             if e:
-                out.append({"label": "Exports, last 7 days", "value": f"{e['last7'] * 7 / 1000:,.0f} kt",
-                            "note": f"{_pct(e.get('vs_base'))} against the 90-day norm",
+                extra = f"; {live['portwatch_note']}" if live.get("portwatch_note") else ""
+                out.append({"label": "Exports by ship tracking, last 7 days", "value": f"{e['last7'] * 7 / 1000:,.0f} kt",
+                            "note": f"{_pct(e.get('vs_base'))} against the 90-day norm{extra}",
                             "tone": "bad" if (e.get("vs_base") or 0) <= -0.15 else "ok" if (e.get("vs_base") or 0) >= 0.15 else ""})
             if d and d.get("last_year"):
                 ratio = d["last7"] / d["last_year"]

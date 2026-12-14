@@ -57,9 +57,12 @@ def fetch(sess, limit=24, timespan="14d", queries=None):
         if i:
             time.sleep(6)  # GDELT asks for one request every five seconds
         try:
-            arts += _one(sess, q, timespan)
+            got = _one(sess, q, timespan)
+            arts += got
+            print(f"GDELT query {i + 1}: {len(got)} articles")
         except RuntimeError as e:
             errors.append(str(e))
+            print(f"GDELT query {i + 1}: {e}")
     if not arts and errors:
         raise RuntimeError("; ".join(errors))
     out, seen = [], set()
