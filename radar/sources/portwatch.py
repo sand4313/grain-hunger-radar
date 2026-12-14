@@ -11,6 +11,7 @@ week last year. Dry-bulk ships are the ones that carry grain.
 PortWatch usually lags real time by about a week; the latest date is always shown.
 Citation required by the source: "Sources: UN Global Platform; IMF PortWatch (portwatch.imf.org)".
 """
+import time
 from datetime import date, datetime, timedelta, timezone
 
 BASE = "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services"
@@ -48,20 +49,54 @@ def _get(d, *names):
     return None
 
 
-def query(sess, url, where, page=2000, cap=60000):
+class Throttled(RuntimeError):
+    pass
+
+
+def _call(sess, url, params, tries=6):
+    """GET with patience: the PortWatch service caps requests per minute and answers 429 inside the JSON."""
+    for i in range(tries):
+        r = sess.get(url, params=params, timeout=120)
+        j = r.json() if r.status_code in (200, 429) else None
+        err = (j or {}).get("error") if isinstance(j, dict) else None
+        if r.status_code == 429 or (err and err.get("code") == 429):
+            time.sleep(65)
+            continue
+        r.raise_for_status()
+        if err:
+            raise RuntimeError(f"PortWatch: {err}")
+        return j
+    raise Throttled("PortWatch kept answering 'too many requests'")
+
+
+def fields_of(sess, url):
+    """{field name: esri type} for a layer (url ends in /query)."""
+    j = _call(sess, url.rsplit("/", 1)[0], {"f": "json"})
+    return {f["name"]: f.get("type", "") for f in j.get("fields", [])}
+
+
+def query(sess, url, where, out_fields="*", page=2000, cap=60000):
     out, off = [], 0
     while True:
-        r = sess.get(url, params={"where": where, "outFields": "*", "returnGeometry": "false",
-                                  "resultOffset": off, "resultRecordCount": page, "f": "json"}, timeout=90)
-        r.raise_for_status()
-        j = r.json()
-        if "error" in j:
-            raise RuntimeError(f"PortWatch: {j['error']}")
+        j = _call(sess, url, {"where": where, "outFields": out_fields, "returnGeometry": "false",
+                              "resultOffset": off, "resultRecordCount": page, "f": "json"})
         feats = [f.get("attributes", {}) for f in j.get("features", [])]
         out += feats
         if not feats or (not j.get("exceededTransferLimit") and len(feats) < page) or len(out) >= cap:
             return out
         off += len(feats)
+        time.sleep(1)
+
+
+def date_where(fields, start, end):
+    """WHERE clause for start <= day <= end, whatever type the layer's date field has."""
+    name = next((n for n in fields if n.lower() == "date"), None)
+    if name and "Date" in fields[name]:
+        return f"{name} >= DATE '{start}' AND {name} <= DATE '{end}'"
+    if name and "String" in fields[name]:
+        return f"{name} >= '{start}' AND {name} <= '{end}T23:59:59'"
+    y = next((n for n in fields if n.lower() == "year"), "year")
+    return f"{y} >= {start[:4]} AND {y} <= {end[:4]}"  # coarse; extra days are ignored later
 
 
 def day_of(rec):
@@ -208,18 +243,35 @@ def fetch(sess, today=None):
     today = date.fromisoformat(today) if today else date.today()
     try:  # server-side filter first; fall back to the whole table if the field name differs
         raw = query(sess, PORTS_DB, "ISO3 IN (%s)" % ",".join(f"'{c}'" for c in COUNTRIES))
+    except Throttled:
+        raise
     except Exception:
         raw = query(sess, PORTS_DB, "1=1")
     ports = black_sea_ports(raw)
     if not ports:
         raise RuntimeError("PortWatch: no Black Sea ports found in the ports database")
-    since = today.year - 2  # covers the 90-day norm and the same week last year
+
+    # Only the days the maths needs: the last ~130 days, and the same weeks a year earlier.
+    windows = [((today - timedelta(days=170)).isoformat(), today.isoformat()),
+               ((today - timedelta(days=390)).isoformat(), (today - timedelta(days=355)).isoformat())]
+    tf = fields_of(sess, TRADE)
+    want = ("date", "year", "month", "day", "portid") + PORT_FIELDS
+    t_out = ",".join(n for n in tf if n.lower() in want) or "*"
     ids = ",".join(f"'{p['portid']}'" for p in ports)
-    trade = query(sess, TRADE, f"portid IN ({ids}) AND year >= {since}")
+    trade = []
+    for a, b in windows:
+        trade += query(sess, TRADE, f"portid IN ({ids}) AND {date_where(tf, a, b)}", t_out)
+
+    cf = fields_of(sess, CHOKE)
+    want = ("date", "year", "month", "day", "portid", "portname") + CHOKE_FIELDS
+    c_out = ",".join(n for n in cf if n.lower() in want) or "*"
     like = " OR ".join(f"portname LIKE '%{w[:6].capitalize()}%'" for w in CHOKEPOINT_WORDS)
-    choke = query(sess, CHOKE, f"({like}) AND year >= {since}")
+    choke = []
+    for a, b in windows:
+        choke += query(sess, CHOKE, f"({like}) AND {date_where(cf, a, b)}", c_out)
     names = sorted({_get(r, "portname") for r in choke if _get(r, "portname")})
+
     out = build(ports, trade, choke, names)
     out["n_ports"] = len(ports)
-    out["fields_seen"] = sorted({k for r in trade[:50] for k in r})  # to check the feed's schema in the log
+    out["fields_seen"] = {"trade": tf, "chokepoints": sorted(cf)}  # to check the feed's schema in the log
     return out
