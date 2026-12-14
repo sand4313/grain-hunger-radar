@@ -10,7 +10,7 @@
     "worldbank": "ok",
     "fao": "ok",
     "portwatch": "ok",
-    "news": "failed: RuntimeError: GDELT: HTTP 429",
+    "news": "failed: RuntimeError: GDELT: Your query was too short or too long.\n",
     "minagro": "ok (showing figures to 2026-12-04)",
     "fx_history": "ok",
     "reliefweb": "ok",
@@ -1542,6 +1542,12 @@
       },
       "reports": [
         {
+          "title": "Ha\u0457ti : Aper\u00e7u des incidents d\u2019acc\u00e8s humanitaire pour le mois de novembre 2026",
+          "url": "https://reliefweb.int/report/haiti/haiti-apercu-des-incidents-dacces-humanitaire-pour-le-mois-de-novembre-2026",
+          "date": "2026-12-14",
+          "source": "OCHA"
+        },
+        {
           "title": "HA\u00cfTI : R\u00e9ponse \u00e0 l\u2019\u00e9chelle nationale Situation Report No.4 Au 31 octobre 2026",
           "url": "https://reliefweb.int/report/haiti/haiti-reponse-lechelle-nationale-situation-report-no4-au-31-octobre-2026",
           "date": "2026-12-14",
@@ -1563,12 +1569,6 @@
           "title": "Ha\u0457ti : D\u00e9partement de l\u2019Artibonite Aper\u00e7u de la situation humanitaire (novembre 2026)",
           "url": "https://reliefweb.int/report/haiti/haiti-departement-de-lartibonite-apercu-de-la-situation-humanitaire-novembre-2026",
           "date": "2026-12-11",
-          "source": "OCHA"
-        },
-        {
-          "title": "HAITI : Violence and displacement in Port-au-Prince and Carrefour communes Flash Update No. 1",
-          "url": "https://reliefweb.int/report/haiti/haiti-violence-and-displacement-port-au-prince-and-carrefour-communes-flash-update-no-1",
-          "date": "2026-12-10",
           "source": "OCHA"
         }
       ],
