@@ -19,7 +19,7 @@ import yaml
 
 from radar import backtest, brief, changes, dashboard, offers, score, store, universe
 from radar.http import session
-from radar.sources import enso, fao, fx, hapi, reliefweb, usda, wbincome, worldbank
+from radar.sources import enso, fao, fx, hapi, news, portwatch, reliefweb, usda, wbincome, worldbank
 
 ROOT = Path(__file__).resolve().parent
 FIX = ROOT / "tests" / "fixtures"
@@ -108,6 +108,19 @@ def main():
         g_wb = log.run("worldbank", lambda: worldbank.fetch(sess, cfg["global_prices"]))
         g_fao = log.run("fao", lambda: fao.fetch(sess))
 
+    # --- Black Sea: ports, Bosphorus transits, news ---------------------------
+    if args.offline:
+        black_sea = fixture("black_sea")
+        log.status["portwatch"] = log.status["news"] = "ok (fixture)"
+    else:
+        black_sea = log.run("portwatch", lambda: portwatch.fetch(sess, as_of)) or {}
+        black_sea["news"] = log.run("news", lambda: news.fetch(sess)) or []
+        print(f"Black Sea: {black_sea.get('n_ports')} ports, latest day {black_sea.get('latest')}, "
+              f"groups {[g['key'] for g in black_sea.get('groups', [])]}, "
+              f"chokepoints {[c['name'] for c in black_sea.get('chokepoints', [])]}, "
+              f"{len(black_sea['news'])} headlines")
+        print("PortWatch fields:", black_sea.pop("fields_seen", None))
+
     if g_fx:
         store.append_fx(as_of, g_fx["rates"])
         if not args.offline:  # fill any missing days of the last 5 weeks so 7/30-day moves work
@@ -149,13 +162,15 @@ def main():
     # ReliefWeb reports for every country at Elevated risk or worse, or with a High tender
     # signal (one call each, capped at 60 to stay polite)
     if rw_app and not args.offline:
-        pick = [r for r in rows if (r["risk"] or 0) >= 45 or r["tender"].startswith("High")][:60]
+        pick = [r for r in rows if (r["risk"] or 0) >= 45 or r["tender"].startswith("High")
+                or r.get("role") == "exporter"][:60]
         for r in pick:
             r["reports"] = log.run("reliefweb", lambda iso=r["iso3"]: reliefweb.fetch(sess, iso, rw_app))
 
     # --- what changed, who to sell to, tender log ----------------------------
     snaps = changes.load_snapshots(store.DATA / "snapshots")
     alerts, movers, base_date = changes.apply(rows, snaps, as_of)
+    alerts = (black_sea.get("alerts") or []) + alerts  # shipping alerts are daily, show them first
     hist = changes.history(snaps, rows, as_of)
     opps = offers.rank(rows)
     tenders = store.read_tenders(ROOT / "config" / "tenders.csv")
@@ -186,6 +201,7 @@ def main():
         "compared_with": base_date,
         "opportunities": opps,
         "tenders": tenders,
+        "black_sea": black_sea,
         "backtest": bt,
         "sanity": backtest.sanity(rows),
     }

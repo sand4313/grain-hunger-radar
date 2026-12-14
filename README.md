@@ -20,6 +20,8 @@ APIs ──► run.py ──► data/latest.json ──► site/index.html  (Git
 | HDX HAPI (IPC) | Share of people in IPC Phase 3+ | Free identifier | `HAPI_APP_IDENTIFIER` |
 | USDA FAS PSD | Wheat & corn stocks, imports, consumption | Free key | `USDA_FAS_API_KEY` |
 | ReliefWeb v2 | Latest food-security reports per country | Approved appname | `RELIEFWEB_APPNAME` |
+| IMF PortWatch (ArcGIS) | Black Sea port calls, export tonnes, Bosphorus transits | None | — |
+| GDELT DOC API | Black Sea shipping headlines | None | — |
 
 A source with no key is skipped and listed on the dashboard; everything else still runs.
 The first four work with zero setup.

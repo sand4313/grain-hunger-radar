@@ -20,6 +20,7 @@
 <nav class="tabs" aria-label="Sections"><div class="wrap" role="tablist">
   <button role="tab" data-tab="overview" aria-selected="true">Overview</button>
   <button role="tab" data-tab="watch">Watchlist</button>
+  <button role="tab" data-tab="blacksea">Black Sea</button>
   <button role="tab" data-tab="opps">Export opportunities</button>
   <button role="tab" data-tab="prices">Prices</button>
   <button role="tab" data-tab="tenders">Tenders</button>
@@ -64,6 +65,24 @@
     <th>Band</th><th><button data-k="conf">Confidence</button></th><th class="n"><button data-k="ipc">IPC 3+</button></th><th class="n"><button data-k="fx">FX 30 days</button></th>
     <th class="n"><button data-k="stu">Grain stocks/use</button></th><th class="n"><button data-k="imp">Grain imports, kt</button></th><th>Tender signal</th><th>Income</th>
   </tr></thead><tbody></tbody></table></div>
+</section>
+
+<section role="tabpanel" id="blacksea" hidden>
+  <h2>Black Sea shipping</h2>
+  <p class="lede" id="bslede"></p>
+  <ul class="plain bsalerts" id="bsalerts"></ul>
+  <h3 class="bshead">Bosphorus and straits</h3>
+  <div class="grid bsgrid" id="bschoke"></div>
+  <h3 class="bshead">Ports</h3>
+  <div class="grid bsgrid" id="bsgroups"></div>
+  <h2>Port by port</h2>
+  <p class="lede">Week to the latest PortWatch day, compared with the 90 days before. Ports with no ship calls in the period are left out.</p>
+  <div class="tablewrap"><table id="bstbl"><thead><tr>
+    <th>Port</th><th>Country</th><th class="n">Grain-ship calls</th><th class="n">Against norm</th><th class="n">Exports, kt</th><th class="n">Against norm</th>
+  </tr></thead><tbody></tbody></table></div>
+  <h2>Headlines</h2>
+  <div class="panel"><ul class="plain news" id="bsnews"></ul></div>
+  <p class="muted small">Ship data: UN Global Platform; IMF PortWatch (portwatch.imf.org), estimated from satellite ship tracking (AIS). Headlines via the GDELT Project, each linking to the original article.</p>
 </section>
 
 <section role="tabpanel" id="opps" hidden>
@@ -153,6 +172,8 @@
       <li><b>Climate:</b> NOAA Climate Prediction Center, Oceanic Niño Index. Public domain.</li>
       <li><b>Exchange rates:</b> <a href="https://www.exchangerate-api.com">Rates By Exchange Rate API</a>; past days filled from the open fawazahmed0 currency API.</li>
       <li><b>Reports:</b> ReliefWeb (OCHA), linked to the original publisher.</li>
+      <li><b>Black Sea shipping:</b> UN Global Platform; IMF PortWatch (portwatch.imf.org). Daily port calls, estimated export tonnes and strait transits from satellite ship tracking (AIS), about a week behind real time. Used under the IMF's terms for PortWatch data.</li>
+      <li><b>Headlines:</b> the GDELT Project. Titles only, each linking to the original article.</li>
       <li><b>Map:</b> Natural Earth, via world-atlas. Public domain.</li>
     </ul>
     <p class="muted" id="srcs"></p>
@@ -162,7 +183,7 @@
 
 <footer><div class="wrap">
   <p><b>Not investment or trading advice.</b> Grain & Hunger Radar publishes indicators built from public data. They can be wrong, late or incomplete. Check the original sources before you trade, lend or ship.</p>
-  <p>Sources: IPC via HDX HAPI, USDA FAS PSD, World Bank, FAO, NOAA CPC, ReliefWeb. <a href="https://www.exchangerate-api.com">Rates By Exchange Rate API</a>. Map: Natural Earth via world-atlas.</p>
+  <p>Sources: IPC via HDX HAPI, USDA FAS PSD, World Bank, FAO, NOAA CPC, ReliefWeb, IMF PortWatch (UN Global Platform), GDELT. <a href="https://www.exchangerate-api.com">Rates By Exchange Rate API</a>. Map: Natural Earth via world-atlas.</p>
   <p class="flinks"><a href="https://s-newsletter-769f65.beehiiv.com/">Home</a><a href="https://s-newsletter-769f65.beehiiv.com/subscribe">Subscribe</a><a href="https://s-newsletter-769f65.beehiiv.com/method">Method</a><a href="https://s-newsletter-769f65.beehiiv.com/terms">Terms</a><a href="https://s-newsletter-769f65.beehiiv.com/privacy">Privacy</a><a href="https://s-newsletter-769f65.beehiiv.com/disclaimer">Disclaimer</a><a href="https://s-newsletter-769f65.beehiiv.com/contact">Contact</a></p>
 </div></footer>
 
@@ -193,6 +214,7 @@ function show(id, push=true) {
 }
 tabs.forEach(t => t.addEventListener('click', () => show(t.dataset.tab)));
 if (location.hash && $(location.hash.slice(1))) show(location.hash.slice(1), false);
+addEventListener('hashchange', () => { const id = location.hash.slice(1); if ($(id) && $(id).getAttribute('role') === 'tabpanel') { show(id, false); scrollTo(0, 0); } });
 
 /* overview facts */
 const severe = C.filter(c => c.risk_band === 'Severe').length;
@@ -205,9 +227,9 @@ $('facts').innerHTML = [
   [S.enso ? S.enso.phase : '—', S.enso ? `ONI ${S.enso.latest.anom.toFixed(1)}` : 'El Niño status'],
 ].map(([b, s]) => `<div class="fact"><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join('');
 
-const AL = {band_up:'▲', tender:'●', fx:'▼', new:'+'};
+const AL = {band_up:'▲', tender:'●', fx:'▼', new:'+', blacksea:'⚓'};
 $('alerts').innerHTML = (S.alerts || []).slice(0, 12).map(a =>
-  `<li>${AL[a.kind] || ''} <a href="c/${a.iso3}.html">${esc(a.country)}</a>: ${esc(a.text)}</li>`).join('')
+  `<li>${AL[a.kind] || ''} <a href="${a.kind === 'blacksea' ? '#blacksea' : `c/${a.iso3}.html`}">${esc(a.country)}</a>: ${esc(a.text)}</li>`).join('')
   || `<li class="muted">${S.compared_with ? 'Nothing crossed a threshold since ' + esc(S.compared_with) + '.' : 'Alerts start once a week of history has built up.'}</li>`;
 const mv = (list, cls) => list.map(m => `<li><a href="c/${m.iso3}.html">${esc(m.name)}</a> <span class="${cls}">${m.change > 0 ? '+' : ''}${m.change}</span> <span class="muted">now ${m.risk}</span></li>`).join('');
 $('mUp').innerHTML = mv((S.movers || {}).up || [], 'up') || '<li class="muted">No change data yet.</li>';
@@ -305,6 +327,42 @@ if ((S.fao_index || []).length) {
 $('pgrid').innerHTML = cards.join('') || '<p class="muted">No price data in this run.</p>';
 $('enso').innerHTML = S.enso ? `<b>${esc(S.enso.phase)}</b>, Oceanic Niño Index ${S.enso.latest.anom.toFixed(2)} for ${esc(S.enso.latest.season)} ${S.enso.latest.year}.
   <span class="muted">El Niño shifts rainfall across East and southern Africa, South and Southeast Asia and Australia; the worst food effects usually come in the following lean season.</span>` : 'No climate data in this run.';
+
+/* black sea */
+const BS = S.black_sea || {};
+const day = d => d ? new Date(d + 'T00:00:00Z').toLocaleDateString(undefined, {day: 'numeric', month: 'short', timeZone: 'UTC'}) : '—';
+const chg = (x, d=0) => x == null ? '<span class="muted">—</span>' : `<span class="${x <= -0.15 ? 'bad' : x >= 0.15 ? 'ok' : 'muted'}">${pct(x, d)}</span>`;
+function bsCard(title, unit, s, extra='') {
+  if (!s) return '';
+  return `<div class="panel price"><div class="muted">${esc(title)}</div><b>${num(s.last7 * 7)}</b> <span class="muted">${esc(unit)} in the week</span>
+    <div>${chg(s.vs_base)} <span class="muted">against the 90-day norm</span></div>
+    <div>${chg(s.vs_last_year)} <span class="muted">against the same week last year</span></div>${extra}${spark(s.spark || [])}
+    <div class="muted small">7-day average, last 120 days</div></div>`;
+}
+if (BS.groups && BS.groups.length) {
+  $('bslede').innerHTML = `Ship traffic at Black Sea ports and through the Bosphorus, estimated from satellite ship tracking. Dry-bulk ships are the ones that carry grain.
+    Latest day in the data: <b>${day(BS.latest)}</b>. PortWatch runs about a week behind real time.`;
+  $('bschoke').innerHTML = (BS.chokepoints || []).flatMap(c => [
+    bsCard(`${c.name}: dry-bulk ships`, 'transits', c.dry_bulk),
+    bsCard(`${c.name}: tankers`, 'transits', c.tanker)]).join('') || '<p class="muted">No strait data in this run.</p>';
+  $('bsgroups').innerHTML = BS.groups.map(g => {
+    const e = g.export_t;
+    const ex = e ? `<div class="bsex"><b>${num(e.last7 * 7 / 1000)} kt</b> <span class="muted">exported in the week,</span> ${chg(e.vs_base)} <span class="muted">against norm</span></div>` : '';
+    return bsCard(`${g.label}: grain-ship calls`, 'calls', g.dry_bulk_calls, ex);
+  }).join('');
+  const NAME = {UKR: 'Ukraine', RUS: 'Russia', ROU: 'Romania', BGR: 'Bulgaria', GEO: 'Georgia'};
+  const P = (BS.ports || []).filter(p => p.dry_bulk_calls_7d > 0 || p.export_t_7d > 0).sort((a, b) => b.export_t_7d - a.export_t_7d);
+  $('bstbl').tBodies[0].innerHTML = P.map(p => `<tr><td>${esc(p.name)}</td><td>${NAME[p.iso3] || esc(p.iso3)}</td>
+    <td class="n">${num(p.dry_bulk_calls_7d * 7)}</td><td class="n">${chg(p.dry_bulk_vs_base)}</td>
+    <td class="n">${num(p.export_t_7d * 7 / 1000)}</td><td class="n">${chg(p.export_vs_base)}</td></tr>`).join('')
+    || '<tr><td colspan="6" class="muted">No port calls in the period.</td></tr>';
+} else {
+  $('bslede').textContent = 'Ship-tracking data did not load in this run. It is retried every morning.';
+}
+$('bsalerts').innerHTML = (BS.alerts || []).map(a => `<li class="note">⚓ <b>${esc(a.country)}</b>: ${esc(a.text)}</li>`).join('');
+const safeUrl = u => /^https:\/\//i.test(String(u || '')) ? esc(u) : '#';
+$('bsnews').innerHTML = (BS.news || []).map(n => `<li><a href="${safeUrl(n.url)}" target="_blank" rel="noopener nofollow">${esc(n.title)}</a> <span class="muted">${esc(n.source)}, ${esc(n.date)}</span></li>`).join('')
+  || '<li class="muted">No headlines in this run.</li>';
 
 /* tenders */
 const T = S.tenders || [];

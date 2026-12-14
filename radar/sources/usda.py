@@ -43,7 +43,7 @@ def fetch(sess, commodity_code, fas_code, year, key):
 
 # --- Keyless fallback: USDA's bulk PSD download (same numbers, no API key) ---------
 BULK_URL = "https://apps.fas.usda.gov/psdonline/downloads/psd_grains_pulses_csv.zip"
-BULK_ATTR = {"production": "production", "imports": "imports",
+BULK_ATTR = {"production": "production", "imports": "imports", "exports": "exports",
              "domestic consumption": "consumption", "ending stocks": "ending_stocks"}
 
 
@@ -102,6 +102,11 @@ def derive(years):
         if vals["avg5_imports"] > 0 and prev:
             vals["prev_imports"] = prev.get("imports", 0)
             vals["import_momentum"] = round(prev.get("imports", 0) / vals["avg5_imports"], 3)
+    # exporters: this year's export forecast vs the 5 years before
+    exp = [years[y].get("exports", 0) for y in range(latest - 5, latest) if y in years]
+    if len(exp) >= 3 and sum(exp) / len(exp) > 50:
+        vals["avg5_exports"] = round(sum(exp) / len(exp), 1)
+        vals["exports_vs_avg"] = round(vals.get("exports", 0) / vals["avg5_exports"], 3)
     # this year's harvest (USDA forecast) vs the 5 years before
     prod = [years[y].get("production", 0) for y in range(latest - 5, latest) if y in years]
     if len(prod) >= 3 and sum(prod) / len(prod) > 50:

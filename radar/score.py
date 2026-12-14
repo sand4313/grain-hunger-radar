@@ -54,7 +54,7 @@ def components(c):
     if c.get("fx_change_30d") is not None:
         # positive change = more local units per USD = depreciation
         out["fx"] = clamp(c["fx_change_30d"] / 0.10 * 100)
-    g = grain_totals(c.get("psd"))
+    g = grain_totals(c.get("psd")) if c.get("role") != "exporter" else None  # import-side measures only
     if g:
         out["stocks"] = clamp((0.40 - g["stocks_to_use"]) / 0.30 * 100)
         out["imports"] = clamp(min(g["import_dependence"], 1.0) * 100)
@@ -134,6 +134,8 @@ def tender_detail(c):
 def tender_signal(c):
     """Likely to buy more than usual in the coming months. Heavy currency stress can delay
     purchases, so it is flagged."""
+    if c.get("role") == "exporter":
+        return "Exporter"
     psd = c.get("psd") or {}
     if not any(psd.get(k) for k in TENDER_CROPS):
         return "No data"

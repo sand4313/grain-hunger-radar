@@ -41,7 +41,7 @@ def build(snap, out=ROOT):
     if al or mv.get("up") or mv.get("down"):
         lines += ["## What changed this week", ""]
         for a in al[:8]:
-            lines.append(f"- **{a['country']}**: {a['text']}.")
+            lines.append(f"- {'Black Sea, ' if a.get('kind') == 'blacksea' else ''}**{a['country']}**: {a['text']}.")
         ups = ", ".join(f"{m['name']} (+{m['change']})" for m in mv.get("up", [])[:5])
         downs = ", ".join(f"{m['name']} ({m['change']})" for m in mv.get("down", [])[:5])
         if ups:
@@ -49,6 +49,25 @@ def build(snap, out=ROOT):
         if downs:
             lines.append(f"- Easing: {downs}.")
         lines.append("")
+
+    bs = snap.get("black_sea") or {}
+    if bs.get("groups") or bs.get("news"):
+        lines += ["## Black Sea", ""]
+        if bs.get("latest"):
+            lines += [f"_Week to {bs['latest']}, from IMF PortWatch ship tracking. Change against the 90-day norm, "
+                      f"then against the same week last year._", ""]
+        for c in bs.get("chokepoints") or []:
+            d = c.get("dry_bulk") or {}
+            if d:
+                lines.append(f"- **{c['name']}**: {d['last7'] * 7:,.0f} dry-bulk transits ({pct(d['vs_base'])}, {pct(d['vs_last_year'])}).")
+        for g in bs.get("groups") or []:
+            d, e = g.get("dry_bulk_calls") or {}, g.get("export_t") or {}
+            if d:
+                ex = f"; {e['last7'] * 7 / 1000:,.0f} kt exported ({pct(e['vs_base'])})" if e else ""
+                lines.append(f"- **{g['label']}**: {d['last7'] * 7:,.0f} grain-ship calls ({pct(d['vs_base'])}, {pct(d['vs_last_year'])}){ex}.")
+        for n in (bs.get("news") or [])[:5]:
+            lines.append(f"- [{n['title']}]({n['url']}) ({n['source']}, {n['date']})")
+        lines += ["", "_Ship data: UN Global Platform; IMF PortWatch (portwatch.imf.org)._", ""]
 
     bt = (snap.get("backtest") or {}).get("result") or {}
     lines += ["## Tender watch", ""]

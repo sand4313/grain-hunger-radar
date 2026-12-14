@@ -3,6 +3,7 @@
 # fas   = USDA FAS country code used by the PSD API (verify on first live run)
 # fx    = local currency code (exchange-rate feed)
 # buyer = the state or main buyer, shown on the dashboard
+# role  = exporter for supply-side countries (no tender signal, shown with export figures)
 countries:
   - {name: Egypt,        iso3: EGY, fas: EG, fx: EGP, buyer: "Mostakbal Misr"}
   - {name: Algeria,      iso3: DZA, fas: AG, fx: DZD, buyer: "OAIC"}
@@ -19,6 +20,8 @@ countries:
   - {name: Pakistan,     iso3: PAK, fas: PK, fx: PKR, buyer: "TCP"}
   - {name: Bangladesh,   iso3: BGD, fas: BG, fx: BDT, buyer: "Directorate of Food"}
   - {name: Indonesia,    iso3: IDN, fas: ID, fx: IDR, buyer: "Bulog / private millers"}
+  # Exporters watched for supply (not scored as buyers)
+  - {name: Ukraine,      iso3: UKR, fas: UP, fx: UAH, buyer: "", role: exporter}
 
 # Automatic expansion: besides the core list above, the radar watches every country
 # importing at least this much wheat, corn OR rice (thousand tonnes, USDA latest year),

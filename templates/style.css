@@ -116,3 +116,15 @@ footer{color:var(--muted);font-size:12.5px;border-top:1px solid var(--line);padd
 footer p{margin:0 0 8px;max-width:90ch}
 .flinks{display:flex;flex-wrap:wrap;gap:6px 16px}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+/* black sea */
+.bad{color:var(--r3);font-weight:700}.ok{color:var(--good);font-weight:700}
+.small{font-size:13px}
+.bshead{font-size:16px;margin:22px 0 10px}
+.bsgrid{grid-template-columns:repeat(auto-fill,minmax(270px,1fr))}
+.bsex{margin-top:6px;padding-top:6px;border-top:1px solid var(--line)}
+.bsex b{font-size:16px}
+.bsalerts{margin:0 0 8px}.bsalerts li{margin:0 0 8px}
+.news li{margin:0 0 8px}
+.bsbox h2:first-child{margin-top:30px}
+[role=tabpanel]{scroll-margin-top:56px}
