@@ -109,17 +109,32 @@ def main():
         g_fao = log.run("fao", lambda: fao.fetch(sess))
 
     # --- Black Sea: ports, Bosphorus transits, news ---------------------------
+    # PortWatch publishes weekly and is often throttled, GDELT often refuses shared
+    # addresses: keep the last good copy and show it, with its own date, when a fetch fails.
     if args.offline:
         black_sea = fixture("black_sea")
         log.status["portwatch"] = log.status["news"] = "ok (fixture)"
     else:
-        black_sea = log.run("portwatch", lambda: portwatch.fetch(sess, as_of)) or {}
-        black_sea["news"] = log.run("news", lambda: news.fetch(sess)) or []
+        bs_cache = store.DATA / "blacksea.json"
+        cached = json.loads(bs_cache.read_text()) if bs_cache.exists() else {}
+        black_sea = log.run("portwatch", lambda: portwatch.fetch(sess, as_of))
+        if black_sea:
+            print("PortWatch fields:", black_sea.pop("fields_seen", None))
+            black_sea["fetched"] = as_of
+        else:
+            black_sea = {k: v for k, v in cached.items() if k != "news"}
+            if black_sea.get("fetched"):
+                log.status["portwatch"] += f" (showing the copy fetched {black_sea['fetched']})"
+        heads = log.run("news", lambda: news.fetch(sess))
+        if heads:
+            black_sea["news"], black_sea["news_fetched"] = heads, as_of
+        else:
+            black_sea["news"], black_sea["news_fetched"] = cached.get("news", []), cached.get("news_fetched")
+        bs_cache.write_text(json.dumps(black_sea, separators=(",", ":")))
         print(f"Black Sea: {black_sea.get('n_ports')} ports, latest day {black_sea.get('latest')}, "
               f"groups {[g['key'] for g in black_sea.get('groups', [])]}, "
               f"chokepoints {[c['name'] for c in black_sea.get('chokepoints', [])]}, "
               f"{len(black_sea['news'])} headlines")
-        print("PortWatch fields:", black_sea.pop("fields_seen", None))
 
     if g_fx:
         store.append_fx(as_of, g_fx["rates"])

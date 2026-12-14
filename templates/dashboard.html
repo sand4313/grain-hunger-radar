@@ -341,7 +341,7 @@ function bsCard(title, unit, s, extra='') {
 }
 if (BS.groups && BS.groups.length) {
   $('bslede').innerHTML = `Ship traffic at Black Sea ports and through the Bosphorus, estimated from satellite ship tracking. Dry-bulk ships are the ones that carry grain.
-    Latest day in the data: <b>${day(BS.latest)}</b>. PortWatch runs about a week behind real time.`;
+    Latest day in the data: <b>${day(BS.latest)}</b>. PortWatch updates once a week and runs about a week behind real time.${BS.fetched && BS.fetched !== S.as_of ? ` Last downloaded ${esc(BS.fetched)}; the source was busy today.` : ''}`;
   $('bschoke').innerHTML = (BS.chokepoints || []).flatMap(c => [
     bsCard(`${c.name}: dry-bulk ships`, 'transits', c.dry_bulk),
     bsCard(`${c.name}: tankers`, 'transits', c.tanker)]).join('') || '<p class="muted">No strait data in this run.</p>';
@@ -357,7 +357,7 @@ if (BS.groups && BS.groups.length) {
     <td class="n">${num(p.export_t_7d * 7 / 1000)}</td><td class="n">${chg(p.export_vs_base)}</td></tr>`).join('')
     || '<tr><td colspan="6" class="muted">No port calls in the period.</td></tr>';
 } else {
-  $('bslede').textContent = 'Ship-tracking data did not load in this run. It is retried every morning.';
+  $('bslede').textContent = 'Ship-tracking data has not loaded yet. The source is busy at times; it is retried every day.';
 }
 $('bsalerts').innerHTML = (BS.alerts || []).map(a => `<li class="note">⚓ <b>${esc(a.country)}</b>: ${esc(a.text)}</li>`).join('');
 const safeUrl = u => /^https:\/\//i.test(String(u || '')) ? esc(u) : '#';

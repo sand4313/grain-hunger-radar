@@ -53,7 +53,7 @@ class Throttled(RuntimeError):
     pass
 
 
-def _call(sess, url, params, tries=6):
+def _call(sess, url, params, tries=9):
     """GET with patience: the PortWatch service caps requests per minute and answers 429 inside the JSON."""
     for i in range(tries):
         r = sess.get(url, params=params, timeout=120)
