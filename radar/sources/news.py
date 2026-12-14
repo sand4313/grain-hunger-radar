@@ -22,16 +22,15 @@ REGION = re.compile(r"ukrain|russia|turk|bulgaria|romania|georgia|belarus|poland
 
 def relevant(title):
     return bool(LOC.search(title) or (SEA.search(title) and REGION.search(title)))
-QUERY_CORRIDORS = ('("Suez Canal" OR "Red Sea" OR "Bab el-Mandeb" OR Houthi OR Hormuz OR "Panama Canal" OR Sulina '
-                   'OR Izmail OR Danube OR "Ust-Luga" OR Klaipeda OR "Ukrainian grain" OR "grain transit") '
-                   '(ship OR shipping OR vessel OR grain OR transit OR port OR attack) sourcelang:english')
-QUERY = ('("Black Sea" OR Odesa OR Odessa OR Chornomorsk OR Izmail OR Bosphorus OR "grain corridor") '
-         '(port OR ship OR vessel OR attack OR drone OR grain OR shipping) sourcelang:english')
+QUERY = ('("Black Sea" OR Odesa OR Odessa OR Chornomorsk OR Izmail OR Danube OR Sulina OR Bosphorus OR Novorossiysk '
+         'OR "grain corridor" OR "Ukrainian grain" OR "Suez Canal" OR "Red Sea" OR Houthi OR Hormuz OR "Panama Canal" OR "Ust-Luga") '
+         '(port OR ship OR shipping OR vessel OR grain OR transit OR attack OR drone) sourcelang:english')
+QUERY_CORRIDORS = QUERY
 
 
 def _one(sess, query, timespan):
     params = {"query": query, "mode": "artlist", "format": "json", "sort": "datedesc",
-              "maxrecords": 75, "timespan": timespan}
+              "maxrecords": 250, "timespan": timespan}
     why = ""
     for i in range(5):
         if i:
@@ -51,9 +50,9 @@ def _one(sess, query, timespan):
     raise RuntimeError(f"GDELT: {why}")
 
 
-def fetch(sess, limit=24, timespan="14d", queries=None):
+def fetch(sess, limit=40, timespan="14d", queries=None):
     arts, errors = [], []
-    for i, q in enumerate(queries or (QUERY, QUERY_CORRIDORS)):
+    for i, q in enumerate(queries or (QUERY,)):
         if i:
             time.sleep(6)  # GDELT asks for one request every five seconds
         try:
