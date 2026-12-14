@@ -97,7 +97,7 @@ footer{color:var(--muted);font-size:13px;padding:40px 0 60px;max-width:900px}
 
 <div class="grid">
   <div class="mapbox" id="mapbox">
-    <div class="mapbar" role="group" aria-label="Map view"><button type="button" id="vAll" aria-pressed="true">Whole region</button><button type="button" id="vUa" aria-pressed="false">Ukraine and the Black Sea</button></div>
+    <div class="mapbar" role="group" aria-label="Map view"><button type="button" id="vUa" aria-pressed="true">Ukraine and the Black Sea</button><button type="button" id="vAll" aria-pressed="false">Whole region</button></div>
     <svg id="map" viewBox="0 0 1000 780" role="img" aria-label="Map of grain corridors coloured by status"></svg>
     <div class="tip" id="tip"></div>
     <div class="legend" id="legend"></div>
@@ -221,7 +221,7 @@ async function draw(view) {
 function setView(v) { $('vAll').setAttribute('aria-pressed', v === 'all'); $('vUa').setAttribute('aria-pressed', v === 'ua'); draw(v); }
 $('vAll').addEventListener('click', () => setView('all'));
 $('vUa').addEventListener('click', () => setView('ua'));
-draw('all');
+draw('ua');
 </script>
 </body>
 </html>
