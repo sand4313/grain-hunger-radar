@@ -2,6 +2,9 @@ name: News feeds check
 
 on:
   workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: ["config/news.yaml", "radar/sources/feeds.py", ".github/workflows/news-probe.yml"]
 
 permissions:
   contents: read
