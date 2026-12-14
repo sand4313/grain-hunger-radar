@@ -31,6 +31,7 @@ COUNTRIES = ("UKR", "RUS", "ROU", "BGR", "GEO")
 CHOKEPOINT_WORDS = ("bosporus", "bosphorus", "kerch", "dardanelles")
 
 HDX = "https://data.humdata.org/api/3/action"
+HDX_CHOKEPOINTS = "daily-chokepoint-transit-calls-and-shipment-volume-estimates"
 
 GROUPS = [  # order = order on the dashboard
     ("ua_sea", "Greater Odesa ports (Ukraine)"),
@@ -52,7 +53,7 @@ BOSPHORUS_ALERT = -0.20  # Bosphorus dry-bulk transits 20%+ below norm
 
 def _get(d, *names):
     """Case-insensitive field getter (ArcGIS field names vary in case)."""
-    low = {k.lower(): v for k, v in d.items()}
+    low = {k.lower(): v for k, v in d.items() if isinstance(k, str)}  # csv puts overflow cells under None
     for n in names:
         if n.lower() in low and low[n.lower()] is not None:
             return low[n.lower()]
@@ -304,13 +305,27 @@ def windows_for(today):
 
 
 def fetch_chokepoints(sess, today):
-    cf = fields_of(sess, CHOKE)
-    want = ("date", "year", "month", "day", "portid", "portname") + CHOKE_FIELDS
-    c_out = ",".join(n for n in cf if n.lower() in want) or "*"
-    like = " OR ".join(f"portname LIKE '%{w[:6].capitalize()}%'" for w in CHOKEPOINT_WORDS)
-    choke = []
-    for a, b in windows_for(today):
-        choke += query(sess, CHOKE, f"({like}) AND {date_where(cf, a, b)}", c_out)
+    """Strait transits: HDX file first (no rate limit), the ArcGIS service if that fails."""
+    wins = windows_for(today)
+
+    def keep(row):
+        name = (_get(row, "portname") or "").lower()
+        if not any(w in name for w in CHOKEPOINT_WORDS):
+            return False
+        d = day_of(row)
+        return bool(d) and any(a <= d <= b for a, b in wins)
+
+    try:
+        choke = read_csv(sess, hdx_csv(sess, name=HDX_CHOKEPOINTS), keep)
+    except Exception:
+        choke = []
+    if not choke:
+        cf = fields_of(sess, CHOKE)
+        want = ("date", "year", "month", "day", "portid", "portname") + CHOKE_FIELDS
+        c_out = ",".join(n for n in cf if n.lower() in want) or "*"
+        like = " OR ".join(f"portname LIKE '%{w[:6].capitalize()}%'" for w in CHOKEPOINT_WORDS)
+        for a, b in wins:
+            choke += query(sess, CHOKE, f"({like}) AND {date_where(cf, a, b)}", c_out)
     return choke, sorted({_get(r, "portname") for r in choke if _get(r, "portname")})
 
 

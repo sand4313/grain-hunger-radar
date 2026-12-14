@@ -128,11 +128,15 @@ class FakeSess:
         ports = "portid,portname,ISO3,lat,lon\n#x,#y,#z,#a,#b\nport1,Odesa,UKR,46.49,30.74\nport3,Novorossiysk,RUS,44.72,37.79\n"
         days = "\n".join(f"{(END - timedelta(days=i)).isoformat()},port1,Odesa,{4 if i >= 7 else 1},90000"
                          for i in range(400))
-        self.files = {"ports.csv": ports, "ukr.csv": "date,portid,portname,portcalls_dry_bulk,export\n#date,#id,#n,#c,#e\n" + days}
+        self.files = {"ports.csv": ports, "choke.csv": "date,portname,n_dry_bulk\n2026-12-07,Suez Canal,50\n",
+                      "ukr.csv": "date,portid,portname,portcalls_dry_bulk,export\n#date,#id,#n,#c,#e\n" + days
+                      + "\n2026-12-07,port9,Elsewhere,1,90000,overflow-cell"}
 
     def get(self, url, params=None, timeout=None, stream=False):
+        params = params or {}
         if url.endswith("package_show"):
-            return FakeResp({"result": {"resources": [{"format": "CSV", "url": "https://x/ports.csv"}]}})
+            f = "ports.csv" if params["id"] == "ports" else "choke.csv"
+            return FakeResp({"result": {"resources": [{"format": "CSV", "url": f"https://x/{f}"}]}})
         if url.endswith("package_search"):
             iso = params["fq"].split("groups:")[1]
             res = [{"name": f"{iso}-daily-port-activity-data-and-shipment-estimates",
@@ -153,3 +157,12 @@ def test_fetch_from_hdx_with_cached_straits():
     assert out["chokepoints_from"] == "2026-12-01" and out["choke_note"] == "busy"
     assert [a["country"] for a in out["alerts"]] == ["Greater Odesa ports (Ukraine)", "Bosporus Strait"]
     assert any("straits" in m for m in logs)
+
+
+def test_straits_from_hdx_file():
+    s = FakeSess()
+    s.files["choke.csv"] = "date,portname,n_dry_bulk,n_tanker,n_total\n" + "\n".join(
+        f"{(END - timedelta(days=i)).isoformat()},{n},40,20,100" for i in range(400) for n in ("Bosporus Strait", "Suez Canal"))
+    out = pw.fetch(s, "2026-12-14", None, log=lambda m: None)
+    assert [c["name"] for c in out["chokepoints"]] == ["Bosporus Strait"] and out["choke_note"] is None
+    assert out["chokepoints"][0]["dry_bulk"]["last7"] == 40
