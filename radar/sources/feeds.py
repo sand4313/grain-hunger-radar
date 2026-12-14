@@ -124,6 +124,20 @@ def probe():
         else:
             print(f"FAIL {f['id']:<22} {st['error']}")
     print(f"{ok}/{len(cfg['feeds'])} feeds working, {len(stories)} stories")
+    if cfg.get("gdelt"):
+        from radar.http import session
+        from radar.sources import news
+        try:
+            arts = news._one(session(), cfg["gdelt"]["query"], cfg["gdelt"].get("timespan", "1d"))
+            doms = {}
+            for a in arts:
+                doms[a.get("domain", "")] = doms.get(a.get("domain", ""), 0) + 1
+            top = sorted(doms.items(), key=lambda kv: -kv[1])[:15]
+            print(f"GDELT: {len(arts)} articles; top outlets: {top}")
+            for a in arts[:8]:
+                print("  ", a.get("domain"), "|", (a.get("title") or "")[:90])
+        except RuntimeError as e:
+            print(f"GDELT failed: {e}")
 
 
 if __name__ == "__main__":
