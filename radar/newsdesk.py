@@ -63,6 +63,7 @@ def looks_english(title):
     return not CYRILLIC.search(title) and len(NOT_ENGLISH.findall(title)) < 2
 
 
+UTM = re.compile(r"(?<=[?&])utm_[^&#]*&?")
 LEADING_JUNK = re.compile(r"^[^\w\"'‘“(]+", re.U)
 
 
@@ -284,6 +285,7 @@ def build(stories, now=None, prev=None):
             continue
         s = dict(s)
         s["title"] = tidy_title(s["title"], s["source"])
+        s["url"] = UTM.sub("", s["url"]).rstrip("?&")
         if s["lang"] == "en" and not looks_english(s["title"]):
             continue
         s["scores"] = classify(s["title"], s.get("teaser", ""), s.get("desk_hint"))
@@ -342,7 +344,7 @@ def carry_text(ranked, prev):
                 break
 
 
-def select(ranked, top_n=5, per_desk=6, floor=6.0):
+def select(ranked, top_n=5, per_desk=6, floor=6.0, thin=4.5, min_show=3):
     """Top stories (at most two from one desk), then the next best of each desk. Untranslated stories wait."""
     shown = [r for r in ranked if r["lang"] == "en" or r.get("lang_ok")]
     top, per = [], Counter()
@@ -359,6 +361,10 @@ def select(ranked, top_n=5, per_desk=6, floor=6.0):
         if r["id"] in used or len(desks[r["desk"]]) >= per_desk or r["score"] < floor:
             continue
         desks[r["desk"]].append(r["id"])
+    for r in shown:  # a quiet desk still shows its best few, if they clear a lower bar
+        d = desks[r["desk"]]
+        if len(d) < min_show and r["id"] not in used and r["id"] not in d and r["score"] >= thin:
+            d.append(r["id"])
     return top, desks
 
 

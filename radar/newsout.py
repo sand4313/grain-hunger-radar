@@ -178,6 +178,21 @@ def post_telegram(ed, cfg, latest=None):
         print(f"telegram: failed ({type(ex).__name__})", file=sys.stderr)
 
 
+def feed_json(ed, wk):
+    """A compact copy of the edition for other tools (Instagram or email automations): site/news.json."""
+    byid = {r["id"]: r for r in ed["ranked"]}
+
+    def item(r):
+        return {"headline": _head(r), "what": r.get("what") or "", "why": r.get("why") or "", "url": r["url"],
+                "sources": r["sources"][:5], "n_sources": r["n_sources"], "desk": r["desk"], "time": r["time"]}
+    return {"date": ed["date"], "updated": ed["updated"], "lead": ed.get("lead", []),
+            "top": [item(byid[i]) for i in ed["top"] if i in byid],
+            "desks": {d: [item(byid[i]) for i in ids if i in byid] for d, ids in ed["desks"].items()},
+            "week": [{"headline": _head(r), "url": r["url"], "desk": r["desk"], "days": len(r["days"]),
+                      "sources": r["sources"][:5]} for r in (wk or {}).get("top", [])],
+            "page": SITE_URL + "news.html"}
+
+
 def publish(ed, wk, cfg, now):
     try:
         latest = json.load(open(ROOT / "data" / "latest.json", encoding="utf-8"))
@@ -186,6 +201,7 @@ def publish(ed, wk, cfg, now):
     site = ROOT / "site"
     site.mkdir(exist_ok=True)
     (site / "news.html").write_text(render_page(ed, wk, cfg, latest), encoding="utf-8")
+    (site / "news.json").write_text(json.dumps(feed_json(ed, wk), ensure_ascii=False, indent=1), encoding="utf-8")
     briefs = ROOT / "briefs" / "daily"
     briefs.mkdir(parents=True, exist_ok=True)
     (briefs / f"{ed['date']}.md").write_text(render_markdown(ed, cfg, latest), encoding="utf-8")
@@ -208,3 +224,4 @@ def rebuild_from_disk():
     except (OSError, ValueError):
         latest = None
     (ROOT / "site" / "news.html").write_text(render_page(ed, wk, feeds.load_config(), latest), encoding="utf-8")
+    (ROOT / "site" / "news.json").write_text(json.dumps(feed_json(ed, wk), ensure_ascii=False, indent=1), encoding="utf-8")

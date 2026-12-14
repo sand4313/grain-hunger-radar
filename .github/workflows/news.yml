@@ -66,7 +66,7 @@ jobs:
         run: |
           git config user.name "radar-bot"
           git config user.email "radar-bot@users.noreply.github.com"
-          git add data/news briefs/daily site/news.html
+          git add data/news briefs/daily site/news.html site/news.json
           git diff --cached --quiet && exit 0
           git commit -m "News $(date -u +'%F %H:%M')"
           for i in 1 2 3; do git pull --rebase -X theirs -q && git push -q && break; sleep 10; done
