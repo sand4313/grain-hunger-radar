@@ -9,8 +9,10 @@ This module finds those articles (ministry site and news feeds), reads the numbe
 and keeps a small history in data/ukraine_exports.csv. Every number is checked
 before it is kept; a page that does not parse cleanly is skipped.
 """
+import calendar
 import csv
 import html
+import json
 import re
 from datetime import date, timedelta
 from pathlib import Path
@@ -23,6 +25,12 @@ SOURCES = [
     "https://latifundist.com/rss",
     "https://agroportal.ua/rss",
     "https://www.ukrinform.ua/rss/rubric-economy",
+    "https://dia.dp.gov.ua/feed/",
+    "https://www.apk-inform.com/uk/rss",
+    "https://zn.ua/rss/full.rss",
+    "https://censor.net/includes/news_uk.xml",
+    # GDELT finds older articles once they have dropped off the feeds
+    "https://api.gdeltproject.org/api/v2/doc/doc?query=%D0%9C%D1%96%D0%BD%D0%B0%D0%B3%D1%80%D0%BE%D0%BF%D0%BE%D0%BB%D1%96%D1%82%D0%B8%D0%BA%D0%B8%20%D0%B5%D0%BA%D1%81%D0%BF%D0%BE%D1%80%D1%82&mode=artlist&format=json&sort=datedesc&maxrecords=50&timespan=21d",
 ]
 FIELDS = ["date", "total_kt", "yoy", "wheat_kt", "corn_kt", "barley_kt", "mtd_kt", "ly_mtd_kt", "source", "fetched"]
 
@@ -65,8 +73,12 @@ STEMS = re.compile("|".join(CROPS.values()), re.I)
 GOODS = re.compile(r"пшениц|кукурудз|ячм|жит|борошн|горох|сорго|вівс|просо|гречк", re.I)
 
 
+DATE_RE = r"станом на (?:(\d{1,2})(?:-?го)?|кінець)\s+(" + "|".join(MONTHS) + r")"
+
+
 def _date(m, text, today):
-    day, month = int(m.group(1)), MONTHS[m.group(2).lower()]
+    month = MONTHS[m.group(2).lower()]
+    day = int(m.group(1)) if m.group(1) else None  # "станом на кінець листопада" = the month's last day
     season = re.search(r"(20\d\d)\s*/\s*(?:20)?\d\d\s*(?:МР|маркетинг)", text)
     if season:
         start = int(season.group(1))
@@ -74,7 +86,7 @@ def _date(m, text, today):
     else:  # the most recent such date that is not in the future
         year = today.year if (month, day) <= (today.month, today.day) else today.year - 1
     try:
-        return date(year, month, day)
+        return date(year, month, day or calendar.monthrange(year, month)[1])
     except ValueError:
         return None
 
@@ -128,7 +140,7 @@ def parse(text, today=None):
     """Read the season-to-date export figures out of an article's text. None if not found."""
     today = today or date.today()
     dates = []
-    for m in re.finditer(r"станом на (\d{1,2})(?:-?го)?\s+(" + "|".join(MONTHS) + r")", text, re.I):
+    for m in re.finditer(DATE_RE, text, re.I):
         when = _date(m, text, today)
         if when and when <= today + timedelta(days=1) and not re.match(r"[^.]{0,25}минулого", text[m.end():]):
             dates.append((m, when))
@@ -202,6 +214,17 @@ def parse(text, today=None):
             rec["mtd_kt"], rec["ly_mtd_kt"] = amount_kt(x), amount_kt(y)
             break
     if "mtd_kt" not in rec:
+        cur = re.search(r"з яких\s*" + AMOUNT.pattern.replace("(", "(?:").replace("(?:?:", "(?:") + r"[^.]{0,40}?(?:поточному місяці|у\s+(?:" + "|".join(MONTHS_IN) + "))", text, re.I)
+        if cur:
+            x = AMOUNT.search(text, cur.start())
+            if x and amount_kt(x) < total:
+                rec["mtd_kt"] = amount_kt(x)
+                y = re.search(r"у т\.?\s*ч\.?\s*(?:в|у)\s+(?:" + "|".join(MONTHS_IN) + r")\s*[–—-]\s*", text[x.end(): x.end() + 400], re.I)
+                if y:
+                    z = AMOUNT.match(text, x.end() + y.end())
+                    if z:
+                        rec["ly_mtd_kt"] = amount_kt(z)
+    if "mtd_kt" not in rec:
         mt = re.search(r"(?:у|в)\s+(" + "|".join(MONTHS_IN) + r")\b[^.]{0,90}?(?:відвантажено|експортовано|пішло|відправлено)\s*", text, re.I)
         if mt:
             x = AMOUNT.match(text, mt.end())
@@ -218,6 +241,11 @@ def parse(text, today=None):
 def candidates(page, base):
     """(title, url) pairs from an RSS feed or an HTML listing page."""
     out = []
+    if page.lstrip().startswith("{"):  # GDELT
+        try:
+            return [(a.get("title", ""), a.get("url", "")) for a in json.loads(page).get("articles", [])]
+        except ValueError:
+            return []
     items = re.findall(r"(?is)<item\b.*?</item>", page)
     if items:
         for it in items:

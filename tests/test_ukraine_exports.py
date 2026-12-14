@@ -32,6 +32,12 @@ def test_parse_real_formats():
     r = mg.parse(texts["apostrophe"], T)
     assert (r["total_kt"], r["wheat_kt"], r["corn_kt"]) == (8460.0, 4650.0, 2970.0)
     assert mg.parse(texts["oil_noise"], T) is None
+    eom = ("Станом на кінець листопада Україна з початку 2026/27 МР експортувала 8,075 млн тонн зернових і зернобобових культур, "
+           "з яких 1,313 млн тонн було відвантажено в поточному місяці. При цьому уточнюється, що станом на 28 листопада минулого "
+           "року загальний показник відвантажень становив 12,138 млн тонн, у т. ч. в листопаді – 2,758 млн тонн.")
+    r = mg.parse(eom, T)
+    assert (r["date"], r["total_kt"], r["mtd_kt"], r["ly_mtd_kt"]) == ("2026-11-30", 8075.0, 1313.0, 2758.0)
+    assert round(r["yoy"], 3) == -0.335
 
 
 def test_html_and_feed_parsing():
@@ -60,6 +66,9 @@ def test_pace_and_status():
     assert blacksea.level_of(p["ratio"]) == 3 and blacksea.level_of(0.8) == 1 and blacksea.level_of(1.0) == 0
     m = blacksea.ukraine_pace([{"date": "2026-12-04", "total_kt": 8434.0, "yoy": -0.342, "mtd_kt": 187.0, "ly_mtd_kt": 452.0}])
     assert m["ratio_basis"] == "month" and m["ratio"] == 0.41
+    n = blacksea.ukraine_pace([{"date": "2026-11-30", "total_kt": 8075.0, "yoy": -0.3347, "mtd_kt": 1313.0, "ly_mtd_kt": 2758.0},
+                               {"date": "2026-12-04", "total_kt": 8434.0, "yoy": -0.342, "mtd_kt": 187.0, "ly_mtd_kt": 452.0}])
+    assert n["ratio_basis"] == "last month" and n["ratio"] == 0.48 and n["last_month"]["month"] == "November"
 
 
 def test_read_and_status_alert(tmp_path):

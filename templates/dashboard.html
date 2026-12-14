@@ -391,7 +391,8 @@ if (UA) {
       <div class="tablewrap"><table><thead><tr><th>Crop</th><th class="n">Exported, kt</th></tr></thead><tbody>${crop('Wheat', UA.wheat_kt)}${crop('Corn', UA.corn_kt)}${crop('Barley', UA.barley_kt)}</tbody></table></div>
       ${UA.source ? `<p class="muted small">Source: Ministry of Agrarian Policy figures, as published <a href="${safeUrl(UA.source)}" target="_blank" rel="noopener nofollow">here</a>.</p>` : ''}</div>
     <div class="panel"><h3>Pace</h3>
-      ${UA.mtd_kt != null ? `<p><b style="font-size:28px">${num(UA.mtd_kt)} kt</b> <span class="muted">shipped so far this month${UA.ly_mtd_kt ? `, against ${num(UA.ly_mtd_kt)} kt by the same point last year` : ''}</span></p>` : ''}
+      ${UA.last_month ? `<p><b style="font-size:28px">${(UA.last_month.kt / 1000).toFixed(2)} Mt</b> <span class="muted">shipped in ${esc(UA.last_month.month)}, against ${(UA.last_month.ly_kt / 1000).toFixed(2)} Mt a year earlier</span> <span class="bad">${Math.round(UA.last_month.ratio * 100)}%</span></p>` : ''}
+      ${UA.mtd_kt != null ? `<p><b>${num(UA.mtd_kt)} kt</b> <span class="muted">shipped so far this month${UA.ly_mtd_kt ? `, against ${num(UA.ly_mtd_kt)} kt by the same point last year` : ''}</span></p>` : ''}
       ${UA.pace_kt_week != null ? `<p><b>${num(UA.pace_kt_week)} kt a week</b> <span class="muted">in the ${UA.pace_days} days to ${esc(UA.date)}${UA.ratio_basis === 'week' ? `, ${Math.round(UA.ratio * 100)}% of last season's pace` : ''}</span></p>` : ''}
       ${chart || '<p class="muted small">The chart of this season against last fills in as new figures arrive.</p>'}</div>`;
 }

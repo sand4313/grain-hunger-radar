@@ -66,6 +66,16 @@ def ukraine_pace(hist):
         out.update(pace_kt_week=round(shipped / days * 7), pace_days=days, pace_from=p["date"])
         if ly_shipped > 0:
             out["ratio"], out["ratio_basis"] = round(shipped / ly_shipped, 2), "week"
+    # the last full month, from a month-end release ("станом на кінець листопада")
+    import calendar
+    ends = [h for h in hist if h.get("mtd_kt") and h.get("ly_mtd_kt") and h["date"] < last["date"]
+            and date.fromisoformat(h["date"]).day == calendar.monthrange(*map(int, h["date"][:7].split("-")))[1]]
+    if ends:
+        e = ends[-1]
+        out["last_month"] = {"month": date.fromisoformat(e["date"]).strftime("%B"), "kt": e["mtd_kt"], "ly_kt": e["ly_mtd_kt"],
+                             "ratio": round(e["mtd_kt"] / e["ly_mtd_kt"], 2)}
+    if "ratio" not in out and out.get("last_month") and d_last.day < 10:  # a few days of a month is too noisy
+        out["ratio"], out["ratio_basis"] = out["last_month"]["ratio"], "last month"
     if "ratio" not in out and last.get("mtd_kt") and last.get("ly_mtd_kt") and d_last.day >= 4:
         out["ratio"], out["ratio_basis"] = round(last["mtd_kt"] / last["ly_mtd_kt"], 2), "month"
     if "ratio" not in out and last.get("yoy") is not None:
@@ -76,7 +86,8 @@ def ukraine_pace(hist):
 def level_of(ratio):
     if ratio is None:
         return None
-    return 3 if ratio < 0.5 else 2 if ratio < 0.75 else 1 if ratio < 0.9 else 0
+    # last season was itself weak, so half its pace is already a severe shortfall
+    return 3 if ratio < 0.6 else 2 if ratio < 0.8 else 1 if ratio < 0.92 else 0
 
 
 # --- helpers ------------------------------------------------------------------------------
@@ -129,6 +140,14 @@ def assess(bs, ua_hist, exp, rows, prices, as_of, note=None):
         if ua.get("ratio_basis") == "week":
             s = (f"In the {ua['pace_days']} days to {ua['date']} Ukraine shipped {ua['pace_kt_week']:,} kt of grain a week, "
                  f"{ua['ratio'] * 100:.0f}% of last season's pace at the same time.")
+        elif ua.get("ratio_basis") == "last month":
+            lm = ua["last_month"]
+            s = (f"In {lm['month']} Ukraine shipped {_mt(lm['kt'])} of grain, against {_mt(lm['ly_kt'])} a year earlier "
+                 f"({lm['ratio'] * 100:.0f}%).")
+            if ua.get("mtd_kt") is not None and ua.get("ly_mtd_kt"):
+                s += f" The first days of this month look no better: {ua['mtd_kt']:,.0f} kt against {ua['ly_mtd_kt']:,.0f} kt." \
+                    if ua["mtd_kt"] / ua["ly_mtd_kt"] <= lm["ratio"] + 0.1 else \
+                    f" The first days of this month are a little better: {ua['mtd_kt']:,.0f} kt against {ua['ly_mtd_kt']:,.0f} kt."
         elif ua.get("ratio_basis") == "month":
             s = (f"So far this month Ukraine has shipped {ua['mtd_kt']:,.0f} kt of grain, against {ua['ly_mtd_kt']:,.0f} kt "
                  f"by the same point last year ({ua['ratio'] * 100:.0f}%).")
@@ -141,7 +160,7 @@ def assess(bs, ua_hist, exp, rows, prices, as_of, note=None):
                      "sub": f"{_pct(ua.get('yoy'))} on last season, to {ua['date']}", "bad": (ua.get("yoy") or 0) < -0.15})
         if ua.get("ratio") is not None and ua.get("ratio_basis") != "season":
             keys.append({"label": "Current shipping pace", "value": f"{ua['ratio'] * 100:.0f}%",
-                         "sub": "of last season's pace", "bad": ua["ratio"] < 0.75})
+                         "sub": "of last season's pace", "bad": ua["ratio"] < 0.8})
         sea = _group(bs, "ua_sea")
         if sea and sea.get("no_signal"):
             para.append("Satellite tracking cannot confirm sailings from the Odesa ports, because ships there keep their "
