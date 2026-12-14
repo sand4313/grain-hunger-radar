@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Today: the news that moves grain and food | Grain Radar</title>
+<meta name="description" content="Every morning: the day's news on grain, food, farming, commodities, shipping and the politics behind them, from dozens of outlets, grouped and ranked on one page.">
+<meta property="og:title" content="Today on Grain Radar">
+<meta property="og:description" content="The news that moves grain and food, grouped and ranked every few hours.">
+<meta property="og:image" content="og/corridors-map.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+.nhead{padding:26px 0 8px}
+.nhead h1{font-size:46px;line-height:1.04;letter-spacing:-.02em;margin:0 0 12px;max-width:900px;font-weight:800}
+.nhead .meta{color:var(--muted);margin:0;font-size:14.5px}
+.ngrid{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:32px;margin-top:22px;align-items:start}
+.brief{background:var(--card);border-radius:16px;padding:18px 22px 6px;margin-bottom:8px}
+.brief h2,.rbox h2,.join h2{font-size:15px;color:var(--gold);margin:0 0 8px;font-weight:700}
+.brief p{font-size:17px;line-height:1.5;margin:0 0 12px;color:var(--ink)}
+.sec{font-size:24px;margin:22px 0 4px;font-weight:800;letter-spacing:-.01em}
+.tops,.deskp ul,.wlist{list-style:none;margin:0;padding:0}
+.story{padding:16px 0;border-top:1px solid var(--line)}
+.story:first-child{border-top:0}
+.story .desk{display:block;color:var(--gold);font-size:13px;font-weight:700;margin-bottom:4px}
+.story .h{font-weight:700;font-size:17px;line-height:1.3;text-decoration:none;color:var(--ink)}
+.story .h:hover{color:var(--gold)}
+.story.major .h{font-size:22px;line-height:1.22;letter-spacing:-.01em}
+.tops .story:first-child .h{font-size:30px;line-height:1.12}
+.story p{margin:6px 0 0}
+.what{color:var(--soft);font-size:15.5px}
+.why{color:var(--muted);font-size:15px}
+.why b{color:var(--ink);font-weight:700}
+.src{color:var(--muted);font-size:13px}
+.src time:not(:empty)::before{content:"· "}
+aside{display:flex;flex-direction:column;gap:16px;position:sticky;top:16px}
+.rbox,.join{background:var(--card);border-radius:16px;padding:18px 20px}
+.rstat{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:0 0 8px;font-size:13px}
+.pill{display:inline-block;padding:4px 10px;border-radius:999px;font-weight:800;font-size:13px;color:#10161A;background:var(--gold)}
+.pill.l1{background:#E39B3A}.pill.l2{background:#F27B45}.pill.l3{background:#FF6B6B}
+.rhead{margin:0 0 14px;font-weight:700;font-size:17px;line-height:1.3}
+.rhead a{text-decoration:none}
+.rlab{margin:0 0 6px;color:var(--muted);font-size:13px}
+.rcounts{list-style:none;margin:0 0 12px;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.rcounts li{background:var(--inset);border-radius:999px;padding:4px 10px;font-size:13px;color:var(--soft)}
+.rcounts b{color:var(--ink)}
+.rcounts .s-open b{color:#F2C14E}.rcounts .s-limited b{color:#E39B3A}.rcounts .s-disrupted b{color:#F27B45}.rcounts .s-stopped b{color:#FF6B6B}.rcounts .s-closed b{color:#C9A3AA}
+.rlinks{margin:0;font-size:14px;font-weight:600}
+.join p{margin:0 0 14px;color:var(--soft);font-size:15px}
+.desks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin:34px 0 10px}
+.deskp{background:var(--card);border-radius:16px;padding:18px 22px 8px}
+.deskp h2{font-size:21px;margin:0;font-weight:800}
+.deskp .blurb{color:var(--muted);font-size:13.5px;margin:2px 0 4px}
+.deskp .story{padding:12px 0}
+.deskp .h{font-size:16px;font-weight:600}
+.empty{color:var(--muted);padding:12px 0;font-size:14px}
+.week{margin:34px 0 10px;background:var(--inset);border-radius:16px;padding:22px 24px 10px}
+.weekhead{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px}
+.weekhead h2{font-size:28px;margin:0;font-weight:800}
+.weekhead p{margin:0;font-size:13.5px}
+.week > p{font-size:16.5px;color:var(--ink);margin:12px 0 0;max-width:900px}
+.wlist{counter-reset:w;columns:2;column-gap:40px;margin-top:14px}
+.wlist li{counter-increment:w;break-inside:avoid;padding:12px 0 12px 44px;position:relative;border-top:1px solid var(--line)}
+.wlist li::before{content:counter(w);position:absolute;left:0;top:8px;font-size:26px;font-weight:800;color:var(--gold);line-height:1}
+.wlist .h{font-weight:700;font-size:16px;text-decoration:none;line-height:1.3}
+.wlist .src{margin:4px 0 0}
+footer{color:var(--muted);font-size:13px;padding:24px 0 48px;max-width:900px}
+footer b{color:var(--soft)}
+@media (max-width:980px){.ngrid{grid-template-columns:1fr}aside{position:static}.desks{grid-template-columns:1fr}.wlist{columns:1}}
+@media (max-width:640px){.nhead h1{font-size:32px}.tops .story:first-child .h{font-size:24px}.story.major .h{font-size:19px}.deskp,.brief,.week{padding-left:16px;padding-right:16px}}
+</style>
+</head>
+<body>
+<header class="mast"><div class="wrap">
+  <a class="brand" href="./"><svg width="28" height="28" viewBox="0 0 26 26" aria-hidden="true"><path d="M3 20 C 9 4, 17 4, 23 20" fill="none" stroke="#F2C14E" stroke-width="2.6" stroke-linecap="round"/><circle cx="3" cy="20" r="2.6" fill="#F2C14E"/><circle cx="23" cy="20" r="2.6" fill="none" stroke="#EAF2F5" stroke-width="2"/></svg>Grain Radar</a>
+  <nav class="pages" aria-label="Pages"><a href="./news.html" aria-current="page">Today</a><a href="./">Dashboard</a><a href="./#blacksea">Black Sea</a><a href="./corridors.html">Corridors</a></nav>
+  <a class="mastlink" href="https://s-newsletter-769f65.beehiiv.com/subscribe" target="_blank" rel="noopener">Get the brief</a>
+</div></header>
+
+<main class="wrap">
+<section class="nhead">
+  <h1>Today: the news that moves grain and food</h1>
+  <p class="meta">Monday 14 December 2026. Updated <time datetime="2026-12-14T16:59:27Z">16:59</time> UTC from 29 outlets; 155 stories made the cut.</p>
+</section>
+
+<div class="ngrid">
+  <div>
+    
+    <h2 class="sec">Top stories</h2>
+    <ol class="tops"><li class="story major"><span class="desk">Politics and trade</span><a class="h" href="https://www.bloomberg.com/news/articles/2026-12-14/russia-agrees-to-another-holiday-ceasefire-on-catholic-christmas" target="_blank" rel="noopener">Russia Agrees to Another Holiday Ceasefire on Catholic Christmas</a><p class="src">Bloomberg, BBC, France 24 and 1 more <time datetime="2026-12-14T16:26:00Z" data-t="2026-12-14T16:26:00Z"></time></p></li><li class="story major"><span class="desk">Politics and trade</span><a class="h" href="https://www.dw.com/en/eu-targets-iranian-unit-over-french-supermarket-hacks/a-80220810?maca=en-rss-en-all-1573-rdf" target="_blank" rel="noopener">EU targets Iranian unit over French supermarket hacks</a><p class="src">France 24, DW <time datetime="2026-12-14T14:24:00Z" data-t="2026-12-14T14:24:00Z"></time></p></li><li class="story major"><span class="desk">Black Sea and shipping</span><a class="h" href="https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html" target="_blank" rel="noopener">U.S. disputes Iran&#x27;s claim that five oil tankers hit mines and caught fire in the Strait of Hormuz</a><p class="src">CNBC, gCaptain, OilPrice.com <time datetime="2026-12-14T10:30:00Z" data-t="2026-12-14T10:30:00Z"></time></p></li><li class="story major"><span class="desk">Black Sea and shipping</span><a class="h" href="https://www.hellenicshippingnews.com/ukraine-war-threatens-black-sea-trade-as-russian-territorial-gains-slow/" target="_blank" rel="noopener">Ukraine war threatens Black Sea trade as Russian territorial gains slow</a><p class="src">Hellenic Shipping News <time datetime="2026-12-14T11:00:49Z" data-t="2026-12-14T11:00:49Z"></time></p></li><li class="story major"><span class="desk">Markets and prices</span><a class="h" href="https://www.farmprogress.com/markets-and-quotes/morning-market-review" target="_blank" rel="noopener">Grab a bar napkin: 5 key numbers for any farm business</a><p class="src">Farm Progress <time datetime="2026-12-14T13:31:55Z" data-t="2026-12-14T13:31:55Z"></time></p></li></ol>
+  </div>
+  <aside>
+    <section class="rbox" aria-label="From the Radar"><h2>From the Radar</h2><p class="rstat"><span class="pill l3">Severely disrupted</span><span class="muted">Black Sea, 2026-12-14</span></p><p class="rhead"><a href="./#blacksea">Ukrainian grain exports are severely disrupted</a></p><p class="rlab">Grain corridors today</p><ul class="rcounts"><li class="s-open"><b>4</b> open</li><li class="s-limited"><b>6</b> limited</li><li class="s-disrupted"><b>1</b> disrupted</li><li class="s-stopped"><b>3</b> all but stopped</li><li class="s-closed"><b>3</b> closed</li></ul><p class="rlinks"><a href="./corridors.html">Open the corridor map</a></p></section>
+    <section class="join"><h2>Every morning in your inbox</h2><p>The top stories and what they mean, in five minutes. Free.</p><a class="cta" href="https://s-newsletter-769f65.beehiiv.com/subscribe" target="_blank" rel="noopener">Get the brief</a></section>
+  </aside>
+</div>
+
+<div class="desks"><section class="deskp" id="markets"><h2>Markets and prices</h2><p class="blurb">Grain, oilseeds, fertiliser, energy and freight</p><ul><li class="story"><a class="h" href="https://www.agriland.ie/farming-news/uk-cereal-output-hits-lowest-level-in-four-decades/" target="_blank" rel="noopener">UK cereal output hits lowest level in four decades</a><p class="src">Agriland <time datetime="2026-12-14T15:00:00Z" data-t="2026-12-14T15:00:00Z"></time></p></li><li class="story"><a class="h" href="https://www.farmprogress.com/tv-and-radio/state-of-missouri-sues-fertilizer-giants-over-costly-farm-inputs" target="_blank" rel="noopener">State of Missouri sues fertilizer giants over costly farm inputs</a><p class="src">Farm Progress <time datetime="2026-12-14T13:40:26Z" data-t="2026-12-14T13:40:26Z"></time></p></li><li class="story"><a class="h" href="https://www.thenationalnews.com/news/gulf/2026/12/14/trump-not-happy-about-houthi-attacks-on-saudi-arabia/" target="_blank" rel="noopener">Trump &#x27;not happy&#x27; about Houthi attacks on Saudi Arabia</a><p class="src">The National, OilPrice.com <time datetime="2026-12-14T08:51:32Z" data-t="2026-12-14T08:51:32Z"></time></p></li><li class="story"><a class="h" href="https://www.farmprogress.com/management/a-sip-of-tile-water-proves-iowa-farmer-s-point-about-water-quality" target="_blank" rel="noopener">A sip of tile water proves Iowa farmer&#x27;s point about water quality</a><p class="src">Farm Progress <time datetime="2026-12-14T08:00:00Z" data-t="2026-12-14T08:00:00Z"></time></p></li><li class="story"><a class="h" href="https://www.bloomberg.com/news/articles/2026-12-14/wheat-extends-drop-on-argentina-outlook-ukraine-holiday-truce" target="_blank" rel="noopener">Soy Falls as Traders Watch G20 Summit for US-China Trade Clarity</a><p class="src">Bloomberg <time datetime="2026-12-14T05:03:38Z" data-t="2026-12-14T05:03:38Z"></time></p></li><li class="story"><a class="h" href="https://oilprice.com/Energy/Crude-Oil/OECD-Oil-Stocks-Keep-Draining-as-US-Emergency-Reserve-Falls.html" target="_blank" rel="noopener">OECD Oil Stocks Keep Draining as US Emergency Reserve Falls</a><p class="src">OilPrice.com <time datetime="2026-12-14T16:00:00Z" data-t="2026-12-14T16:00:00Z"></time></p></li></ul></section><section class="deskp" id="blacksea"><h2>Black Sea and shipping</h2><p class="blurb">Ukraine and Russia exports, ports, straits and sea lanes</p><ul><li class="story"><a class="h" href="https://www.hellenicshippingnews.com/black-sea-drone-strikes-hit-two-ships-sailing-dark-to-russia/" target="_blank" rel="noopener">Black Sea Drone Strikes Hit Two Ships Sailing Dark to Russia</a><p class="src">Hellenic Shipping News <time datetime="2026-12-14T11:00:51Z" data-t="2026-12-14T11:00:51Z"></time></p></li><li class="story"><a class="h" href="https://maritime-executive.com/article/before-the-next-black-sea-grain-deal-ask-insurers-for-two-quotes" target="_blank" rel="noopener">Op-Ed: Before the Next Black Sea Grain Deal, Ask Insurers for Two Quotes</a><p class="src">The Maritime Executive <time datetime="2026-12-14T13:00:00Z" data-t="2026-12-14T13:00:00Z"></time></p></li><li class="story"><a class="h" href="https://gcaptain.com/a-shark-in-the-panama-canal-shows-the-threat-of-salty-waters-to-the-trade-hub/" target="_blank" rel="noopener">A Shark in the Panama Canal Shows the Threat of Salty Waters to the Trade Hub</a><p class="src">gCaptain <time datetime="2026-12-14T16:43:21Z" data-t="2026-12-14T16:43:21Z"></time></p></li><li class="story"><a class="h" href="https://www.hellenicshippingnews.com/scheduled-red-sea-capacity-is-at-nearly-three-quarters-of-pre-crisis-levels-but-dont-bank-on-the-relief-yet/" target="_blank" rel="noopener">Scheduled Red Sea capacity is at nearly three quarters of pre-crisis levels, but don’t bank on the relief yet</a><p class="src">Hellenic Shipping News <time datetime="2026-12-14T11:00:57Z" data-t="2026-12-14T11:00:57Z"></time></p></li><li class="story"><a class="h" href="https://splash247.com/hapag-lloyd-sweetens-4-2bn-zim-deal-with-german-state-backing/" target="_blank" rel="noopener">Hapag-Lloyd sweetens $4.2bn ZIM deal with German state backing</a><p class="src">Splash247 <time datetime="2026-12-14T13:41:27Z" data-t="2026-12-14T13:41:27Z"></time></p></li><li class="story"><a class="h" href="https://www.hellenicshippingnews.com/eu-vote-vindicates-investment-in-indian-ship-recycling-says-wirana/" target="_blank" rel="noopener">EU vote vindicates investment in Indian ship recycling, says Wirana</a><p class="src">The Maritime Executive, Hellenic Shipping News <time datetime="2026-12-14T11:00:53Z" data-t="2026-12-14T11:00:53Z"></time></p></li></ul></section><section class="deskp" id="politics"><h2>Politics and trade</h2><p class="blurb">Wars, sanctions, tariffs, export bans and trade deals</p><ul><li class="story"><a class="h" href="https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector?traffic_source=rss" target="_blank" rel="noopener">UK accuses Russia of cyberattack on energy sector this summer</a><p class="src">Al Jazeera, DW <time datetime="2026-12-14T09:54:45Z" data-t="2026-12-14T09:54:45Z"></time></p></li><li class="story"><a class="h" href="https://www.politico.eu/article/eu-uk-sanction-russia-hybrid-attacks/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS_Syndication" target="_blank" rel="noopener">EU, UK sanction Russia over hybrid attacks</a><p class="src">Politico Europe <time datetime="2026-12-14T13:03:31Z" data-t="2026-12-14T13:03:31Z"></time></p></li><li class="story"><a class="h" href="https://www.politico.eu/article/italy-and-others-resist-danish-push-to-ban-russian-tourists/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS_Syndication" target="_blank" rel="noopener">EU drops Russian tourist ban from sanctions package to Denmark’s dismay</a><p class="src">Politico Europe <time datetime="2026-12-14T14:10:59Z" data-t="2026-12-14T14:10:59Z"></time></p></li><li class="story"><a class="h" href="https://oilprice.com/Latest-Energy-News/World-News/UK-Says-Russia-Targeted-Its-Energy-Sector-in-Cyber-Attack-in-June.html" target="_blank" rel="noopener">UK Says Russia Targeted Its Energy Sector in Cyber Attack in June</a><p class="src">OilPrice.com <time datetime="2026-12-14T16:30:00Z" data-t="2026-12-14T16:30:00Z"></time></p></li><li class="story"><a class="h" href="https://www.bloomberg.com/news/articles/2026-12-14/eu-to-explore-tighter-russian-visa-curbs-in-next-sanctions-push" target="_blank" rel="noopener">EU to Explore Tighter Russian Visa Curbs in Next Sanctions Push</a><p class="src">Bloomberg <time datetime="2026-12-14T16:00:26Z" data-t="2026-12-14T16:00:26Z"></time></p></li><li class="story"><a class="h" href="https://www.cnbc.com/2026/12/14/trump-g20-tariffs-india-canada-trade.html" target="_blank" rel="noopener">Trump says India-U.S. deal is &#x27;very close&#x27; after Modi&#x27;s Canada, EU trade wins</a><p class="src">CNBC, RealAgriculture <time datetime="2026-12-14T06:27:40Z" data-t="2026-12-14T06:27:40Z"></time></p></li></ul></section><section class="deskp" id="food"><h2>Food and weather</h2><p class="blurb">Harvests, droughts, food prices and hunger</p><ul><li class="story"><a class="h" href="https://www.theguardian.com/environment/2026/dec/15/fifteen-australian-sea-lions-to-be-given-h5-bird-flu-vaccine-in-trial-on-kangaroo-island" target="_blank" rel="noopener">Fifteen Australian sea lions to be given H5 bird flu vaccine in trial on Kangaroo Island</a><p class="src">The Guardian <time datetime="2026-12-14T14:00:54Z" data-t="2026-12-14T14:00:54Z"></time></p></li><li class="story"><a class="h" href="https://www.bloomberg.com/news/articles/2026-12-14/pakistan-holds-interest-rate-as-inflation-risks-persists" target="_blank" rel="noopener">Pakistan Holds Rates, Sees Inflation Returning to Target</a><p class="src">Bloomberg <time datetime="2026-12-14T10:37:05Z" data-t="2026-12-14T10:37:05Z"></time></p></li><li class="story"><a class="h" href="https://www.agriland.ie/farming-news/opinion-reflections-on-world-soil-day-2026/" target="_blank" rel="noopener">Opinion: Reflections on World Soil Day 2026</a><p class="src">Agriland <time datetime="2026-12-14T15:30:00Z" data-t="2026-12-14T15:30:00Z"></time></p></li></ul></section></div>
+
+<section class="week" id="week"><div class="weekhead"><h2>This week</h2><p class="muted">2026-12-14. Ranked by how big each story was and how many days it stayed in the news.</p></div><ol class="wlist"><li><a class="h" href="https://www.bloomberg.com/news/articles/2026-12-14/russia-agrees-to-another-holiday-ceasefire-on-catholic-christmas" target="_blank" rel="noopener">Russia Agrees to Another Holiday Ceasefire on Catholic Christmas</a><p class="src">Politics and trade. Bloomberg, BBC and 2 more. In the news 1 day.</p></li><li><a class="h" href="https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector?traffic_source=rss" target="_blank" rel="noopener">UK accuses Russia of cyberattack on energy sector this summer</a><p class="src">Politics and trade. Al Jazeera, DW. In the news 1 day.</p></li><li><a class="h" href="https://www.cnbc.com/2026/12/14/trump-g20-tariffs-india-canada-trade.html" target="_blank" rel="noopener">Trump says India-U.S. deal is &#x27;very close&#x27; after Modi&#x27;s Canada, EU trade wins</a><p class="src">Politics and trade. CNBC, RealAgriculture. In the news 1 day.</p></li><li><a class="h" href="https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html" target="_blank" rel="noopener">U.S. disputes Iran&#x27;s claim that five oil tankers hit mines and caught fire in the Strait of Hormuz</a><p class="src">Black Sea and shipping. CNBC, gCaptain and 1 more. In the news 1 day.</p></li><li><a class="h" href="https://www.hellenicshippingnews.com/ukraine-war-threatens-black-sea-trade-as-russian-territorial-gains-slow/" target="_blank" rel="noopener">Ukraine war threatens Black Sea trade as Russian territorial gains slow</a><p class="src">Black Sea and shipping. Hellenic Shipping News. In the news 1 day.</p></li><li><a class="h" href="https://www.hellenicshippingnews.com/black-sea-drone-strikes-hit-two-ships-sailing-dark-to-russia/" target="_blank" rel="noopener">Black Sea Drone Strikes Hit Two Ships Sailing Dark to Russia</a><p class="src">Black Sea and shipping. Hellenic Shipping News. In the news 1 day.</p></li><li><a class="h" href="https://www.bloomberg.com/news/articles/2026-12-14/wheat-extends-drop-on-argentina-outlook-ukraine-holiday-truce" target="_blank" rel="noopener">Soy Falls as Traders Watch G20 Summit for US-China Trade Clarity</a><p class="src">Markets and prices. Bloomberg. In the news 1 day.</p></li><li><a class="h" href="https://www.farmprogress.com/markets-and-quotes/morning-market-review" target="_blank" rel="noopener">Grab a bar napkin: 5 key numbers for any farm business</a><p class="src">Markets and prices. Farm Progress. In the news 1 day.</p></li><li><a class="h" href="https://www.farmprogress.com/management/a-sip-of-tile-water-proves-iowa-farmer-s-point-about-water-quality" target="_blank" rel="noopener">A sip of tile water proves Iowa farmer&#x27;s point about water quality</a><p class="src">Markets and prices. Farm Progress. In the news 1 day.</p></li><li><a class="h" href="https://www.bloomberg.com/news/articles/2026-12-14/pakistan-holds-interest-rate-as-inflation-risks-persists" target="_blank" rel="noopener">Pakistan Holds Rates, Sees Inflation Returning to Target</a><p class="src">Food and weather. Bloomberg. In the news 1 day.</p></li></ol></section>
+
+<footer>
+  <p><b>How this page works.</b> Every few hours a robot reads 43 news outlets and the GDELT news index, groups the same story told by different outlets, and ranks each one by how many outlets carry it, how much they weigh and how much it matters for food, farming and trade. Headlines link to the outlets that published them.</p>
+  <p>Not investment or trading advice.</p>
+</footer>
+</main>
+<script>
+(function(){
+  var now=Date.now();
+  document.querySelectorAll('time[data-t]').forEach(function(t){
+    var h=(now-Date.parse(t.getAttribute('data-t')))/36e5, s;
+    if(isNaN(h))return;
+    if(h<1)s=Math.max(1,Math.round(h*60))+' min ago';else if(h<24)s=Math.round(h)+' h ago';else s=Math.round(h/24)+' d ago';
+    t.textContent=s;
+  });
+})();
+</script>
+</body>
+</html>
