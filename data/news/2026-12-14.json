@@ -1,93 +1,46 @@
 {
  "date": "2026-12-14",
- "updated": "2026-12-14T17:03:50Z",
+ "updated": "2026-12-14T17:15:23Z",
  "lead": [],
  "top": [
-  "s13",
   "s4",
-  "s33",
-  "s81",
-  "s112"
+  "s35",
+  "s29",
+  "s74",
+  "s94"
  ],
  "desks": {
   "markets": [
-   "s104",
+   "s110",
+   "s102",
    "s1",
-   "s101",
-   "s61"
+   "s99",
+   "s54"
   ],
   "blacksea": [
-   "s80",
-   "s77",
-   "s60",
-   "s82",
-   "s58"
+   "s73",
+   "s70",
+   "s53",
+   "s75",
+   "s51"
   ],
   "politics": [
-   "s39",
-   "s38",
-   "s44",
+   "s10",
    "s16",
-   "s36",
-   "s9"
+   "s40",
+   "s34",
+   "s8",
+   "s32"
   ],
   "food": []
  },
  "stats": {
-  "read": 1937,
-  "relevant": 132,
+  "read": 2032,
+  "relevant": 125,
   "stories": 106,
-  "outlets": 26
+  "outlets": 25
  },
  "ranked": [
-  {
-   "id": "s13",
-   "headline": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
-   "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "sources": [
-    "Financial Times",
-    "BBC",
-    "Al Jazeera",
-    "The Guardian",
-    "NPR"
-   ],
-   "n_sources": 5,
-   "time": "2026-12-14T16:03:02Z",
-   "first_seen": "2026-12-14T10:44:53Z",
-   "desk": "politics",
-   "score": 14.1,
-   "rank": 13.49,
-   "lang": "en",
-   "teaser": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
-   "urls": [
-    "https://www.ft.com/content/685f636a-68dd-4207-8f8d-432f89b419d0?syn-25a6b1a6=1",
-    "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
-    "https://www.aljazeera.com/news/2026/12/14/israeli-cabinet-approves-state-inquiry-into-october-7-attack-failures?traffic_source=rss",
-    "https://www.theguardian.com/world/2026/dec/14/israel-new-government-approves-inquiry-into-7-october-2023-attacks",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/14/jerusalem-daily-israels-new-government-to-investigate-october-7-attacks?traffic_source=rss",
-    "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry"
-   ],
-   "tokens": [
-    "approve",
-    "attack",
-    "breaking",
-    "cabinet",
-    "daily",
-    "eisenkot",
-    "failure",
-    "government",
-    "inquiry",
-    "investigate",
-    "israel",
-    "jerusalem",
-    "launche",
-    "netanyahu",
-    "oct",
-    "october",
-    "state"
-   ]
-  },
   {
    "id": "s4",
    "headline": "Russia Agrees to Another Holiday Ceasefire on Catholic Christmas",
@@ -103,8 +56,8 @@
    "time": "2026-12-14T16:26:00Z",
    "first_seen": "2026-12-14T13:57:09Z",
    "desk": "politics",
-   "score": 11.42,
-   "rank": 11.11,
+   "score": 11.92,
+   "rank": 11.5,
    "lang": "en",
    "teaser": "Russia said it would observe a ceasefire with Ukraine over Catholic Christmas after both sides earlier supported temporarily halting the fighting to observe the winter holidays.",
    "urls": [
@@ -127,7 +80,35 @@
    ]
   },
   {
-   "id": "s33",
+   "id": "s35",
+   "headline": "EU, UK sanction Russia over hybrid attacks",
+   "url": "https://www.politico.eu/article/eu-uk-sanction-russia-hybrid-attacks/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "source": "Politico Europe",
+   "sources": [
+    "Politico Europe"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-14T13:03:31Z",
+   "first_seen": "2026-12-14T13:03:31Z",
+   "desk": "politics",
+   "score": 10.68,
+   "rank": 8.9,
+   "lang": "en",
+   "teaser": "Brussels targets Kremlin officials, propaganda networks and a video game developer, while London sanctions a Russian intelligence unit over an attack on Britain’s energy sector.",
+   "urls": [
+    "https://www.politico.eu/article/eu-uk-sanction-russia-hybrid-attacks/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+   ],
+   "tokens": [
+    "attack",
+    "eu",
+    "hybrid",
+    "russia",
+    "sanction",
+    "uk"
+   ]
+  },
+  {
+   "id": "s29",
    "headline": "U.S. disputes Iran's claim that five oil tankers hit mines and caught fire in the Strait of Hormuz",
    "url": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
    "source": "CNBC",
@@ -141,7 +122,7 @@
    "first_seen": "2026-12-13T16:07:20Z",
    "desk": "blacksea",
    "score": 11.7,
-   "rank": 8.8,
+   "rank": 8.73,
    "lang": "en",
    "teaser": "Iran's Islamic Revolutionary Guard Corps Navy said the incidents happened despite U.S. military escorts of tankers through the economically crucial strait.",
    "urls": [
@@ -173,7 +154,7 @@
    ]
   },
   {
-   "id": "s81",
+   "id": "s74",
    "headline": "Black Sea Drone Strikes Hit Two Ships Sailing Dark to Russia",
    "url": "https://www.hellenicshippingnews.com/black-sea-drone-strikes-hit-two-ships-sailing-dark-to-russia/",
    "source": "Hellenic Shipping News",
@@ -185,7 +166,7 @@
    "first_seen": "2026-12-14T11:00:51Z",
    "desk": "blacksea",
    "score": 11.4,
-   "rank": 8.77,
+   "rank": 8.7,
    "lang": "en",
    "teaser": "Two merchant ships sailing to Russian Black Sea ports were struck by drones on December 6 and 7 in attacks attributed to Ukraine. Both were sailing with their AIS switched off and a non-Russian port destination broadcast. These are the first reported strikes on Russia-bound…",
    "urls": [
@@ -205,7 +186,35 @@
    ]
   },
   {
-   "id": "s80",
+   "id": "s10",
+   "headline": "Trump, Xi at Odds Over Tariffs as G20 Begins With Cameras On",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-14/trump-xi-at-odds-over-tariffs-as-g20-begins-with-cameras-on",
+   "source": "Bloomberg",
+   "sources": [
+    "Bloomberg"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-14T17:03:05Z",
+   "first_seen": "2026-12-14T17:03:05Z",
+   "desk": "politics",
+   "score": 8.6,
+   "rank": 8.52,
+   "lang": "en",
+   "teaser": "It didn’t take long for one of the global economy’s biggest fights to spill over onto the public stage at the Group of 20 summit.",
+   "urls": [
+    "https://www.bloomberg.com/news/articles/2026-12-14/trump-xi-at-odds-over-tariffs-as-g20-begins-with-cameras-on"
+   ],
+   "tokens": [
+    "begin",
+    "camera",
+    "g20",
+    "odd",
+    "tariff",
+    "trump"
+   ]
+  },
+  {
+   "id": "s73",
    "headline": "Ukraine war threatens Black Sea trade as Russian territorial gains slow",
    "url": "https://www.hellenicshippingnews.com/ukraine-war-threatens-black-sea-trade-as-russian-territorial-gains-slow/",
    "source": "Hellenic Shipping News",
@@ -217,7 +226,7 @@
    "first_seen": "2026-12-14T11:00:49Z",
    "desk": "blacksea",
    "score": 11.15,
-   "rank": 8.58,
+   "rank": 8.51,
    "lang": "en",
    "teaser": "Russia claimed on Sunday that it had struck three cargo ships near Ukraine’s Black Sea port of Odesa, escalating risks to regional trade as its territorial gains slow. Russia’s Defence Ministry claimed the vessels were carrying military supplies and that Ukrainian energy and…",
    "urls": [
@@ -237,36 +246,65 @@
    ]
   },
   {
-   "id": "s39",
-   "headline": "EU, UK sanction Russia over hybrid attacks",
-   "url": "https://www.politico.eu/article/eu-uk-sanction-russia-hybrid-attacks/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "source": "Politico Europe",
+   "id": "s16",
+   "headline": "Trade wars, real wars and the economics of the G20",
+   "url": "https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
    "sources": [
-    "Politico Europe"
+    "BBC"
    ],
    "n_sources": 1,
-   "time": "2026-12-14T13:03:31Z",
-   "first_seen": "2026-12-14T13:03:31Z",
+   "time": "2026-12-14T15:44:55Z",
+   "first_seen": "2026-12-14T15:44:55Z",
    "desk": "politics",
-   "score": 10.18,
-   "rank": 8.56,
+   "score": 8.96,
+   "rank": 8.39,
    "lang": "en",
-   "teaser": "Brussels targets Kremlin officials, propaganda networks and a video game developer, while London sanctions a Russian intelligence unit over an attack on Britain’s energy sector.",
+   "teaser": "From trade wars to actual wars and the risks posed by AI, the BBC's Faisal Islam unpacks the big issues on the table at the G20 summit.",
    "urls": [
-    "https://www.politico.eu/article/eu-uk-sanction-russia-hybrid-attacks/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+    "https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&at_campaign=rss"
    ],
    "tokens": [
-    "attack",
-    "eu",
-    "hybrid",
-    "russia",
-    "sanction",
-    "uk"
+    "economic",
+    "g20",
+    "real",
+    "trade",
+    "war"
    ]
   },
   {
-   "id": "s38",
-   "headline": "🔴 EU slaps sanctions on Iranian cyber unit over European supermarket freezer attacks",
+   "id": "s40",
+   "headline": "Live: Trump says G20 will discuss war, trade and peace in opening remarks",
+   "url": "https://www.france24.com/en/americas/20261214-live-trump-hosts-g20-in-miami-putin-to-address-summit-remotely",
+   "source": "France 24",
+   "sources": [
+    "France 24"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-14T16:21:06Z",
+   "first_seen": "2026-12-14T16:21:06Z",
+   "desk": "politics",
+   "score": 8.68,
+   "rank": 8.35,
+   "lang": "en",
+   "teaser": "Global leaders gathered on Monday for two days of talks as part of this year's G20 summit hosted by US President Donald Trump in Miami, Florida. Russian President Vladimir Putin is set to address the summit remotely with talks centring on the governance of artificial…",
+   "urls": [
+    "https://www.france24.com/en/americas/20261214-live-trump-hosts-g20-in-miami-putin-to-address-summit-remotely"
+   ],
+   "tokens": [
+    "discuss",
+    "g20",
+    "opening",
+    "peace",
+    "remark",
+    "trade",
+    "trump",
+    "war"
+   ]
+  },
+  {
+   "id": "s34",
+   "headline": "EU slaps sanctions on Iranian cyber unit over European supermarket freezer attacks",
    "url": "https://www.france24.com/en/europe/20261214-eu-slaps-sanctions-on-iranian-cyber-unit-over-european-supermarket-freezer-attacks",
    "source": "France 24",
    "sources": [
@@ -276,8 +314,8 @@
    "time": "2026-12-14T12:36:44Z",
    "first_seen": "2026-12-14T12:36:44Z",
    "desk": "politics",
-   "score": 9.68,
-   "rank": 7.98,
+   "score": 10.18,
+   "rank": 8.32,
    "lang": "en",
    "teaser": "",
    "urls": [
@@ -296,37 +334,36 @@
    ]
   },
   {
-   "id": "s44",
-   "headline": "Live: Trump says G20 will discuss war, trade and peace in opening remarks",
-   "url": "https://www.france24.com/en/americas/20261214-live-trump-hosts-g20-in-miami-putin-to-address-summit-remotely",
-   "source": "France 24",
+   "id": "s94",
+   "headline": "Crude Oil: Tariff Developments Roil Commodity Markets",
+   "url": "https://www.investing.com/analysis/crude-oil-tariff-developments-roil-commodity-markets-200664614",
+   "source": "Investing.com",
    "sources": [
-    "France 24"
+    "Investing.com"
    ],
    "n_sources": 1,
-   "time": "2026-12-14T16:21:06Z",
-   "first_seen": "2026-12-14T16:21:06Z",
-   "desk": "politics",
-   "score": 8.18,
-   "rank": 7.93,
+   "time": "2026-12-14T17:15:24Z",
+   "first_seen": "2026-12-14T17:15:24Z",
+   "desk": "markets",
+   "score": 7.4,
+   "rank": 7.4,
    "lang": "en",
-   "teaser": "Global leaders gathered on Monday for two days of talks as part of this year's G20 summit hosted by US President Donald Trump in Miami, Florida. Russian President Vladimir Putin is set to address the summit remotely with talks centring on the governance of artificial…",
+   "teaser": "",
    "urls": [
-    "https://www.france24.com/en/americas/20261214-live-trump-hosts-g20-in-miami-putin-to-address-summit-remotely"
+    "https://www.investing.com/analysis/crude-oil-tariff-developments-roil-commodity-markets-200664614"
    ],
    "tokens": [
-    "discuss",
-    "g20",
-    "opening",
-    "peace",
-    "remark",
-    "trade",
-    "trump",
-    "war"
+    "commodity",
+    "crude",
+    "development",
+    "market",
+    "oil",
+    "roil",
+    "tariff"
    ]
   },
   {
-   "id": "s112",
+   "id": "s110",
    "headline": "UK cereal output hits lowest level in four decades",
    "url": "https://www.agriland.ie/farming-news/uk-cereal-output-hits-lowest-level-in-four-decades/",
    "source": "Agriland",
@@ -338,7 +375,7 @@
    "first_seen": "2026-12-14T15:00:00Z",
    "desk": "markets",
    "score": 8.12,
-   "rank": 7.43,
+   "rank": 7.36,
    "lang": "en",
    "teaser": "UK cereal output has dropped to its lowest level in 40 years, according to the Agricultural and Horticultural Development Board (AHDB). At 18.285Mt, total UK cereal (wheat, barley and oat) production in 2026 was down 3% on 2025 to its lowest level since modern records began in…",
    "urls": [
@@ -356,34 +393,37 @@
    ]
   },
   {
-   "id": "s16",
-   "headline": "Trade wars, real wars and the economics of the G20",
-   "url": "https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
+   "id": "s8",
+   "headline": "EU to Explore Tighter Russian Visa Curbs in Next Sanctions Push",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-14/eu-to-explore-tighter-russian-visa-curbs-in-next-sanctions-push",
+   "source": "Bloomberg",
    "sources": [
-    "BBC"
+    "Bloomberg"
    ],
    "n_sources": 1,
-   "time": "2026-12-14T15:44:55Z",
-   "first_seen": "2026-12-14T15:44:55Z",
+   "time": "2026-12-14T16:00:26Z",
+   "first_seen": "2026-12-14T16:00:26Z",
    "desk": "politics",
-   "score": 7.46,
-   "rank": 7.05,
+   "score": 7.6,
+   "rank": 7.2,
    "lang": "en",
-   "teaser": "From trade wars to actual wars and the risks posed by AI, the BBC's Faisal Islam unpacks the big issues on the table at the G20 summit.",
+   "teaser": "The European Union will examine more Russian visa restrictions to potentially include in future sanctions packages.",
    "urls": [
-    "https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&at_campaign=rss"
+    "https://www.bloomberg.com/news/articles/2026-12-14/eu-to-explore-tighter-russian-visa-curbs-in-next-sanctions-push"
    ],
    "tokens": [
-    "economic",
-    "g20",
-    "real",
-    "trade",
-    "war"
+    "curb",
+    "eu",
+    "explore",
+    "push",
+    "russia",
+    "sanction",
+    "tighter",
+    "visa"
    ]
   },
   {
-   "id": "s36",
+   "id": "s32",
    "headline": "Trump says India-U.S. deal is 'very close' after Modi's Canada, EU trade wins",
    "url": "https://www.cnbc.com/2026/12/14/trump-g20-tariffs-india-canada-trade.html",
    "source": "CNBC",
@@ -395,8 +435,8 @@
    "time": "2026-12-14T06:27:40Z",
    "first_seen": "2026-12-13T14:27:44Z",
    "desk": "politics",
-   "score": 10.94,
-   "rank": 6.91,
+   "score": 11.44,
+   "rank": 7.17,
    "lang": "en",
    "teaser": "The trade wins with Canada and the EU have strengthened Modi's position in the run-up to the finalization of a trade deal with the U.S.",
    "urls": [
@@ -419,37 +459,7 @@
    ]
   },
   {
-   "id": "s9",
-   "headline": "EU to Explore Tighter Russian Visa Curbs in Next Sanctions Push",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-14/eu-to-explore-tighter-russian-visa-curbs-in-next-sanctions-push",
-   "source": "Bloomberg",
-   "sources": [
-    "Bloomberg"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-14T16:00:26Z",
-   "first_seen": "2026-12-14T16:00:26Z",
-   "desk": "politics",
-   "score": 7.1,
-   "rank": 6.78,
-   "lang": "en",
-   "teaser": "The European Union will examine more Russian visa restrictions to potentially include in future sanctions packages.",
-   "urls": [
-    "https://www.bloomberg.com/news/articles/2026-12-14/eu-to-explore-tighter-russian-visa-curbs-in-next-sanctions-push"
-   ],
-   "tokens": [
-    "curb",
-    "eu",
-    "explore",
-    "push",
-    "russia",
-    "sanction",
-    "tighter",
-    "visa"
-   ]
-  },
-  {
-   "id": "s40",
+   "id": "s36",
    "headline": "EU drops Russian tourist ban from sanctions package to Denmark’s dismay",
    "url": "https://www.politico.eu/article/italy-and-others-resist-danish-push-to-ban-russian-tourists/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
    "source": "Politico Europe",
@@ -460,8 +470,8 @@
    "time": "2026-12-14T14:10:59Z",
    "first_seen": "2026-12-14T14:10:59Z",
    "desk": "politics",
-   "score": 7.68,
-   "rank": 6.78,
+   "score": 8.18,
+   "rank": 7.16,
    "lang": "en",
    "teaser": "Copenhagen failed to get a ban on Russian tourists into the bloc's 22nd round of sanctions against Moscow.",
    "urls": [
@@ -480,7 +490,7 @@
    ]
   },
   {
-   "id": "s6",
+   "id": "s5",
    "headline": "Finland's Stubb on Russia-Ukraine War, China, Energy",
    "url": "https://www.bloomberg.com/news/videos/2026-12-14/finland-s-stubb-on-russia-ukraine-war-china-energy-video",
    "source": "Bloomberg",
@@ -489,57 +499,32 @@
    ],
    "n_sources": 1,
    "time": "2026-12-14T14:33:04Z",
-   "first_seen": "2026-12-14T14:33:04Z",
+   "first_seen": "2026-12-14T13:58:51Z",
    "desk": "politics",
-   "score": 7.35,
-   "rank": 6.59,
+   "score": 7.85,
+   "rank": 6.98,
    "lang": "en",
    "teaser": "Finland President Alexander Stubb says Russia is just trying to intimidate European countries into dropping support for Ukraine. He also expects China and Europe to reach some sort of a deal on trade. He speaks to Bloomberg's Annmarie Hordern at the G20 in Miami. (Source…",
    "urls": [
+    "https://www.bloomberg.com/news/articles/2026-12-14/finland-s-stubb-says-putin-zelenskyy-must-meet-for-war-to-end",
     "https://www.bloomberg.com/news/videos/2026-12-14/finland-s-stubb-on-russia-ukraine-war-china-energy-video"
    ],
    "tokens": [
     "china",
+    "end",
     "energy",
     "finland",
+    "meet",
+    "putin",
     "russia",
     "stubb",
     "ukraine",
-    "war"
+    "war",
+    "zelenskyy"
    ]
   },
   {
-   "id": "s45",
-   "headline": "EU sanctions bar Russia's flag and anthem at sports events",
-   "url": "https://www.dw.com/en/eu-sanctions-bar-russia-s-flag-and-anthem-at-sports-events/a-80220089?maca=en-rss-en-all-1573-rdf",
-   "source": "DW",
-   "sources": [
-    "DW"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-14T16:31:00Z",
-   "first_seen": "2026-12-14T16:31:00Z",
-   "desk": "politics",
-   "score": 6.68,
-   "rank": 6.52,
-   "lang": "en",
-   "teaser": "​​​​​​New EU sanctions don't rule out Russia's participation in the Men’s Ice Hockey Championship in Germany. But a Russian team couldn't compete under its flag or other national symbols.",
-   "urls": [
-    "https://www.dw.com/en/eu-sanctions-bar-russia-s-flag-and-anthem-at-sports-events/a-80220089?maca=en-rss-en-all-1573-rdf"
-   ],
-   "tokens": [
-    "anthem",
-    "bar",
-    "eu",
-    "event",
-    "flag",
-    "russia",
-    "sanction",
-    "sport"
-   ]
-  },
-  {
-   "id": "s49",
+   "id": "s44",
    "headline": "Pakistan seeks Africa-style zero-tariff with China; experts skeptical",
    "url": "https://asia.nikkei.com/politics/international-relations/pakistan-seeks-africa-style-zero-tariff-with-china-experts-skeptical",
    "source": "Nikkei Asia",
@@ -550,8 +535,8 @@
    "time": "2026-12-14T16:59:27Z",
    "first_seen": "2026-12-14T16:59:27Z",
    "desk": "politics",
-   "score": 6.54,
-   "rank": 6.52,
+   "score": 7.04,
+   "rank": 6.96,
    "lang": "en",
    "teaser": "",
    "urls": [
@@ -570,7 +555,7 @@
    ]
   },
   {
-   "id": "s52",
+   "id": "s47",
    "headline": "US battery probe poses new tariff threat for China and Asian suppliers",
    "url": "https://asia.nikkei.com/economy/trade-war/trump-tariffs/us-battery-probe-poses-new-tariff-threat-for-china-and-asian-suppliers",
    "source": "Nikkei Asia",
@@ -581,8 +566,8 @@
    "time": "2026-12-14T16:59:27Z",
    "first_seen": "2026-12-14T16:59:27Z",
    "desk": "politics",
-   "score": 6.54,
-   "rank": 6.52,
+   "score": 7.04,
+   "rank": 6.96,
    "lang": "en",
    "teaser": "",
    "urls": [
@@ -601,7 +586,94 @@
    ]
   },
   {
-   "id": "s115",
+   "id": "s41",
+   "headline": "EU sanctions bar Russia's flag and anthem at sports events",
+   "url": "https://www.dw.com/en/eu-sanctions-bar-russia-s-flag-and-anthem-at-sports-events/a-80220089?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "sources": [
+    "DW"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-14T16:31:00Z",
+   "first_seen": "2026-12-14T16:31:00Z",
+   "desk": "politics",
+   "score": 7.18,
+   "rank": 6.95,
+   "lang": "en",
+   "teaser": "​​​​​​New EU sanctions don't rule out Russia's participation in the Men’s Ice Hockey Championship in Germany. But a Russian team couldn't compete under its flag or other national symbols.",
+   "urls": [
+    "https://www.dw.com/en/eu-sanctions-bar-russia-s-flag-and-anthem-at-sports-events/a-80220089?maca=en-rss-en-all-1573-rdf"
+   ],
+   "tokens": [
+    "anthem",
+    "bar",
+    "eu",
+    "event",
+    "flag",
+    "russia",
+    "sanction",
+    "sport"
+   ]
+  },
+  {
+   "id": "s95",
+   "headline": "Oil: Risk of Additional Russia Tariffs Unnerves Market",
+   "url": "https://www.investing.com/analysis/oil-risk-of-additional-russia-tariffs-unnerve-market-200664464",
+   "source": "Investing.com",
+   "sources": [
+    "Investing.com"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-14T17:15:24Z",
+   "first_seen": "2026-12-14T17:15:24Z",
+   "desk": "politics",
+   "score": 6.9,
+   "rank": 6.9,
+   "lang": "en",
+   "teaser": "",
+   "urls": [
+    "https://www.investing.com/analysis/oil-risk-of-additional-russia-tariffs-unnerve-market-200664464"
+   ],
+   "tokens": [
+    "additional",
+    "market",
+    "oil",
+    "risk",
+    "russia",
+    "tariff",
+    "unnerve"
+   ]
+  },
+  {
+   "id": "s96",
+   "headline": "Oil Shrugs Off Latest EU Sanctions on Russian Energy",
+   "url": "https://www.investing.com/analysis/oil-shrugs-off-latest-eu-sanctions-on-russian-energy-200663999",
+   "source": "Investing.com",
+   "sources": [
+    "Investing.com"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-14T17:15:24Z",
+   "first_seen": "2026-12-14T17:15:24Z",
+   "desk": "politics",
+   "score": 6.9,
+   "rank": 6.9,
+   "lang": "en",
+   "teaser": "",
+   "urls": [
+    "https://www.investing.com/analysis/oil-shrugs-off-latest-eu-sanctions-on-russian-energy-200663999"
+   ],
+   "tokens": [
+    "energy",
+    "eu",
+    "oil",
+    "russia",
+    "sanction",
+    "shrug"
+   ]
+  },
+  {
+   "id": "s113",
    "headline": "UK Says Russia Targeted Its Energy Sector in Cyber Attack in June",
    "url": "https://oilprice.com/Latest-Energy-News/World-News/UK-Says-Russia-Targeted-Its-Energy-Sector-in-Cyber-Attack-in-June.html",
    "source": "OilPrice.com",
@@ -612,8 +684,8 @@
    "time": "2026-12-14T16:30:00Z",
    "first_seen": "2026-12-14T16:30:00Z",
    "desk": "politics",
-   "score": 6.62,
-   "rank": 6.46,
+   "score": 7.12,
+   "rank": 6.89,
    "lang": "en",
    "teaser": "The UK on Monday sanctioned Russia’s Federal Security Service (FSB) Centre 16 as Britain said that the chapter was “almost certainly behind an offensive cyber-attack targeting Britain’s energy sector in June, the first known of its kind by the Russian state against the UK.” The…",
    "urls": [
@@ -631,70 +703,7 @@
    ]
   },
   {
-   "id": "s5",
-   "headline": "Colombia Seeks US Extradition for Suspects in Attack on President",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-14/colombia-seeks-us-extradition-for-suspects-in-attack-on-president",
-   "source": "Bloomberg",
-   "sources": [
-    "Bloomberg"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-14T14:23:49Z",
-   "first_seen": "2026-12-14T14:23:49Z",
-   "desk": "politics",
-   "score": 7.1,
-   "rank": 6.33,
-   "lang": "en",
-   "teaser": "Colombia started extradition proceedings against suspects detained in connection with last week’s drone attack allegedly targeting President Abelardo de la Espriella, as authorities worked with US officials to accelerate the process.",
-   "urls": [
-    "https://www.bloomberg.com/news/articles/2026-12-14/colombia-seeks-us-extradition-for-suspects-in-attack-on-president"
-   ],
-   "tokens": [
-    "attack",
-    "colombia",
-    "extradition",
-    "president",
-    "seek",
-    "suspect",
-    "us"
-   ]
-  },
-  {
-   "id": "s11",
-   "headline": "Pipeline politics weigh on Carney’s plans for Canada’s oil sands",
-   "url": "https://www.ft.com/content/4edce59e-7db6-45f3-80a6-0fde6a2d6e68?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "sources": [
-    "Financial Times"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-14T05:00:19Z",
-   "first_seen": "2026-12-14T05:00:00Z",
-   "desk": "politics",
-   "score": 10.46,
-   "rank": 6.2,
-   "lang": "en",
-   "teaser": "Prime minister faces strong opposition to his push to turbocharge country’s fossil fuel industry",
-   "urls": [
-    "https://www.ft.com/video/dcf4d992-11e3-4658-8f48-8bc3cb91934d?syn-25a6b1a6=1",
-    "https://www.ft.com/content/4edce59e-7db6-45f3-80a6-0fde6a2d6e68?syn-25a6b1a6=1"
-   ],
-   "tokens": [
-    "canada",
-    "carney",
-    "oil",
-    "pipeline",
-    "plan",
-    "politic",
-    "sand",
-    "trade",
-    "trump",
-    "war",
-    "weigh"
-   ]
-  },
-  {
-   "id": "s10",
+   "id": "s9",
    "headline": "Trump Says US Working on Deal to Send Oil to China for Refining",
    "url": "https://www.bloomberg.com/news/videos/2026-12-14/trump-says-us-working-on-deal-to-refine-oil-in-china-video",
    "source": "Bloomberg",
@@ -705,8 +714,8 @@
    "time": "2026-12-14T16:54:56Z",
    "first_seen": "2026-12-14T16:54:56Z",
    "desk": "politics",
-   "score": 6.1,
-   "rank": 6.06,
+   "score": 6.6,
+   "rank": 6.5,
    "lang": "en",
    "teaser": "President Donald Trump said that a deal is being worked on with China to send US oil there for refinement. Trump spoke Monday during the opening session of the Group of 20 leaders summit in Doral, Florida. China has not confirmed those talks. (Source: Bloomberg)",
    "urls": [
@@ -735,8 +744,8 @@
    "time": "2026-12-14T15:34:53Z",
    "first_seen": "2026-12-14T15:34:53Z",
    "desk": "politics",
-   "score": 6.46,
-   "rank": 6.06,
+   "score": 6.96,
+   "rank": 6.47,
    "lang": "en",
    "teaser": "Range of issues from AI regulation and cyber security to trade tensions and wars will be discussed at US president’s golf resort",
    "urls": [
@@ -755,40 +764,7 @@
    ]
   },
   {
-   "id": "s50",
-   "headline": "Japan, Ecuador move toward trade talks as Tokyo expands South American ties",
-   "url": "https://asia.nikkei.com/economy/trade/japan-ecuador-move-toward-trade-talks-as-tokyo-expands-south-american-ties",
-   "source": "Nikkei Asia",
-   "sources": [
-    "Nikkei Asia"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-14T16:59:27Z",
-   "first_seen": "2026-12-14T16:59:27Z",
-   "desk": "politics",
-   "score": 6.04,
-   "rank": 6.02,
-   "lang": "en",
-   "teaser": "",
-   "urls": [
-    "https://asia.nikkei.com/economy/trade/japan-ecuador-move-toward-trade-talks-as-tokyo-expands-south-american-ties"
-   ],
-   "tokens": [
-    "ecuador",
-    "expand",
-    "japan",
-    "move",
-    "south",
-    "talk",
-    "tie",
-    "tokyo",
-    "toward",
-    "trade",
-    "us"
-   ]
-  },
-  {
-   "id": "s85",
+   "id": "s78",
    "headline": "EU expands sanctions over Russian information interference, targeting senior Kremlin officials and propagandists",
    "url": "https://www.ukrinform.net/rubric-polytics/4195039-eu-expands-sanctions-over-russian-information-interference-targeting-senior-kremlin-officials-and-propagandists.html",
    "source": "Ukrinform",
@@ -799,8 +775,8 @@
    "time": "2026-12-14T12:19:00Z",
    "first_seen": "2026-12-14T12:19:00Z",
    "desk": "politics",
-   "score": 7.4,
-   "rank": 6.02,
+   "score": 7.9,
+   "rank": 6.38,
    "lang": "en",
    "teaser": "The Council of the European Union has decided to impose restrictive measures on an additional eight individuals and three entities responsible for foreign information manipulation and interference (FIMI) that undermine the stability and security of the EU and its member states…",
    "urls": [
@@ -821,7 +797,7 @@
    ]
   },
   {
-   "id": "s89",
+   "id": "s82",
    "headline": "Ukraine's General Staff confirms strike on synthetic rubber plant in Voronezh",
    "url": "https://www.ukrinform.net/rubric-ato/4195092-ukraines-general-staff-confirms-strike-on-synthetic-rubber-plant-in-voronezh.html",
    "source": "Ukrinform",
@@ -833,8 +809,8 @@
    "time": "2026-12-14T13:45:00Z",
    "first_seen": "2026-12-14T13:25:52Z",
    "desk": "politics",
-   "score": 6.8,
-   "rank": 5.89,
+   "score": 7.3,
+   "rank": 6.27,
    "lang": "en",
    "teaser": "Ukraine's Defense Forces have struck the Voronezhsintezkauchuk plant in Russia.",
    "urls": [
@@ -864,7 +840,7 @@
    ]
   },
   {
-   "id": "s113",
+   "id": "s111",
    "headline": "Four Key Talking Points for Trump and Xi at the G20",
    "url": "https://oilprice.com/Geopolitics/Asia/Four-Key-Talking-Points-for-Trump-and-Xi-at-the-G20.html",
    "source": "OilPrice.com",
@@ -875,8 +851,8 @@
    "time": "2026-12-14T15:00:00Z",
    "first_seen": "2026-12-14T15:00:00Z",
    "desk": "politics",
-   "score": 6.37,
-   "rank": 5.83,
+   "score": 6.87,
+   "rank": 6.23,
    "lang": "en",
    "teaser": "US President Donald Trump and Chinese leader Xi Jinping will meet for the fourth time in eight months on the sidelines of the G20 summit in Miami on December 14-15. While the two leaders have plenty of issues at hand, from the impending expiration of a trade truce to the Iran…",
    "urls": [
@@ -892,7 +868,7 @@
    ]
   },
   {
-   "id": "s28",
+   "id": "s24",
    "headline": "India says sailors missing after attack on UAE boat near Oman",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/india-says-sailors-missing-after-attack-on-uae-boat-near-oman?traffic_source=rss",
    "source": "Al Jazeera",
@@ -903,8 +879,8 @@
    "time": "2026-12-14T16:42:25Z",
    "first_seen": "2026-12-14T16:42:25Z",
    "desk": "politics",
-   "score": 5.82,
-   "rank": 5.73,
+   "score": 6.32,
+   "rank": 6.17,
    "lang": "en",
    "teaser": "India’s foreign ministry says it believes a UAE-flagged vessel came under attack off Oman's coast.",
    "urls": [
@@ -922,126 +898,7 @@
    ]
   },
   {
-   "id": "s37",
-   "headline": "UK blames Russia for energy sector cyberattack, sanctions spy unit",
-   "url": "https://www.dw.com/en/uk-blames-russia-for-energy-sector-cyberattack-sanctions-spy-unit/a-80215510?maca=en-rss-en-all-1573-rdf",
-   "source": "DW",
-   "sources": [
-    "DW"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-14T08:50:00Z",
-   "first_seen": "2026-12-14T08:50:00Z",
-   "desk": "politics",
-   "score": 8.18,
-   "rank": 5.73,
-   "lang": "en",
-   "teaser": "A cyberattack on Britain's energy sector has been traced by UK officials to a Russian unit also blamed for targeting Poland's power grid. The UK has imposed sanctions ahead of a G20 summit Putin is expected to join.",
-   "urls": [
-    "https://www.dw.com/en/uk-blames-russia-for-energy-sector-cyberattack-sanctions-spy-unit/a-80215510?maca=en-rss-en-all-1573-rdf"
-   ],
-   "tokens": [
-    "blame",
-    "cyberattack",
-    "energy",
-    "russia",
-    "sanction",
-    "sector",
-    "spy",
-    "uk",
-    "unit"
-   ]
-  },
-  {
-   "id": "s2",
-   "headline": "US, Vietnam Set for Trade Deal as Hanoi Aims to Avert 35% Tariff",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-14/us-vietnam-trade-deal-trump-washington-hanoi-aims-to-avert-tariff",
-   "source": "Bloomberg",
-   "sources": [
-    "Bloomberg"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-14T05:06:38Z",
-   "first_seen": "2026-12-14T05:06:38Z",
-   "desk": "politics",
-   "score": 9.6,
-   "rank": 5.72,
-   "lang": "en",
-   "teaser": "The US and Vietnam are set to sign a trade deal Monday, weeks after Washington threatened higher tariffs against the nation.",
-   "urls": [
-    "https://www.bloomberg.com/news/articles/2026-12-14/us-vietnam-trade-deal-trump-washington-hanoi-aims-to-avert-tariff"
-   ],
-   "tokens": [
-    "aim",
-    "avert",
-    "deal",
-    "hanoi",
-    "tariff",
-    "trade",
-    "us",
-    "vietnam"
-   ]
-  },
-  {
-   "id": "s104",
-   "headline": "State of Missouri sues fertilizer giants over costly farm inputs",
-   "url": "https://www.farmprogress.com/tv-and-radio/state-of-missouri-sues-fertilizer-giants-over-costly-farm-inputs",
-   "source": "Farm Progress",
-   "sources": [
-    "Farm Progress"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-14T13:40:26Z",
-   "first_seen": "2026-12-14T13:40:26Z",
-   "desk": "markets",
-   "score": 6.61,
-   "rank": 5.71,
-   "lang": "en",
-   "teaser": "Farm Progress America: Missouri alleges top fertilizer makers worked together to keep nitrogen, phosphate and potash prices high, squeezing farmers as profits climbed and income fell.",
-   "urls": [
-    "https://www.farmprogress.com/tv-and-radio/state-of-missouri-sues-fertilizer-giants-over-costly-farm-inputs"
-   ],
-   "tokens": [
-    "costly",
-    "farm",
-    "fertilizer",
-    "giant",
-    "input",
-    "missouri",
-    "state",
-    "sue"
-   ]
-  },
-  {
-   "id": "s17",
-   "headline": "At least 13 killed in armed attack in Colombia, president says",
-   "url": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "sources": [
-    "BBC"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-14T15:59:13Z",
-   "first_seen": "2026-12-14T15:59:13Z",
-   "desk": "politics",
-   "score": 5.96,
-   "rank": 5.69,
-   "lang": "en",
-   "teaser": "No group has claimed responsibility for the shooting - the latest in a wave of separate attacks across the country.",
-   "urls": [
-    "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss"
-   ],
-   "tokens": [
-    "armed",
-    "attack",
-    "colombia",
-    "killed",
-    "least",
-    "president"
-   ]
-  },
-  {
-   "id": "s46",
+   "id": "s42",
    "headline": "Trump opens G20 summit, urges peace deals in Iran, Ukraine",
    "url": "https://www.dw.com/en/trump-opens-g20-summit-urges-peace-deals-in-iran-ukraine/live-80214236?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
@@ -1052,8 +909,8 @@
    "time": "2026-12-14T16:51:00Z",
    "first_seen": "2026-12-14T16:51:00Z",
    "desk": "politics",
-   "score": 5.68,
-   "rank": 5.63,
+   "score": 6.18,
+   "rank": 6.07,
    "lang": "en",
    "teaser": "As the G20 summit starts in Miami, US President Donald Trump said he would like to see peace deals for Iran and Ukraine \"done.\" Russia's Vladimir Putin is expected to join the talks remotely. DW has the latest.",
    "urls": [
@@ -1072,7 +929,132 @@
    ]
   },
   {
-   "id": "s51",
+   "id": "s33",
+   "headline": "UK blames Russia for energy sector cyberattack, sanctions spy unit",
+   "url": "https://www.dw.com/en/uk-blames-russia-for-energy-sector-cyberattack-sanctions-spy-unit/a-80215510?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "sources": [
+    "DW"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-14T08:50:00Z",
+   "first_seen": "2026-12-14T08:50:00Z",
+   "desk": "politics",
+   "score": 8.68,
+   "rank": 6.03,
+   "lang": "en",
+   "teaser": "A cyberattack on Britain's energy sector has been traced by UK officials to a Russian unit also blamed for targeting Poland's power grid. The UK has imposed sanctions ahead of a G20 summit Putin is expected to join.",
+   "urls": [
+    "https://www.dw.com/en/uk-blames-russia-for-energy-sector-cyberattack-sanctions-spy-unit/a-80215510?maca=en-rss-en-all-1573-rdf"
+   ],
+   "tokens": [
+    "blame",
+    "cyberattack",
+    "energy",
+    "russia",
+    "sanction",
+    "sector",
+    "spy",
+    "uk",
+    "unit"
+   ]
+  },
+  {
+   "id": "s25",
+   "headline": "Burnham begins push at G20 summit in Miami for global agreement on AI safety",
+   "url": "https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety",
+   "source": "The Guardian",
+   "sources": [
+    "The Guardian"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-14T17:00:56Z",
+   "first_seen": "2026-12-14T17:00:56Z",
+   "desk": "politics",
+   "score": 6.07,
+   "rank": 6.01,
+   "lang": "en",
+   "teaser": "PM says he hopes to finalise deal when UK hosts meeting next year but it will be ‘challenge’ to win over US and China G20 summit – live updates Andy Burnham has begun a charm offensive at the G20 to convince world leaders to sign up to global AI safety standards, admitting it…",
+   "urls": [
+    "https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety"
+   ],
+   "tokens": [
+    "agreement",
+    "begin",
+    "burnham",
+    "g20",
+    "global",
+    "miami",
+    "push",
+    "safety",
+    "summit"
+   ]
+  },
+  {
+   "id": "s2",
+   "headline": "US, Vietnam Set for Trade Deal as Hanoi Aims to Avert 35% Tariff",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-14/us-vietnam-trade-deal-trump-washington-hanoi-aims-to-avert-tariff",
+   "source": "Bloomberg",
+   "sources": [
+    "Bloomberg"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-14T05:06:38Z",
+   "first_seen": "2026-12-14T05:06:38Z",
+   "desk": "politics",
+   "score": 10.1,
+   "rank": 5.97,
+   "lang": "en",
+   "teaser": "The US and Vietnam are set to sign a trade deal Monday, weeks after Washington threatened higher tariffs against the nation.",
+   "urls": [
+    "https://www.bloomberg.com/news/articles/2026-12-14/us-vietnam-trade-deal-trump-washington-hanoi-aims-to-avert-tariff"
+   ],
+   "tokens": [
+    "aim",
+    "avert",
+    "deal",
+    "hanoi",
+    "tariff",
+    "trade",
+    "us",
+    "vietnam"
+   ]
+  },
+  {
+   "id": "s45",
+   "headline": "Japan, Ecuador move toward trade talks as Tokyo expands South American ties",
+   "url": "https://asia.nikkei.com/economy/trade/japan-ecuador-move-toward-trade-talks-as-tokyo-expands-south-american-ties",
+   "source": "Nikkei Asia",
+   "sources": [
+    "Nikkei Asia"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-14T16:59:27Z",
+   "first_seen": "2026-12-14T16:59:27Z",
+   "desk": "politics",
+   "score": 6.04,
+   "rank": 5.97,
+   "lang": "en",
+   "teaser": "",
+   "urls": [
+    "https://asia.nikkei.com/economy/trade/japan-ecuador-move-toward-trade-talks-as-tokyo-expands-south-american-ties"
+   ],
+   "tokens": [
+    "ecuador",
+    "expand",
+    "japan",
+    "move",
+    "south",
+    "talk",
+    "tie",
+    "tokyo",
+    "toward",
+    "trade",
+    "us"
+   ]
+  },
+  {
+   "id": "s46",
    "headline": "US-China AI safety talks falter under fresh chip export curbs",
    "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-china-ai-safety-talks-falter-under-fresh-chip-export-curbs",
    "source": "Nikkei Asia",
@@ -1083,8 +1065,8 @@
    "time": "2026-12-14T16:59:27Z",
    "first_seen": "2026-12-14T16:59:27Z",
    "desk": "politics",
-   "score": 5.54,
-   "rank": 5.52,
+   "score": 6.04,
+   "rank": 5.97,
    "lang": "en",
    "teaser": "",
    "urls": [
@@ -1104,7 +1086,106 @@
    ]
   },
   {
-   "id": "s98",
+   "id": "s11",
+   "headline": "Pipeline politics weigh on Carney’s plans for Canada’s oil sands",
+   "url": "https://www.ft.com/content/4edce59e-7db6-45f3-80a6-0fde6a2d6e68?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "sources": [
+    "Financial Times"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-14T05:00:19Z",
+   "first_seen": "2026-12-14T05:00:00Z",
+   "desk": "politics",
+   "score": 9.96,
+   "rank": 5.86,
+   "lang": "en",
+   "teaser": "Prime minister faces strong opposition to his push to turbocharge country’s fossil fuel industry",
+   "urls": [
+    "https://www.ft.com/video/dcf4d992-11e3-4658-8f48-8bc3cb91934d?syn-25a6b1a6=1",
+    "https://www.ft.com/content/4edce59e-7db6-45f3-80a6-0fde6a2d6e68?syn-25a6b1a6=1"
+   ],
+   "tokens": [
+    "canada",
+    "carney",
+    "oil",
+    "pipeline",
+    "plan",
+    "politic",
+    "sand",
+    "trade",
+    "trump",
+    "war",
+    "weigh"
+   ]
+  },
+  {
+   "id": "s20",
+   "headline": "AI giants urged to deliver cyber-attacks ‘solution’ as world leaders arrive for G20",
+   "url": "https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks",
+   "source": "The Guardian",
+   "sources": [
+    "The Guardian"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-14T12:00:22Z",
+   "first_seen": "2026-12-14T12:00:22Z",
+   "desk": "politics",
+   "score": 7.32,
+   "rank": 5.83,
+   "lang": "en",
+   "teaser": "Tech CEOs seek to reassure global powers ahead of Miami summit, amid concern over AI-supercharged cyber-attacks World leaders urged AI giants to bring the technology to heel as they landed in Miami for the G20 summit, with its unchecked rise expected to dominate the agenda. The…",
+   "urls": [
+    "https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks"
+   ],
+   "tokens": [
+    "arrive",
+    "attack",
+    "cyber",
+    "deliver",
+    "g20",
+    "giant",
+    "leader",
+    "solution",
+    "urged",
+    "world"
+   ]
+  },
+  {
+   "id": "s92",
+   "headline": "Ukrainian paratroopers strike Russian command post inside local history museum in Zaporizhzhia",
+   "url": "https://www.ukrinform.net/rubric-ato/4195174-ukrainian-paratroopers-strike-russian-command-post-inside-local-history-museum-in-zaporizhzhia.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-14T16:59:00Z",
+   "first_seen": "2026-12-14T16:59:00Z",
+   "desk": "politics",
+   "score": 5.9,
+   "rank": 5.83,
+   "lang": "en",
+   "teaser": "Soldiers from the Airborne Assault Forces of the Armed Forces of Ukraine struck the Russian invaders’ command post in the town of Polohy, in the Huliaipole sector – 20 km from the front line – using ‘middle strike’ class drones.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-ato/4195174-ukrainian-paratroopers-strike-russian-command-post-inside-local-history-museum-in-zaporizhzhia.html"
+   ],
+   "tokens": [
+    "command",
+    "history",
+    "inside",
+    "local",
+    "museum",
+    "paratrooper",
+    "post",
+    "russia",
+    "strike",
+    "ukraine",
+    "zaporizhzhia"
+   ]
+  },
+  {
+   "id": "s91",
    "headline": "Kushner: Russia agree to additional ceasefire from December 24 to 26",
    "url": "https://en.interfax.com.ua/news/general/1252071.html",
    "source": "Interfax-Ukraine",
@@ -1115,8 +1196,8 @@
    "time": "2026-12-14T16:55:37Z",
    "first_seen": "2026-12-14T16:55:37Z",
    "desk": "politics",
-   "score": 5.4,
-   "rank": 5.37,
+   "score": 5.9,
+   "rank": 5.82,
    "lang": "en",
    "teaser": "Russia has agreed to an additional Christmas ceasefire from December 24 to 26, in addition to the one previously announced for New Year's and Orthodox Christmas, Special Envoy Jared Kushner, son-in-law of U.S.",
    "urls": [
@@ -1132,7 +1213,188 @@
    ]
   },
   {
-   "id": "s97",
+   "id": "s102",
+   "headline": "State of Missouri sues fertilizer giants over costly farm inputs",
+   "url": "https://www.farmprogress.com/tv-and-radio/state-of-missouri-sues-fertilizer-giants-over-costly-farm-inputs",
+   "source": "Farm Progress",
+   "sources": [
+    "Farm Progress"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-14T13:40:26Z",
+   "first_seen": "2026-12-14T13:40:26Z",
+   "desk": "markets",
+   "score": 6.61,
+   "rank": 5.66,
+   "lang": "en",
+   "teaser": "Farm Progress America: Missouri alleges top fertilizer makers worked together to keep nitrogen, phosphate and potash prices high, squeezing farmers as profits climbed and income fell.",
+   "urls": [
+    "https://www.farmprogress.com/tv-and-radio/state-of-missouri-sues-fertilizer-giants-over-costly-farm-inputs"
+   ],
+   "tokens": [
+    "costly",
+    "farm",
+    "fertilizer",
+    "giant",
+    "input",
+    "missouri",
+    "state",
+    "sue"
+   ]
+  },
+  {
+   "id": "s6",
+   "headline": "Zelenskyy Says US Is Delaying More Air Defense Missiles to Kyiv",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-14/zelenskyy-says-us-is-delaying-more-air-defense-missiles-to-kyiv",
+   "source": "Bloomberg",
+   "sources": [
+    "Bloomberg"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-14T15:22:45Z",
+   "first_seen": "2026-12-14T15:22:45Z",
+   "desk": "politics",
+   "score": 6.1,
+   "rank": 5.62,
+   "lang": "en",
+   "teaser": "Ukrainian President Volodymyr Zelenskyy criticized the US for delaying supplies of a growing range of air defense interceptors and called on his Western partners to discuss the issue at the Group of 20 meeting in Miami.",
+   "urls": [
+    "https://www.bloomberg.com/news/articles/2026-12-14/zelenskyy-says-us-is-delaying-more-air-defense-missiles-to-kyiv"
+   ],
+   "tokens": [
+    "air",
+    "defense",
+    "delaying",
+    "missile",
+    "ukraine",
+    "us",
+    "zelenskyy"
+   ]
+  },
+  {
+   "id": "s39",
+   "headline": "War in Ukraine: The underground battle inside abandoned gas pipelines",
+   "url": "https://www.france24.com/en/video/20261214-war-in-ukraine-the-underground-battle-inside-abandoned-gas-pipelines",
+   "source": "France 24",
+   "sources": [
+    "France 24"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-14T14:52:15Z",
+   "first_seen": "2026-12-14T14:52:15Z",
+   "desk": "politics",
+   "score": 6.18,
+   "rank": 5.57,
+   "lang": "en",
+   "teaser": "As drone warfare makes movement above ground increasingly dangerous, Ukrainian and Russian forces are fighting deep underground in abandoned gas pipelines near the eastern city of Kupiansk. Ukrainian soldiers describe spending weeks crawling through the narrow tunnels, facing…",
+   "urls": [
+    "https://www.france24.com/en/video/20261214-war-in-ukraine-the-underground-battle-inside-abandoned-gas-pipelines"
+   ],
+   "tokens": [
+    "abandoned",
+    "battle",
+    "gas",
+    "inside",
+    "pipeline",
+    "ukraine",
+    "underground",
+    "war"
+   ]
+  },
+  {
+   "id": "s22",
+   "headline": "Drone attack on Sudan’s capital Khartoum kills one",
+   "url": "https://www.aljazeera.com/news/2026/12/14/drone-attack-on-sudans-capital-khartoum-kills-one?traffic_source=rss",
+   "source": "Al Jazeera",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-14T14:02:18Z",
+   "first_seen": "2026-12-14T14:02:18Z",
+   "desk": "politics",
+   "score": 6.32,
+   "rank": 5.5,
+   "lang": "en",
+   "teaser": "Sudanese military says drones were launched by the paramilitary Rapid Support Forces from Ethiopian territory.",
+   "urls": [
+    "https://www.aljazeera.com/news/2026/12/14/drone-attack-on-sudans-capital-khartoum-kills-one?traffic_source=rss"
+   ],
+   "tokens": [
+    "attack",
+    "capital",
+    "drone",
+    "khartoum",
+    "kill",
+    "one",
+    "sudan"
+   ]
+  },
+  {
+   "id": "s88",
+   "headline": "Russian forces attack Novhorod-Siverskyi with jet-powered drones",
+   "url": "https://www.ukrinform.net/rubric-ato/4195140-russian-forces-attack-novhorodsiverskyi-with-jetpowered-drones.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-14T15:26:00Z",
+   "first_seen": "2026-12-14T15:26:00Z",
+   "desk": "politics",
+   "score": 5.9,
+   "rank": 5.45,
+   "lang": "en",
+   "teaser": "Russian forces have attacked civilian infrastructure in Novhorod-Siverskyi, Chernihiv region, using jet-powered UAVs.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-ato/4195140-russian-forces-attack-novhorodsiverskyi-with-jetpowered-drones.html"
+   ],
+   "tokens": [
+    "attack",
+    "drone",
+    "force",
+    "jet",
+    "novhorod",
+    "powered",
+    "russia",
+    "siverskyi"
+   ]
+  },
+  {
+   "id": "s64",
+   "headline": "Trump 'not happy' about Houthi attacks on Saudi Arabia",
+   "url": "https://www.thenationalnews.com/news/gulf/2026/12/14/trump-not-happy-about-houthi-attacks-on-saudi-arabia/",
+   "source": "The National",
+   "sources": [
+    "The National",
+    "OilPrice.com"
+   ],
+   "n_sources": 2,
+   "time": "2026-12-14T08:51:32Z",
+   "first_seen": "2026-12-14T05:50:00Z",
+   "desk": "politics",
+   "score": 7.77,
+   "rank": 5.4,
+   "lang": "en",
+   "teaser": "",
+   "urls": [
+    "https://www.thenationalnews.com/news/gulf/2026/12/14/trump-not-happy-about-houthi-attacks-on-saudi-arabia/",
+    "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rebound-After-Reports-of-Houthi-Attacks-on-Saudi-Arabia.html"
+   ],
+   "tokens": [
+    "arabia",
+    "attack",
+    "happy",
+    "houthi",
+    "oil",
+    "price",
+    "rebound",
+    "saudi",
+    "trump"
+   ]
+  },
+  {
+   "id": "s90",
    "headline": "A Shark in the Panama Canal Shows the Threat of Salty Waters to the Trade Hub",
    "url": "https://gcaptain.com/a-shark-in-the-panama-canal-shows-the-threat-of-salty-waters-to-the-trade-hub/",
    "source": "gCaptain",
@@ -1144,7 +1406,7 @@
    "first_seen": "2026-12-14T16:43:21Z",
    "desk": "blacksea",
    "score": 5.4,
-   "rank": 5.32,
+   "rank": 5.28,
    "lang": "en",
    "teaser": "It was still dark when Jose Quintero started pulling in his catch at an artificial lake that forms part of the Panama Canal, when all of a sudden something big started yanking hard on his gill net.",
    "urls": [
@@ -1163,7 +1425,7 @@
    ]
   },
   {
-   "id": "s77",
+   "id": "s70",
    "headline": "IEA dims hopes for a 2027 oil supply rebound as tanker attacks threaten recovery",
    "url": "https://www.hellenicshippingnews.com/iea-dims-hopes-for-a-2027-oil-supply-rebound-as-tanker-attacks-threaten-recovery/",
    "source": "Hellenic Shipping News",
@@ -1175,7 +1437,7 @@
    "first_seen": "2026-12-14T11:00:25Z",
    "desk": "blacksea",
    "score": 6.9,
-   "rank": 5.31,
+   "rank": 5.26,
    "lang": "en",
    "teaser": "The International Energy Agency on Friday said the pace and reach of attacks on tanker traffic and energy infrastructure in the Middle East and Russia have tempered expectations for a return of production next year. It reflects a marked shift in tone from the global energy…",
    "urls": [
@@ -1195,7 +1457,35 @@
    ]
   },
   {
-   "id": "s60",
+   "id": "s3",
+   "headline": "Canada and India Reset Ties Through Trade",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-14/canada-and-india-reset-ties-through-trade-video",
+   "source": "Bloomberg",
+   "sources": [
+    "Bloomberg"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-14T11:56:03Z",
+   "first_seen": "2026-12-14T11:56:03Z",
+   "desk": "politics",
+   "score": 6.6,
+   "rank": 5.24,
+   "lang": "en",
+   "teaser": "Canada and India have concluded broad negotiations on a sweeping trade deal that would remove or reduce tariffs on more than 95% of trade, marking a dramatic reset after years of tensions. Shruti Srivastava reports. (Source: Bloomberg)",
+   "urls": [
+    "https://www.bloomberg.com/news/videos/2026-12-14/canada-and-india-reset-ties-through-trade-video"
+   ],
+   "tokens": [
+    "canada",
+    "india",
+    "reset",
+    "through",
+    "tie",
+    "trade"
+   ]
+  },
+  {
+   "id": "s53",
    "headline": "Three Turkish Freighters Hit by Drone Attacks in Black Sea",
    "url": "https://maritime-executive.com/article/three-turkish-freighters-hit-by-drone-attacks-in-black-sea",
    "source": "The Maritime Executive",
@@ -1207,7 +1497,7 @@
    "first_seen": "2026-12-14T03:44:00Z",
    "desk": "blacksea",
    "score": 9.4,
-   "rank": 5.28,
+   "rank": 5.23,
    "lang": "en",
    "teaser": "Two more Turkish freighters have been attacked in the Black Sea, causing damage and injuring three crewmembers, according to accounts from around the...",
    "urls": [
@@ -1225,95 +1515,103 @@
    ]
   },
   {
-   "id": "s7",
-   "headline": "Zelenskyy Says US Is Delaying More Air Defense Missiles to Kyiv",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-14/zelenskyy-says-us-is-delaying-more-air-defense-missiles-to-kyiv",
-   "source": "Bloomberg",
+   "id": "s85",
+   "headline": "Ukrainian forces strike Taganrog plant producing Molniya drones for second time",
+   "url": "https://www.ukrinform.net/rubric-ato/4195105-ukrainian-forces-strike-taganrog-plant-producing-molniya-drones-for-second-time.html",
+   "source": "Ukrinform",
    "sources": [
-    "Bloomberg"
+    "Ukrinform"
    ],
    "n_sources": 1,
-   "time": "2026-12-14T15:22:45Z",
-   "first_seen": "2026-12-14T15:22:45Z",
+   "time": "2026-12-14T14:22:00Z",
+   "first_seen": "2026-12-14T14:22:00Z",
    "desk": "politics",
-   "score": 5.6,
+   "score": 5.9,
    "rank": 5.21,
    "lang": "en",
-   "teaser": "Ukrainian President Volodymyr Zelenskyy criticized the US for delaying supplies of a growing range of air defense interceptors and called on his Western partners to discuss the issue at the Group of 20 meeting in Miami.",
+   "teaser": "Ukraine's Defense Forces struck the Atlant-Aero plant in Russia's Taganrog overnight on December 14. The facility manufactures Molniya strike and reconnaissance drones.",
    "urls": [
-    "https://www.bloomberg.com/news/articles/2026-12-14/zelenskyy-says-us-is-delaying-more-air-defense-missiles-to-kyiv"
+    "https://www.ukrinform.net/rubric-ato/4195105-ukrainian-forces-strike-taganrog-plant-producing-molniya-drones-for-second-time.html"
    ],
    "tokens": [
-    "air",
-    "defense",
-    "delaying",
-    "missile",
-    "ukraine",
-    "us",
-    "zelenskyy"
+    "drone",
+    "force",
+    "molniya",
+    "plant",
+    "producing",
+    "second",
+    "strike",
+    "taganrog",
+    "time",
+    "ukraine"
    ]
   },
   {
-   "id": "s43",
-   "headline": "War in Ukraine: The underground battle inside abandoned gas pipelines",
-   "url": "https://www.france24.com/en/video/20261214-war-in-ukraine-the-underground-battle-inside-abandoned-gas-pipelines",
+   "id": "s84",
+   "headline": "Russian drone attack targets rescue workers in Zaporizhzhia district, four injured",
+   "url": "https://www.ukrinform.net/rubric-ato/4195103-russian-drone-attack-targets-rescue-workers-in-zaporizhzhia-district-four-injured.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-14T14:07:00Z",
+   "first_seen": "2026-12-14T14:07:00Z",
+   "desk": "politics",
+   "score": 5.9,
+   "rank": 5.15,
+   "lang": "en",
+   "teaser": "Four rescue workers were injured in a targeted Russian attack on an emergency services vehicle in the Zaporizhzhia district.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-ato/4195103-russian-drone-attack-targets-rescue-workers-in-zaporizhzhia-district-four-injured.html"
+   ],
+   "tokens": [
+    "attack",
+    "district",
+    "drone",
+    "four",
+    "injured",
+    "rescue",
+    "russia",
+    "target",
+    "worker",
+    "zaporizhzhia"
+   ]
+  },
+  {
+   "id": "s38",
+   "headline": "Xi arrives in Miami for G20 meeting, discusses trade imbalance with top EU officials",
+   "url": "https://www.france24.com/en/video/20261214-xi-arrives-in-miami-for-g20-meeting-discusses-trade-imbalance-with-top-eu-officials",
    "source": "France 24",
    "sources": [
     "France 24"
    ],
    "n_sources": 1,
-   "time": "2026-12-14T14:52:15Z",
-   "first_seen": "2026-12-14T14:52:15Z",
+   "time": "2026-12-14T14:48:55Z",
+   "first_seen": "2026-12-14T14:48:55Z",
    "desk": "politics",
    "score": 5.68,
-   "rank": 5.17,
-   "lang": "en",
-   "teaser": "As drone warfare makes movement above ground increasingly dangerous, Ukrainian and Russian forces are fighting deep underground in abandoned gas pipelines near the eastern city of Kupiansk. Ukrainian soldiers describe spending weeks crawling through the narrow tunnels, facing…",
-   "urls": [
-    "https://www.france24.com/en/video/20261214-war-in-ukraine-the-underground-battle-inside-abandoned-gas-pipelines"
-   ],
-   "tokens": [
-    "abandoned",
-    "battle",
-    "gas",
-    "inside",
-    "pipeline",
-    "ukraine",
-    "underground",
-    "war"
-   ]
-  },
-  {
-   "id": "s25",
-   "headline": "Drone attack on Sudan’s capital Khartoum kills one",
-   "url": "https://www.aljazeera.com/news/2026/12/14/drone-attack-on-sudans-capital-khartoum-kills-one?traffic_source=rss",
-   "source": "Al Jazeera",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-14T14:02:18Z",
-   "first_seen": "2026-12-14T14:02:18Z",
-   "desk": "politics",
-   "score": 5.82,
    "rank": 5.11,
    "lang": "en",
-   "teaser": "Sudanese military says drones were launched by the paramilitary Rapid Support Forces from Ethiopian territory.",
+   "teaser": "President Xi Jinping arrived in Florida on Sunday, Chinese state broadcaster CCTV said, ahead of the G20 leaders' summit and his meeting with his US counterpart Donald Trump. Trade imbalance ​between China and the ​EU is an issue arising in the course of ​development, President…",
    "urls": [
-    "https://www.aljazeera.com/news/2026/12/14/drone-attack-on-sudans-capital-khartoum-kills-one?traffic_source=rss"
+    "https://www.france24.com/en/video/20261214-xi-arrives-in-miami-for-g20-meeting-discusses-trade-imbalance-with-top-eu-officials"
    ],
    "tokens": [
-    "attack",
-    "capital",
-    "drone",
-    "khartoum",
-    "kill",
-    "one",
-    "sudan"
+    "arrive",
+    "discusse",
+    "eu",
+    "g20",
+    "imbalance",
+    "meeting",
+    "miami",
+    "official",
+    "top",
+    "trade"
    ]
   },
   {
-   "id": "s24",
+   "id": "s21",
    "headline": "Fifteen Australian sea lions to be given H5 bird flu vaccine in trial on Kangaroo Island",
    "url": "https://www.theguardian.com/environment/2026/dec/15/fifteen-australian-sea-lions-to-be-given-h5-bird-flu-vaccine-in-trial-on-kangaroo-island",
    "source": "The Guardian",
@@ -1325,7 +1623,7 @@
    "first_seen": "2026-12-14T14:00:54Z",
    "desk": "food",
    "score": 5.82,
-   "rank": 5.1,
+   "rank": 5.06,
    "lang": "en",
    "teaser": "Pups and adults will receive the jab to protect the endangered population from ‘potentially catastrophic risk’ of H5N1 Sign up for climate and environment editor Adam Morton’s free Clear Air newsletter here A group of Australian sea lions and their “irresistibly cute” pups will…",
    "urls": [
@@ -1346,70 +1644,94 @@
    ]
   },
   {
-   "id": "s71",
-   "headline": "Trump 'not happy' about Houthi attacks on Saudi Arabia",
-   "url": "https://www.thenationalnews.com/news/gulf/2026/12/14/trump-not-happy-about-houthi-attacks-on-saudi-arabia/",
-   "source": "The National",
+   "id": "s37",
+   "headline": "EU targets Iranian unit over French supermarket hacks",
+   "url": "https://www.dw.com/en/eu-targets-iranian-unit-over-french-supermarket-hacks/a-80220810?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
    "sources": [
-    "The National",
-    "OilPrice.com"
+    "DW"
    ],
-   "n_sources": 2,
-   "time": "2026-12-14T08:51:32Z",
-   "first_seen": "2026-12-14T05:50:00Z",
+   "n_sources": 1,
+   "time": "2026-12-14T14:24:00Z",
+   "first_seen": "2026-12-14T14:24:00Z",
    "desk": "politics",
-   "score": 7.27,
-   "rank": 5.1,
+   "score": 5.68,
+   "rank": 5.02,
    "lang": "en",
-   "teaser": "",
+   "teaser": "French supermarkets had to throw away perishable food after cyberattacks sent fridge and freezer temperatures rising. The EU says an Iranian unit was behind the attacks and has imposed sanctions on it and three officials",
    "urls": [
-    "https://www.thenationalnews.com/news/gulf/2026/12/14/trump-not-happy-about-houthi-attacks-on-saudi-arabia/",
-    "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rebound-After-Reports-of-Houthi-Attacks-on-Saudi-Arabia.html"
+    "https://www.dw.com/en/eu-targets-iranian-unit-over-french-supermarket-hacks/a-80220810?maca=en-rss-en-all-1573-rdf"
    ],
    "tokens": [
-    "arabia",
-    "attack",
-    "happy",
-    "houthi",
-    "oil",
-    "price",
-    "rebound",
-    "saudi",
-    "trump"
+    "eu",
+    "french",
+    "hack",
+    "iran",
+    "supermarket",
+    "target",
+    "unit"
    ]
   },
   {
-   "id": "s95",
-   "headline": "Russian forces attack Novhorod-Siverskyi with jet-powered drones",
-   "url": "https://www.ukrinform.net/rubric-ato/4195140-russian-forces-attack-novhorodsiverskyi-with-jetpowered-drones.html",
+   "id": "s81",
+   "headline": "Ukrainian forces strike Russian logistics at three locations",
+   "url": "https://www.ukrinform.net/rubric-ato/4195079-ukrainian-forces-strike-russian-logistics-at-three-locations.html",
    "source": "Ukrinform",
    "sources": [
     "Ukrinform"
    ],
    "n_sources": 1,
-   "time": "2026-12-14T15:26:00Z",
-   "first_seen": "2026-12-14T15:26:00Z",
+   "time": "2026-12-14T13:22:00Z",
+   "first_seen": "2026-12-14T13:22:00Z",
    "desk": "politics",
-   "score": 5.4,
-   "rank": 5.03,
+   "score": 5.9,
+   "rank": 4.99,
    "lang": "en",
-   "teaser": "Russian forces have attacked civilian infrastructure in Novhorod-Siverskyi, Chernihiv region, using jet-powered UAVs.",
+   "teaser": "Ukraine's Defense Forces struck Russian logistics facilities in three sectors overnight on December 14, hitting a crossing, warehouses and command posts.",
    "urls": [
-    "https://www.ukrinform.net/rubric-ato/4195140-russian-forces-attack-novhorodsiverskyi-with-jetpowered-drones.html"
+    "https://www.ukrinform.net/rubric-ato/4195079-ukrainian-forces-strike-russian-logistics-at-three-locations.html"
    ],
    "tokens": [
-    "attack",
-    "drone",
     "force",
-    "jet",
-    "novhorod",
-    "powered",
+    "location",
+    "logistic",
     "russia",
-    "siverskyi"
+    "strike",
+    "three",
+    "ukraine"
    ]
   },
   {
-   "id": "s94",
+   "id": "s23",
+   "headline": "Russia agrees additional holiday pause in hostilities against Ukraine",
+   "url": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine?traffic_source=rss",
+   "source": "Al Jazeera",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-14T15:31:27Z",
+   "first_seen": "2026-12-14T15:31:27Z",
+   "desk": "politics",
+   "score": 5.32,
+   "rank": 4.94,
+   "lang": "en",
+   "teaser": "Moscow adds third holiday 'ceasefire' as US-backed pauses continue, but peace efforts remain stalled.",
+   "urls": [
+    "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine?traffic_source=rss"
+   ],
+   "tokens": [
+    "additional",
+    "agree",
+    "holiday",
+    "hostilitie",
+    "pause",
+    "russia",
+    "ukraine"
+   ]
+  },
+  {
+   "id": "s87",
    "headline": "Oil rebounds from 4-month lows on continued attacks in Middle East",
    "url": "https://www.investing.com/news/commodities-news/oil-rebounds-from-fourmonth-lows-on-fear-of-more-houthi-attacks-5084180",
    "source": "Investing.com",
@@ -1421,7 +1743,7 @@
    "first_seen": "2026-12-14T15:06:39Z",
    "desk": "markets",
    "score": 5.4,
-   "rank": 4.96,
+   "rank": 4.92,
    "lang": "en",
    "teaser": "",
    "urls": [
@@ -1438,7 +1760,7 @@
    ]
   },
   {
-   "id": "s82",
+   "id": "s75",
    "headline": "Scheduled Red Sea capacity is at nearly three quarters of pre-crisis levels, but don’t bank on the relief yet",
    "url": "https://www.hellenicshippingnews.com/scheduled-red-sea-capacity-is-at-nearly-three-quarters-of-pre-crisis-levels-but-dont-bank-on-the-relief-yet/",
    "source": "Hellenic Shipping News",
@@ -1450,7 +1772,7 @@
    "first_seen": "2026-12-14T11:00:57Z",
    "desk": "blacksea",
    "score": 6.4,
-   "rank": 4.92,
+   "rank": 4.88,
    "lang": "en",
    "teaser": "Capacity is returning to the Suez Canal faster than most of us would have presumed in early 2026, particularly with the onset of a major geopolitical conflict in the Middle East. Scheduled weekly capacity in the Red Sea is now back to 74% of its August 2023 pre-crisis levels.…",
    "urls": [
@@ -1473,7 +1795,7 @@
    ]
   },
   {
-   "id": "s114",
+   "id": "s112",
    "headline": "OECD Oil Stocks Keep Draining as US Emergency Reserve Falls",
    "url": "https://oilprice.com/Energy/Crude-Oil/OECD-Oil-Stocks-Keep-Draining-as-US-Emergency-Reserve-Falls.html",
    "source": "OilPrice.com",
@@ -1485,7 +1807,7 @@
    "first_seen": "2026-12-14T16:00:00Z",
    "desk": "markets",
    "score": 5.12,
-   "rank": 4.89,
+   "rank": 4.85,
    "lang": "en",
    "teaser": "Commercial oil inventories in OECD countries fell by 38.7 million barrels in October to 2.74 billion barrels, OPEC said in its monthly report on Monday. That leaves stocks 205.5 million barrels below the 2015-2019 average and 89.8 million barrels lower than a year earlier. The…",
    "urls": [
@@ -1504,67 +1826,64 @@
    ]
   },
   {
-   "id": "s3",
-   "headline": "Canada and India Reset Ties Through Trade",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-14/canada-and-india-reset-ties-through-trade-video",
-   "source": "Bloomberg",
+   "id": "s68",
+   "headline": "Russia boosts energy strikes by over 50% in a week",
+   "url": "https://en.interfax.com.ua/news/general/1251745.html",
+   "source": "Interfax-Ukraine",
    "sources": [
-    "Bloomberg"
+    "Interfax-Ukraine"
    ],
    "n_sources": 1,
-   "time": "2026-12-14T11:56:03Z",
-   "first_seen": "2026-12-14T11:56:03Z",
+   "time": "2026-12-14T10:35:21Z",
+   "first_seen": "2026-12-14T10:35:21Z",
    "desk": "politics",
-   "score": 6.1,
-   "rank": 4.88,
+   "score": 6.4,
+   "rank": 4.79,
    "lang": "en",
-   "teaser": "Canada and India have concluded broad negotiations on a sweeping trade deal that would remove or reduce tariffs on more than 95% of trade, marking a dramatic reset after years of tensions. Shruti Srivastava reports. (Source: Bloomberg)",
+   "teaser": "Russia carried out nearly 250 targeted attacks on Ukraine's energy infrastructure over the past week, resulting in 122 incidents involving damage to energy and oil and gas facilities, First Deputy Energy Minister Artem Nekrasov reported.",
    "urls": [
-    "https://www.bloomberg.com/news/videos/2026-12-14/canada-and-india-reset-ties-through-trade-video"
+    "https://en.interfax.com.ua/news/general/1251745.html"
    ],
    "tokens": [
-    "canada",
-    "india",
-    "reset",
-    "through",
-    "tie",
-    "trade"
+    "boost",
+    "energy",
+    "russia",
+    "strike"
    ]
   },
   {
-   "id": "s92",
-   "headline": "Ukrainian forces strike Taganrog plant producing Molniya drones for second time",
-   "url": "https://www.ukrinform.net/rubric-ato/4195105-ukrainian-forces-strike-taganrog-plant-producing-molniya-drones-for-second-time.html",
-   "source": "Ukrinform",
+   "id": "s79",
+   "headline": "Sudan's military says RSF drones attacked Khartoum, causing casualties and damage",
+   "url": "https://www.thenationalnews.com/news/mena/2026/12/14/sudans-military-says-rsf-drones-attacked-khartoum-causing-casualties-and-damage/",
+   "source": "The National",
    "sources": [
-    "Ukrinform"
+    "The National"
    ],
    "n_sources": 1,
-   "time": "2026-12-14T14:22:00Z",
-   "first_seen": "2026-12-14T14:22:00Z",
+   "time": "2026-12-14T12:20:40Z",
+   "first_seen": "2026-12-14T12:20:40Z",
    "desk": "politics",
-   "score": 5.4,
-   "rank": 4.8,
+   "score": 5.9,
+   "rank": 4.77,
    "lang": "en",
-   "teaser": "Ukraine's Defense Forces struck the Atlant-Aero plant in Russia's Taganrog overnight on December 14. The facility manufactures Molniya strike and reconnaissance drones.",
+   "teaser": "",
    "urls": [
-    "https://www.ukrinform.net/rubric-ato/4195105-ukrainian-forces-strike-taganrog-plant-producing-molniya-drones-for-second-time.html"
+    "https://www.thenationalnews.com/news/mena/2026/12/14/sudans-military-says-rsf-drones-attacked-khartoum-causing-casualties-and-damage/"
    ],
    "tokens": [
+    "attacked",
+    "casualtie",
+    "causing",
+    "damage",
     "drone",
-    "force",
-    "molniya",
-    "plant",
-    "producing",
-    "second",
-    "strike",
-    "taganrog",
-    "time",
-    "ukraine"
+    "khartoum",
+    "military",
+    "rsf",
+    "sudan"
    ]
   },
   {
-   "id": "s8",
+   "id": "s7",
    "headline": "India Food Regulator Seeks Recall of Basmati Rice Brand Batch",
    "url": "https://www.bloomberg.com/news/articles/2026-12-14/india-food-regulator-seeks-recall-of-basmati-rice-brand-batch",
    "source": "Bloomberg",
@@ -1576,7 +1895,7 @@
    "first_seen": "2026-12-14T15:34:35Z",
    "desk": "markets",
    "score": 5.1,
-   "rank": 4.78,
+   "rank": 4.74,
    "lang": "en",
    "teaser": "India’s central food regulator is seeking a recall of a batch of popular rice brand India Gate after it found a sample unsafe and is looking to prosecute its maker KRBL Ltd.",
    "urls": [
@@ -1595,39 +1914,7 @@
    ]
   },
   {
-   "id": "s91",
-   "headline": "Russian drone attack targets rescue workers in Zaporizhzhia district, four injured",
-   "url": "https://www.ukrinform.net/rubric-ato/4195103-russian-drone-attack-targets-rescue-workers-in-zaporizhzhia-district-four-injured.html",
-   "source": "Ukrinform",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-14T14:07:00Z",
-   "first_seen": "2026-12-14T14:07:00Z",
-   "desk": "politics",
-   "score": 5.4,
-   "rank": 4.75,
-   "lang": "en",
-   "teaser": "Four rescue workers were injured in a targeted Russian attack on an emergency services vehicle in the Zaporizhzhia district.",
-   "urls": [
-    "https://www.ukrinform.net/rubric-ato/4195103-russian-drone-attack-targets-rescue-workers-in-zaporizhzhia-district-four-injured.html"
-   ],
-   "tokens": [
-    "attack",
-    "district",
-    "drone",
-    "four",
-    "injured",
-    "rescue",
-    "russia",
-    "target",
-    "worker",
-    "zaporizhzhia"
-   ]
-  },
-  {
-   "id": "s105",
+   "id": "s103",
    "headline": "2027 Economic Outlook: What's ahead for row crop, livestock producers",
    "url": "https://www.farmprogress.com/farm-business/2027-economic-outlook-what-s-ahead-for-row-crop-livestock-producers",
    "source": "Farm Progress",
@@ -1639,7 +1926,7 @@
    "first_seen": "2026-12-14T16:59:29Z",
    "desk": "markets",
    "score": 4.76,
-   "rank": 4.75,
+   "rank": 4.71,
    "lang": "en",
    "teaser": "Join agricultural economists Amy Hagerman, Oklahoma State University, and Steven Klose, Texas A&M University, as they discuss the 2027 Economic Outlook for agriculture.",
    "urls": [
@@ -1656,38 +1943,6 @@
    ]
   },
   {
-   "id": "s42",
-   "headline": "Xi arrives in Miami for G20 meeting, discusses trade imbalance with top EU officials",
-   "url": "https://www.france24.com/en/video/20261214-xi-arrives-in-miami-for-g20-meeting-discusses-trade-imbalance-with-top-eu-officials",
-   "source": "France 24",
-   "sources": [
-    "France 24"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-14T14:48:55Z",
-   "first_seen": "2026-12-14T14:48:55Z",
-   "desk": "politics",
-   "score": 5.18,
-   "rank": 4.7,
-   "lang": "en",
-   "teaser": "President Xi Jinping arrived in Florida on Sunday, Chinese state broadcaster CCTV said, ahead of the G20 leaders' summit and his meeting with his US counterpart Donald Trump. Trade imbalance ​between China and the ​EU is an issue arising in the course of ​development, President…",
-   "urls": [
-    "https://www.france24.com/en/video/20261214-xi-arrives-in-miami-for-g20-meeting-discusses-trade-imbalance-with-top-eu-officials"
-   ],
-   "tokens": [
-    "arrive",
-    "discusse",
-    "eu",
-    "g20",
-    "imbalance",
-    "meeting",
-    "miami",
-    "official",
-    "top",
-    "trade"
-   ]
-  },
-  {
    "id": "s1",
    "headline": "Soy Falls as Traders Watch G20 Summit for US-China Trade Clarity",
    "url": "https://www.bloomberg.com/news/articles/2026-12-14/wheat-extends-drop-on-argentina-outlook-ukraine-holiday-truce",
@@ -1700,7 +1955,7 @@
    "first_seen": "2026-12-14T05:03:38Z",
    "desk": "markets",
    "score": 7.85,
-   "rank": 4.67,
+   "rank": 4.63,
    "lang": "en",
    "teaser": "Soy futures declined as traders wait to see if the Group of 20 summit in Miami produces any clarity around agricultural trade between the US and China, the largest buyer of the oilseed.",
    "urls": [
@@ -1720,125 +1975,37 @@
    ]
   },
   {
-   "id": "s23",
-   "headline": "AI giants urged to deliver cyber-attacks ‘solution’ as world leaders arrive for G20",
-   "url": "https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks",
-   "source": "The Guardian",
-   "sources": [
-    "The Guardian"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-14T12:00:22Z",
-   "first_seen": "2026-12-14T12:00:22Z",
-   "desk": "politics",
-   "score": 5.82,
-   "rank": 4.67,
-   "lang": "en",
-   "teaser": "Tech CEOs seek to reassure global powers ahead of Miami summit, amid concern over AI-supercharged cyber-attacks World leaders urged AI giants to bring the technology to heel as they landed in Miami for the G20 summit, with its unchecked rise expected to dominate the agenda. The…",
-   "urls": [
-    "https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks"
-   ],
-   "tokens": [
-    "arrive",
-    "attack",
-    "cyber",
-    "deliver",
-    "g20",
-    "giant",
-    "leader",
-    "solution",
-    "urged",
-    "world"
-   ]
-  },
-  {
-   "id": "s41",
-   "headline": "EU targets Iranian unit over French supermarket hacks",
-   "url": "https://www.dw.com/en/eu-targets-iranian-unit-over-french-supermarket-hacks/a-80220810?maca=en-rss-en-all-1573-rdf",
-   "source": "DW",
-   "sources": [
-    "DW"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-14T14:24:00Z",
-   "first_seen": "2026-12-14T14:24:00Z",
-   "desk": "politics",
-   "score": 5.18,
-   "rank": 4.62,
-   "lang": "en",
-   "teaser": "French supermarkets had to throw away perishable food after cyberattacks sent fridge and freezer temperatures rising. The EU says an Iranian unit was behind the attacks and has imposed sanctions on it and three officials",
-   "urls": [
-    "https://www.dw.com/en/eu-targets-iranian-unit-over-french-supermarket-hacks/a-80220810?maca=en-rss-en-all-1573-rdf"
-   ],
-   "tokens": [
-    "eu",
-    "french",
-    "hack",
-    "iran",
-    "supermarket",
-    "target",
-    "unit"
-   ]
-  },
-  {
-   "id": "s27",
-   "headline": "Israel’s new prime minister announces October 7 investigation",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/israels-new-prime-minister-announces-october-7-investigation?traffic_source=rss",
-   "source": "Al Jazeera",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-14T16:02:31Z",
-   "first_seen": "2026-12-14T16:02:31Z",
-   "desk": "politics",
-   "score": 4.82,
-   "rank": 4.61,
-   "lang": "en",
-   "teaser": "Israeli PM Gadi Eisenkot has announced the formation of an official commission of inquiry into the October 7 attack.",
-   "urls": [
-    "https://www.aljazeera.com/video/newsfeed/2026/12/14/israels-new-prime-minister-announces-october-7-investigation?traffic_source=rss"
-   ],
-   "tokens": [
-    "announce",
-    "investigation",
-    "israel",
-    "minister",
-    "october",
-    "prime"
-   ]
-  },
-  {
-   "id": "s88",
-   "headline": "Ukrainian forces strike Russian logistics at three locations",
-   "url": "https://www.ukrinform.net/rubric-ato/4195079-ukrainian-forces-strike-russian-logistics-at-three-locations.html",
+   "id": "s76",
+   "headline": "Ukrainian Defense Forces strike Russian Iskander missile system",
+   "url": "https://www.ukrinform.net/rubric-ato/4195025-ukrainian-defense-forces-strike-russian-iskander-missile-system.html",
    "source": "Ukrinform",
    "sources": [
     "Ukrinform"
    ],
    "n_sources": 1,
-   "time": "2026-12-14T13:22:00Z",
-   "first_seen": "2026-12-14T13:22:00Z",
+   "time": "2026-12-14T11:40:00Z",
+   "first_seen": "2026-12-14T11:40:00Z",
    "desk": "politics",
-   "score": 5.4,
-   "rank": 4.6,
+   "score": 5.9,
+   "rank": 4.63,
    "lang": "en",
-   "teaser": "Ukraine's Defense Forces struck Russian logistics facilities in three sectors overnight on December 14, hitting a crossing, warehouses and command posts.",
+   "teaser": "Fighters from the Omega Special Purpose Center of the National Guard of Ukraine, in coordination with other Defense Forces units, struck an Iskander operational-tactical missile system on Russian territory.",
    "urls": [
-    "https://www.ukrinform.net/rubric-ato/4195079-ukrainian-forces-strike-russian-logistics-at-three-locations.html"
+    "https://www.ukrinform.net/rubric-ato/4195025-ukrainian-defense-forces-strike-russian-iskander-missile-system.html"
    ],
    "tokens": [
+    "defense",
     "force",
-    "location",
-    "logistic",
+    "iskander",
+    "missile",
     "russia",
     "strike",
-    "three",
+    "system",
     "ukraine"
    ]
   },
   {
-   "id": "s58",
+   "id": "s51",
    "headline": "From the Black Sea to Hormuz, Romanian official warns of interconnected security threats",
    "url": "https://www.thenationalnews.com/news/mena/2026/12/14/from-the-black-sea-to-hormuz-romanian-official-warns-of-interconnected-security-threats/",
    "source": "The National",
@@ -1850,7 +2017,7 @@
    "first_seen": "2026-12-14T03:00:00Z",
    "desk": "blacksea",
    "score": 8.4,
-   "rank": 4.57,
+   "rank": 4.53,
    "lang": "en",
    "teaser": "",
    "urls": [
@@ -1869,123 +2036,100 @@
    ]
   },
   {
-   "id": "s26",
-   "headline": "Russia agrees additional holiday pause in hostilities against Ukraine",
-   "url": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine?traffic_source=rss",
-   "source": "Al Jazeera",
+   "id": "s93",
+   "headline": "Oil Falls After Latest OPEC+ Supply Hike",
+   "url": "https://www.investing.com/analysis/oil-falls-after-latest-opec-supply-hike-200664753",
+   "source": "Investing.com",
    "sources": [
-    "Al Jazeera"
+    "Investing.com"
    ],
    "n_sources": 1,
-   "time": "2026-12-14T15:31:27Z",
-   "first_seen": "2026-12-14T15:31:27Z",
-   "desk": "politics",
-   "score": 4.82,
-   "rank": 4.51,
-   "lang": "en",
-   "teaser": "Moscow adds third holiday 'ceasefire' as US-backed pauses continue, but peace efforts remain stalled.",
-   "urls": [
-    "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine?traffic_source=rss"
-   ],
-   "tokens": [
-    "additional",
-    "agree",
-    "holiday",
-    "hostilitie",
-    "pause",
-    "russia",
-    "ukraine"
-   ]
-  },
-  {
-   "id": "s75",
-   "headline": "Russia boosts energy strikes by over 50% in a week",
-   "url": "https://en.interfax.com.ua/news/general/1251745.html",
-   "source": "Interfax-Ukraine",
-   "sources": [
-    "Interfax-Ukraine"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-14T10:35:21Z",
-   "first_seen": "2026-12-14T10:35:21Z",
-   "desk": "politics",
-   "score": 5.9,
-   "rank": 4.46,
-   "lang": "en",
-   "teaser": "Russia carried out nearly 250 targeted attacks on Ukraine's energy infrastructure over the past week, resulting in 122 incidents involving damage to energy and oil and gas facilities, First Deputy Energy Minister Artem Nekrasov reported.",
-   "urls": [
-    "https://en.interfax.com.ua/news/general/1251745.html"
-   ],
-   "tokens": [
-    "boost",
-    "energy",
-    "russia",
-    "strike"
-   ]
-  },
-  {
-   "id": "s86",
-   "headline": "Sudan's military says RSF drones attacked Khartoum, causing casualties and damage",
-   "url": "https://www.thenationalnews.com/news/mena/2026/12/14/sudans-military-says-rsf-drones-attacked-khartoum-causing-casualties-and-damage/",
-   "source": "The National",
-   "sources": [
-    "The National"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-14T12:20:40Z",
-   "first_seen": "2026-12-14T12:20:40Z",
-   "desk": "politics",
-   "score": 5.4,
+   "time": "2026-12-14T17:15:24Z",
+   "first_seen": "2026-12-14T17:15:24Z",
+   "desk": "markets",
+   "score": 4.4,
    "rank": 4.4,
    "lang": "en",
    "teaser": "",
    "urls": [
-    "https://www.thenationalnews.com/news/mena/2026/12/14/sudans-military-says-rsf-drones-attacked-khartoum-causing-casualties-and-damage/"
+    "https://www.investing.com/analysis/oil-falls-after-latest-opec-supply-hike-200664753"
    ],
    "tokens": [
-    "attacked",
-    "casualtie",
-    "causing",
-    "damage",
-    "drone",
-    "khartoum",
-    "military",
-    "rsf",
-    "sudan"
+    "fall",
+    "hike",
+    "oil",
+    "opec",
+    "supply"
    ]
   },
   {
-   "id": "s20",
-   "headline": "Engineers struggle to rebuild hospitals damaged in Israel’s war on Gaza",
-   "url": "https://www.aljazeera.com/features/2026/12/14/engineers-struggle-to-rebuild-hospitals-damaged-in-israels-war-on-gaza?traffic_source=rss",
-   "source": "Al Jazeera",
+   "id": "s59",
+   "headline": "Russian attack on industrial facility in Dnipro leaves one killed, seven injured",
+   "url": "https://www.ukrinform.net/rubric-ato/4194993-russian-attack-on-industrial-facility-in-dnipro-leaves-one-killed-seven-injured.html",
+   "source": "Ukrinform",
    "sources": [
-    "Al Jazeera"
+    "Ukrinform"
    ],
    "n_sources": 1,
-   "time": "2026-12-14T10:31:36Z",
-   "first_seen": "2026-12-14T10:31:36Z",
+   "time": "2026-12-14T10:20:00Z",
+   "first_seen": "2026-12-14T06:42:00Z",
    "desk": "politics",
-   "score": 5.82,
-   "rank": 4.38,
+   "score": 5.9,
+   "rank": 4.37,
    "lang": "en",
-   "teaser": "Engineers at Gaza's al-Shifa Hospital dismantle damaged machines to keep essential medical equipment running.",
+   "teaser": "Russian forces continue to attack Dnipro. A private industrial facility has been hit, leaving one person dead and seven others injured.",
    "urls": [
-    "https://www.aljazeera.com/features/2026/12/14/engineers-struggle-to-rebuild-hospitals-damaged-in-israels-war-on-gaza?traffic_source=rss"
+    "https://www.ukrinform.net/rubric-ato/4194907-russian-forces-attack-transport-infrastructure-in-dnipro-one-killed.html",
+    "https://www.ukrinform.net/rubric-ato/4194993-russian-attack-on-industrial-facility-in-dnipro-leaves-one-killed-seven-injured.html"
    ],
    "tokens": [
-    "damaged",
-    "engineer",
-    "gaza",
-    "hospital",
-    "israel",
-    "rebuild",
-    "struggle",
-    "war"
+    "attack",
+    "dnipro",
+    "facility",
+    "force",
+    "industrial",
+    "infrastructure",
+    "injured",
+    "killed",
+    "leave",
+    "one",
+    "russia",
+    "seven",
+    "transport"
    ]
   },
   {
-   "id": "s96",
+   "id": "s0",
+   "headline": "Trump Says US, India Nearing Trade Agreement Ahead of G20",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-14/trump-says-us-india-nearing-trade-agreement-ahead-of-g20",
+   "source": "Bloomberg",
+   "sources": [
+    "Bloomberg"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-14T00:04:42Z",
+   "first_seen": "2026-12-14T00:04:42Z",
+   "desk": "politics",
+   "score": 9.1,
+   "rank": 4.32,
+   "lang": "en",
+   "teaser": "President Donald Trump said the US and India are closer to a trade agreement, signaling progress in negotiations that have stretched on for more than a year.",
+   "urls": [
+    "https://www.bloomberg.com/news/articles/2026-12-14/trump-says-us-india-nearing-trade-agreement-ahead-of-g20"
+   ],
+   "tokens": [
+    "agreement",
+    "ahead",
+    "g20",
+    "india",
+    "nearing",
+    "trade",
+    "trump",
+    "us"
+   ]
+  },
+  {
+   "id": "s89",
    "headline": "MARAD Tightens Tanker Security Rules, Bars New Entries Built in Arms-Embargoed Countries",
    "url": "https://gcaptain.com/marad-tightens-tanker-security-rules-bars-new-entries-built-in-arms-embargoed-countries/",
    "source": "gCaptain",
@@ -1997,7 +2141,7 @@
    "first_seen": "2026-12-14T16:39:44Z",
    "desk": "politics",
    "score": 4.4,
-   "rank": 4.32,
+   "rank": 4.29,
    "lang": "en",
    "teaser": "The U.S. Maritime Administration is barring product tankers built in arms-embargoed countries from entering key U.S. defense sealift programs, arguing that American ownership, flagging and crews do not eliminate dependence...",
    "urls": [
@@ -2018,37 +2162,124 @@
    ]
   },
   {
-   "id": "s83",
-   "headline": "Ukrainian Defense Forces strike Russian Iskander missile system",
-   "url": "https://www.ukrinform.net/rubric-ato/4195025-ukrainian-defense-forces-strike-russian-iskander-missile-system.html",
+   "id": "s66",
+   "headline": "European gas slides to 2-month lows as amid Houthi strikes and grid strain",
+   "url": "https://www.investing.com/news/commodities-news/european-gas-slides-to-2month-lows-as-amid-houthi-strikes-and-grid-strain-5084721",
+   "source": "Investing.com",
+   "sources": [
+    "Investing.com"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-14T09:35:32Z",
+   "first_seen": "2026-12-14T09:35:32Z",
+   "desk": "politics",
+   "score": 5.9,
+   "rank": 4.23,
+   "lang": "en",
+   "teaser": "",
+   "urls": [
+    "https://www.investing.com/news/commodities-news/european-gas-slides-to-2month-lows-as-amid-houthi-strikes-and-grid-strain-5084721"
+   ],
+   "tokens": [
+    "eu",
+    "gas",
+    "grid",
+    "houthi",
+    "low",
+    "slide",
+    "strain",
+    "strike"
+   ]
+  },
+  {
+   "id": "s12",
+   "headline": "Xi warns EU against ‘de-Sinicising’ trade as G20 opens",
+   "url": "https://www.ft.com/content/7d7e5e0d-dac2-463b-9b9c-aa9f3924976e?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "sources": [
+    "Financial Times"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-14T09:10:31Z",
+   "first_seen": "2026-12-14T09:10:31Z",
+   "desk": "politics",
+   "score": 5.96,
+   "rank": 4.2,
+   "lang": "en",
+   "teaser": "Chinese president’s comments include rare acknowledgment of Beijing’s trade ‘imbalances’ with bloc",
+   "urls": [
+    "https://www.ft.com/content/7d7e5e0d-dac2-463b-9b9c-aa9f3924976e?syn-25a6b1a6=1"
+   ],
+   "tokens": [
+    "eu",
+    "g20",
+    "open",
+    "sinicising",
+    "trade",
+    "warn"
+   ]
+  },
+  {
+   "id": "s19",
+   "headline": "Hospital struck in Taiz as fighting intensifies across Yemen",
+   "url": "https://www.aljazeera.com/news/2026/12/14/hospital-struck-in-taiz-as-fighting-intensifies-across-yemen?traffic_source=rss",
+   "source": "Al Jazeera",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-14T11:48:32Z",
+   "first_seen": "2026-12-14T11:48:32Z",
+   "desk": "politics",
+   "score": 5.32,
+   "rank": 4.2,
+   "lang": "en",
+   "teaser": "Local officials blame Houthi attacks for civilian casualties, attack on amputee centre at al-Thawra General Hospital.",
+   "urls": [
+    "https://www.aljazeera.com/news/2026/12/14/hospital-struck-in-taiz-as-fighting-intensifies-across-yemen?traffic_source=rss"
+   ],
+   "tokens": [
+    "across",
+    "fighting",
+    "hospital",
+    "intensifie",
+    "struck",
+    "taiz",
+    "yemen"
+   ]
+  },
+  {
+   "id": "s65",
+   "headline": "Russian strikes injure two people in Kharkiv region over 24 hours",
+   "url": "https://www.ukrinform.net/rubric-ato/4194932-russian-strikes-injure-two-people-in-kharkiv-region-over-24-hours.html",
    "source": "Ukrinform",
    "sources": [
     "Ukrinform"
    ],
    "n_sources": 1,
-   "time": "2026-12-14T11:40:00Z",
-   "first_seen": "2026-12-14T11:40:00Z",
+   "time": "2026-12-14T09:26:00Z",
+   "first_seen": "2026-12-14T09:26:00Z",
    "desk": "politics",
-   "score": 5.4,
-   "rank": 4.27,
+   "score": 5.9,
+   "rank": 4.2,
    "lang": "en",
-   "teaser": "Fighters from the Omega Special Purpose Center of the National Guard of Ukraine, in coordination with other Defense Forces units, struck an Iskander operational-tactical missile system on Russian territory.",
+   "teaser": "Over the past 24 hours, Kharkiv and four other towns and villages in the Kharkiv region came under Russian attack, leaving two people injured.",
    "urls": [
-    "https://www.ukrinform.net/rubric-ato/4195025-ukrainian-defense-forces-strike-russian-iskander-missile-system.html"
+    "https://www.ukrinform.net/rubric-ato/4194932-russian-strikes-injure-two-people-in-kharkiv-region-over-24-hours.html"
    ],
    "tokens": [
-    "defense",
-    "force",
-    "iskander",
-    "missile",
+    "hour",
+    "injure",
+    "kharkiv",
+    "people",
+    "region",
     "russia",
     "strike",
-    "system",
-    "ukraine"
+    "two"
    ]
   },
   {
-   "id": "s101",
+   "id": "s99",
    "headline": "A sip of tile water proves Iowa farmer's point about water quality",
    "url": "https://www.farmprogress.com/management/a-sip-of-tile-water-proves-iowa-farmer-s-point-about-water-quality",
    "source": "Farm Progress",
@@ -2060,7 +2291,7 @@
    "first_seen": "2026-12-14T08:00:00Z",
    "desk": "markets",
    "score": 6.26,
-   "rank": 4.23,
+   "rank": 4.19,
    "lang": "en",
    "teaser": "Mark Peterson stunned visiting journalists when he drank water from one of his tile lines. Still, it proved a point about how environmentally friendly nitrogen practices also can optimize corn yields.",
    "urls": [
@@ -2078,7 +2309,38 @@
    ]
   },
   {
-   "id": "s79",
+   "id": "s17",
+   "headline": "UK-made munition apparently used in deadly Saudi airstrike on Yemen",
+   "url": "https://www.theguardian.com/world/2026/dec/14/uk-made-munition-apparently-used-in-deadly-saudi-airstrike-on-yemen",
+   "source": "The Guardian",
+   "sources": [
+    "The Guardian"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-14T05:00:25Z",
+   "first_seen": "2026-12-14T05:00:25Z",
+   "desk": "politics",
+   "score": 7.07,
+   "rank": 4.16,
+   "lang": "en",
+   "teaser": "Houthis release video of recovery of remnant experts say is from Paveway IV guidance system made by Raytheon UK A munition produced in the UK by a British subsidiary of a US defence company appears to have been used in a Saudi airstrike on a detention centre in Yemen that killed…",
+   "urls": [
+    "https://www.theguardian.com/world/2026/dec/14/uk-made-munition-apparently-used-in-deadly-saudi-airstrike-on-yemen"
+   ],
+   "tokens": [
+    "airstrike",
+    "apparently",
+    "deadly",
+    "made",
+    "munition",
+    "saudi",
+    "uk",
+    "used",
+    "yemen"
+   ]
+  },
+  {
+   "id": "s72",
    "headline": "Northeast Asia’s LNG buyers caught between supply security and Hormuz risk",
    "url": "https://www.hellenicshippingnews.com/northeast-asias-lng-buyers-caught-between-supply-security-and-hormuz-risk/",
    "source": "Hellenic Shipping News",
@@ -2090,7 +2352,7 @@
    "first_seen": "2026-12-14T11:00:39Z",
    "desk": "blacksea",
    "score": 5.4,
-   "rank": 4.15,
+   "rank": 4.12,
    "lang": "en",
    "teaser": "A year of Middle East supply disruptions and spot LNG prices surging above $30/million British thermal units has left Northeast Asian buyers confronting a difficult choice in 2027: diversify further toward suppliers such as Australia and North America, or continue navigating the…",
    "urls": [
@@ -2110,37 +2372,39 @@
    ]
   },
   {
-   "id": "s0",
-   "headline": "Trump Says US, India Nearing Trade Agreement Ahead of G20",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-14/trump-says-us-india-nearing-trade-agreement-ahead-of-g20",
-   "source": "Bloomberg",
+   "id": "s63",
+   "headline": "Oil prices rise from four-month low over supply concerns amid escalating Hormuz attacks",
+   "url": "https://www.thenationalnews.com/business/energy/2026/12/14/oil-prices-today-hormuz-attacks/",
+   "source": "The National",
    "sources": [
-    "Bloomberg"
+    "The National"
    ],
    "n_sources": 1,
-   "time": "2026-12-14T00:04:42Z",
-   "first_seen": "2026-12-14T00:04:42Z",
+   "time": "2026-12-14T08:40:41Z",
+   "first_seen": "2026-12-14T08:40:41Z",
    "desk": "politics",
-   "score": 8.6,
-   "rank": 4.12,
+   "score": 5.9,
+   "rank": 4.07,
    "lang": "en",
-   "teaser": "President Donald Trump said the US and India are closer to a trade agreement, signaling progress in negotiations that have stretched on for more than a year.",
+   "teaser": "",
    "urls": [
-    "https://www.bloomberg.com/news/articles/2026-12-14/trump-says-us-india-nearing-trade-agreement-ahead-of-g20"
+    "https://www.thenationalnews.com/business/energy/2026/12/14/oil-prices-today-hormuz-attacks/"
    ],
    "tokens": [
-    "agreement",
-    "ahead",
-    "g20",
-    "india",
-    "nearing",
-    "trade",
-    "trump",
-    "us"
+    "attack",
+    "concern",
+    "escalating",
+    "four",
+    "hormuz",
+    "low",
+    "oil",
+    "price",
+    "rise",
+    "supply"
    ]
   },
   {
-   "id": "s76",
+   "id": "s69",
    "headline": "5 Odesa schools get generators from Zelenska Foundation",
    "url": "https://en.interfax.com.ua/news/general/1251760.html",
    "source": "Interfax-Ukraine",
@@ -2152,7 +2416,7 @@
    "first_seen": "2026-12-14T10:37:36Z",
    "desk": "blacksea",
    "score": 5.4,
-   "rank": 4.09,
+   "rank": 4.05,
    "lang": "en",
    "teaser": "The Olena Zelenska Foundation, with the support of Swedish platform Beredskapslyftet, has donated generators to five schools in Odesa attended by nearly 5,500 children, Head of Odesa City Military Administration Serhiy Lysak reported on Monday.",
    "urls": [
@@ -2179,7 +2443,7 @@
    "first_seen": "2026-12-14T12:31:06Z",
    "desk": "politics",
    "score": 4.96,
-   "rank": 4.07,
+   "rank": 4.04,
    "lang": "en",
    "teaser": "The constitutional crises, global food calamities and US-Canada trade wars notable by their absence this year",
    "urls": [
@@ -2193,43 +2457,34 @@
    ]
   },
   {
-   "id": "s66",
-   "headline": "Russian attack on industrial facility in Dnipro leaves one killed, seven injured",
-   "url": "https://www.ukrinform.net/rubric-ato/4194993-russian-attack-on-industrial-facility-in-dnipro-leaves-one-killed-seven-injured.html",
-   "source": "Ukrinform",
+   "id": "s18",
+   "headline": "Why has Iran struck Kuwait’s airbase again?",
+   "url": "https://www.aljazeera.com/news/2026/12/14/why-has-iran-struck-kuwaits-airbase-again?traffic_source=rss",
+   "source": "Al Jazeera",
    "sources": [
-    "Ukrinform"
+    "Al Jazeera"
    ],
    "n_sources": 1,
-   "time": "2026-12-14T10:20:00Z",
-   "first_seen": "2026-12-14T06:42:00Z",
+   "time": "2026-12-14T10:38:50Z",
+   "first_seen": "2026-12-14T10:38:50Z",
    "desk": "politics",
-   "score": 5.4,
-   "rank": 4.03,
+   "score": 5.32,
+   "rank": 4.0,
    "lang": "en",
-   "teaser": "Russian forces continue to attack Dnipro. A private industrial facility has been hit, leaving one person dead and seven others injured.",
+   "teaser": "Tehran is targeting US military infrastructure to disrupt efforts to bypass its restrictions on Hormuz, experts say.",
    "urls": [
-    "https://www.ukrinform.net/rubric-ato/4194907-russian-forces-attack-transport-infrastructure-in-dnipro-one-killed.html",
-    "https://www.ukrinform.net/rubric-ato/4194993-russian-attack-on-industrial-facility-in-dnipro-leaves-one-killed-seven-injured.html"
+    "https://www.aljazeera.com/news/2026/12/14/why-has-iran-struck-kuwaits-airbase-again?traffic_source=rss"
    ],
    "tokens": [
-    "attack",
-    "dnipro",
-    "facility",
-    "force",
-    "industrial",
-    "infrastructure",
-    "injured",
-    "killed",
-    "leave",
-    "one",
-    "russia",
-    "seven",
-    "transport"
+    "again",
+    "airbase",
+    "iran",
+    "kuwait",
+    "struck"
    ]
   },
   {
-   "id": "s87",
+   "id": "s80",
    "headline": "Baltic Dry Index falls to 3239 down 8 points",
    "url": "https://www.hellenicshippingnews.com/baltic-dry-index-falls-to-3239-down-8-points/",
    "source": "Hellenic Shipping News",
@@ -2241,7 +2496,7 @@
    "first_seen": "2026-12-14T13:00:50Z",
    "desk": "markets",
    "score": 4.75,
-   "rank": 3.99,
+   "rank": 3.95,
    "lang": "en",
    "teaser": "Today, Monday, December 14 2026, the Baltic Dry Index decreased by 8 points, reaching 3239 points. Baltic Dry Index is compiled by the London-based Baltic Exchange and covers prices for transported cargo such as coal, grain and iron ore. The index is based on a daily survey of…",
    "urls": [
@@ -2257,7 +2512,7 @@
    ]
   },
   {
-   "id": "s93",
+   "id": "s86",
    "headline": "Oil rises after hitting 4-month lows amid disruption fears, supply glut worries",
    "url": "https://www.investing.com/news/commodities-news/oil-ticks-higher-after-hitting-4mth-lows-as-oversupply-concerns-dominate-5084179",
    "source": "Investing.com",
@@ -2269,7 +2524,7 @@
    "first_seen": "2026-12-14T14:35:30Z",
    "desk": "markets",
    "score": 4.4,
-   "rank": 3.95,
+   "rank": 3.92,
    "lang": "en",
    "teaser": "",
    "urls": [
@@ -2288,68 +2543,69 @@
    ]
   },
   {
-   "id": "s34",
-   "headline": "Boeing unveils order for up to 20 jets on the eve of U.S.-Vietnam trade pact",
-   "url": "https://www.cnbc.com/2026/12/14/boeing-777x-jet-order-us-vietnam.html",
-   "source": "CNBC",
+   "id": "s77",
+   "headline": "Land Forces deploying helicopters to counter Russian Shahed drones",
+   "url": "https://www.ukrinform.net/rubric-ato/4195031-land-forces-deploying-helicopters-to-counter-russian-shahed-drones.html",
+   "source": "Ukrinform",
    "sources": [
-    "CNBC"
+    "Ukrinform"
    ],
    "n_sources": 1,
-   "time": "2026-12-14T03:13:05Z",
-   "first_seen": "2026-12-14T03:13:05Z",
+   "time": "2026-12-14T12:00:00Z",
+   "first_seen": "2026-12-14T12:00:00Z",
    "desk": "politics",
-   "score": 7.18,
-   "rank": 3.94,
+   "score": 4.9,
+   "rank": 3.9,
    "lang": "en",
-   "teaser": "Sun PhuQuoc Airways ordered up to 20 Boeing 777-9 jets ahead of the expected signing of a U.S.-Vietnam trade agreement.",
+   "teaser": "The Ukrainian Land Forces are deploying army aviation helicopters to counter Russian attack drones, including Shaheds. This mission has gradually evolved into a separate component of the aviation's combat operations.",
    "urls": [
-    "https://www.cnbc.com/2026/12/14/boeing-777x-jet-order-us-vietnam.html"
+    "https://www.ukrinform.net/rubric-ato/4195031-land-forces-deploying-helicopters-to-counter-russian-shahed-drones.html"
    ],
    "tokens": [
-    "boeing",
-    "eve",
-    "jet",
-    "order",
-    "pact",
-    "trade",
-    "u.s",
-    "unveil",
-    "vietnam"
+    "counter",
+    "deploying",
+    "drone",
+    "force",
+    "helicopter",
+    "land",
+    "russia",
+    "shahed"
    ]
   },
   {
-   "id": "s73",
-   "headline": "European gas slides to 2-month lows as amid Houthi strikes and grid strain",
-   "url": "https://www.investing.com/news/commodities-news/european-gas-slides-to-2month-lows-as-amid-houthi-strikes-and-grid-strain-5084721",
+   "id": "s61",
+   "headline": "Dozens killed in Saudi strike on detention facility in Yemen, Houthi-run agency says",
+   "url": "https://www.investing.com/news/commodities-news/dozens-killed-in-saudi-strike-on-detention-facility-in-yemen-houthirun-agency-says-5084508",
    "source": "Investing.com",
    "sources": [
     "Investing.com"
    ],
    "n_sources": 1,
-   "time": "2026-12-14T09:35:32Z",
-   "first_seen": "2026-12-14T09:35:32Z",
-   "desk": "blacksea",
-   "score": 5.4,
-   "rank": 3.91,
+   "time": "2026-12-14T07:36:41Z",
+   "first_seen": "2026-12-14T07:36:41Z",
+   "desk": "politics",
+   "score": 5.9,
+   "rank": 3.88,
    "lang": "en",
    "teaser": "",
    "urls": [
-    "https://www.investing.com/news/commodities-news/european-gas-slides-to-2month-lows-as-amid-houthi-strikes-and-grid-strain-5084721"
+    "https://www.investing.com/news/commodities-news/dozens-killed-in-saudi-strike-on-detention-facility-in-yemen-houthirun-agency-says-5084508"
    ],
    "tokens": [
-    "eu",
-    "gas",
-    "grid",
+    "agency",
+    "detention",
+    "dozen",
+    "facility",
     "houthi",
-    "low",
-    "slide",
-    "strain",
-    "strike"
+    "killed",
+    "run",
+    "saudi",
+    "strike",
+    "yemen"
    ]
   },
   {
-   "id": "s103",
+   "id": "s101",
    "headline": "'Perfect storm' awaits Ukrainian farmers next year",
    "url": "https://www.dailysabah.com/business/economy/perfect-storm-awaits-ukrainian-farmers-next-year",
    "source": "Daily Sabah",
@@ -2361,7 +2617,7 @@
    "first_seen": "2026-12-14T08:45:00Z",
    "desk": "markets",
    "score": 5.61,
-   "rank": 3.91,
+   "rank": 3.88,
    "lang": "en",
    "teaser": "Hryhoriy Tkachenko, a 59-year-old farmer in northern Ukraine, has no idea what to plant next spring. His corn is still standing in the fields, grain prices have collapsed below his...",
    "urls": [
@@ -2376,96 +2632,35 @@
    ]
   },
   {
-   "id": "s19",
-   "headline": "UK-made munition apparently used in deadly Saudi airstrike on Yemen",
-   "url": "https://www.theguardian.com/world/2026/dec/14/uk-made-munition-apparently-used-in-deadly-saudi-airstrike-on-yemen",
-   "source": "The Guardian",
+   "id": "s13",
+   "headline": "Burnham says he will call out Putin if he joins G20 via video",
+   "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
    "sources": [
-    "The Guardian"
+    "BBC"
    ],
    "n_sources": 1,
-   "time": "2026-12-14T05:00:25Z",
-   "first_seen": "2026-12-14T05:00:25Z",
-   "desk": "politics",
-   "score": 6.57,
-   "rank": 3.9,
-   "lang": "en",
-   "teaser": "Houthis release video of recovery of remnant experts say is from Paveway IV guidance system made by Raytheon UK A munition produced in the UK by a British subsidiary of a US defence company appears to have been used in a Saudi airstrike on a detention centre in Yemen that killed…",
-   "urls": [
-    "https://www.theguardian.com/world/2026/dec/14/uk-made-munition-apparently-used-in-deadly-saudi-airstrike-on-yemen"
-   ],
-   "tokens": [
-    "airstrike",
-    "apparently",
-    "deadly",
-    "made",
-    "munition",
-    "saudi",
-    "uk",
-    "used",
-    "yemen"
-   ]
-  },
-  {
-   "id": "s12",
-   "headline": "Xi warns EU against ‘de-Sinicising’ trade as G20 opens",
-   "url": "https://www.ft.com/content/7d7e5e0d-dac2-463b-9b9c-aa9f3924976e?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "sources": [
-    "Financial Times"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-14T09:10:31Z",
-   "first_seen": "2026-12-14T09:10:31Z",
+   "time": "2026-12-14T09:15:49Z",
+   "first_seen": "2026-12-14T09:15:49Z",
    "desk": "politics",
    "score": 5.46,
-   "rank": 3.88,
+   "rank": 3.86,
    "lang": "en",
-   "teaser": "Chinese president’s comments include rare acknowledgment of Beijing’s trade ‘imbalances’ with bloc",
+   "teaser": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
    "urls": [
-    "https://www.ft.com/content/7d7e5e0d-dac2-463b-9b9c-aa9f3924976e?syn-25a6b1a6=1"
+    "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss"
    ],
    "tokens": [
-    "eu",
+    "burnham",
+    "call",
     "g20",
-    "open",
-    "sinicising",
-    "trade",
-    "warn"
+    "join",
+    "putin",
+    "video"
    ]
   },
   {
-   "id": "s72",
-   "headline": "Russian strikes injure two people in Kharkiv region over 24 hours",
-   "url": "https://www.ukrinform.net/rubric-ato/4194932-russian-strikes-injure-two-people-in-kharkiv-region-over-24-hours.html",
-   "source": "Ukrinform",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-14T09:26:00Z",
-   "first_seen": "2026-12-14T09:26:00Z",
-   "desk": "politics",
-   "score": 5.4,
-   "rank": 3.88,
-   "lang": "en",
-   "teaser": "Over the past 24 hours, Kharkiv and four other towns and villages in the Kharkiv region came under Russian attack, leaving two people injured.",
-   "urls": [
-    "https://www.ukrinform.net/rubric-ato/4194932-russian-strikes-injure-two-people-in-kharkiv-region-over-24-hours.html"
-   ],
-   "tokens": [
-    "hour",
-    "injure",
-    "kharkiv",
-    "people",
-    "region",
-    "russia",
-    "strike",
-    "two"
-   ]
-  },
-  {
-   "id": "s90",
+   "id": "s83",
    "headline": "Saudi crude oil production drops in November, OPEC report says",
    "url": "https://www.investing.com/news/commodities-news/saudi-crude-oil-production-drops-in-november-opec-report-says-5085435",
    "source": "Investing.com",
@@ -2477,7 +2672,7 @@
    "first_seen": "2026-12-14T14:03:48Z",
    "desk": "markets",
    "score": 4.4,
-   "rank": 3.86,
+   "rank": 3.83,
    "lang": "en",
    "teaser": "",
    "urls": [
@@ -2494,73 +2689,7 @@
    ]
   },
   {
-   "id": "s22",
-   "headline": "Hospital struck in Taiz as fighting intensifies across Yemen",
-   "url": "https://www.aljazeera.com/news/2026/12/14/hospital-struck-in-taiz-as-fighting-intensifies-across-yemen?traffic_source=rss",
-   "source": "Al Jazeera",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-14T11:48:32Z",
-   "first_seen": "2026-12-14T11:48:32Z",
-   "desk": "politics",
-   "score": 4.82,
-   "rank": 3.84,
-   "lang": "en",
-   "teaser": "Local officials blame Houthi attacks for civilian casualties, attack on amputee centre at al-Thawra General Hospital.",
-   "urls": [
-    "https://www.aljazeera.com/news/2026/12/14/hospital-struck-in-taiz-as-fighting-intensifies-across-yemen?traffic_source=rss"
-   ],
-   "tokens": [
-    "across",
-    "fighting",
-    "hospital",
-    "intensifie",
-    "struck",
-    "taiz",
-    "yemen"
-   ]
-  },
-  {
-   "id": "s48",
-   "headline": "Aston Martin F1 team ends relationship with company making Israeli attack drone",
-   "url": "https://news.sky.com/story/aston-martin-f1-team-ends-relationship-with-ondas-inc-company-making-israeli-attack-drone-13623581",
-   "source": "Sky News",
-   "sources": [
-    "Sky News",
-    "The National"
-   ],
-   "n_sources": 2,
-   "time": "2026-12-14T03:16:16Z",
-   "first_seen": "2026-12-14T01:33:00Z",
-   "desk": "politics",
-   "score": 6.94,
-   "rank": 3.82,
-   "lang": "en",
-   "teaser": "The Aston Martin Formula One team has ended a partnership with a company building Israel's next-generation military tactical attack drones.",
-   "urls": [
-    "https://news.sky.com/story/aston-martin-f1-team-ends-relationship-with-ondas-inc-company-making-israeli-attack-drone-13623581",
-    "https://www.thenationalnews.com/sport/f1/2026/12/14/aston-martin-f1-team-ends-relationship-with-israeli-attack-drone-maker-ondas-inc/"
-   ],
-   "tokens": [
-    "aston",
-    "attack",
-    "company",
-    "drone",
-    "end",
-    "inc",
-    "israel",
-    "maker",
-    "making",
-    "martin",
-    "onda",
-    "relationship",
-    "team"
-   ]
-  },
-  {
-   "id": "s111",
+   "id": "s109",
    "headline": "Factory quotes: Lower beef price offers edge up despite talk of tough trade",
    "url": "https://www.agriland.ie/farming-news/factory-quotes-lower-beef-price-offers-edge-up-despite-talk-of-tough-trade/",
    "source": "Agriland",
@@ -2572,7 +2701,7 @@
    "first_seen": "2026-12-14T14:15:00Z",
    "desk": "markets",
    "score": 4.32,
-   "rank": 3.82,
+   "rank": 3.79,
    "lang": "en",
    "teaser": "This week’s factory quotes have seen some of the lower beef price offers from last week edge up while the higher price offers from last week have held. Some procurement bosses are giving very pessimistic soundings on the trade this week but, despite all the negative talk, the…",
    "urls": [
@@ -2593,247 +2722,7 @@
    ]
   },
   {
-   "id": "s70",
-   "headline": "Oil prices rise from four-month low over supply concerns amid escalating Hormuz attacks",
-   "url": "https://www.thenationalnews.com/business/energy/2026/12/14/oil-prices-today-hormuz-attacks/",
-   "source": "The National",
-   "sources": [
-    "The National"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-14T08:40:41Z",
-   "first_seen": "2026-12-14T08:40:41Z",
-   "desk": "blacksea",
-   "score": 5.4,
-   "rank": 3.76,
-   "lang": "en",
-   "teaser": "",
-   "urls": [
-    "https://www.thenationalnews.com/business/energy/2026/12/14/oil-prices-today-hormuz-attacks/"
-   ],
-   "tokens": [
-    "attack",
-    "concern",
-    "escalating",
-    "four",
-    "hormuz",
-    "low",
-    "oil",
-    "price",
-    "rise",
-    "supply"
-   ]
-  },
-  {
-   "id": "s21",
-   "headline": "Why has Iran struck Kuwait’s airbase again?",
-   "url": "https://www.aljazeera.com/news/2026/12/14/why-has-iran-struck-kuwaits-airbase-again?traffic_source=rss",
-   "source": "Al Jazeera",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-14T10:38:50Z",
-   "first_seen": "2026-12-14T10:38:50Z",
-   "desk": "politics",
-   "score": 4.82,
-   "rank": 3.65,
-   "lang": "en",
-   "teaser": "Tehran is targeting US military infrastructure to disrupt efforts to bypass its restrictions on Hormuz, experts say.",
-   "urls": [
-    "https://www.aljazeera.com/news/2026/12/14/why-has-iran-struck-kuwaits-airbase-again?traffic_source=rss"
-   ],
-   "tokens": [
-    "again",
-    "airbase",
-    "iran",
-    "kuwait",
-    "struck"
-   ]
-  },
-  {
-   "id": "s68",
-   "headline": "Dozens killed in Saudi strike on detention facility in Yemen, Houthi-run agency says",
-   "url": "https://www.investing.com/news/commodities-news/dozens-killed-in-saudi-strike-on-detention-facility-in-yemen-houthirun-agency-says-5084508",
-   "source": "Investing.com",
-   "sources": [
-    "Investing.com"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-14T07:36:41Z",
-   "first_seen": "2026-12-14T07:36:41Z",
-   "desk": "blacksea",
-   "score": 5.4,
-   "rank": 3.59,
-   "lang": "en",
-   "teaser": "",
-   "urls": [
-    "https://www.investing.com/news/commodities-news/dozens-killed-in-saudi-strike-on-detention-facility-in-yemen-houthirun-agency-says-5084508"
-   ],
-   "tokens": [
-    "agency",
-    "detention",
-    "dozen",
-    "facility",
-    "houthi",
-    "killed",
-    "run",
-    "saudi",
-    "strike",
-    "yemen"
-   ]
-  },
-  {
-   "id": "s102",
-   "headline": "Strip tillage boasts fertilizer savings while boosting soil health",
-   "url": "https://www.farmprogress.com/soil-health/strip-tillage-boasts-fertilizer-savings-while-boosting-soil-health",
-   "source": "Farm Progress",
-   "sources": [
-    "Farm Progress"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-14T08:00:00Z",
-   "first_seen": "2026-12-14T08:00:00Z",
-   "desk": "markets",
-   "score": 5.26,
-   "rank": 3.55,
-   "lang": "en",
-   "teaser": "See how you can maximize fertility inputs while protecting soil with this method of reduced tillage.",
-   "urls": [
-    "https://www.farmprogress.com/soil-health/strip-tillage-boasts-fertilizer-savings-while-boosting-soil-health"
-   ],
-   "tokens": [
-    "boast",
-    "boosting",
-    "fertilizer",
-    "health",
-    "saving",
-    "soil",
-    "strip",
-    "tillage",
-    "while"
-   ]
-  },
-  {
-   "id": "s84",
-   "headline": "Land Forces deploying helicopters to counter Russian Shahed drones",
-   "url": "https://www.ukrinform.net/rubric-ato/4195031-land-forces-deploying-helicopters-to-counter-russian-shahed-drones.html",
-   "source": "Ukrinform",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-14T12:00:00Z",
-   "first_seen": "2026-12-14T12:00:00Z",
-   "desk": "politics",
-   "score": 4.4,
-   "rank": 3.53,
-   "lang": "en",
-   "teaser": "The Ukrainian Land Forces are deploying army aviation helicopters to counter Russian attack drones, including Shaheds. This mission has gradually evolved into a separate component of the aviation's combat operations.",
-   "urls": [
-    "https://www.ukrinform.net/rubric-ato/4195031-land-forces-deploying-helicopters-to-counter-russian-shahed-drones.html"
-   ],
-   "tokens": [
-    "counter",
-    "deploying",
-    "drone",
-    "force",
-    "helicopter",
-    "land",
-    "russia",
-    "shahed"
-   ]
-  },
-  {
-   "id": "s61",
-   "headline": "Malting barley exports surge in Oct, feed, sorghum drop",
-   "url": "https://www.graincentral.com/markets/malting-barley-exports-surge-in-oct-feed-sorghum-drop/",
-   "source": "Grain Central",
-   "sources": [
-    "Grain Central"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-14T04:11:16Z",
-   "first_seen": "2026-12-14T04:11:16Z",
-   "desk": "markets",
-   "score": 6.1,
-   "rank": 3.49,
-   "lang": "en",
-   "teaser": "Australia exported 286,638t of barley and 69,151t of sorghum in Oct, with malting barley exports up, but sorghum and feed barley exports down from Sep totals.",
-   "urls": [
-    "https://www.graincentral.com/markets/malting-barley-exports-surge-in-oct-feed-sorghum-drop/"
-   ],
-   "tokens": [
-    "barley",
-    "drop",
-    "export",
-    "feed",
-    "malting",
-    "oct",
-    "sorghum",
-    "surge"
-   ]
-  },
-  {
-   "id": "s78",
-   "headline": "Oil ticks higher after hitting 4-mth lows as oversupply concerns dominate",
-   "url": "https://www.hellenicshippingnews.com/oil-ticks-higher-after-hitting-4-mth-lows-as-oversupply-concerns-dominate/",
-   "source": "Hellenic Shipping News",
-   "sources": [
-    "Hellenic Shipping News"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-14T11:00:27Z",
-   "first_seen": "2026-12-14T11:00:27Z",
-   "desk": "markets",
-   "score": 4.5,
-   "rank": 3.46,
-   "lang": "en",
-   "teaser": "Oil prices edged higher in Asian trading on Monday after falling to four-month lows in the previous session, as investors weighed escalating tensions in the Middle East against expectations of a growing global supply surplus. As of 01:46 ET (06:46 GMT), Brent Oil Futures…",
-   "urls": [
-    "https://www.hellenicshippingnews.com/oil-ticks-higher-after-hitting-4-mth-lows-as-oversupply-concerns-dominate/"
-   ],
-   "tokens": [
-    "concern",
-    "dominate",
-    "higher",
-    "hitting",
-    "low",
-    "mth",
-    "oil",
-    "oversupply",
-    "tick"
-   ]
-  },
-  {
-   "id": "s74",
-   "headline": "Oil Steadies Above Four-month Lows",
-   "url": "https://www.nasdaq.com/articles/oil-steadies-above-four-month-lows",
-   "source": "Nasdaq",
-   "sources": [
-    "Nasdaq"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-14T09:35:37Z",
-   "first_seen": "2026-12-14T09:35:37Z",
-   "desk": "markets",
-   "score": 4.75,
-   "rank": 3.44,
-   "lang": "en",
-   "teaser": "(RTTNews) - Oil prices edged higher on Monday after falling sharply to reach close to four-month lows last week on rising concerns over a global supply glut.",
-   "urls": [
-    "https://www.nasdaq.com/articles/oil-steadies-above-four-month-lows"
-   ],
-   "tokens": [
-    "above",
-    "four",
-    "low",
-    "oil",
-    "steadie"
-   ]
-  },
-  {
-   "id": "s65",
+   "id": "s58",
    "headline": "Russian attack damages over ten houses, power line in Uman, two people injured",
    "url": "https://www.ukrinform.net/rubric-ato/4194905-russian-attack-damages-over-ten-houses-power-line-in-uman-two-people-injured.html",
    "source": "Ukrinform",
@@ -2844,8 +2733,8 @@
    "time": "2026-12-14T06:28:00Z",
    "first_seen": "2026-12-14T06:28:00Z",
    "desk": "politics",
-   "score": 5.4,
-   "rank": 3.41,
+   "score": 5.9,
+   "rank": 3.7,
    "lang": "en",
    "teaser": "Two elderly people were injured in a Russian attack on the city of Uman in the Cherkasy region.",
    "urls": [
@@ -2866,7 +2755,38 @@
    ]
   },
   {
-   "id": "s63",
+   "id": "s30",
+   "headline": "Boeing unveils order for up to 20 jets on the eve of U.S.-Vietnam trade pact",
+   "url": "https://www.cnbc.com/2026/12/14/boeing-777x-jet-order-us-vietnam.html",
+   "source": "CNBC",
+   "sources": [
+    "CNBC"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-14T03:13:05Z",
+   "first_seen": "2026-12-14T03:13:05Z",
+   "desk": "politics",
+   "score": 6.68,
+   "rank": 3.64,
+   "lang": "en",
+   "teaser": "Sun PhuQuoc Airways ordered up to 20 Boeing 777-9 jets ahead of the expected signing of a U.S.-Vietnam trade agreement.",
+   "urls": [
+    "https://www.cnbc.com/2026/12/14/boeing-777x-jet-order-us-vietnam.html"
+   ],
+   "tokens": [
+    "boeing",
+    "eve",
+    "jet",
+    "order",
+    "pact",
+    "trade",
+    "u.s",
+    "unveil",
+    "vietnam"
+   ]
+  },
+  {
+   "id": "s56",
    "headline": "Russia's war casualty toll in Ukraine up by 2,711 over past day",
    "url": "https://www.ukrinform.net/rubric-ato/4194899-russias-war-casualty-toll-in-ukraine-up-by-2711-over-past-day.html",
    "source": "Ukrinform",
@@ -2877,8 +2797,8 @@
    "time": "2026-12-14T06:07:00Z",
    "first_seen": "2026-12-14T06:07:00Z",
    "desk": "politics",
-   "score": 5.4,
-   "rank": 3.36,
+   "score": 5.9,
+   "rank": 3.64,
    "lang": "en",
    "teaser": "Russia's total combat losses since the start of its full-scale invasion of Ukraine on February 24, 2022, have reached approximately 1,686,822 personnel as of December 14, 2026, including 2,711 troops killed or wounded over the past 24 hours.",
    "urls": [
@@ -2895,7 +2815,126 @@
    ]
   },
   {
-   "id": "s62",
+   "id": "s100",
+   "headline": "Strip tillage boasts fertilizer savings while boosting soil health",
+   "url": "https://www.farmprogress.com/soil-health/strip-tillage-boasts-fertilizer-savings-while-boosting-soil-health",
+   "source": "Farm Progress",
+   "sources": [
+    "Farm Progress"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-14T08:00:00Z",
+   "first_seen": "2026-12-14T08:00:00Z",
+   "desk": "markets",
+   "score": 5.26,
+   "rank": 3.52,
+   "lang": "en",
+   "teaser": "See how you can maximize fertility inputs while protecting soil with this method of reduced tillage.",
+   "urls": [
+    "https://www.farmprogress.com/soil-health/strip-tillage-boasts-fertilizer-savings-while-boosting-soil-health"
+   ],
+   "tokens": [
+    "boast",
+    "boosting",
+    "fertilizer",
+    "health",
+    "saving",
+    "soil",
+    "strip",
+    "tillage",
+    "while"
+   ]
+  },
+  {
+   "id": "s54",
+   "headline": "Malting barley exports surge in Oct, feed, sorghum drop",
+   "url": "https://www.graincentral.com/markets/malting-barley-exports-surge-in-oct-feed-sorghum-drop/",
+   "source": "Grain Central",
+   "sources": [
+    "Grain Central"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-14T04:11:16Z",
+   "first_seen": "2026-12-14T04:11:16Z",
+   "desk": "markets",
+   "score": 6.1,
+   "rank": 3.46,
+   "lang": "en",
+   "teaser": "Australia exported 286,638t of barley and 69,151t of sorghum in Oct, with malting barley exports up, but sorghum and feed barley exports down from Sep totals.",
+   "urls": [
+    "https://www.graincentral.com/markets/malting-barley-exports-surge-in-oct-feed-sorghum-drop/"
+   ],
+   "tokens": [
+    "barley",
+    "drop",
+    "export",
+    "feed",
+    "malting",
+    "oct",
+    "sorghum",
+    "surge"
+   ]
+  },
+  {
+   "id": "s71",
+   "headline": "Oil ticks higher after hitting 4-mth lows as oversupply concerns dominate",
+   "url": "https://www.hellenicshippingnews.com/oil-ticks-higher-after-hitting-4-mth-lows-as-oversupply-concerns-dominate/",
+   "source": "Hellenic Shipping News",
+   "sources": [
+    "Hellenic Shipping News"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-14T11:00:27Z",
+   "first_seen": "2026-12-14T11:00:27Z",
+   "desk": "markets",
+   "score": 4.5,
+   "rank": 3.43,
+   "lang": "en",
+   "teaser": "Oil prices edged higher in Asian trading on Monday after falling to four-month lows in the previous session, as investors weighed escalating tensions in the Middle East against expectations of a growing global supply surplus. As of 01:46 ET (06:46 GMT), Brent Oil Futures…",
+   "urls": [
+    "https://www.hellenicshippingnews.com/oil-ticks-higher-after-hitting-4-mth-lows-as-oversupply-concerns-dominate/"
+   ],
+   "tokens": [
+    "concern",
+    "dominate",
+    "higher",
+    "hitting",
+    "low",
+    "mth",
+    "oil",
+    "oversupply",
+    "tick"
+   ]
+  },
+  {
+   "id": "s67",
+   "headline": "Oil Steadies Above Four-month Lows",
+   "url": "https://www.nasdaq.com/articles/oil-steadies-above-four-month-lows",
+   "source": "Nasdaq",
+   "sources": [
+    "Nasdaq"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-14T09:35:37Z",
+   "first_seen": "2026-12-14T09:35:37Z",
+   "desk": "markets",
+   "score": 4.75,
+   "rank": 3.41,
+   "lang": "en",
+   "teaser": "(RTTNews) - Oil prices edged higher on Monday after falling sharply to reach close to four-month lows last week on rising concerns over a global supply glut.",
+   "urls": [
+    "https://www.nasdaq.com/articles/oil-steadies-above-four-month-lows"
+   ],
+   "tokens": [
+    "above",
+    "four",
+    "low",
+    "oil",
+    "steadie"
+   ]
+  },
+  {
+   "id": "s55",
    "headline": "ACSA, USDA peg Australian cotton crop at 3.5Mb plus",
    "url": "https://www.graincentral.com/news/acsa-usda-peg-australian-cotton-crop-at-3-5mb-plus/",
    "source": "Grain Central",
@@ -2907,7 +2946,7 @@
    "first_seen": "2026-12-14T05:19:07Z",
    "desk": "markets",
    "score": 5.4,
-   "rank": 3.25,
+   "rank": 3.22,
    "lang": "en",
    "teaser": "ACSA has lifted its estimate for the Australian cotton crop now in the ground to more than 3.5M bales, while USDA last week lifted its to 3.7Mb.",
    "urls": [
@@ -2925,7 +2964,38 @@
    ]
   },
   {
-   "id": "s59",
+   "id": "s60",
+   "headline": "Air defences shoot down 93 Russian drones targeting Ukraine since evening",
+   "url": "https://www.ukrinform.net/rubric-ato/4194919-air-defences-shoot-down-93-russian-drones-targeting-ukraine-since-evening.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-14T07:35:00Z",
+   "first_seen": "2026-12-14T07:35:00Z",
+   "desk": "politics",
+   "score": 4.9,
+   "rank": 3.22,
+   "lang": "en",
+   "teaser": "Air defence forces have shot down 93 drones used by Russian invaders to attack Ukraine since the evening of 13 December.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-ato/4194919-air-defences-shoot-down-93-russian-drones-targeting-ukraine-since-evening.html"
+   ],
+   "tokens": [
+    "air",
+    "defence",
+    "drone",
+    "evening",
+    "russia",
+    "shoot",
+    "since",
+    "targeting",
+    "ukraine"
+   ]
+  },
+  {
+   "id": "s52",
    "headline": "Middle East latest: Iran claims four tankers ablaze in Strait of Hormuz after hitting mines",
    "url": "https://www.thenationalnews.com/news/mena/2026/12/14/live-latest-kuwait-drone-iran-war/",
    "source": "The National",
@@ -2937,7 +3007,7 @@
    "first_seen": "2026-12-14T03:12:14Z",
    "desk": "blacksea",
    "score": 5.9,
-   "rank": 3.24,
+   "rank": 3.21,
    "lang": "en",
    "teaser": "",
    "urls": [
@@ -2958,7 +3028,7 @@
    ]
   },
   {
-   "id": "s110",
+   "id": "s108",
    "headline": "Iraq Vows to Stay in OPEC as It Pushes for Higher Oil Production",
    "url": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Vows-to-Stay-in-OPEC-as-It-Pushes-for-Higher-Oil-Production.html",
    "source": "OilPrice.com",
@@ -2970,7 +3040,7 @@
    "first_seen": "2026-12-14T09:15:00Z",
    "desk": "markets",
    "score": 4.47,
-   "rank": 3.19,
+   "rank": 3.16,
    "lang": "en",
    "teaser": "Iraq has no plans to quit OPEC although it will aim to boost its exports of crude oil, the country’s oil minister said over the weekend. “The organization serves our interests, and we will remain under its umbrella,” Basim Mohammed Khudair said, as quoted by Bloomberg. It will…",
    "urls": [
@@ -2988,151 +3058,7 @@
    ]
   },
   {
-   "id": "s69",
-   "headline": "Could Brent oil find an $80 floor despite the selloff?",
-   "url": "https://www.investing.com/news/commodities-news/could-brent-oil-find-an-80-floor-despite-the-selloff-5084601",
-   "source": "Investing.com",
-   "sources": [
-    "Investing.com"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-14T08:28:01Z",
-   "first_seen": "2026-12-14T08:28:01Z",
-   "desk": "markets",
-   "score": 4.4,
-   "rank": 3.03,
-   "lang": "en",
-   "teaser": "",
-   "urls": [
-    "https://www.investing.com/news/commodities-news/could-brent-oil-find-an-80-floor-despite-the-selloff-5084601"
-   ],
-   "tokens": [
-    "brent",
-    "despite",
-    "find",
-    "floor",
-    "oil",
-    "selloff"
-   ]
-  },
-  {
-   "id": "s100",
-   "headline": "Pork industry angst grows as price outlook worsens",
-   "url": "https://www.farmprogress.com/hog-and-pork-news/pork-industry-angst-grows-as-price-outlook-worsens",
-   "source": "Farm Progress",
-   "sources": [
-    "Farm Progress"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-14T08:00:00Z",
-   "first_seen": "2026-12-14T08:00:00Z",
-   "desk": "markets",
-   "score": 4.46,
-   "rank": 3.01,
-   "lang": "en",
-   "teaser": "Hog Outlook: Low prices and rising producer frustration are putting fresh pressure on the U.S. pork industry heading into the year ahead despite partial export recovery.",
-   "urls": [
-    "https://www.farmprogress.com/hog-and-pork-news/pork-industry-angst-grows-as-price-outlook-worsens"
-   ],
-   "tokens": [
-    "angst",
-    "grow",
-    "industry",
-    "outlook",
-    "pork",
-    "price",
-    "worsen"
-   ]
-  },
-  {
-   "id": "s64",
-   "headline": "Pulse Update: Weak dollar bolsters markets",
-   "url": "https://www.graincentral.com/news/pulse-update-weak-dollar-bolsters-markets/",
-   "source": "Grain Central",
-   "sources": [
-    "Grain Central"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-14T06:19:23Z",
-   "first_seen": "2026-12-14T06:19:23Z",
-   "desk": "markets",
-   "score": 4.75,
-   "rank": 2.98,
-   "lang": "en",
-   "teaser": "The weaker AUD is supporting export values for chickpeas, faba beans and lentil markets as the national pulse harvest sails past the halfway mark.",
-   "urls": [
-    "https://www.graincentral.com/news/pulse-update-weak-dollar-bolsters-markets/"
-   ],
-   "tokens": [
-    "bolster",
-    "dollar",
-    "market",
-    "pulse",
-    "weak"
-   ]
-  },
-  {
-   "id": "s109",
-   "headline": "Whey protein prices drop but demand for dairy remains",
-   "url": "https://www.agriland.ie/farming-news/whey-protein-prices-drop-but-demand-for-dairy-remains/",
-   "source": "Agriland",
-   "sources": [
-    "Agriland"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-14T08:30:00Z",
-   "first_seen": "2026-12-14T08:30:00Z",
-   "desk": "markets",
-   "score": 4.32,
-   "rank": 2.98,
-   "lang": "en",
-   "teaser": "European whey protein concentrate (WPC80) prices have fallen by nearly 50% from their 2026 peak. However, new analysis from DCA Market Intelligence suggests that the correction reflects changing purchasing behaviour rather than weakening demand for dairy proteins. DCA Market…",
-   "urls": [
-    "https://www.agriland.ie/farming-news/whey-protein-prices-drop-but-demand-for-dairy-remains/"
-   ],
-   "tokens": [
-    "dairy",
-    "demand",
-    "drop",
-    "price",
-    "protein",
-    "remain",
-    "whey"
-   ]
-  },
-  {
-   "id": "s67",
-   "headline": "Air defences shoot down 93 Russian drones targeting Ukraine since evening",
-   "url": "https://www.ukrinform.net/rubric-ato/4194919-air-defences-shoot-down-93-russian-drones-targeting-ukraine-since-evening.html",
-   "source": "Ukrinform",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-14T07:35:00Z",
-   "first_seen": "2026-12-14T07:35:00Z",
-   "desk": "politics",
-   "score": 4.4,
-   "rank": 2.92,
-   "lang": "en",
-   "teaser": "Air defence forces have shot down 93 drones used by Russian invaders to attack Ukraine since the evening of 13 December.",
-   "urls": [
-    "https://www.ukrinform.net/rubric-ato/4194919-air-defences-shoot-down-93-russian-drones-targeting-ukraine-since-evening.html"
-   ],
-   "tokens": [
-    "air",
-    "defence",
-    "drone",
-    "evening",
-    "russia",
-    "shoot",
-    "since",
-    "targeting",
-    "ukraine"
-   ]
-  },
-  {
-   "id": "s47",
+   "id": "s43",
    "headline": "UK says 'highly likely' Russia will intensify war in Ukraine and ramp up attacks on Europe",
    "url": "https://news.sky.com/story/uk-says-highly-likely-russia-will-intensify-war-in-ukraine-and-ramp-up-attacks-on-europe-13623561",
    "source": "Sky News",
@@ -3143,8 +3069,8 @@
    "time": "2026-12-13T22:20:00Z",
    "first_seen": "2026-12-13T22:20:00Z",
    "desk": "politics",
-   "score": 6.54,
-   "rank": 2.91,
+   "score": 7.04,
+   "rank": 3.1,
    "lang": "en",
    "teaser": "Russia is \"highly likely\" to intensify its war in Ukraine next year and will \"probably\" launch increasingly aggressive cyber hacks, sabotage and other attacks against the UK and fellow NATO allies, according to newly declassified British intelligence.",
    "urls": [
@@ -3164,7 +3090,64 @@
    ]
   },
   {
-   "id": "s35",
+   "id": "s62",
+   "headline": "Could Brent oil find an $80 floor despite the selloff?",
+   "url": "https://www.investing.com/news/commodities-news/could-brent-oil-find-an-80-floor-despite-the-selloff-5084601",
+   "source": "Investing.com",
+   "sources": [
+    "Investing.com"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-14T08:28:01Z",
+   "first_seen": "2026-12-14T08:28:01Z",
+   "desk": "markets",
+   "score": 4.4,
+   "rank": 3.01,
+   "lang": "en",
+   "teaser": "",
+   "urls": [
+    "https://www.investing.com/news/commodities-news/could-brent-oil-find-an-80-floor-despite-the-selloff-5084601"
+   ],
+   "tokens": [
+    "brent",
+    "despite",
+    "find",
+    "floor",
+    "oil",
+    "selloff"
+   ]
+  },
+  {
+   "id": "s98",
+   "headline": "Pork industry angst grows as price outlook worsens",
+   "url": "https://www.farmprogress.com/hog-and-pork-news/pork-industry-angst-grows-as-price-outlook-worsens",
+   "source": "Farm Progress",
+   "sources": [
+    "Farm Progress"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-14T08:00:00Z",
+   "first_seen": "2026-12-14T08:00:00Z",
+   "desk": "markets",
+   "score": 4.46,
+   "rank": 2.99,
+   "lang": "en",
+   "teaser": "Hog Outlook: Low prices and rising producer frustration are putting fresh pressure on the U.S. pork industry heading into the year ahead despite partial export recovery.",
+   "urls": [
+    "https://www.farmprogress.com/hog-and-pork-news/pork-industry-angst-grows-as-price-outlook-worsens"
+   ],
+   "tokens": [
+    "angst",
+    "grow",
+    "industry",
+    "outlook",
+    "pork",
+    "price",
+    "worsen"
+   ]
+  },
+  {
+   "id": "s31",
    "headline": "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
    "url": "https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html",
    "source": "CNBC",
@@ -3175,8 +3158,8 @@
    "time": "2026-12-14T04:25:20Z",
    "first_seen": "2026-12-14T04:25:20Z",
    "desk": "politics",
-   "score": 4.68,
-   "rank": 2.71,
+   "score": 5.18,
+   "rank": 2.97,
    "lang": "en",
    "teaser": "Trump's remarks put the next phase of the war, now in its tenth month, at the center of a fight over the annual U.S. defense bill.",
    "urls": [
@@ -3193,6 +3176,62 @@
   },
   {
    "id": "s57",
+   "headline": "Pulse Update: Weak dollar bolsters markets",
+   "url": "https://www.graincentral.com/news/pulse-update-weak-dollar-bolsters-markets/",
+   "source": "Grain Central",
+   "sources": [
+    "Grain Central"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-14T06:19:23Z",
+   "first_seen": "2026-12-14T06:19:23Z",
+   "desk": "markets",
+   "score": 4.75,
+   "rank": 2.96,
+   "lang": "en",
+   "teaser": "The weaker AUD is supporting export values for chickpeas, faba beans and lentil markets as the national pulse harvest sails past the halfway mark.",
+   "urls": [
+    "https://www.graincentral.com/news/pulse-update-weak-dollar-bolsters-markets/"
+   ],
+   "tokens": [
+    "bolster",
+    "dollar",
+    "market",
+    "pulse",
+    "weak"
+   ]
+  },
+  {
+   "id": "s107",
+   "headline": "Whey protein prices drop but demand for dairy remains",
+   "url": "https://www.agriland.ie/farming-news/whey-protein-prices-drop-but-demand-for-dairy-remains/",
+   "source": "Agriland",
+   "sources": [
+    "Agriland"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-14T08:30:00Z",
+   "first_seen": "2026-12-14T08:30:00Z",
+   "desk": "markets",
+   "score": 4.32,
+   "rank": 2.96,
+   "lang": "en",
+   "teaser": "European whey protein concentrate (WPC80) prices have fallen by nearly 50% from their 2026 peak. However, new analysis from DCA Market Intelligence suggests that the correction reflects changing purchasing behaviour rather than weakening demand for dairy proteins. DCA Market…",
+   "urls": [
+    "https://www.agriland.ie/farming-news/whey-protein-prices-drop-but-demand-for-dairy-remains/"
+   ],
+   "tokens": [
+    "dairy",
+    "demand",
+    "drop",
+    "price",
+    "protein",
+    "remain",
+    "whey"
+   ]
+  },
+  {
+   "id": "s50",
    "headline": "CEO of Russia's sanctioned sovereign wealth fund positive on Ukraine talks and Trump plan",
    "url": "https://www.thenationalnews.com/news/us/2026/12/13/russia-wealth-fund-i20-ukraine-g20/",
    "source": "The National",
@@ -3203,8 +3242,8 @@
    "time": "2026-12-13T20:49:29Z",
    "first_seen": "2026-12-13T20:49:29Z",
    "desk": "politics",
-   "score": 6.4,
-   "rank": 2.66,
+   "score": 6.9,
+   "rank": 2.85,
    "lang": "en",
    "teaser": "",
    "urls": [
@@ -3225,7 +3264,7 @@
    ]
   },
   {
-   "id": "s108",
+   "id": "s106",
    "headline": "Total number of cattle in Britain down almost 1% on last year",
    "url": "https://www.agriland.ie/farming-news/total-number-of-cattle-in-britain-down-almost-1-on-last-year/",
    "source": "Agriland",
@@ -3237,7 +3276,7 @@
    "first_seen": "2026-12-14T06:00:00Z",
    "desk": "markets",
    "score": 4.12,
-   "rank": 2.55,
+   "rank": 2.53,
    "lang": "en",
    "teaser": "The total number of cattle in Britain as of October 1 this year stood at 7.59 million head, down 0.9% or over 67,000 head on last year. According to the Agriculture and Horticulture Development Board (AHDB), there are now some signs of stabilisation appearing in prime cattle…",
    "urls": [
@@ -3250,70 +3289,8 @@
     "number",
     "total"
    ]
-  },
-  {
-   "id": "s32",
-   "headline": "Nigerian opposition leader Atiku decries alleged attack on campaign",
-   "url": "https://www.dw.com/en/nigerian-opposition-leader-atiku-decries-alleged-attack-on-campaign/a-80213370?maca=en-rss-en-all-1573-rdf",
-   "source": "DW",
-   "sources": [
-    "DW"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-13T17:22:00Z",
-   "first_seen": "2026-12-13T17:22:00Z",
-   "desk": "politics",
-   "score": 5.68,
-   "rank": 2.03,
-   "lang": "en",
-   "teaser": "Atiku Abubakar's ADC party said there was a \"calculated assassination\" attempt prior to the rally in Rivers state, but local police have rejected the claims.",
-   "urls": [
-    "https://www.dw.com/en/nigerian-opposition-leader-atiku-decries-alleged-attack-on-campaign/a-80213370?maca=en-rss-en-all-1573-rdf"
-   ],
-   "tokens": [
-    "alleged",
-    "atiku",
-    "attack",
-    "campaign",
-    "decrie",
-    "leader",
-    "nigerian",
-    "opposition"
-   ]
-  },
-  {
-   "id": "s56",
-   "headline": "Syria makes ‘big ISIS catch’ as group steps up attacks against post Assad-state",
-   "url": "https://www.thenationalnews.com/news/mena/2026/12/13/syria-makes-big-isis-catch-as-group-steps-up-attacks-against-post-assad-state/",
-   "source": "The National",
-   "sources": [
-    "The National"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-13T17:28:28Z",
-   "first_seen": "2026-12-13T17:28:28Z",
-   "desk": "politics",
-   "score": 5.4,
-   "rank": 1.94,
-   "lang": "en",
-   "teaser": "",
-   "urls": [
-    "https://www.thenationalnews.com/news/mena/2026/12/13/syria-makes-big-isis-catch-as-group-steps-up-attacks-against-post-assad-state/"
-   ],
-   "tokens": [
-    "assad",
-    "attack",
-    "big",
-    "catch",
-    "group",
-    "isi",
-    "post",
-    "state",
-    "step",
-    "syria"
-   ]
   }
  ],
- "feeds_ok": 42,
- "feeds_total": 43
+ "feeds_ok": 48,
+ "feeds_total": 51
 }
