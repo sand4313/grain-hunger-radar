@@ -10,7 +10,7 @@
     "worldbank": "ok",
     "fao": "ok",
     "portwatch": "ok",
-    "news": "failed: RuntimeError: GDELT: Your query was too short or too long.\n",
+    "news": "failed: RuntimeError: GDELT: HTTP 429",
     "minagro": "ok (showing figures to 2026-12-04)",
     "fx_history": "ok",
     "reliefweb": "ok",

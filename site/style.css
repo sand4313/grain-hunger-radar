@@ -167,6 +167,6 @@ tr.hl td{background:var(--inset);font-weight:700}
 @media (max-width:640px){
   .mast .wrap{gap:8px 10px;padding-top:10px}
   .brand{order:1}.mastlink{order:2;margin-left:auto;min-height:38px;padding:0 14px}
-  .pages{order:3;width:100%}.asof{display:none}
+  .pages{order:3;width:100%;gap:2px;font-size:14px}.pages a{padding:7px 11px}.asof{display:none}
   h2{font-size:24px}.bsbanner h2{font-size:24px}.big{font-size:52px}
 }
