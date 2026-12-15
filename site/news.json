@@ -1,8 +1,24 @@
 {
- "date": "2026-12-14",
- "updated": "2026-12-14T17:27:21Z",
+ "date": "2026-12-15",
+ "updated": "2026-12-15T13:24:03Z",
  "lead": [],
  "top": [
+  {
+   "headline": "US, Vietnam Set for Trade Deal as Hanoi Aims to Avert 35% Tariff",
+   "what": "",
+   "why": "",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-14/us-vietnam-trade-deal-trump-washington-hanoi-aims-to-avert-tariff",
+   "sources": [
+    "Bloomberg",
+    "BBC",
+    "DW",
+    "Nikkei Asia",
+    "Daily Sabah"
+   ],
+   "n_sources": 5,
+   "desk": "politics",
+   "time": "2026-12-15T13:24:04Z"
+  },
   {
    "headline": "Russia Agrees to Another Holiday Ceasefire on Catholic Christmas",
    "what": "",
@@ -12,264 +28,301 @@
     "Bloomberg",
     "BBC",
     "France 24",
-    "DW"
+    "DW",
+    "Interfax-Ukraine"
    ],
-   "n_sources": 4,
+   "n_sources": 5,
    "desk": "politics",
-   "time": "2026-12-14T16:26:00Z"
+   "time": "2026-12-15T07:16:20Z"
   },
   {
-   "headline": "EU, UK sanction Russia over hybrid attacks",
+   "headline": "Where do corn and soybean markets stand?",
    "what": "",
    "why": "",
-   "url": "https://www.politico.eu/article/eu-uk-sanction-russia-hybrid-attacks/",
+   "url": "https://www.farmprogress.com/marketing/where-do-corn-and-soybean-markets-stand-",
    "sources": [
-    "Politico Europe"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-14T13:03:31Z"
-  },
-  {
-   "headline": "U.S. disputes Iran's claim that five oil tankers hit mines and caught fire in the Strait of Hormuz",
-   "what": "",
-   "why": "",
-   "url": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
-   "sources": [
-    "CNBC",
-    "gCaptain",
-    "OilPrice.com"
-   ],
-   "n_sources": 3,
-   "desk": "blacksea",
-   "time": "2026-12-14T10:30:00Z"
-  },
-  {
-   "headline": "Black Sea Drone Strikes Hit Two Ships Sailing Dark to Russia",
-   "what": "",
-   "why": "",
-   "url": "https://www.hellenicshippingnews.com/black-sea-drone-strikes-hit-two-ships-sailing-dark-to-russia/",
-   "sources": [
-    "Hellenic Shipping News"
-   ],
-   "n_sources": 1,
-   "desk": "blacksea",
-   "time": "2026-12-14T11:00:51Z"
-  },
-  {
-   "headline": "Crude Oil: Tariff Developments Roil Commodity Markets",
-   "what": "",
-   "why": "",
-   "url": "https://www.investing.com/analysis/crude-oil-tariff-developments-roil-commodity-markets-200664614",
-   "sources": [
-    "Investing.com"
+    "Farm Progress"
    ],
    "n_sources": 1,
    "desk": "markets",
-   "time": "2026-12-14T17:15:24Z"
+   "time": "2026-12-15T08:00:00Z"
+  },
+  {
+   "headline": "Global grain markets face pressure amid peak export season",
+   "what": "",
+   "why": "",
+   "url": "https://www.agriland.ie/farming-news/global-grain-markets-face-pressure-amid-peak-export-season/",
+   "sources": [
+    "Agriland"
+   ],
+   "n_sources": 1,
+   "desk": "markets",
+   "time": "2026-12-15T13:00:00Z"
+  },
+  {
+   "headline": "Second Qatari LNG Tanker Attacked in a Week as Gulf Shipping Risks Mount",
+   "what": "",
+   "why": "",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Second-Qatari-LNG-Tanker-Attacked-in-a-Week-as-Gulf-Shipping-Risks-Mount.html",
+   "sources": [
+    "OilPrice.com"
+   ],
+   "n_sources": 1,
+   "desk": "blacksea",
+   "time": "2026-12-15T11:00:00Z"
   }
  ],
  "desks": {
   "markets": [
    {
-    "headline": "UK cereal output hits lowest level in four decades",
+    "headline": "Oil Prices Hover Near Four-month Lows On Surplus Concerns",
     "what": "",
     "why": "",
-    "url": "https://www.agriland.ie/farming-news/uk-cereal-output-hits-lowest-level-in-four-decades/",
+    "url": "https://www.nasdaq.com/articles/oil-prices-hover-near-four-month-lows-surplus-concerns",
     "sources": [
-     "Agriland"
+     "The National",
+     "Nasdaq"
+    ],
+    "n_sources": 2,
+    "desk": "markets",
+    "time": "2026-12-15T09:34:25Z"
+   },
+   {
+    "headline": "Indonesian tofu and 'pentol' sellers bemoan soaring soybean, cassava prices",
+    "what": "",
+    "why": "",
+    "url": "https://asia.nikkei.com/economy/inflation/indonesian-tofu-and-pentol-sellers-bemoan-soaring-soybean-cassava-prices",
+    "sources": [
+     "Nikkei Asia"
     ],
     "n_sources": 1,
     "desk": "markets",
-    "time": "2026-12-14T15:00:00Z"
+    "time": "2026-12-15T13:24:04Z"
    },
    {
-    "headline": "State of Missouri sues fertilizer giants over costly farm inputs",
+    "headline": "Oil holds near 4-month lows as supply glut fears outweigh Middle East risks",
     "what": "",
     "why": "",
-    "url": "https://www.farmprogress.com/tv-and-radio/state-of-missouri-sues-fertilizer-giants-over-costly-farm-inputs",
+    "url": "https://www.hellenicshippingnews.com/oil-holds-near-4-month-lows-as-supply-glut-fears-outweigh-middle-east-risks/",
     "sources": [
-     "Farm Progress"
+     "Investing.com",
+     "Hellenic Shipping News"
     ],
-    "n_sources": 1,
+    "n_sources": 2,
     "desk": "markets",
-    "time": "2026-12-14T13:40:26Z"
+    "time": "2026-12-15T11:00:29Z"
    },
    {
-    "headline": "Soy Falls as Traders Watch G20 Summit for US-China Trade Clarity",
+    "headline": "Argentina wheat export finds strong demand",
     "what": "",
     "why": "",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-14/wheat-extends-drop-on-argentina-outlook-ukraine-holiday-truce",
-    "sources": [
-     "Bloomberg"
-    ],
-    "n_sources": 1,
-    "desk": "markets",
-    "time": "2026-12-14T05:03:38Z"
-   },
-   {
-    "headline": "A sip of tile water proves Iowa farmer's point about water quality",
-    "what": "",
-    "why": "",
-    "url": "https://www.farmprogress.com/management/a-sip-of-tile-water-proves-iowa-farmer-s-point-about-water-quality",
-    "sources": [
-     "Farm Progress"
-    ],
-    "n_sources": 1,
-    "desk": "markets",
-    "time": "2026-12-14T08:00:00Z"
-   },
-   {
-    "headline": "Malting barley exports surge in Oct, feed, sorghum drop",
-    "what": "",
-    "why": "",
-    "url": "https://www.graincentral.com/markets/malting-barley-exports-surge-in-oct-feed-sorghum-drop/",
+    "url": "https://www.graincentral.com/markets/argentina-wheat-export-finds-strong-demand/",
     "sources": [
      "Grain Central"
     ],
     "n_sources": 1,
     "desk": "markets",
-    "time": "2026-12-14T04:11:16Z"
+    "time": "2026-12-15T04:16:43Z"
+   },
+   {
+    "headline": "Rolling emerged soybeans, testing tech for canola, and drone-seeded clover",
+    "what": "",
+    "why": "",
+    "url": "https://www.realagriculture.com/2026/12/rolling-emerged-soybeans-testing-tech-for-canola-and-drone-seeded-clover-realag-radio-dec-14-26/",
+    "sources": [
+     "RealAgriculture"
+    ],
+    "n_sources": 1,
+    "desk": "markets",
+    "time": "2026-12-14T22:48:11Z"
+   },
+   {
+    "headline": "Corn and soybean prices have room to rally",
+    "what": "",
+    "why": "",
+    "url": "https://www.farmprogress.com/marketing/corn-and-soybean-prices-have-room-to-rally",
+    "sources": [
+     "Farm Progress"
+    ],
+    "n_sources": 1,
+    "desk": "markets",
+    "time": "2026-12-14T18:38:46Z"
    }
   ],
   "blacksea": [
    {
-    "headline": "Ukraine war threatens Black Sea trade as Russian territorial gains slow",
+    "headline": "Ukrainian Defense Forces strike oil pumping station in Russia’s Tambov region and radar in Crimea",
     "what": "",
     "why": "",
-    "url": "https://www.hellenicshippingnews.com/ukraine-war-threatens-black-sea-trade-as-russian-territorial-gains-slow/",
+    "url": "https://www.ukrinform.net/rubric-ato/4195432-ukrainian-defense-forces-strike-oil-pumping-station-in-russias-tambov-region-and-radar-in-crimea.html",
     "sources": [
-     "Hellenic Shipping News"
+     "Ukrinform"
     ],
     "n_sources": 1,
     "desk": "blacksea",
-    "time": "2026-12-14T11:00:49Z"
+    "time": "2026-12-15T12:10:00Z"
    },
    {
-    "headline": "IEA dims hopes for a 2027 oil supply rebound as tanker attacks threaten recovery",
+    "headline": "Fire breaks out in Krasnoperekopsk after series of strikes in Crimea, gunfire heard near Kerch",
     "what": "",
     "why": "",
-    "url": "https://www.hellenicshippingnews.com/iea-dims-hopes-for-a-2027-oil-supply-rebound-as-tanker-attacks-threaten-recovery/",
+    "url": "https://www.ukrinform.net/rubric-ato/4195339-fire-breaks-out-in-krasnoperekopsk-after-series-of-strikes-in-crimea-gunfire-heard-near-kerch-social-media.html",
     "sources": [
-     "Hellenic Shipping News"
+     "Ukrinform"
     ],
     "n_sources": 1,
     "desk": "blacksea",
-    "time": "2026-12-14T11:00:25Z"
+    "time": "2026-12-15T09:20:00Z"
    },
    {
-    "headline": "Three Turkish Freighters Hit by Drone Attacks in Black Sea",
+    "headline": "Product Tanker Burns After Suspected Drone-Boat Attack in Strait of Hormuz",
     "what": "",
     "why": "",
-    "url": "https://maritime-executive.com/article/three-turkish-freighters-hit-by-drone-attacks-in-black-sea",
+    "url": "https://maritime-executive.com/article/product-tanker-burns-after-suspected-drone-boat-attack-in-strait-of-hormuz",
     "sources": [
      "The Maritime Executive"
     ],
     "n_sources": 1,
     "desk": "blacksea",
-    "time": "2026-12-14T03:44:00Z"
+    "time": "2026-12-15T02:10:00Z"
    },
    {
-    "headline": "Scheduled Red Sea capacity is at nearly three quarters of pre-crisis levels, but don’t bank on the relief yet",
+    "headline": "Russians strike infrastructure in Odesa overnight",
     "what": "",
     "why": "",
-    "url": "https://www.hellenicshippingnews.com/scheduled-red-sea-capacity-is-at-nearly-three-quarters-of-pre-crisis-levels-but-dont-bank-on-the-relief-yet/",
+    "url": "https://www.ukrinform.net/rubric-ato/4195267-russians-strike-infrastructure-in-odesa-overnight.html",
     "sources": [
-     "Hellenic Shipping News"
+     "Ukrinform"
     ],
     "n_sources": 1,
     "desk": "blacksea",
-    "time": "2026-12-14T11:00:57Z"
+    "time": "2026-12-15T05:58:00Z"
    },
    {
-    "headline": "From the Black Sea to Hormuz, Romanian official warns of interconnected security threats",
+    "headline": "Red Sea shipping grows but remains below pre-2023 Houthi attack levels",
     "what": "",
     "why": "",
-    "url": "https://www.thenationalnews.com/news/mena/2026/12/14/from-the-black-sea-to-hormuz-romanian-official-warns-of-interconnected-security-threats/",
+    "url": "https://www.thenationalnews.com/news/mena/2026/12/15/red-sea-shipping-grows-but-remains-below-pre-2023-houthi-attack-levels/",
     "sources": [
      "The National"
     ],
     "n_sources": 1,
     "desk": "blacksea",
-    "time": "2026-12-14T03:00:00Z"
+    "time": "2026-12-15T03:00:00Z"
+   },
+   {
+    "headline": "Two Indian Seafarers Missing After Iran Attacks Dhow Carrying Livestock",
+    "what": "",
+    "why": "",
+    "url": "https://maritime-executive.com/article/two-indian-seafarers-missing-after-iran-attacks-dhow-carrying-livestock",
+    "sources": [
+     "The Maritime Executive"
+    ],
+    "n_sources": 1,
+    "desk": "blacksea",
+    "time": "2026-12-14T23:11:58Z"
    }
   ],
   "politics": [
    {
-    "headline": "Trump, Xi at Odds Over Tariffs as G20 Begins With Cameras On",
+    "headline": "500bn US trade deal to meet India's 'needs,' not burden it: minister",
     "what": "",
     "why": "",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-14/trump-xi-at-odds-over-tariffs-as-g20-begins-with-cameras-on",
+    "url": "https://asia.nikkei.com/economy/trade-war/trump-tariffs/500bn-us-trade-deal-to-meet-india-s-needs-not-burden-it-minister",
+    "sources": [
+     "Nikkei Asia"
+    ],
+    "n_sources": 1,
+    "desk": "politics",
+    "time": "2026-12-15T13:24:04Z"
+   },
+   {
+    "headline": "Trump’s Trade Truce With India Brings Relief, But New Doubts",
+    "what": "",
+    "why": "",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-15/trump-s-trade-truce-with-india-brings-relief-but-new-doubts",
     "sources": [
      "Bloomberg"
     ],
     "n_sources": 1,
     "desk": "politics",
-    "time": "2026-12-14T17:03:05Z"
+    "time": "2026-12-15T11:25:29Z"
    },
    {
-    "headline": "Trade wars, real wars and the economics of the G20",
+    "headline": "Trump hosting G20 leaders summit and trade deals",
     "what": "",
     "why": "",
-    "url": "https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&at_campaign=rss",
-    "sources": [
-     "BBC"
-    ],
-    "n_sources": 1,
-    "desk": "politics",
-    "time": "2026-12-14T15:44:55Z"
-   },
-   {
-    "headline": "Live: Trump says G20 will discuss war, trade and peace in opening remarks",
-    "what": "",
-    "why": "",
-    "url": "https://www.france24.com/en/americas/20261214-live-trump-hosts-g20-in-miami-putin-to-address-summit-remotely",
-    "sources": [
-     "France 24"
-    ],
-    "n_sources": 1,
-    "desk": "politics",
-    "time": "2026-12-14T16:21:06Z"
-   },
-   {
-    "headline": "EU slaps sanctions on Iranian cyber unit over European supermarket freezer attacks",
-    "what": "",
-    "why": "",
-    "url": "https://www.france24.com/en/europe/20261214-eu-slaps-sanctions-on-iranian-cyber-unit-over-european-supermarket-freezer-attacks",
-    "sources": [
-     "France 24"
-    ],
-    "n_sources": 1,
-    "desk": "politics",
-    "time": "2026-12-14T12:36:44Z"
-   },
-   {
-    "headline": "EU to Explore Tighter Russian Visa Curbs in Next Sanctions Push",
-    "what": "",
-    "why": "",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-14/eu-to-explore-tighter-russian-visa-curbs-in-next-sanctions-push",
+    "url": "https://www.bloomberg.com/news/newsletters/2026-12-15/trump-hosting-g20-leaders-summit-and-trade-deals",
     "sources": [
      "Bloomberg"
     ],
     "n_sources": 1,
     "desk": "politics",
-    "time": "2026-12-14T16:00:26Z"
+    "time": "2026-12-15T12:00:01Z"
    },
    {
-    "headline": "Trump says India-U.S. deal is 'very close' after Modi's Canada, EU trade wins",
+    "headline": "US-India Trade Deal Confronts Lingering Distrust",
     "what": "",
     "why": "",
-    "url": "https://www.cnbc.com/2026/12/14/trump-g20-tariffs-india-canada-trade.html",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-15/us-india-trade-deal-confronts-lingering-distrust-video",
     "sources": [
-     "CNBC",
-     "RealAgriculture"
+     "Bloomberg"
+    ],
+    "n_sources": 1,
+    "desk": "politics",
+    "time": "2026-12-15T11:58:09Z"
+   },
+   {
+    "headline": "India to buy $500bn of US goods under trade deal: How did they get here?",
+    "what": "",
+    "why": "",
+    "url": "https://www.aljazeera.com/features/2026/12/15/india-to-buy-500bn-of-us-goods-under-trade-deal-how-did-they-get-here?traffic_source=rss",
+    "sources": [
+     "Al Jazeera"
+    ],
+    "n_sources": 1,
+    "desk": "politics",
+    "time": "2026-12-15T11:15:33Z"
+   },
+   {
+    "headline": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+    "what": "",
+    "why": "",
+    "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
+    "sources": [
+     "BBC",
+     "Interfax-Ukraine"
     ],
     "n_sources": 2,
     "desk": "politics",
-    "time": "2026-12-14T06:27:40Z"
+    "time": "2026-12-15T10:24:52Z"
    }
   ],
   "food": [
+   {
+    "headline": "El Niño is already costing Southeast Asia’s farmers millions – but there is still time to protect the next harvest, FAO warns",
+    "what": "",
+    "why": "",
+    "url": "https://www.fao.org/newsroom/detail/el-nino-is-already-costing-southeast-asia-s-farmers-millions-but-there-is-still-time-to-protect-the-next-harvest-fao-warns/en",
+    "sources": [
+     "FAO"
+    ],
+    "n_sources": 1,
+    "desk": "food",
+    "time": "2026-12-15T12:00:00Z"
+   },
+   {
+    "headline": "Sheikh Mansour announces fishing conservation project to boost UAE food security",
+    "what": "",
+    "why": "",
+    "url": "https://www.thenationalnews.com/news/uae/2026/12/15/sheikh-mansour-announces-fishing-conservation-project-to-boost-uae-food-security/",
+    "sources": [
+     "The National"
+    ],
+    "n_sources": 1,
+    "desk": "food",
+    "time": "2026-12-15T10:30:04Z"
+   },
    {
     "headline": "Fifteen Australian sea lions to be given H5 bird flu vaccine in trial on Kangaroo Island",
     "what": "",
@@ -286,15 +339,39 @@
  },
  "week": [
   {
+   "headline": "US, Vietnam Set for Trade Deal as Hanoi Aims to Avert 35% Tariff",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-14/us-vietnam-trade-deal-trump-washington-hanoi-aims-to-avert-tariff",
+   "desk": "politics",
+   "days": 2,
+   "sources": [
+    "Bloomberg",
+    "BBC",
+    "DW",
+    "Nikkei Asia",
+    "Daily Sabah"
+   ]
+  },
+  {
    "headline": "Russia Agrees to Another Holiday Ceasefire on Catholic Christmas",
    "url": "https://www.bloomberg.com/news/articles/2026-12-14/russia-agrees-to-another-holiday-ceasefire-on-catholic-christmas",
    "desk": "politics",
-   "days": 1,
+   "days": 2,
    "sources": [
     "Bloomberg",
     "BBC",
     "France 24",
-    "DW"
+    "DW",
+    "Interfax-Ukraine"
+   ]
+  },
+  {
+   "headline": "EU, UK sanction Russia over hybrid attacks",
+   "url": "https://www.politico.eu/article/eu-uk-sanction-russia-hybrid-attacks/",
+   "desk": "politics",
+   "days": 2,
+   "sources": [
+    "Politico Europe",
+    "Ukrinform"
    ]
   },
   {
@@ -306,16 +383,6 @@
     "CNBC",
     "gCaptain",
     "OilPrice.com"
-   ]
-  },
-  {
-   "headline": "Trump says India-U.S. deal is 'very close' after Modi's Canada, EU trade wins",
-   "url": "https://www.cnbc.com/2026/12/14/trump-g20-tariffs-india-canada-trade.html",
-   "desk": "politics",
-   "days": 1,
-   "sources": [
-    "CNBC",
-    "RealAgriculture"
    ]
   },
   {
@@ -337,35 +404,17 @@
    ]
   },
   {
-   "headline": "EU, UK sanction Russia over hybrid attacks",
-   "url": "https://www.politico.eu/article/eu-uk-sanction-russia-hybrid-attacks/",
-   "desk": "politics",
-   "days": 1,
-   "sources": [
-    "Politico Europe"
-   ]
-  },
-  {
-   "headline": "UK cereal output hits lowest level in four decades",
-   "url": "https://www.agriland.ie/farming-news/uk-cereal-output-hits-lowest-level-in-four-decades/",
+   "headline": "Rolling emerged soybeans, testing tech for canola, and drone-seeded clover",
+   "url": "https://www.realagriculture.com/2026/12/rolling-emerged-soybeans-testing-tech-for-canola-and-drone-seeded-clover-realag-radio-dec-14-26/",
    "desk": "markets",
    "days": 1,
    "sources": [
-    "Agriland"
+    "RealAgriculture"
    ]
   },
   {
-   "headline": "Crude Oil: Tariff Developments Roil Commodity Markets",
-   "url": "https://www.investing.com/analysis/crude-oil-tariff-developments-roil-commodity-markets-200664614",
-   "desk": "markets",
-   "days": 1,
-   "sources": [
-    "Investing.com"
-   ]
-  },
-  {
-   "headline": "State of Missouri sues fertilizer giants over costly farm inputs",
-   "url": "https://www.farmprogress.com/tv-and-radio/state-of-missouri-sues-fertilizer-giants-over-costly-farm-inputs",
+   "headline": "Where do corn and soybean markets stand?",
+   "url": "https://www.farmprogress.com/marketing/where-do-corn-and-soybean-markets-stand-",
    "desk": "markets",
    "days": 1,
    "sources": [
@@ -373,12 +422,22 @@
    ]
   },
   {
-   "headline": "Fifteen Australian sea lions to be given H5 bird flu vaccine in trial on Kangaroo Island",
-   "url": "https://www.theguardian.com/environment/2026/dec/15/fifteen-australian-sea-lions-to-be-given-h5-bird-flu-vaccine-in-trial-on-kangaroo-island",
+   "headline": "Oil holds near 4-month lows as supply glut fears outweigh Middle East risks",
+   "url": "https://www.hellenicshippingnews.com/oil-holds-near-4-month-lows-as-supply-glut-fears-outweigh-middle-east-risks/",
+   "desk": "markets",
+   "days": 2,
+   "sources": [
+    "Investing.com",
+    "Hellenic Shipping News"
+   ]
+  },
+  {
+   "headline": "Sheikh Mansour announces fishing conservation project to boost UAE food security",
+   "url": "https://www.thenationalnews.com/news/uae/2026/12/15/sheikh-mansour-announces-fishing-conservation-project-to-boost-uae-food-security/",
    "desk": "food",
    "days": 1,
    "sources": [
-    "The Guardian"
+    "The National"
    ]
   }
  ],
