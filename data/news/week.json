@@ -1,6 +1,6 @@
 {
  "from": "2026-12-14",
- "to": "2026-12-15",
+ "to": "2026-12-16",
  "top": [
   {
    "id": "s1",
@@ -18,17 +18,19 @@
     "DW",
     "Nikkei Asia",
     "Daily Sabah",
+    "Feedstuffs",
     "The National"
    ],
-   "n_sources": 6,
+   "n_sources": 7,
    "days": [
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
-   "weight": 19.54
+   "weight": 21.54
   },
   {
-   "id": "s3",
+   "id": "s0",
    "headline": "Russia Agrees to Another Holiday Ceasefire on Catholic Christmas",
    "url": "https://www.bloomberg.com/news/articles/2026-12-14/russia-agrees-to-another-holiday-ceasefire-on-catholic-christmas",
    "source": "Bloomberg",
@@ -47,30 +49,54 @@
    "n_sources": 5,
    "days": [
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
-   "weight": 15.32
+   "weight": 17.32
   },
   {
-   "id": "s45",
-   "headline": "EU, UK sanction Russia over hybrid attacks",
-   "url": "https://www.politico.eu/article/eu-uk-sanction-russia-hybrid-attacks/",
-   "source": "Politico Europe",
+   "id": "s21",
+   "headline": "Trump’s G20 Takeaways: China, Trade and Ukraine",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-16/trump-s-g20-takeaways-china-trade-and-ukraine-video",
+   "source": "Bloomberg",
    "desk": "politics",
    "ai_headline": null,
    "what": null,
    "why": null,
-   "time": "2026-12-15T02:33:00Z",
+   "time": "2026-12-16T00:03:17Z",
    "sources": [
-    "Politico Europe",
-    "Ukrinform"
+    "Bloomberg",
+    "Al Jazeera",
+    "CNBC"
    ],
-   "n_sources": 2,
+   "n_sources": 3,
    "days": [
-    "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
-   "weight": 14.08
+   "weight": 14.6
+  },
+  {
+   "id": "s33",
+   "headline": "Who’s in control of the Strait of Hormuz?",
+   "url": "https://www.aljazeera.com/video/inside-story/2026/12/15/whos-in-control-of-the-strait-of-hormuz?traffic_source=rss",
+   "source": "Al Jazeera",
+   "desk": "blacksea",
+   "ai_headline": null,
+   "what": null,
+   "why": null,
+   "time": "2026-12-15T21:36:53Z",
+   "sources": [
+    "Al Jazeera",
+    "The Maritime Executive",
+    "OilPrice.com"
+   ],
+   "n_sources": 3,
+   "days": [
+    "2026-12-15",
+    "2026-12-16"
+   ],
+   "weight": 12.84
   },
   {
    "id": "s29",
@@ -113,23 +139,24 @@
    "weight": 11.4
   },
   {
-   "id": "s73",
-   "headline": "Ukraine war threatens Black Sea trade as Russian territorial gains slow",
-   "url": "https://www.hellenicshippingnews.com/ukraine-war-threatens-black-sea-trade-as-russian-territorial-gains-slow/",
-   "source": "Hellenic Shipping News",
-   "desk": "blacksea",
+   "id": "s187",
+   "headline": "Where do corn and soybean markets stand?",
+   "url": "https://www.farmprogress.com/marketing/where-do-corn-and-soybean-markets-stand-",
+   "source": "Farm Progress",
+   "desk": "markets",
    "ai_headline": null,
    "what": null,
    "why": null,
-   "time": "2026-12-14T11:00:49Z",
+   "time": "2026-12-15T08:00:00Z",
    "sources": [
-    "Hellenic Shipping News"
+    "Farm Progress"
    ],
    "n_sources": 1,
    "days": [
-    "2026-12-14"
+    "2026-12-15",
+    "2026-12-16"
    ],
-   "weight": 11.15
+   "weight": 11.19
   },
   {
    "id": "s154",
@@ -151,67 +178,67 @@
    "weight": 10.26
   },
   {
-   "id": "s176",
-   "headline": "Where do corn and soybean markets stand?",
-   "url": "https://www.farmprogress.com/marketing/where-do-corn-and-soybean-markets-stand-",
-   "source": "Farm Progress",
+   "id": "s139",
+   "headline": "Ukraine's agri-food exports rise 16.6% in early Dec as corn overtakes wheat",
+   "url": "https://en.interfax.com.ua/news/economic/1252710.html",
+   "source": "Interfax-Ukraine",
    "desk": "markets",
    "ai_headline": null,
    "what": null,
    "why": null,
-   "time": "2026-12-15T08:00:00Z",
+   "time": "2026-12-15T18:28:43Z",
    "sources": [
-    "Farm Progress"
+    "Interfax-Ukraine"
    ],
    "n_sources": 1,
    "days": [
-    "2026-12-15"
+    "2026-12-16"
    ],
-   "weight": 9.19
+   "weight": 9.1
   },
   {
-   "id": "s105",
-   "headline": "Oil holds near 4-month lows as supply glut fears outweigh Middle East risks",
-   "url": "https://www.hellenicshippingnews.com/oil-holds-near-4-month-lows-as-supply-glut-fears-outweigh-middle-east-risks/",
-   "source": "Hellenic Shipping News",
-   "desk": "markets",
-   "ai_headline": null,
-   "what": null,
-   "why": null,
-   "time": "2026-12-15T11:00:29Z",
-   "sources": [
-    "Investing.com",
-    "Hellenic Shipping News"
-   ],
-   "n_sources": 2,
-   "days": [
-    "2026-12-14",
-    "2026-12-15"
-   ],
-   "weight": 8.9
-  },
-  {
-   "id": "s142",
-   "headline": "Sheikh Mansour announces fishing conservation project to boost UAE food security",
-   "url": "https://www.thenationalnews.com/news/uae/2026/12/15/sheikh-mansour-announces-fishing-conservation-project-to-boost-uae-food-security/",
-   "source": "The National",
+   "id": "s17",
+   "headline": "Why Falling Wholesale Food Prices May Not Ease Grocery Bills",
+   "url": "https://www.bloomberg.com/news/newsletters/2026-12-15/why-falling-wholesale-food-prices-may-not-ease-grocery-bills",
+   "source": "Bloomberg",
    "desk": "food",
    "ai_headline": null,
    "what": null,
    "why": null,
-   "time": "2026-12-15T10:30:04Z",
+   "time": "2026-12-15T21:30:26Z",
    "sources": [
-    "The National"
+    "Bloomberg"
    ],
    "n_sources": 1,
    "days": [
-    "2026-12-15"
+    "2026-12-16"
    ],
-   "weight": 6.9
+   "weight": 7.6
   }
  ],
  "desks": {
   "markets": [
+   {
+    "id": "s105",
+    "headline": "Oil holds near 4-month lows as supply glut fears outweigh Middle East risks",
+    "url": "https://www.hellenicshippingnews.com/oil-holds-near-4-month-lows-as-supply-glut-fears-outweigh-middle-east-risks/",
+    "source": "Hellenic Shipping News",
+    "desk": "markets",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-15T11:00:29Z",
+    "sources": [
+     "Investing.com",
+     "Hellenic Shipping News"
+    ],
+    "n_sources": 2,
+    "days": [
+     "2026-12-14",
+     "2026-12-15"
+    ],
+    "weight": 8.9
+   },
    {
     "id": "s110",
     "headline": "UK cereal output hits lowest level in four decades",
@@ -269,28 +296,47 @@
      "2026-12-15"
     ],
     "weight": 7.5
-   },
+   }
+  ],
+  "blacksea": [
    {
-    "id": "s94",
-    "headline": "Crude Oil: Tariff Developments Roil Commodity Markets",
-    "url": "https://www.investing.com/analysis/crude-oil-tariff-developments-roil-commodity-markets-200664614",
-    "source": "Investing.com",
-    "desk": "markets",
+    "id": "s73",
+    "headline": "Ukraine war threatens Black Sea trade as Russian territorial gains slow",
+    "url": "https://www.hellenicshippingnews.com/ukraine-war-threatens-black-sea-trade-as-russian-territorial-gains-slow/",
+    "source": "Hellenic Shipping News",
+    "desk": "blacksea",
     "ai_headline": null,
     "what": null,
     "why": null,
-    "time": "2026-12-14T17:15:24Z",
+    "time": "2026-12-14T11:00:49Z",
     "sources": [
-     "Investing.com"
+     "Hellenic Shipping News"
     ],
     "n_sources": 1,
     "days": [
      "2026-12-14"
     ],
-    "weight": 7.4
-   }
-  ],
-  "blacksea": [
+    "weight": 11.15
+   },
+   {
+    "id": "s137",
+    "headline": "Qatari LNG Tanker Damaged as Fresh Attacks Hit Hormuz Shipping",
+    "url": "https://gcaptain.com/qatari-lng-tanker-damaged-as-fresh-attacks-hit-hormuz-shipping/",
+    "source": "gCaptain",
+    "desk": "blacksea",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-15T17:03:09Z",
+    "sources": [
+     "gCaptain"
+    ],
+    "n_sources": 1,
+    "days": [
+     "2026-12-16"
+    ],
+    "weight": 9.9
+   },
    {
     "id": "s53",
     "headline": "Three Turkish Freighters Hit by Drone Attacks in Black Sea",
@@ -311,25 +357,6 @@
     "weight": 9.4
    },
    {
-    "id": "s125",
-    "headline": "Product Tanker Burns After Suspected Drone-Boat Attack in Strait of Hormuz",
-    "url": "https://maritime-executive.com/article/product-tanker-burns-after-suspected-drone-boat-attack-in-strait-of-hormuz",
-    "source": "The Maritime Executive",
-    "desk": "blacksea",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-15T02:10:00Z",
-    "sources": [
-     "The Maritime Executive"
-    ],
-    "n_sources": 1,
-    "days": [
-     "2026-12-15"
-    ],
-    "weight": 7.9
-   },
-   {
     "id": "s122",
     "headline": "Two Indian Seafarers Missing After Iran Attacks Dhow Carrying Livestock",
     "url": "https://maritime-executive.com/article/two-indian-seafarers-missing-after-iran-attacks-dhow-carrying-livestock",
@@ -347,28 +374,30 @@
      "2026-12-15"
     ],
     "weight": 7.4
-   },
-   {
-    "id": "s169",
-    "headline": "Second Qatari LNG Tanker Attacked in a Week as Gulf Shipping Risks Mount",
-    "url": "https://oilprice.com/Latest-Energy-News/World-News/Second-Qatari-LNG-Tanker-Attacked-in-a-Week-as-Gulf-Shipping-Risks-Mount.html",
-    "source": "OilPrice.com",
-    "desk": "blacksea",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-15T11:00:00Z",
-    "sources": [
-     "OilPrice.com"
-    ],
-    "n_sources": 1,
-    "days": [
-     "2026-12-15"
-    ],
-    "weight": 7.12
    }
   ],
   "politics": [
+   {
+    "id": "s45",
+    "headline": "EU, UK sanction Russia over hybrid attacks",
+    "url": "https://www.politico.eu/article/eu-uk-sanction-russia-hybrid-attacks/",
+    "source": "Politico Europe",
+    "desk": "politics",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-15T02:33:00Z",
+    "sources": [
+     "Politico Europe",
+     "Ukrinform"
+    ],
+    "n_sources": 2,
+    "days": [
+     "2026-12-14",
+     "2026-12-15"
+    ],
+    "weight": 14.08
+   },
    {
     "id": "s32",
     "headline": "Trump says India-U.S. deal is 'very close' after Modi's Canada, EU trade wins",
@@ -381,54 +410,18 @@
     "time": "2026-12-14T06:27:40Z",
     "sources": [
      "CNBC",
-     "RealAgriculture"
+     "RealAgriculture",
+     "Bloomberg"
     ],
-    "n_sources": 2,
+    "n_sources": 3,
     "days": [
-     "2026-12-14"
+     "2026-12-14",
+     "2026-12-16"
     ],
-    "weight": 11.44
+    "weight": 13.44
    },
    {
-    "id": "s121",
-    "headline": "Britain sanctions FSB cyber unit over attacks on energy sector",
-    "url": "https://www.ukrinform.net/rubric-polytics/4194936-britain-sanctions-fsb-cyber-unit-over-attacks-on-energy-sector.html",
-    "source": "Ukrinform",
-    "desk": "politics",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-14T22:39:00Z",
-    "sources": [
-     "Ukrinform"
-    ],
-    "n_sources": 1,
-    "days": [
-     "2026-12-15"
-    ],
-    "weight": 10.4
-   },
-   {
-    "id": "s34",
-    "headline": "EU slaps sanctions on Iranian cyber unit over European supermarket freezer attacks",
-    "url": "https://www.france24.com/en/europe/20261214-eu-slaps-sanctions-on-iranian-cyber-unit-over-european-supermarket-freezer-attacks",
-    "source": "France 24",
-    "desk": "politics",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-14T12:36:44Z",
-    "sources": [
-     "France 24"
-    ],
-    "n_sources": 1,
-    "days": [
-     "2026-12-14"
-    ],
-    "weight": 10.18
-   },
-   {
-    "id": "s15",
+    "id": "s12",
     "headline": "Trump’s Trade Truce With India Brings Relief, But New Doubts",
     "url": "https://www.bloomberg.com/news/articles/2026-12-15/trump-s-trade-truce-with-india-brings-relief-but-new-doubts",
     "source": "Bloomberg",
@@ -442,12 +435,52 @@
     ],
     "n_sources": 1,
     "days": [
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-16"
     ],
-    "weight": 10.1
+    "weight": 12.1
+   },
+   {
+    "id": "s74",
+    "headline": "500bn US trade deal to meet India's 'needs,' not burden it: minister",
+    "url": "https://asia.nikkei.com/economy/trade-war/trump-tariffs/500bn-us-trade-deal-to-meet-india-s-needs-not-burden-it-minister",
+    "source": "Nikkei Asia",
+    "desk": "politics",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-15T13:24:04Z",
+    "sources": [
+     "Nikkei Asia"
+    ],
+    "n_sources": 1,
+    "days": [
+     "2026-12-15",
+     "2026-12-16"
+    ],
+    "weight": 11.54
    }
   ],
   "food": [
+   {
+    "id": "s142",
+    "headline": "Sheikh Mansour announces fishing conservation project to boost UAE food security",
+    "url": "https://www.thenationalnews.com/news/uae/2026/12/15/sheikh-mansour-announces-fishing-conservation-project-to-boost-uae-food-security/",
+    "source": "The National",
+    "desk": "food",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-15T10:30:04Z",
+    "sources": [
+     "The National"
+    ],
+    "n_sources": 1,
+    "days": [
+     "2026-12-15"
+    ],
+    "weight": 6.9
+   },
    {
     "id": "s64",
     "headline": "El Niño is already costing Southeast Asia’s farmers millions – but there is still time to protect the next harvest, FAO warns",
@@ -488,5 +521,5 @@
    }
   ]
  },
- "n_days": 2
+ "n_days": 3
 }
