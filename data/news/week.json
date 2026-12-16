@@ -32,6 +32,29 @@
    "weight": 21.54
   },
   {
+   "id": "s13",
+   "headline": "Trump’s G20 Takeaways: China, Trade and Ukraine",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-16/trump-s-g20-takeaways-china-trade-and-ukraine-video",
+   "source": "Bloomberg",
+   "desk": "politics",
+   "ai_headline": null,
+   "what": null,
+   "why": null,
+   "time": "2026-12-16T05:05:00Z",
+   "sources": [
+    "Bloomberg",
+    "Al Jazeera",
+    "CNBC",
+    "Politico Europe"
+   ],
+   "n_sources": 4,
+   "days": [
+    "2026-12-15",
+    "2026-12-16"
+   ],
+   "weight": 16.28
+  },
+  {
    "id": "s3",
    "headline": "Russia Agrees to Another Holiday Ceasefire on Catholic Christmas",
    "url": "https://www.bloomberg.com/news/articles/2026-12-14/russia-agrees-to-another-holiday-ceasefire-on-catholic-christmas",
@@ -56,26 +79,26 @@
    "weight": 15.32
   },
   {
-   "id": "s14",
-   "headline": "Trump’s G20 Takeaways: China, Trade and Ukraine",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-16/trump-s-g20-takeaways-china-trade-and-ukraine-video",
-   "source": "Bloomberg",
-   "desk": "politics",
+   "id": "s32",
+   "headline": "Who’s in control of the Strait of Hormuz?",
+   "url": "https://www.aljazeera.com/video/inside-story/2026/12/15/whos-in-control-of-the-strait-of-hormuz?traffic_source=rss",
+   "source": "Al Jazeera",
+   "desk": "blacksea",
    "ai_headline": null,
    "what": null,
    "why": null,
-   "time": "2026-12-16T00:03:17Z",
+   "time": "2026-12-16T16:30:20Z",
    "sources": [
-    "Bloomberg",
     "Al Jazeera",
-    "CNBC"
+    "The Maritime Executive",
+    "OilPrice.com"
    ],
    "n_sources": 3,
    "days": [
     "2026-12-15",
     "2026-12-16"
    ],
-   "weight": 14.6
+   "weight": 12.09
   },
   {
    "id": "s29",
@@ -118,25 +141,6 @@
    "weight": 11.4
   },
   {
-   "id": "s73",
-   "headline": "Ukraine war threatens Black Sea trade as Russian territorial gains slow",
-   "url": "https://www.hellenicshippingnews.com/ukraine-war-threatens-black-sea-trade-as-russian-territorial-gains-slow/",
-   "source": "Hellenic Shipping News",
-   "desk": "blacksea",
-   "ai_headline": null,
-   "what": null,
-   "why": null,
-   "time": "2026-12-14T11:00:49Z",
-   "sources": [
-    "Hellenic Shipping News"
-   ],
-   "n_sources": 1,
-   "days": [
-    "2026-12-14"
-   ],
-   "weight": 11.15
-  },
-  {
    "id": "s154",
    "headline": "Rolling emerged soybeans, testing tech for canola, and drone-seeded clover",
    "url": "https://www.realagriculture.com/2026/12/rolling-emerged-soybeans-testing-tech-for-canola-and-drone-seeded-clover-realag-radio-dec-14-26/",
@@ -154,6 +158,25 @@
     "2026-12-15"
    ],
    "weight": 10.26
+  },
+  {
+   "id": "s184",
+   "headline": "Brazil’s crop risks could spark winter rally in corn and soybeans",
+   "url": "https://www.farmprogress.com/marketing/brazil-s-crop-risks-could-spark-winter-rally-in-corn-and-soybeans",
+   "source": "Farm Progress",
+   "desk": "markets",
+   "ai_headline": null,
+   "what": null,
+   "why": null,
+   "time": "2026-12-16T04:48:57Z",
+   "sources": [
+    "Farm Progress"
+   ],
+   "n_sources": 1,
+   "days": [
+    "2026-12-16"
+   ],
+   "weight": 9.69
   },
   {
    "id": "s80",
@@ -178,25 +201,6 @@
    "weight": 9.5
   },
   {
-   "id": "s176",
-   "headline": "Where do corn and soybean markets stand?",
-   "url": "https://www.farmprogress.com/marketing/where-do-corn-and-soybean-markets-stand-",
-   "source": "Farm Progress",
-   "desk": "markets",
-   "ai_headline": null,
-   "what": null,
-   "why": null,
-   "time": "2026-12-15T08:00:00Z",
-   "sources": [
-    "Farm Progress"
-   ],
-   "n_sources": 1,
-   "days": [
-    "2026-12-15"
-   ],
-   "weight": 9.19
-  },
-  {
    "id": "s63",
    "headline": "MPs ‘deeply disturbed’ UK’s has no plan for food supply disruptions",
    "url": "https://www.theguardian.com/environment/2026/dec/16/mp-deeply-disturbed-uk-no-plan-for-food-supply-disruptions",
@@ -218,6 +222,25 @@
  ],
  "desks": {
   "markets": [
+   {
+    "id": "s176",
+    "headline": "Where do corn and soybean markets stand?",
+    "url": "https://www.farmprogress.com/marketing/where-do-corn-and-soybean-markets-stand-",
+    "source": "Farm Progress",
+    "desk": "markets",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-15T08:00:00Z",
+    "sources": [
+     "Farm Progress"
+    ],
+    "n_sources": 1,
+    "days": [
+     "2026-12-15"
+    ],
+    "weight": 9.19
+   },
    {
     "id": "s105",
     "headline": "Oil holds near 4-month lows as supply glut fears outweigh Middle East risks",
@@ -276,28 +299,66 @@
      "2026-12-15"
     ],
     "weight": 8.1
-   },
+   }
+  ],
+  "blacksea": [
    {
-    "id": "s94",
-    "headline": "Crude Oil: Tariff Developments Roil Commodity Markets",
-    "url": "https://www.investing.com/analysis/crude-oil-tariff-developments-roil-commodity-markets-200664614",
-    "source": "Investing.com",
-    "desk": "markets",
+    "id": "s73",
+    "headline": "Ukraine war threatens Black Sea trade as Russian territorial gains slow",
+    "url": "https://www.hellenicshippingnews.com/ukraine-war-threatens-black-sea-trade-as-russian-territorial-gains-slow/",
+    "source": "Hellenic Shipping News",
+    "desk": "blacksea",
     "ai_headline": null,
     "what": null,
     "why": null,
-    "time": "2026-12-14T17:15:24Z",
+    "time": "2026-12-14T11:00:49Z",
     "sources": [
-     "Investing.com"
+     "Hellenic Shipping News"
     ],
     "n_sources": 1,
     "days": [
      "2026-12-14"
     ],
-    "weight": 7.4
-   }
-  ],
-  "blacksea": [
+    "weight": 11.15
+   },
+   {
+    "id": "s153",
+    "headline": "Tankers Struck Off Iraq and near Hormuz as Iran Accelerates Attacks",
+    "url": "https://maritime-executive.com/article/tankers-struck-off-iraq-and-near-hormuz-as-iran-accelerates-attacks",
+    "source": "The Maritime Executive",
+    "desk": "blacksea",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-16T18:35:49Z",
+    "sources": [
+     "The Maritime Executive"
+    ],
+    "n_sources": 1,
+    "days": [
+     "2026-12-16"
+    ],
+    "weight": 9.9
+   },
+   {
+    "id": "s31",
+    "headline": "Iran steps up attacks on tankers around Strait of Hormuz to squeeze oil trade",
+    "url": "https://www.ft.com/content/4cd7dc53-ae26-4334-bc1f-3c11f7c075c6?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "desk": "blacksea",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-16T16:36:33Z",
+    "sources": [
+     "Financial Times"
+    ],
+    "n_sources": 1,
+    "days": [
+     "2026-12-16"
+    ],
+    "weight": 9.46
+   },
    {
     "id": "s53",
     "headline": "Three Turkish Freighters Hit by Drone Attacks in Black Sea",
@@ -316,68 +377,32 @@
      "2026-12-14"
     ],
     "weight": 9.4
-   },
-   {
-    "id": "s93",
-    "headline": "Ukrainian Defense Forces strike oil pumping station in Russia’s Tambov region and radar in Crimea",
-    "url": "https://www.ukrinform.net/rubric-ato/4195432-ukrainian-defense-forces-strike-oil-pumping-station-in-russias-tambov-region-and-radar-in-crimea.html",
-    "source": "Ukrinform",
-    "desk": "blacksea",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-15T12:10:00Z",
-    "sources": [
-     "Ukrinform",
-     "France 24"
-    ],
-    "n_sources": 2,
-    "days": [
-     "2026-12-15",
-     "2026-12-16"
-    ],
-    "weight": 8.4
-   },
-   {
-    "id": "s125",
-    "headline": "Product Tanker Burns After Suspected Drone-Boat Attack in Strait of Hormuz",
-    "url": "https://maritime-executive.com/article/product-tanker-burns-after-suspected-drone-boat-attack-in-strait-of-hormuz",
-    "source": "The Maritime Executive",
-    "desk": "blacksea",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-15T02:10:00Z",
-    "sources": [
-     "The Maritime Executive"
-    ],
-    "n_sources": 1,
-    "days": [
-     "2026-12-15"
-    ],
-    "weight": 7.9
-   },
-   {
-    "id": "s17",
-    "headline": "Saudi Oil Loadings Rise Despite Ship-Attack Surge, Images Show",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-16/saudi-oil-loadings-rise-despite-ship-attack-surge-images-show",
-    "source": "Bloomberg",
-    "desk": "blacksea",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-16T15:13:48Z",
-    "sources": [
-     "Bloomberg"
-    ],
-    "n_sources": 1,
-    "days": [
-     "2026-12-16"
-    ],
-    "weight": 7.6
    }
   ],
   "politics": [
+   {
+    "id": "s50",
+    "headline": "Zelenskyy offers to step down: What will it take to end Russia-Ukraine war?",
+    "url": "https://www.aljazeera.com/news/2026/12/16/zelenskyy-offers-to-step-down-what-will-it-take-to-end-russia-ukraine-war?traffic_source=rss",
+    "source": "Al Jazeera",
+    "desk": "politics",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-16T14:04:07Z",
+    "sources": [
+     "Al Jazeera",
+     "France 24",
+     "CNBC",
+     "Ukrinform",
+     "BBC"
+    ],
+    "n_sources": 5,
+    "days": [
+     "2026-12-16"
+    ],
+    "weight": 14.08
+   },
    {
     "id": "s45",
     "headline": "EU, UK sanction Russia over hybrid attacks",
@@ -400,29 +425,28 @@
     "weight": 14.08
    },
    {
-    "id": "s32",
-    "headline": "Trump says India-U.S. deal is 'very close' after Modi's Canada, EU trade wins",
-    "url": "https://www.cnbc.com/2026/12/14/trump-g20-tariffs-india-canada-trade.html",
-    "source": "CNBC",
+    "id": "s24",
+    "headline": "Russia and Ukraine begin largest prisoner exchange of the war",
+    "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
     "desk": "politics",
     "ai_headline": null,
     "what": null,
     "why": null,
-    "time": "2026-12-14T06:27:40Z",
+    "time": "2026-12-16T02:09:22Z",
     "sources": [
-     "CNBC",
-     "RealAgriculture",
-     "Politico Europe"
+     "BBC",
+     "Al Jazeera",
+     "France 24"
     ],
     "n_sources": 3,
     "days": [
-     "2026-12-14",
      "2026-12-16"
     ],
-    "weight": 13.44
+    "weight": 12.21
    },
    {
-    "id": "s8",
+    "id": "s7",
     "headline": "US-China Trade Truce Headed for ‘Shorter’ Extensions, Greer Says",
     "url": "https://www.bloomberg.com/news/articles/2026-12-15/us-trade-chief-greer-says-china-trade-truce-headed-for-extension",
     "source": "Bloomberg",
@@ -440,50 +464,32 @@
      "2026-12-16"
     ],
     "weight": 11.5
-   },
-   {
-    "id": "s23",
-    "headline": "EU and UK close to steel tariffs deal, says Brussels trade negotiator",
-    "url": "https://www.ft.com/content/eda016ec-f37c-49dc-9dff-201f8d81d844?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "desk": "politics",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-16T05:00:15Z",
-    "sources": [
-     "Financial Times"
-    ],
-    "n_sources": 1,
-    "days": [
-     "2026-12-16"
-    ],
-    "weight": 10.96
    }
   ],
   "food": [
    {
-    "id": "s182",
+    "id": "s179",
     "headline": "Children are dying of hunger in Sudan as war , drought and cuts to aid inflict toll",
-    "url": "https://www.winnipegfreepress.com/world/2026/12/16/children-are-dying-of-hunger-in-sudan-as-war-drought-and-cuts-to-aid-inflict-toll",
-    "source": "winnipegfreepress.com",
+    "url": "https://kdhnews.com/news/world/children-are-dying-of-hunger-in-sudan-as-war-drought-and-cuts-to-aid-inflict/article_6efe3dfe-f99b-5fd8-b903-7ab74a5d4d3d.html",
+    "source": "kdhnews.com",
     "desk": "food",
     "ai_headline": null,
     "what": null,
     "why": null,
-    "time": "2026-12-16T05:30:00Z",
+    "time": "2026-12-16T07:30:00Z",
     "sources": [
      "winnipegfreepress.com",
-     "goskagit.com"
+     "goskagit.com",
+     "kdhnews.com"
     ],
-    "n_sources": 2,
+    "n_sources": 3,
     "days": [
      "2026-12-16"
     ],
-    "weight": 7.96
+    "weight": 8.94
    },
    {
-    "id": "s27",
+    "id": "s30",
     "headline": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
     "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
     "source": "BBC",

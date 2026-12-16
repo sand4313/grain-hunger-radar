@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "updated": "2026-12-16T16:20:17Z",
+ "updated": "2026-12-16T19:02:01Z",
  "lead": [],
  "top": [
   {
@@ -27,23 +27,38 @@
    "sources": [
     "Al Jazeera",
     "France 24",
+    "CNBC",
     "Ukrinform"
    ],
-   "n_sources": 3,
+   "n_sources": 4,
    "desk": "politics",
    "time": "2026-12-16T14:04:07Z"
   },
   {
-   "headline": "Saudi Oil Loadings Rise Despite Ship-Attack Surge, Images Show",
+   "headline": "Tankers Struck Off Iraq and near Hormuz as Iran Accelerates Attacks",
    "what": "",
    "why": "",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-16/saudi-oil-loadings-rise-despite-ship-attack-surge-images-show",
+   "url": "https://maritime-executive.com/article/tankers-struck-off-iraq-and-near-hormuz-as-iran-accelerates-attacks",
    "sources": [
-    "Bloomberg"
+    "The Maritime Executive"
    ],
    "n_sources": 1,
    "desk": "blacksea",
-   "time": "2026-12-16T15:13:48Z"
+   "time": "2026-12-16T18:35:49Z"
+  },
+  {
+   "headline": "Who’s in control of the Strait of Hormuz?",
+   "what": "",
+   "why": "",
+   "url": "https://www.aljazeera.com/video/inside-story/2026/12/15/whos-in-control-of-the-strait-of-hormuz?traffic_source=rss",
+   "sources": [
+    "Al Jazeera",
+    "The Maritime Executive",
+    "OilPrice.com"
+   ],
+   "n_sources": 3,
+   "desk": "blacksea",
+   "time": "2026-12-16T16:30:20Z"
   },
   {
    "headline": "Feds put funding toward Manitoba hog manure biogas, Alberta straw SAF, and Saskatchewan canola residue projects",
@@ -56,23 +71,47 @@
    "n_sources": 1,
    "desk": "markets",
    "time": "2026-12-16T15:09:07Z"
-  },
-  {
-   "headline": "Oil Hovers Near Four-month Low",
-   "what": "",
-   "why": "",
-   "url": "https://www.nasdaq.com/articles/oil-hovers-near-four-month-low",
-   "sources": [
-    "Nasdaq",
-    "OilPrice.com"
-   ],
-   "n_sources": 2,
-   "desk": "markets",
-   "time": "2026-12-16T13:30:00Z"
   }
  ],
  "desks": {
   "markets": [
+   {
+    "headline": "USDA Exports: Mexico buys corn",
+    "what": "",
+    "why": "",
+    "url": "https://www.farmprogress.com/marketing/flash-sales",
+    "sources": [
+     "Farm Progress"
+    ],
+    "n_sources": 1,
+    "desk": "markets",
+    "time": "2026-12-16T17:59:50Z"
+   },
+   {
+    "headline": "Oil Hovers Near Four-month Low",
+    "what": "",
+    "why": "",
+    "url": "https://www.nasdaq.com/articles/oil-hovers-near-four-month-low",
+    "sources": [
+     "Nasdaq",
+     "OilPrice.com"
+    ],
+    "n_sources": 2,
+    "desk": "markets",
+    "time": "2026-12-16T13:30:00Z"
+   },
+   {
+    "headline": "Brazil’s crop risks could spark winter rally in corn and soybeans",
+    "what": "",
+    "why": "",
+    "url": "https://www.farmprogress.com/marketing/brazil-s-crop-risks-could-spark-winter-rally-in-corn-and-soybeans",
+    "sources": [
+     "Farm Progress"
+    ],
+    "n_sources": 1,
+    "desk": "markets",
+    "time": "2026-12-16T04:48:57Z"
+   },
    {
     "headline": "Fendt combine ‘leaves less grain on the ground’ during US farm tour",
     "what": "",
@@ -108,84 +147,96 @@
     "n_sources": 1,
     "desk": "markets",
     "time": "2026-12-16T07:13:29Z"
-   },
-   {
-    "headline": "COFCO to pay $15M for ASX wheat futures manipulation",
-    "what": "",
-    "why": "",
-    "url": "https://www.graincentral.com/news/cofco-to-pay-15m-for-asx-wheat-futures-manipulation/",
-    "sources": [
-     "Grain Central"
-    ],
-    "n_sources": 1,
-    "desk": "markets",
-    "time": "2026-12-16T01:44:34Z"
-   },
-   {
-    "headline": "Ukraine's agri-food exports rise 16.6% in early Dec as corn overtakes wheat",
-    "what": "",
-    "why": "",
-    "url": "https://en.interfax.com.ua/news/economic/1252710.html",
-    "sources": [
-     "Interfax-Ukraine"
-    ],
-    "n_sources": 1,
-    "desk": "markets",
-    "time": "2026-12-15T18:28:43Z"
-   },
-   {
-    "headline": "Canadian agriculture must not become a bargaining chip in CUSMA negotiations",
-    "what": "",
-    "why": "",
-    "url": "https://www.realagriculture.com/2026/12/canadian-agriculture-must-not-become-a-bargaining-chip-in-cusma-negotiations/",
-    "sources": [
-     "RealAgriculture"
-    ],
-    "n_sources": 1,
-    "desk": "markets",
-    "time": "2026-12-15T18:37:10Z"
    }
   ],
   "blacksea": [
    {
-    "headline": "Qatari LNG Tanker Damaged as Fresh Attacks Hit Hormuz Shipping",
+    "headline": "Iran steps up attacks on tankers around Strait of Hormuz to squeeze oil trade",
     "what": "",
     "why": "",
-    "url": "https://gcaptain.com/qatari-lng-tanker-damaged-as-fresh-attacks-hit-hormuz-shipping/",
+    "url": "https://www.ft.com/content/4cd7dc53-ae26-4334-bc1f-3c11f7c075c6?syn-25a6b1a6=1",
     "sources": [
-     "gCaptain"
+     "Financial Times"
     ],
     "n_sources": 1,
     "desk": "blacksea",
-    "time": "2026-12-15T17:03:09Z"
+    "time": "2026-12-16T16:36:33Z"
    },
    {
-    "headline": "Who’s in control of the Strait of Hormuz?",
+    "headline": "Russian attacks on Odesa region spark fires, leave two people injured",
     "what": "",
     "why": "",
-    "url": "https://www.aljazeera.com/video/inside-story/2026/12/15/whos-in-control-of-the-strait-of-hormuz?traffic_source=rss",
+    "url": "https://www.ukrinform.net/rubric-ato/4196029-russian-attacks-on-odesa-region-spark-fires-leave-two-people-injured.html",
     "sources": [
-     "Al Jazeera",
-     "OilPrice.com"
+     "Ukrinform",
+     "Interfax-Ukraine"
     ],
     "n_sources": 2,
     "desk": "blacksea",
-    "time": "2026-12-15T21:36:53Z"
+    "time": "2026-12-16T17:24:00Z"
    },
    {
-    "headline": "Exclusive: Panama Canal Sells Out Long-Term Slots Through Early April as Drought Risks Mount",
+    "headline": "Qatar Seeks Older LNG Ships to Boost Flows Through Hormuz",
     "what": "",
     "why": "",
-    "url": "https://gcaptain.com/exclusive-panama-canal-sells-out-long-term-slots-through-early-april-as-drought-risks-mount/",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-16/qatar-seeks-older-lng-ships-to-boost-flows-through-hormuz",
+    "sources": [
+     "Bloomberg"
+    ],
+    "n_sources": 1,
+    "desk": "blacksea",
+    "time": "2026-12-16T17:08:23Z"
+   },
+   {
+    "headline": "Saudi Oil Loadings Rise Despite Ship-Attack Surge, Images Show",
+    "what": "",
+    "why": "",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-16/saudi-oil-loadings-rise-despite-ship-attack-surge-images-show",
+    "sources": [
+     "Bloomberg"
+    ],
+    "n_sources": 1,
+    "desk": "blacksea",
+    "time": "2026-12-16T15:13:48Z"
+   },
+   {
+    "headline": "Tanker Sinks After Attack Off Djibouti, Multiple Casualties Reported",
+    "what": "",
+    "why": "",
+    "url": "https://gcaptain.com/tanker-sinks-after-attack-off-djibouti-multiple-casualties-reported/",
     "sources": [
      "gCaptain"
     ],
     "n_sources": 1,
     "desk": "blacksea",
-    "time": "2026-12-15T21:01:54Z"
+    "time": "2026-12-16T17:29:11Z"
+   },
+   {
+    "headline": "Iran Broadens Tanker Attacks But Oil Flows Are Holding Strong",
+    "what": "",
+    "why": "",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-16/iran-broadens-tanker-attacks-but-oil-flows-are-holding-strong",
+    "sources": [
+     "Bloomberg"
+    ],
+    "n_sources": 1,
+    "desk": "blacksea",
+    "time": "2026-12-16T17:26:50Z"
    }
   ],
   "politics": [
+   {
+    "headline": "Dollar Jumps to Highest Since Trump’s 2025 Tariffs Unveiled",
+    "what": "",
+    "why": "",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-16/dollar-inches-closer-to-erasing-losses-from-2025-trump-tariffs",
+    "sources": [
+     "Bloomberg"
+    ],
+    "n_sources": 1,
+    "desk": "politics",
+    "time": "2026-12-16T17:00:12Z"
+   },
    {
     "headline": "India-US trade deal: What's at stake for the Indian economy?",
     "what": "",
@@ -211,6 +262,33 @@
     "time": "2026-12-16T14:07:09Z"
    },
    {
+    "headline": "Trump’s G20 Takeaways: China, Trade and Ukraine",
+    "what": "",
+    "why": "",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-16/trump-s-g20-takeaways-china-trade-and-ukraine-video",
+    "sources": [
+     "Bloomberg",
+     "Al Jazeera",
+     "CNBC",
+     "Politico Europe"
+    ],
+    "n_sources": 4,
+    "desk": "politics",
+    "time": "2026-12-16T05:05:00Z"
+   },
+   {
+    "headline": "Russian forces strike shopping center in Kharkiv region, three injured",
+    "what": "",
+    "why": "",
+    "url": "https://www.ukrinform.net/rubric-ato/4196014-russian-forces-strike-shopping-center-in-kharkiv-region-three-injured.html",
+    "sources": [
+     "Ukrinform"
+    ],
+    "n_sources": 1,
+    "desk": "politics",
+    "time": "2026-12-16T16:21:00Z"
+   },
+   {
     "headline": "EU and India Sign Trade Agreement in Shift Away From Trump",
     "what": "",
     "why": "",
@@ -221,42 +299,6 @@
     "n_sources": 1,
     "desk": "politics",
     "time": "2026-12-16T15:36:27Z"
-   },
-   {
-    "headline": "UK diplomats call for release of UN report on UAE’s role in Sudan civil war",
-    "what": "",
-    "why": "",
-    "url": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
-    "sources": [
-     "The Guardian"
-    ],
-    "n_sources": 1,
-    "desk": "politics",
-    "time": "2026-12-16T14:40:45Z"
-   },
-   {
-    "headline": "How EU-India trade deal will make chocolate and diamonds cheaper",
-    "what": "",
-    "why": "",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/how-eu-india-trade-deal-will-make-chocolate-and-diamonds-cheaper?traffic_source=rss",
-    "sources": [
-     "Al Jazeera"
-    ],
-    "n_sources": 1,
-    "desk": "politics",
-    "time": "2026-12-16T10:55:22Z"
-   },
-   {
-    "headline": "Trump Tariff Refunds: Businesses Sue Government Even After Supreme Court Ruling",
-    "what": "",
-    "why": "",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-16/trump-tariff-refunds-businesses-sue-government-even-after-supreme-court-ruling",
-    "sources": [
-     "Bloomberg"
-    ],
-    "n_sources": 1,
-    "desk": "politics",
-    "time": "2026-12-16T11:00:10Z"
    }
   ],
   "food": [
@@ -273,6 +315,20 @@
     "time": "2026-12-16T07:00:31Z"
    },
    {
+    "headline": "Children are dying of hunger in Sudan as war , drought and cuts to aid inflict toll",
+    "what": "",
+    "why": "",
+    "url": "https://kdhnews.com/news/world/children-are-dying-of-hunger-in-sudan-as-war-drought-and-cuts-to-aid-inflict/article_6efe3dfe-f99b-5fd8-b903-7ab74a5d4d3d.html",
+    "sources": [
+     "winnipegfreepress.com",
+     "goskagit.com",
+     "kdhnews.com"
+    ],
+    "n_sources": 3,
+    "desk": "food",
+    "time": "2026-12-16T07:30:00Z"
+   },
+   {
     "headline": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
     "what": "",
     "why": "",
@@ -283,19 +339,6 @@
     "n_sources": 1,
     "desk": "food",
     "time": "2026-12-16T09:11:30Z"
-   },
-   {
-    "headline": "Children are dying of hunger in Sudan as war , drought and cuts to aid inflict toll",
-    "what": "",
-    "why": "",
-    "url": "https://www.winnipegfreepress.com/world/2026/12/16/children-are-dying-of-hunger-in-sudan-as-war-drought-and-cuts-to-aid-inflict-toll",
-    "sources": [
-     "winnipegfreepress.com",
-     "goskagit.com"
-    ],
-    "n_sources": 2,
-    "desk": "food",
-    "time": "2026-12-16T05:30:00Z"
    },
    {
     "headline": "Why Falling Wholesale Food Prices May Not Ease Grocery Bills",
@@ -326,6 +369,18 @@
    ]
   },
   {
+   "headline": "Trump’s G20 Takeaways: China, Trade and Ukraine",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-16/trump-s-g20-takeaways-china-trade-and-ukraine-video",
+   "desk": "politics",
+   "days": 2,
+   "sources": [
+    "Bloomberg",
+    "Al Jazeera",
+    "CNBC",
+    "Politico Europe"
+   ]
+  },
+  {
    "headline": "Russia Agrees to Another Holiday Ceasefire on Catholic Christmas",
    "url": "https://www.bloomberg.com/news/articles/2026-12-14/russia-agrees-to-another-holiday-ceasefire-on-catholic-christmas",
    "desk": "politics",
@@ -339,14 +394,14 @@
    ]
   },
   {
-   "headline": "Trump’s G20 Takeaways: China, Trade and Ukraine",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-16/trump-s-g20-takeaways-china-trade-and-ukraine-video",
-   "desk": "politics",
+   "headline": "Who’s in control of the Strait of Hormuz?",
+   "url": "https://www.aljazeera.com/video/inside-story/2026/12/15/whos-in-control-of-the-strait-of-hormuz?traffic_source=rss",
+   "desk": "blacksea",
    "days": 2,
    "sources": [
-    "Bloomberg",
     "Al Jazeera",
-    "CNBC"
+    "The Maritime Executive",
+    "OilPrice.com"
    ]
   },
   {
@@ -370,21 +425,21 @@
    ]
   },
   {
-   "headline": "Ukraine war threatens Black Sea trade as Russian territorial gains slow",
-   "url": "https://www.hellenicshippingnews.com/ukraine-war-threatens-black-sea-trade-as-russian-territorial-gains-slow/",
-   "desk": "blacksea",
-   "days": 1,
-   "sources": [
-    "Hellenic Shipping News"
-   ]
-  },
-  {
    "headline": "Rolling emerged soybeans, testing tech for canola, and drone-seeded clover",
    "url": "https://www.realagriculture.com/2026/12/rolling-emerged-soybeans-testing-tech-for-canola-and-drone-seeded-clover-realag-radio-dec-14-26/",
    "desk": "markets",
    "days": 1,
    "sources": [
     "RealAgriculture"
+   ]
+  },
+  {
+   "headline": "Brazil’s crop risks could spark winter rally in corn and soybeans",
+   "url": "https://www.farmprogress.com/marketing/brazil-s-crop-risks-could-spark-winter-rally-in-corn-and-soybeans",
+   "desk": "markets",
+   "days": 1,
+   "sources": [
+    "Farm Progress"
    ]
   },
   {
@@ -396,15 +451,6 @@
     "The National",
     "Nasdaq",
     "OilPrice.com"
-   ]
-  },
-  {
-   "headline": "Where do corn and soybean markets stand?",
-   "url": "https://www.farmprogress.com/marketing/where-do-corn-and-soybean-markets-stand-",
-   "desk": "markets",
-   "days": 1,
-   "sources": [
-    "Farm Progress"
    ]
   },
   {
