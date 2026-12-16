@@ -19,10 +19,11 @@
     "Nikkei Asia",
     "Daily Sabah",
     "Al Jazeera",
-    "Feedstuffs",
-    "The National"
+    "Politico Europe",
+    "The National",
+    "Feedstuffs"
    ],
-   "n_sources": 8,
+   "n_sources": 9,
    "days": [
     "2026-12-14",
     "2026-12-15",
@@ -55,7 +56,7 @@
    "weight": 15.32
   },
   {
-   "id": "s15",
+   "id": "s14",
    "headline": "Trump’s G20 Takeaways: China, Trade and Ukraine",
    "url": "https://www.bloomberg.com/news/videos/2026-12-16/trump-s-g20-takeaways-china-trade-and-ukraine-video",
    "source": "Bloomberg",
@@ -75,28 +76,6 @@
     "2026-12-16"
    ],
    "weight": 14.6
-  },
-  {
-   "id": "s25",
-   "headline": "Who’s in control of the Strait of Hormuz?",
-   "url": "https://www.aljazeera.com/video/inside-story/2026/12/15/whos-in-control-of-the-strait-of-hormuz?traffic_source=rss",
-   "source": "Al Jazeera",
-   "desk": "blacksea",
-   "ai_headline": null,
-   "what": null,
-   "why": null,
-   "time": "2026-12-15T21:36:53Z",
-   "sources": [
-    "Al Jazeera",
-    "The Maritime Executive",
-    "OilPrice.com"
-   ],
-   "n_sources": 3,
-   "days": [
-    "2026-12-15",
-    "2026-12-16"
-   ],
-   "weight": 12.84
   },
   {
    "id": "s29",
@@ -139,26 +118,23 @@
    "weight": 11.4
   },
   {
-   "id": "s105",
-   "headline": "Oil holds near 4-month lows as supply glut fears outweigh Middle East risks",
-   "url": "https://www.hellenicshippingnews.com/oil-holds-near-4-month-lows-as-supply-glut-fears-outweigh-middle-east-risks/",
+   "id": "s73",
+   "headline": "Ukraine war threatens Black Sea trade as Russian territorial gains slow",
+   "url": "https://www.hellenicshippingnews.com/ukraine-war-threatens-black-sea-trade-as-russian-territorial-gains-slow/",
    "source": "Hellenic Shipping News",
-   "desk": "markets",
+   "desk": "blacksea",
    "ai_headline": null,
    "what": null,
    "why": null,
-   "time": "2026-12-15T11:00:29Z",
+   "time": "2026-12-14T11:00:49Z",
    "sources": [
-    "Investing.com",
     "Hellenic Shipping News"
    ],
-   "n_sources": 2,
+   "n_sources": 1,
    "days": [
-    "2026-12-14",
-    "2026-12-15",
-    "2026-12-16"
+    "2026-12-14"
    ],
-   "weight": 10.9
+   "weight": 11.15
   },
   {
    "id": "s154",
@@ -180,6 +156,28 @@
    "weight": 10.26
   },
   {
+   "id": "s80",
+   "headline": "Oil Prices Hover Near Four-month Lows On Surplus Concerns",
+   "url": "https://www.nasdaq.com/articles/oil-prices-hover-near-four-month-lows-surplus-concerns",
+   "source": "Nasdaq",
+   "desk": "markets",
+   "ai_headline": null,
+   "what": null,
+   "why": null,
+   "time": "2026-12-15T09:34:25Z",
+   "sources": [
+    "The National",
+    "Nasdaq",
+    "OilPrice.com"
+   ],
+   "n_sources": 3,
+   "days": [
+    "2026-12-15",
+    "2026-12-16"
+   ],
+   "weight": 9.5
+  },
+  {
    "id": "s176",
    "headline": "Where do corn and soybean markets stand?",
    "url": "https://www.farmprogress.com/marketing/where-do-corn-and-soybean-markets-stand-",
@@ -199,7 +197,7 @@
    "weight": 9.19
   },
   {
-   "id": "s56",
+   "id": "s63",
    "headline": "MPs ‘deeply disturbed’ UK’s has no plan for food supply disruptions",
    "url": "https://www.theguardian.com/environment/2026/dec/16/mp-deeply-disturbed-uk-no-plan-for-food-supply-disruptions",
    "source": "The Guardian",
@@ -221,23 +219,25 @@
  "desks": {
   "markets": [
    {
-    "id": "s110",
-    "headline": "Ukraine's agri-food exports rise 16.6% in early Dec as corn overtakes wheat",
-    "url": "https://en.interfax.com.ua/news/economic/1252710.html",
-    "source": "Interfax-Ukraine",
+    "id": "s105",
+    "headline": "Oil holds near 4-month lows as supply glut fears outweigh Middle East risks",
+    "url": "https://www.hellenicshippingnews.com/oil-holds-near-4-month-lows-as-supply-glut-fears-outweigh-middle-east-risks/",
+    "source": "Hellenic Shipping News",
     "desk": "markets",
     "ai_headline": null,
     "what": null,
     "why": null,
-    "time": "2026-12-15T18:28:43Z",
+    "time": "2026-12-15T11:00:29Z",
     "sources": [
-     "Interfax-Ukraine"
+     "Investing.com",
+     "Hellenic Shipping News"
     ],
-    "n_sources": 1,
+    "n_sources": 2,
     "days": [
-     "2026-12-16"
+     "2026-12-14",
+     "2026-12-15"
     ],
-    "weight": 9.1
+    "weight": 8.9
    },
    {
     "id": "s110",
@@ -278,65 +278,26 @@
     "weight": 8.1
    },
    {
-    "id": "s80",
-    "headline": "Oil Prices Hover Near Four-month Lows On Surplus Concerns",
-    "url": "https://www.nasdaq.com/articles/oil-prices-hover-near-four-month-lows-surplus-concerns",
-    "source": "Nasdaq",
+    "id": "s94",
+    "headline": "Crude Oil: Tariff Developments Roil Commodity Markets",
+    "url": "https://www.investing.com/analysis/crude-oil-tariff-developments-roil-commodity-markets-200664614",
+    "source": "Investing.com",
     "desk": "markets",
     "ai_headline": null,
     "what": null,
     "why": null,
-    "time": "2026-12-15T09:34:25Z",
+    "time": "2026-12-14T17:15:24Z",
     "sources": [
-     "The National",
-     "Nasdaq"
-    ],
-    "n_sources": 2,
-    "days": [
-     "2026-12-15"
-    ],
-    "weight": 7.5
-   }
-  ],
-  "blacksea": [
-   {
-    "id": "s73",
-    "headline": "Ukraine war threatens Black Sea trade as Russian territorial gains slow",
-    "url": "https://www.hellenicshippingnews.com/ukraine-war-threatens-black-sea-trade-as-russian-territorial-gains-slow/",
-    "source": "Hellenic Shipping News",
-    "desk": "blacksea",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-14T11:00:49Z",
-    "sources": [
-     "Hellenic Shipping News"
+     "Investing.com"
     ],
     "n_sources": 1,
     "days": [
      "2026-12-14"
     ],
-    "weight": 11.15
-   },
-   {
-    "id": "s108",
-    "headline": "Qatari LNG Tanker Damaged as Fresh Attacks Hit Hormuz Shipping",
-    "url": "https://gcaptain.com/qatari-lng-tanker-damaged-as-fresh-attacks-hit-hormuz-shipping/",
-    "source": "gCaptain",
-    "desk": "blacksea",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-15T17:03:09Z",
-    "sources": [
-     "gCaptain"
-    ],
-    "n_sources": 1,
-    "days": [
-     "2026-12-16"
-    ],
-    "weight": 9.9
-   },
+    "weight": 7.4
+   }
+  ],
+  "blacksea": [
    {
     "id": "s53",
     "headline": "Three Turkish Freighters Hit by Drone Attacks in Black Sea",
@@ -357,15 +318,36 @@
     "weight": 9.4
    },
    {
-    "id": "s122",
-    "headline": "Two Indian Seafarers Missing After Iran Attacks Dhow Carrying Livestock",
-    "url": "https://maritime-executive.com/article/two-indian-seafarers-missing-after-iran-attacks-dhow-carrying-livestock",
+    "id": "s93",
+    "headline": "Ukrainian Defense Forces strike oil pumping station in Russia’s Tambov region and radar in Crimea",
+    "url": "https://www.ukrinform.net/rubric-ato/4195432-ukrainian-defense-forces-strike-oil-pumping-station-in-russias-tambov-region-and-radar-in-crimea.html",
+    "source": "Ukrinform",
+    "desk": "blacksea",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-15T12:10:00Z",
+    "sources": [
+     "Ukrinform",
+     "France 24"
+    ],
+    "n_sources": 2,
+    "days": [
+     "2026-12-15",
+     "2026-12-16"
+    ],
+    "weight": 8.4
+   },
+   {
+    "id": "s125",
+    "headline": "Product Tanker Burns After Suspected Drone-Boat Attack in Strait of Hormuz",
+    "url": "https://maritime-executive.com/article/product-tanker-burns-after-suspected-drone-boat-attack-in-strait-of-hormuz",
     "source": "The Maritime Executive",
     "desk": "blacksea",
     "ai_headline": null,
     "what": null,
     "why": null,
-    "time": "2026-12-14T23:11:58Z",
+    "time": "2026-12-15T02:10:00Z",
     "sources": [
      "The Maritime Executive"
     ],
@@ -373,7 +355,26 @@
     "days": [
      "2026-12-15"
     ],
-    "weight": 7.4
+    "weight": 7.9
+   },
+   {
+    "id": "s17",
+    "headline": "Saudi Oil Loadings Rise Despite Ship-Attack Surge, Images Show",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-16/saudi-oil-loadings-rise-despite-ship-attack-surge-images-show",
+    "source": "Bloomberg",
+    "desk": "blacksea",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-16T15:13:48Z",
+    "sources": [
+     "Bloomberg"
+    ],
+    "n_sources": 1,
+    "days": [
+     "2026-12-16"
+    ],
+    "weight": 7.6
    }
   ],
   "politics": [
@@ -411,10 +412,9 @@
     "sources": [
      "CNBC",
      "RealAgriculture",
-     "Bloomberg",
      "Politico Europe"
     ],
-    "n_sources": 4,
+    "n_sources": 3,
     "days": [
      "2026-12-14",
      "2026-12-16"
@@ -422,50 +422,48 @@
     "weight": 13.44
    },
    {
-    "id": "s20",
-    "headline": "Russia and Ukraine begin largest prisoner exchange of the war",
-    "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC",
-    "desk": "politics",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-16T02:09:22Z",
-    "sources": [
-     "BBC",
-     "Al Jazeera",
-     "France 24"
-    ],
-    "n_sources": 3,
-    "days": [
-     "2026-12-16"
-    ],
-    "weight": 12.21
-   },
-   {
-    "id": "s5",
-    "headline": "Trump’s Trade Truce With India Brings Relief, But New Doubts",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-15/trump-s-trade-truce-with-india-brings-relief-but-new-doubts",
+    "id": "s8",
+    "headline": "US-China Trade Truce Headed for ‘Shorter’ Extensions, Greer Says",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-15/us-trade-chief-greer-says-china-trade-truce-headed-for-extension",
     "source": "Bloomberg",
     "desk": "politics",
     "ai_headline": null,
     "what": null,
     "why": null,
-    "time": "2026-12-15T11:25:29Z",
+    "time": "2026-12-15T21:30:40Z",
     "sources": [
-     "Bloomberg"
+     "Bloomberg",
+     "Investing.com"
+    ],
+    "n_sources": 2,
+    "days": [
+     "2026-12-16"
+    ],
+    "weight": 11.5
+   },
+   {
+    "id": "s23",
+    "headline": "EU and UK close to steel tariffs deal, says Brussels trade negotiator",
+    "url": "https://www.ft.com/content/eda016ec-f37c-49dc-9dff-201f8d81d844?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "desk": "politics",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-16T05:00:15Z",
+    "sources": [
+     "Financial Times"
     ],
     "n_sources": 1,
     "days": [
-     "2026-12-15",
      "2026-12-16"
     ],
-    "weight": 12.1
+    "weight": 10.96
    }
   ],
   "food": [
    {
-    "id": "s155",
+    "id": "s182",
     "headline": "Children are dying of hunger in Sudan as war , drought and cuts to aid inflict toll",
     "url": "https://www.winnipegfreepress.com/world/2026/12/16/children-are-dying-of-hunger-in-sudan-as-war-drought-and-cuts-to-aid-inflict-toll",
     "source": "winnipegfreepress.com",
@@ -485,23 +483,23 @@
     "weight": 7.96
    },
    {
-    "id": "s11",
-    "headline": "Why Falling Wholesale Food Prices May Not Ease Grocery Bills",
-    "url": "https://www.bloomberg.com/news/newsletters/2026-12-15/why-falling-wholesale-food-prices-may-not-ease-grocery-bills",
-    "source": "Bloomberg",
+    "id": "s27",
+    "headline": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
+    "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
     "desk": "food",
     "ai_headline": null,
     "what": null,
     "why": null,
-    "time": "2026-12-15T21:30:26Z",
+    "time": "2026-12-16T09:11:30Z",
     "sources": [
-     "Bloomberg"
+     "BBC"
     ],
     "n_sources": 1,
     "days": [
      "2026-12-16"
     ],
-    "weight": 7.6
+    "weight": 7.46
    },
    {
     "id": "s142",
