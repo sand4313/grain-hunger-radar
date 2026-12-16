@@ -1,22 +1,8 @@
 {
  "date": "2026-12-16",
- "updated": "2026-12-16T01:36:04Z",
+ "updated": "2026-12-16T07:05:33Z",
  "lead": [],
  "top": [
-  {
-   "headline": "Trump’s G20 Takeaways: China, Trade and Ukraine",
-   "what": "",
-   "why": "",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-16/trump-s-g20-takeaways-china-trade-and-ukraine-video",
-   "sources": [
-    "Bloomberg",
-    "Al Jazeera",
-    "CNBC"
-   ],
-   "n_sources": 3,
-   "desk": "politics",
-   "time": "2026-12-16T00:03:17Z"
-  },
   {
    "headline": "US signs trade deals with Vietnam and India at G20",
    "what": "",
@@ -24,14 +10,51 @@
    "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
    "sources": [
     "BBC",
+    "Al Jazeera",
     "DW",
     "Nikkei Asia",
-    "Daily Sabah",
-    "Feedstuffs"
+    "Daily Sabah"
    ],
-   "n_sources": 5,
+   "n_sources": 6,
    "desk": "politics",
-   "time": "2026-12-15T16:31:32Z"
+   "time": "2026-12-16T07:05:34Z"
+  },
+  {
+   "headline": "EU and UK close to steel tariffs deal, says Brussels trade negotiator",
+   "what": "",
+   "why": "",
+   "url": "https://www.ft.com/content/eda016ec-f37c-49dc-9dff-201f8d81d844?syn-25a6b1a6=1",
+   "sources": [
+    "Financial Times"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-16T05:00:15Z"
+  },
+  {
+   "headline": "MPs ‘deeply disturbed’ UK’s has no plan for food supply disruptions",
+   "what": "",
+   "why": "",
+   "url": "https://www.theguardian.com/environment/2026/dec/16/mp-deeply-disturbed-uk-no-plan-for-food-supply-disruptions",
+   "sources": [
+    "The Guardian"
+   ],
+   "n_sources": 1,
+   "desk": "food",
+   "time": "2026-12-16T07:00:31Z"
+  },
+  {
+   "headline": "Children are dying of hunger in Sudan as war , drought and cuts to aid inflict toll",
+   "what": "",
+   "why": "",
+   "url": "https://www.winnipegfreepress.com/world/2026/12/16/children-are-dying-of-hunger-in-sudan-as-war-drought-and-cuts-to-aid-inflict-toll",
+   "sources": [
+    "winnipegfreepress.com",
+    "goskagit.com"
+   ],
+   "n_sources": 2,
+   "desk": "food",
+   "time": "2026-12-16T05:30:00Z"
   },
   {
    "headline": "Who’s in control of the Strait of Hormuz?",
@@ -46,34 +69,34 @@
    "n_sources": 3,
    "desk": "blacksea",
    "time": "2026-12-15T21:36:53Z"
-  },
-  {
-   "headline": "Qatari LNG Tanker Damaged as Fresh Attacks Hit Hormuz Shipping",
-   "what": "",
-   "why": "",
-   "url": "https://gcaptain.com/qatari-lng-tanker-damaged-as-fresh-attacks-hit-hormuz-shipping/",
-   "sources": [
-    "gCaptain"
-   ],
-   "n_sources": 1,
-   "desk": "blacksea",
-   "time": "2026-12-15T17:03:09Z"
-  },
-  {
-   "headline": "Ukraine's agri-food exports rise 16.6% in early Dec as corn overtakes wheat",
-   "what": "",
-   "why": "",
-   "url": "https://en.interfax.com.ua/news/economic/1252710.html",
-   "sources": [
-    "Interfax-Ukraine"
-   ],
-   "n_sources": 1,
-   "desk": "markets",
-   "time": "2026-12-15T18:28:43Z"
   }
  ],
  "desks": {
   "markets": [
+   {
+    "headline": "COFCO to pay $15M for ASX wheat futures manipulation",
+    "what": "",
+    "why": "",
+    "url": "https://www.graincentral.com/news/cofco-to-pay-15m-for-asx-wheat-futures-manipulation/",
+    "sources": [
+     "Grain Central"
+    ],
+    "n_sources": 1,
+    "desk": "markets",
+    "time": "2026-12-16T01:44:34Z"
+   },
+   {
+    "headline": "Ukraine's agri-food exports rise 16.6% in early Dec as corn overtakes wheat",
+    "what": "",
+    "why": "",
+    "url": "https://en.interfax.com.ua/news/economic/1252710.html",
+    "sources": [
+     "Interfax-Ukraine"
+    ],
+    "n_sources": 1,
+    "desk": "markets",
+    "time": "2026-12-15T18:28:43Z"
+   },
    {
     "headline": "Canadian agriculture must not become a bargaining chip in CUSMA negotiations",
     "what": "",
@@ -121,34 +144,21 @@
     "n_sources": 1,
     "desk": "markets",
     "time": "2026-12-15T13:24:04Z"
-   },
-   {
-    "headline": "Oil holds near 4-month lows as supply glut fears outweigh Middle East risks",
-    "what": "",
-    "why": "",
-    "url": "https://www.hellenicshippingnews.com/oil-holds-near-4-month-lows-as-supply-glut-fears-outweigh-middle-east-risks/",
-    "sources": [
-     "Investing.com",
-     "Hellenic Shipping News"
-    ],
-    "n_sources": 2,
-    "desk": "markets",
-    "time": "2026-12-15T11:00:29Z"
-   },
-   {
-    "headline": "Argentina wheat export finds strong demand",
-    "what": "",
-    "why": "",
-    "url": "https://www.graincentral.com/markets/argentina-wheat-export-finds-strong-demand/",
-    "sources": [
-     "Grain Central"
-    ],
-    "n_sources": 1,
-    "desk": "markets",
-    "time": "2026-12-15T04:16:43Z"
    }
   ],
   "blacksea": [
+   {
+    "headline": "Qatari LNG Tanker Damaged as Fresh Attacks Hit Hormuz Shipping",
+    "what": "",
+    "why": "",
+    "url": "https://gcaptain.com/qatari-lng-tanker-damaged-as-fresh-attacks-hit-hormuz-shipping/",
+    "sources": [
+     "gCaptain"
+    ],
+    "n_sources": 1,
+    "desk": "blacksea",
+    "time": "2026-12-15T17:03:09Z"
+   },
    {
     "headline": "Exclusive: Panama Canal Sells Out Long-Term Slots Through Early April as Drought Risks Mount",
     "what": "",
@@ -196,46 +206,9 @@
     "n_sources": 1,
     "desk": "blacksea",
     "time": "2026-12-15T09:20:00Z"
-   },
-   {
-    "headline": "Russians strike infrastructure in Odesa overnight",
-    "what": "",
-    "why": "",
-    "url": "https://www.ukrinform.net/rubric-ato/4195267-russians-strike-infrastructure-in-odesa-overnight.html",
-    "sources": [
-     "Ukrinform"
-    ],
-    "n_sources": 1,
-    "desk": "blacksea",
-    "time": "2026-12-15T05:58:00Z"
-   },
-   {
-    "headline": "Red Sea shipping grows but remains below pre-2023 Houthi attack levels",
-    "what": "",
-    "why": "",
-    "url": "https://www.thenationalnews.com/news/mena/2026/12/15/red-sea-shipping-grows-but-remains-below-pre-2023-houthi-attack-levels/",
-    "sources": [
-     "The National"
-    ],
-    "n_sources": 1,
-    "desk": "blacksea",
-    "time": "2026-12-15T03:00:00Z"
    }
   ],
   "politics": [
-   {
-    "headline": "G20 declaration makes no mention of Ukraine war after Lavrov controversy",
-    "what": "",
-    "why": "",
-    "url": "https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches",
-    "sources": [
-     "The Guardian",
-     "Politico Europe"
-    ],
-    "n_sources": 2,
-    "desk": "politics",
-    "time": "2026-12-16T00:37:55Z"
-   },
    {
     "headline": "Russia and Ukraine begin largest prisoner exchange of the war",
     "what": "",
@@ -243,59 +216,75 @@
     "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
     "sources": [
      "BBC",
+     "Al Jazeera",
      "France 24"
     ],
-    "n_sources": 2,
+    "n_sources": 3,
     "desk": "politics",
-    "time": "2026-12-15T21:32:38Z"
+    "time": "2026-12-16T02:09:22Z"
    },
    {
-    "headline": "Trump Says US Will Probably Make Trade Deal With Canada",
+    "headline": "Trump’s G20 Takeaways: China, Trade and Ukraine",
     "what": "",
     "why": "",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-15/trump-says-us-will-probably-make-trade-deal-with-canada-video",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-16/trump-s-g20-takeaways-china-trade-and-ukraine-video",
+    "sources": [
+     "Bloomberg",
+     "Al Jazeera",
+     "CNBC"
+    ],
+    "n_sources": 3,
+    "desk": "politics",
+    "time": "2026-12-16T00:03:17Z"
+   },
+   {
+    "headline": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+    "what": "",
+    "why": "",
+    "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+    "sources": [
+     "BBC"
+    ],
+    "n_sources": 1,
+    "desk": "politics",
+    "time": "2026-12-16T05:53:15Z"
+   },
+   {
+    "headline": "Trump says 'Putin wants to make a deal,' but Zelenskyy likely does not, as EU urges Moscow to end war",
+    "what": "",
+    "why": "",
+    "url": "https://www.cnbc.com/2026/12/16/trump-zelenskyy-putin-russia-war.html",
+    "sources": [
+     "CNBC"
+    ],
+    "n_sources": 1,
+    "desk": "politics",
+    "time": "2026-12-16T05:00:22Z"
+   },
+   {
+    "headline": "Indonesia Says US Tariffs Cut to 18% in Revised Trade Deal",
+    "what": "",
+    "why": "",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-16/indonesia-amends-us-trade-deal-to-ensure-tariffs-don-t-go-higher",
     "sources": [
      "Bloomberg"
     ],
     "n_sources": 1,
     "desk": "politics",
-    "time": "2026-12-15T22:38:37Z"
+    "time": "2026-12-16T02:17:00Z"
    },
    {
-    "headline": "Ukraine: Trump questions Zelenskyy's interest in Russia peace deal",
+    "headline": "US-China Trade Truce Headed for ‘Shorter’ Extensions, Greer Says",
     "what": "",
     "why": "",
-    "url": "https://www.dw.com/en/ukraine-trump-questions-zelenskyy-s-interest-in-russia-peace-deal/live-80226795?maca=en-rss-en-all-1573-rdf",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-15/us-trade-chief-greer-says-china-trade-truce-headed-for-extension",
     "sources": [
-     "DW"
+     "Bloomberg",
+     "Investing.com"
     ],
-    "n_sources": 1,
+    "n_sources": 2,
     "desk": "politics",
-    "time": "2026-12-15T23:41:00Z"
-   },
-   {
-    "headline": "India eyes Canada for increased crude diversification as trade deal set to deepen energy ties",
-    "what": "",
-    "why": "",
-    "url": "https://www.hellenicshippingnews.com/india-eyes-canada-for-increased-crude-diversification-as-trade-deal-set-to-deepen-energy-ties/",
-    "sources": [
-     "Hellenic Shipping News"
-    ],
-    "n_sources": 1,
-    "desk": "politics",
-    "time": "2026-12-15T22:00:31Z"
-   },
-   {
-    "headline": "Iran war live: Tehran moves to ‘break’ US blockade as orders go out",
-    "what": "",
-    "why": "",
-    "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out?traffic_source=rss",
-    "sources": [
-     "Al Jazeera"
-    ],
-    "n_sources": 1,
-    "desk": "politics",
-    "time": "2026-12-16T00:00:00Z"
+    "time": "2026-12-15T21:30:40Z"
    }
   ],
   "food": [
@@ -334,18 +323,6 @@
     "n_sources": 1,
     "desk": "food",
     "time": "2026-12-15T10:30:04Z"
-   },
-   {
-    "headline": "Rabi crop risks cloud inflation outlook , food prices seen elevated until Q1 FY28 : ICICI",
-    "what": "",
-    "why": "",
-    "url": "http://www.cambodiantimes.com/news/279504459/rabi-crop-risks-cloud-inflation-outlook-food-prices-seen-elevated-until-q1-fy28-icici",
-    "sources": [
-     "cambodiantimes.com"
-    ],
-    "n_sources": 1,
-    "desk": "food",
-    "time": "2026-12-15T04:30:00Z"
    }
   ]
  },
@@ -367,7 +344,7 @@
    "headline": "Russia Agrees to Another Holiday Ceasefire on Catholic Christmas",
    "url": "https://www.bloomberg.com/news/articles/2026-12-14/russia-agrees-to-another-holiday-ceasefire-on-catholic-christmas",
    "desk": "politics",
-   "days": 3,
+   "days": 2,
    "sources": [
     "Bloomberg",
     "BBC",
@@ -419,12 +396,13 @@
    ]
   },
   {
-   "headline": "Where do corn and soybean markets stand?",
-   "url": "https://www.farmprogress.com/marketing/where-do-corn-and-soybean-markets-stand-",
+   "headline": "Oil holds near 4-month lows as supply glut fears outweigh Middle East risks",
+   "url": "https://www.hellenicshippingnews.com/oil-holds-near-4-month-lows-as-supply-glut-fears-outweigh-middle-east-risks/",
    "desk": "markets",
-   "days": 2,
+   "days": 3,
    "sources": [
-    "Farm Progress"
+    "Investing.com",
+    "Hellenic Shipping News"
    ]
   },
   {
@@ -437,21 +415,21 @@
    ]
   },
   {
-   "headline": "Ukraine's agri-food exports rise 16.6% in early Dec as corn overtakes wheat",
-   "url": "https://en.interfax.com.ua/news/economic/1252710.html",
+   "headline": "Where do corn and soybean markets stand?",
+   "url": "https://www.farmprogress.com/marketing/where-do-corn-and-soybean-markets-stand-",
    "desk": "markets",
    "days": 1,
    "sources": [
-    "Interfax-Ukraine"
+    "Farm Progress"
    ]
   },
   {
-   "headline": "Why Falling Wholesale Food Prices May Not Ease Grocery Bills",
-   "url": "https://www.bloomberg.com/news/newsletters/2026-12-15/why-falling-wholesale-food-prices-may-not-ease-grocery-bills",
+   "headline": "MPs ‘deeply disturbed’ UK’s has no plan for food supply disruptions",
+   "url": "https://www.theguardian.com/environment/2026/dec/16/mp-deeply-disturbed-uk-no-plan-for-food-supply-disruptions",
    "desk": "food",
    "days": 1,
    "sources": [
-    "Bloomberg"
+    "The Guardian"
    ]
   }
  ],
