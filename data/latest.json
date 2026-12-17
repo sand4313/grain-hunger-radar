@@ -21085,13 +21085,13 @@
       "level": 3,
       "headline": "Ukrainian grain exports are severely disrupted",
       "paragraphs": [
-        "In November Ukraine shipped 1.31 Mt of grain, against 2.76 Mt a year earlier (48%). The first days of this month look no better: 187 kt against 452 kt. Since July: 8.43 Mt of grain and pulses, -34% on last season (customs data to 2026-12-04).",
-        "Ukraine's routes. Odesa sea ports: all but stopped since late July; first signs of a restart in late November. Danube: working at about 0.7 Mt a month, under repeated attack, with long queues at Sulina. Rail via Hungary: open for transit and growing; the largest rail route. Rail via Poland: transit flows but imports are banned and border queues are long. Belarus route to the Baltic: closed; Minsk offers transit only with Moscow's consent, and Kyiv is not negotiating.",
+        "In November Ukraine shipped 1.31 Mt of grain, against 2.76 Mt a year earlier (48%). The first four days of December look no better: 187 kt against 452 kt. Since July: 8.43 Mt of grain and pulses, -34% on last season (customs data to 2026-12-04).",
+        "Ukraine's routes. Odesa sea ports: no large ships since 22 July; rail deliveries to the ports picked up a little in early December. Danube: working at about 0.7 Mt a month, under repeated attack, with long queues at Sulina. Rail via Hungary: open for transit and growing; the largest rail route. Rail via Poland: transit flows but imports are banned and border queues are long. Belarus route to the Baltic: closed; Minsk offers transit only with Moscow's consent, and Kyiv is not negotiating.",
         "Romanian ports (Constan\u021ba and the Danube) shipped 620 kt in the week to 2026-12-11, +18% against their 90-day norm and Bulgarian and Georgian ports 247 kt (-23%). Romanian ports are busier than normal, a sign that buyers are switching to Romanian origin.",
         "Grain-type (dry-bulk) ships through the Bosphorus: 56 in the week to 2026-12-13, -64% on a year ago. The whole Black Sea is shipping much less grain, not only Ukraine.",
         "Biggest wheat sellers this season (USDA): Russia 38.0 Mt (-17% on their 5-year average), European Union 32.5 Mt (-1% on their 5-year average), Canada 30.5 Mt (+22% on their 5-year average) and Australia 24.5 Mt (-2% on their 5-year average). Selling more than usual: Canada and Argentina. Russia is no easy substitute. Its Black Sea ports: grain exports virtually halted by Ukrainian strikes on ports and ships; its Baltic route: record volumes, but capacity is small, queues are long and ice is coming.",
         "Buyers to watch: Vietnam, Kenya, Israel, Sudan, Tanzania and Senegal. They normally buy Black Sea grain and the radar expects them to import more than usual; with Black Sea supply short they are likely to turn to EU, Romanian and long-haul origins, at a higher delivered cost.",
-        "Sea lanes. Hormuz: effectively closed to normal commercial traffic since 28 February 2026. Suez and the Red Sea: open and busiest since 2023; Houthi threat has shifted to Saudi Red Sea ports. Panama: open, with draft limits after the driest November on record.",
+        "Sea lanes. Hormuz: effectively closed to normal commercial traffic since 28 February 2026. Suez and the Red Sea: open and busiest since 2023; Houthi threat has shifted to Saudi Red Sea ports. Panama: open; the draft limit for the largest ships drops to 49 ft on 27 December as the lakes run low.",
         "World wheat (US HRW) averaged $281/t in 2026-11, -11% on the month."
       ],
       "key_numbers": [
@@ -21399,7 +21399,7 @@
         "route": "Odesa, Chornomorsk and Pivdennyi, along the Romanian and Bulgarian coast to the Bosphorus",
         "status": "stopped",
         "trend": "improving",
-        "status_note": "All but stopped since late July; first signs of a restart in late November",
+        "status_note": "No large ships since 22 July; rail deliveries to the ports picked up a little in early December",
         "capacity": "3\u20134 Mt a month before the blockade",
         "lines": [
           [
@@ -21430,10 +21430,22 @@
           ]
         ],
         "offmap": null,
-        "verified": "2026-12-14",
+        "verified": "2026-12-17",
         "label": "All but stopped",
         "level": 3,
         "factors": [
+          {
+            "text": "Large cargo ships have not called at Odesa, Chornomorsk and Pivdennyi since 22 July. Between 3,500 and 4,000 grain wagons are stuck on the railways.",
+            "source": "S Zi\u0146as, citing Strana.ua",
+            "url": "https://szinas.com/en/ekonomika/ukrainian-farmers-hit-by-port-blockade-grain-stuck-prices-below-cost/",
+            "date": "2026-12-15"
+          },
+          {
+            "text": "Rail deliveries of grain to the Greater Odesa ports reached 37,800 t in the first eight days of December, against 400 t in the same days of November (Spike Brokers data). Small next to the 3\u20134 Mt a month the ports handled before.",
+            "source": "Interfax-Ukraine",
+            "url": "https://en.interfax.com.ua/news/economic/1252710.html",
+            "date": "2026-12-15"
+          },
           {
             "text": "Shipments from the Odesa ports have all but stopped since late July, after Russia sharply intensified attacks on grain terminals and merchant vessels. Kyiv has not banned port operations; shipowners stay away because of the risk and the cost of insurance.",
             "source": "Reuters",
@@ -21482,7 +21494,8 @@
         "traffic_ratio": null,
         "headlines": [],
         "attacks_7d": 0,
-        "flags": []
+        "flags": [],
+        "fresh": true
       },
       {
         "id": "ua_danube",
@@ -21572,7 +21585,8 @@
         "traffic_ratio": null,
         "headlines": [],
         "attacks_7d": 0,
-        "flags": []
+        "flags": [],
+        "fresh": true
       },
       {
         "id": "ua_constanta",
@@ -21674,7 +21688,8 @@
         "traffic_ratio": 1.249,
         "headlines": [],
         "attacks_7d": 0,
-        "flags": []
+        "flags": [],
+        "fresh": true
       },
       {
         "id": "ua_rail_hungary",
@@ -21749,7 +21764,8 @@
         "traffic_ratio": null,
         "headlines": [],
         "attacks_7d": 0,
-        "flags": []
+        "flags": [],
+        "fresh": true
       },
       {
         "id": "ua_rail_poland",
@@ -21842,7 +21858,8 @@
         "traffic_ratio": null,
         "headlines": [],
         "attacks_7d": 0,
-        "flags": []
+        "flags": [],
+        "fresh": true
       },
       {
         "id": "ua_rail_slovakia",
@@ -21907,7 +21924,8 @@
         "traffic_ratio": null,
         "headlines": [],
         "attacks_7d": 0,
-        "flags": []
+        "flags": [],
+        "fresh": true
       },
       {
         "id": "ua_rail_moldova",
@@ -21962,7 +21980,8 @@
         "traffic_ratio": null,
         "headlines": [],
         "attacks_7d": 0,
-        "flags": []
+        "flags": [],
+        "fresh": true
       },
       {
         "id": "ua_belarus_baltic",
@@ -22033,7 +22052,8 @@
         "traffic_ratio": null,
         "headlines": [],
         "attacks_7d": 0,
-        "flags": []
+        "flags": [],
+        "fresh": true
       },
       {
         "id": "ua_mykolaiv",
@@ -22088,7 +22108,8 @@
         "traffic_ratio": null,
         "headlines": [],
         "attacks_7d": 0,
-        "flags": []
+        "flags": [],
+        "fresh": true
       },
       {
         "id": "ru_black_sea",
@@ -22166,7 +22187,8 @@
         "traffic_ratio": 0.0,
         "headlines": [],
         "attacks_7d": 0,
-        "flags": []
+        "flags": [],
+        "fresh": true
       },
       {
         "id": "ru_azov",
@@ -22257,7 +22279,8 @@
           }
         ],
         "attacks_7d": 0,
-        "flags": []
+        "flags": [],
+        "fresh": true
       },
       {
         "id": "ru_baltic",
@@ -22322,7 +22345,8 @@
         "traffic_ratio": null,
         "headlines": [],
         "attacks_7d": 0,
-        "flags": []
+        "flags": [],
+        "fresh": true
       },
       {
         "id": "bosphorus",
@@ -22394,7 +22418,8 @@
         "traffic_ratio": 0.513,
         "headlines": [],
         "attacks_7d": 0,
-        "flags": []
+        "flags": [],
+        "fresh": true
       },
       {
         "id": "suez_red_sea",
@@ -22486,7 +22511,8 @@
         "traffic_ratio": 1.024,
         "headlines": [],
         "attacks_7d": 0,
-        "flags": []
+        "flags": [],
+        "fresh": true
       },
       {
         "id": "hormuz",
@@ -22570,7 +22596,8 @@
         "traffic_ratio": 0.069,
         "headlines": [],
         "attacks_7d": 0,
-        "flags": []
+        "flags": [],
+        "fresh": true
       },
       {
         "id": "gibraltar",
@@ -22627,7 +22654,8 @@
         "traffic_ratio": 1.013,
         "headlines": [],
         "attacks_7d": 0,
-        "flags": []
+        "flags": [],
+        "fresh": true
       },
       {
         "id": "panama",
@@ -22638,11 +22666,11 @@
         "route": "US Gulf grain to Asia (off this map)",
         "status": "limited",
         "trend": "worsening",
-        "status_note": "Open, with draft limits after the driest November on record",
+        "status_note": "Open; the draft limit for the largest ships drops to 49 ft on 27 December as the lakes run low",
         "capacity": null,
         "lines": null,
         "offmap": true,
-        "verified": "2026-12-14",
+        "verified": "2026-12-17",
         "label": "Limited",
         "level": 1,
         "factors": [
@@ -22682,7 +22710,8 @@
         "traffic_ratio": 0.908,
         "headlines": [],
         "attacks_7d": 0,
-        "flags": []
+        "flags": [],
+        "fresh": true
       }
     ],
     "counts": {
