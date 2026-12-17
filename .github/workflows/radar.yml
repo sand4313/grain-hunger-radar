@@ -6,7 +6,7 @@ on:
   workflow_dispatch: {}     # "Run workflow" button for manual runs
   push:                     # also run when code changes (not on the bot's own data commits)
     branches: [main]
-    paths-ignore: ["data/**", "site/**", "briefs/**", "**.md", "radar/newsdesk.py", "radar/newsout.py", "radar/writer.py", "radar/sources/feeds.py", "config/news.yaml", "templates/news.html", "tests/test_newsdesk.py", ".github/workflows/news*.yml"]
+    paths-ignore: ["data/**", "site/**", "briefs/**", "**.md", "radar/newsdesk.py", "radar/newsout.py", "radar/writer.py", "radar/sources/feeds.py", "config/news.yaml", "tests/test_newsdesk.py", ".github/workflows/news*.yml"]
 
 permissions:
   contents: write   # commit fresh data back to the repo

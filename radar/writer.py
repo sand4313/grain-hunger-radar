@@ -46,6 +46,8 @@ def _pick(ed, n=36):
 
 def write_edition(ed, prev=None):
     todo = _pick(ed)
+    # top stories written earlier without cards get another pass for them
+    todo += [r for r in ed["ranked"] if r["id"] in set(ed["top"]) and r.get("what") and not r.get("cards") and r not in todo][:3]
     need_lead = not (prev and prev.get("lead")) or len(todo) >= 8
     if not todo and not need_lead:
         ed["lead"] = (prev or {}).get("lead", [])
@@ -54,6 +56,7 @@ def write_edition(ed, prev=None):
                 "desk": r["desk"], "language": r["lang"]} for r in todo]
     shown = [{"headline": r.get("ai_headline") or r["headline"], "outlets": r["n_sources"]}
              for r in ed["ranked"] if r["id"] in set(ed["top"])]
+    card_ids = [r["id"] for r in todo if r["id"] in set(ed["top"])][:5]
     prompt = (
         "Today's stories (headline, outlets that carry it, the outlet's teaser, desk, language):\n"
         + json.dumps(stories, ensure_ascii=False)
@@ -65,7 +68,11 @@ Write:
    "what" (one sentence, at most 28 words: what happened), "why" (one sentence, at most 22 words: what it means for
    food, prices, farmers, shipping or trade; "" if the input does not support it).
 2. "lead": three short sentences on the day across the top stories, most important first, at most 22 words each.
-Return {"lead": [..3 strings..], "stories": {"<id>": {"headline": "", "what": "", "why": ""}}}""")
+3. For these ids only: """ + json.dumps(card_ids) + """, also "cards": four cards that tell the story to someone
+   tapping through on a phone, each {"k": label, "t": a short line of at most 9 words, "d": one sentence of at most 24 words}.
+   Labels in order: "What happened", "Why it matters", "Who feels it", "What to watch". Use only facts in the input;
+   if the input cannot support all four, return "cards": [].
+Return {"lead": [..3 strings..], "stories": {"<id>": {"headline": "", "what": "", "why": "", "cards": []}}}""")
     try:
         out = ask(prompt)
     except (requests.RequestException, ValueError, KeyError) as e:
@@ -83,6 +90,9 @@ Return {"lead": [..3 strings..], "stories": {"<id>": {"headline": "", "what": ""
             r["ai_headline"] = w["headline"].strip()
         r["what"] = (w.get("what") or "").strip()
         r["why"] = (w.get("why") or "").strip()
+        cards = [c for c in (w.get("cards") or []) if isinstance(c, dict) and c.get("t")]
+        if len(cards) == 4:
+            r["cards"] = [{"k": str(c.get("k", ""))[:30], "t": str(c["t"])[:90], "d": str(c.get("d", ""))[:200]} for c in cards]
         if r["lang"] != "en" and r.get("ai_headline"):
             r["lang_ok"] = True
     lead = [s.strip() for s in (out.get("lead") or []) if isinstance(s, str) and s.strip()]

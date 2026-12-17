@@ -1,4 +1,4 @@
-"""Builds the static site: site/index.html, one page per country, data.json and assets."""
+"""Builds the static site: the reader pages (radar/site.py), the trader dashboard, one page per country, data.json."""
 import json
 import shutil
 from pathlib import Path
@@ -20,21 +20,26 @@ def build(snap, out=ROOT, history=None):
     shutil.copytree(TPL / "vendor", site / "vendor")
     shutil.copy(TPL / "style.css", site / "style.css")
 
-    (site / "index.html").write_text((TPL / "dashboard.html").read_text().replace("__DATA__", _embed(snap)))
+    from radar import site as reader
+    traders = (TPL / "dashboard.html").read_text().replace("__DATA__", _embed(snap))
+    traders = traders.replace("<title>", "<title>For traders: ", 1)
+    (site / "traders.html").write_text(reader.retrofit(traders, "traders"))
     (site / "data.json").write_text(json.dumps(snap, indent=2, default=str))
     if snap.get("corridors"):
-        (site / "corridors.html").write_text((TPL / "corridors.html").read_text().replace("__DATA__", _embed(snap["corridors"])))
+        cor = (TPL / "corridors.html").read_text().replace("__DATA__", _embed(snap["corridors"]))
+        (site / "corridors.html").write_text(reader.retrofit(cor, "map"))
 
     ctpl = (TPL / "country.html").read_text()
     for c in snap["countries"]:
         page = {"as_of": snap["as_of"], "mode": snap["mode"], "country": c,
-                "history": history.get(c["iso3"], [])}
+                "history": history.get(c["iso3"], []), "summary": reader.country_summary(c)}
         if c["iso3"] == "UKR" and snap.get("black_sea"):
             bs = snap["black_sea"]
             page["black_sea"] = {"latest": bs.get("latest"), "chokepoints": bs.get("chokepoints", []),
                                  "groups": [g for g in bs.get("groups", []) if g["key"].startswith("ua")],
                                  "alerts": bs.get("alerts", []), "read": bs.get("read")}
         html = ctpl.replace("__NAME__", c["name"].replace("<", "")).replace("__DATA__", _embed(page))
-        (site / "c" / f"{c['iso3']}.html").write_text(html)
+        (site / "c" / f"{c['iso3']}.html").write_text(reader.retrofit(html, "countries", depth=1))
+    reader.build(snap, site)  # Today, News, Map, Black Sea, Prices, Countries
     (site / ".nojekyll").write_text("")
     return site / "index.html"

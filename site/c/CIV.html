@@ -10,19 +10,26 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../style.css">
+<style>
+.sum{margin:6px 0 26px}
+.sum .line{font-size:19px;line-height:1.45;max-width:72ch;margin:0 0 16px}
+.sum .tl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.sum .tl div{background:var(--card);border-radius:16px;padding:14px 16px}
+.sum .tl span{display:block;font-size:13px;color:var(--muted)}
+.sum .tl b{display:block;font-size:24px;font-weight:800;margin:4px 0 2px}
+.sum .tl .bad b{color:var(--badtext)}
+.sum .mv{margin:14px 0 0;color:var(--soft);font-size:15px}
+@media (max-width:760px){.sum .tl{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
 </head>
 <body>
-<header class="mast"><div class="wrap">
-  <a class="brand" href="../"><svg width="28" height="28" viewBox="0 0 26 26" aria-hidden="true"><path d="M3 20 C 9 4, 17 4, 23 20" fill="none" stroke="#F2C14E" stroke-width="2.6" stroke-linecap="round"/><circle cx="3" cy="20" r="2.6" fill="#F2C14E"/><circle cx="23" cy="20" r="2.6" fill="none" stroke="#EAF2F5" stroke-width="2"/></svg>Grain Radar</a>
-  <nav class="pages" aria-label="Pages"><a href="../news.html">Today</a><a href="../">Dashboard</a><a href="../#blacksea">Black Sea</a><a href="../corridors.html">Corridors</a></nav>
-  <span class="asof" id="asof"></span>
-  <a class="mastlink" href="https://s-newsletter-769f65.beehiiv.com/subscribe" target="_blank" rel="noopener">Get the brief</a>
-</div></header>
+<header class="mast"><div class="wrap"><a class="brand" href=".././"><svg width="28" height="28" viewBox="0 0 26 26" aria-hidden="true"><path d="M3 20 C 9 4, 17 4, 23 20" fill="none" stroke="#F2C14E" stroke-width="2.6" stroke-linecap="round"/><circle cx="3" cy="20" r="2.6" fill="#F2C14E"/><circle cx="23" cy="20" r="2.6" fill="none" stroke="#EAF2F5" stroke-width="2"/></svg>Grain Radar</a><nav class="pages" aria-label="Pages"><a href="../index.html" class=t5>Today</a><a href="../news.html" class=t5>News</a><a href="../map.html" class=t5>Map</a><a href="../blacksea.html" class=t5>Black Sea</a><a href="../prices.html" class=t5>Prices</a><a href="../countries.html" aria-current=page>Countries</a><a href="../traders.html">For traders</a></nav><span class="asof" id="asof"></span><a class="mastlink" href="https://s-newsletter-769f65.beehiiv.com/subscribe" target="_blank" rel="noopener">Get the morning brief</a></div></header>
 <main class="wrap">
-  <p class="crumb"><a href="../#watch">All countries</a></p>
+  <p class="crumb"><a href="../countries.html">All countries</a></p>
   <div id="sample"></div>
   <h1 class="cname" id="cname"></h1>
   <div class="ctop" id="ctop"></div>
+  <section id="sum" class="sum"></section>
   <div class="two">
     <div class="panel"><h3>What drives the score</h3><div class="bars" id="bars"></div><p class="muted" id="cov"></p><p id="tnd"></p></div>
     <div class="panel"><h3>Risk over time</h3><div id="hist"></div></div>
@@ -36,6 +43,8 @@
     <div class="panel" id="ipc"></div>
     <div class="panel" id="fx"></div>
   </div>
+  <h2 id="newsh" hidden>In the news today</h2>
+  <div class="panel" id="newsbox" hidden><ul class="plain" id="news"></ul></div>
   <h2>Latest reports</h2>
   <div class="panel"><ul class="plain" id="reps"></ul></div>
 </main>
@@ -44,7 +53,7 @@
   <p>Sources: IPC via HDX HAPI, USDA FAS PSD, World Bank, ReliefWeb; ship data UN Global Platform; IMF PortWatch (portwatch.imf.org). <a href="https://www.exchangerate-api.com">Rates By Exchange Rate API</a>.</p>
   <p class="flinks"><a href="../">Dashboard</a><a href="https://s-newsletter-769f65.beehiiv.com/method">Method</a><a href="https://s-newsletter-769f65.beehiiv.com/terms">Terms</a><a href="https://s-newsletter-769f65.beehiiv.com/privacy">Privacy</a><a href="https://s-newsletter-769f65.beehiiv.com/disclaimer">Disclaimer</a></p>
 </div></footer>
-<script id="data" type="application/json">{"as_of": "2026-12-16", "mode": "live", "country": {"name": "Cote d'Ivoire", "iso3": "CIV", "fas": "IV", "fx": "XOF", "buyer": "", "core": false, "num": "384", "income": "LMC", "ipc": {"period_start": "2025-10-01T00:00:00", "people_phase3plus": 1033335, "share_phase3plus": 0.04, "ipc_type": "current", "period_end": "2025-12-31T23:59:59"}, "psd": {"rice": {"production": 1755.0, "consumption": 3500.0, "ending_stocks": 579.0, "exports": 30.0, "imports": 1600.0, "stocks_to_use": 0.165, "import_dependence": 0.457, "market_year": 2026, "begin_stu": 0.225, "avg5_stu": 0.112, "avg5_imports": 1664.0, "prev_imports": 1800.0, "import_momentum": 1.082, "avg5_production": 1387.0, "production_vs_avg": 1.265}, "corn": {"production": 1760.0, "consumption": 1800.0, "ending_stocks": 158.0, "exports": 100.0, "imports": 125.0, "stocks_to_use": 0.088, "import_dependence": 0.069, "market_year": 2026, "begin_stu": 0.097, "avg5_stu": 0.086, "avg5_imports": 75.6, "prev_imports": 38.0, "import_momentum": 0.503, "avg5_exports": 77.0, "exports_vs_avg": 1.299, "avg5_production": 1439.2, "production_vs_avg": 1.223}, "wheat": {"ending_stocks": 83.0, "exports": 75.0, "imports": 900.0, "production": 0.0, "consumption": 900.0, "stocks_to_use": 0.092, "import_dependence": 1.0, "market_year": 2026, "begin_stu": 0.18, "avg5_stu": 0.211, "avg5_imports": 819.4, "prev_imports": 903.0, "import_momentum": 1.102, "avg5_exports": 82.0, "exports_vs_avg": 0.915}}, "fx_rate": 609.836966, "fx_change_30d": 0.0297, "fx_change_7d": 0.0152, "risk": 40, "risk_parts": {"hunger": 10, "fx": 30, "stocks": 89, "imports": 42, "coverage": "4/4", "confidence": "High"}, "confidence": "High", "risk_band": "Watch", "grain": {"stocks_to_use": 0.132, "import_dependence": 0.423, "imports": 2625, "consumption": 6200}, "tender": "Low", "tender_detail": {"level": "Low", "momentum": 1.102, "harvest": null, "stocks_vs_normal": 0.85, "imports": 900, "crop": "wheat"}, "risk_change": 0}, "history": [{"date": "2026-11-02", "risk": 35}, {"date": "2026-11-03", "risk": 35}, {"date": "2026-11-04", "risk": 34}, {"date": "2026-11-05", "risk": 34}, {"date": "2026-11-06", "risk": 34}, {"date": "2026-11-07", "risk": 35}, {"date": "2026-11-08", "risk": 35}, {"date": "2026-11-09", "risk": 34}, {"date": "2026-11-10", "risk": 34}, {"date": "2026-11-11", "risk": 36}, {"date": "2026-11-12", "risk": 37}, {"date": "2026-11-13", "risk": 38}, {"date": "2026-11-14", "risk": 39}, {"date": "2026-11-15", "risk": 39}, {"date": "2026-11-16", "risk": 39}, {"date": "2026-11-17", "risk": 39}, {"date": "2026-11-18", "risk": 39}, {"date": "2026-11-19", "risk": 40}, {"date": "2026-11-20", "risk": 39}, {"date": "2026-11-21", "risk": 40}, {"date": "2026-11-22", "risk": 39}, {"date": "2026-11-23", "risk": 39}, {"date": "2026-11-24", "risk": 40}, {"date": "2026-11-25", "risk": 40}, {"date": "2026-11-26", "risk": 38}, {"date": "2026-11-27", "risk": 38}, {"date": "2026-11-28", "risk": 39}, {"date": "2026-11-29", "risk": 39}, {"date": "2026-11-30", "risk": 39}, {"date": "2026-12-01", "risk": 41}, {"date": "2026-12-03", "risk": 41}, {"date": "2026-12-04", "risk": 43}, {"date": "2026-12-05", "risk": 43}, {"date": "2026-12-06", "risk": 42}, {"date": "2026-12-07", "risk": 41}, {"date": "2026-12-08", "risk": 40}, {"date": "2026-12-09", "risk": 40}, {"date": "2026-12-10", "risk": 41}, {"date": "2026-12-11", "risk": 41}, {"date": "2026-12-12", "risk": 40}, {"date": "2026-12-13", "risk": 39}, {"date": "2026-12-14", "risk": 39}, {"date": "2026-12-16", "risk": 40}]}</script>
+<script id="data" type="application/json">{"as_of": "2026-12-16", "mode": "live", "country": {"name": "Cote d'Ivoire", "iso3": "CIV", "fas": "IV", "fx": "XOF", "buyer": "", "core": false, "num": "384", "income": "LMC", "ipc": {"period_start": "2025-10-01T00:00:00", "people_phase3plus": 1033335, "share_phase3plus": 0.04, "ipc_type": "current", "period_end": "2025-12-31T23:59:59"}, "psd": {"rice": {"production": 1755.0, "consumption": 3500.0, "ending_stocks": 579.0, "exports": 30.0, "imports": 1600.0, "stocks_to_use": 0.165, "import_dependence": 0.457, "market_year": 2026, "begin_stu": 0.225, "avg5_stu": 0.112, "avg5_imports": 1664.0, "prev_imports": 1800.0, "import_momentum": 1.082, "avg5_production": 1387.0, "production_vs_avg": 1.265}, "corn": {"production": 1760.0, "consumption": 1800.0, "ending_stocks": 158.0, "exports": 100.0, "imports": 125.0, "stocks_to_use": 0.088, "import_dependence": 0.069, "market_year": 2026, "begin_stu": 0.097, "avg5_stu": 0.086, "avg5_imports": 75.6, "prev_imports": 38.0, "import_momentum": 0.503, "avg5_exports": 77.0, "exports_vs_avg": 1.299, "avg5_production": 1439.2, "production_vs_avg": 1.223}, "wheat": {"ending_stocks": 83.0, "exports": 75.0, "imports": 900.0, "production": 0.0, "consumption": 900.0, "stocks_to_use": 0.092, "import_dependence": 1.0, "market_year": 2026, "begin_stu": 0.18, "avg5_stu": 0.211, "avg5_imports": 819.4, "prev_imports": 903.0, "import_momentum": 1.102, "avg5_exports": 82.0, "exports_vs_avg": 0.915}}, "fx_rate": 609.836966, "fx_change_30d": 0.0297, "fx_change_7d": 0.0152, "risk": 40, "risk_parts": {"hunger": 10, "fx": 30, "stocks": 89, "imports": 42, "coverage": "4/4", "confidence": "High"}, "confidence": "High", "risk_band": "Watch", "grain": {"stocks_to_use": 0.132, "import_dependence": 0.423, "imports": 2625, "consumption": 6200}, "tender": "Low", "tender_detail": {"level": "Low", "momentum": 1.102, "harvest": null, "stocks_vs_normal": 0.85, "imports": 900, "crop": "wheat"}, "risk_change": 0}, "history": [], "summary": {"line": "Cote d'Ivoire is at watch food risk: 40 out of 100, unchanged this week. It buys about 42% of the grain it uses from abroad, and its grain stores would last about 1.6 months.", "tiles": [{"k": "Grain imports", "v": "2.62 Mt", "s": "a year, USDA", "bad": false}, {"k": "Grain bought abroad", "v": "42%", "s": "of what it uses", "bad": false}, {"k": "Grain in store", "v": "1.6 months", "s": "of normal use", "bad": true}, {"k": "Currency, 30 days", "v": "weaker 3.0%", "s": "XOF against the dollar", "bad": false}], "moves": [{"k": "Grain stocks", "v": 89, "d": "how long its stores would last"}, {"k": "Import need", "v": 42, "d": "how much of its grain it has to buy abroad"}, {"k": "Currency", "v": 30, "d": "how fast its money is losing value against the dollar"}, {"k": "Hunger", "v": 10, "d": "how many people the UN-backed IPC counts in crisis or worse"}]}}</script>
 <script>
 const D = JSON.parse(document.getElementById('data').textContent), c = D.country;
 const $ = id => document.getElementById(id);
@@ -63,6 +72,19 @@ $('ctop').innerHTML = `<div><div class="big">${c.risk ?? '—'}</div><div class=
   <div><b>${esc(INC[c.income] || 'Income group unknown')}</b><div class="muted">World Bank group</div></div>`;
 
 const safe = u => /^https:\/\//i.test(String(u || '')) ? esc(u) : '#';
+const S = D.summary;
+if (S) {
+  const top = (S.moves || []).filter(m => m.v >= 50);
+  $('sum').innerHTML = `<p class="line">${esc(S.line)}</p><div class="tl">${S.tiles.map(t => `<div class="${t.bad ? 'bad' : ''}"><span>${esc(t.k)}</span><b>${esc(t.v)}</b><span>${esc(t.s)}</span></div>`).join('')}</div>`
+    + (top.length ? `<p class="mv"><b>What pushes the score up:</b> ${top.map(m => esc(m.k.toLowerCase()) + ' (' + esc(m.d) + ')').join('; ')}.</p>` : '');
+}
+fetch('../news.json').then(r => r.json()).then(N => {
+  const seen = new Set(), items = [];
+  for (const s of (N.stories || [])) if ((s.countries || []).includes(c.iso3) && !seen.has(s.url)) { seen.add(s.url); items.push(s); }
+  if (!items.length) return;
+  $('news').innerHTML = items.slice(0, 6).map(s => `<li><a href="${safe(s.url)}" target="_blank" rel="noopener"><b>${esc(s.headline)}</b></a><div class="muted" style="font-size:13px">${esc((s.sources || []).slice(0, 2).join(', '))}</div></li>`).join('');
+  $('newsh').hidden = false; $('newsbox').hidden = false;
+}).catch(() => {});
 const NAMES = {hunger:'Hunger', fx:'Currency', stocks:'Grain stocks', imports:'Import need'};
 const parts = c.risk_parts || {};
 $('bars').innerHTML = Object.keys(NAMES).map(k => `<div><span>${NAMES[k]}</span><span class="t"><i style="width:${parts[k] ?? 0}%"></i></span><span>${parts[k] ?? '—'}</span></div>`).join('');
@@ -125,5 +147,6 @@ $('fx').innerHTML = `<h3>Currency</h3><p><b style="font-size:26px">${c.fx_rate ?
 $('reps').innerHTML = (c.reports || []).map(r => `<li><a href="${safe(r.url)}" target="_blank" rel="noopener">${esc(r.title)}</a> <span class="muted">${esc(r.source)}, ${esc(r.date)}</span></li>`).join('')
   || '<li class="muted">No recent reports linked yet.</li>';
 </script>
+<nav class="tabbar" aria-label="Sections"><a href="../index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h11v16H7a2 2 0 0 1-2-2zM16 8h3v10a2 2 0 0 1-2 2M8 8h5M8 12h5M8 16h3"/></svg>Today</a><a href="../news.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h11"/></svg>News</a><a href="../map.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c3.2 3.4 3.2 13.6 0 17M12 3.5c-3.2 3.4-3.2 13.6 0 17"/></svg>Map</a><a href="../blacksea.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 16c2.2 0 2.2 2 4.5 2s2.3-2 4.5-2 2.3 2 4.5 2 2.3-2 4.5-2M6 14l1-5h10l1 5M12 9V4"/></svg>Black Sea</a><a href="../prices.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19h16M5 15l4-4 3 3 7-8"/></svg>Prices</a></nav>
 </body>
 </html>

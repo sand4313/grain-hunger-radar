@@ -31,7 +31,7 @@ def main():
             b = p.chromium.launch()
             pg = b.new_page(viewport={"width": 1280, "height": 900}, device_scale_factor=2)
             pg.emulate_media(color_scheme="light")
-            pg.goto(url, wait_until="networkidle")
+            pg.goto(url + "traders.html", wait_until="networkidle")
             pg.wait_for_selector("#map path.c", timeout=20000)
             pg.add_style_tag(content=UNSTICK)
             pg.locator(".mapbox").screenshot(path=str(SITE / "og" / "map.png"))
@@ -50,6 +50,10 @@ def main():
                 pg.locator(".grid").first.screenshot(path=str(SITE / "og" / "corridors.png"))
                 pg.locator("#mapbox").screenshot(path=str(SITE / "og" / "corridors-map.png"))
                 saved += ["corridors", "corridors-map"]
+            pg.goto(url, wait_until="networkidle")
+            pg.wait_for_timeout(800)
+            pg.locator(".live").screenshot(path=str(SITE / "og" / "today.png"))
+            saved.append("today")
             b.close()
         print("saved " + ", ".join(f"site/og/{n}.png" for n in saved))
     except Exception as e:  # images are a nice-to-have; never break the daily run

@@ -34,85 +34,6 @@ def _head(r):
     return r.get("ai_headline") or r["headline"]
 
 
-def _radar_box(latest):
-    """A small link back to the Radar's own data: the Black Sea read and the corridor counts."""
-    bs = ((latest or {}).get("black_sea") or {}).get("read") or {}
-    counts = ((latest or {}).get("corridors") or {}).get("counts") or {}
-    if not bs and not counts:
-        return ""
-    lvl = int(bs.get("level") or 0)
-    out = ['<section class="rbox" aria-label="From the Radar"><h2>From the Radar</h2>']
-    if bs:
-        out.append(f'<p class="rstat"><span class="pill l{lvl}">{e(bs.get("status", ""))}</span>'
-                   f'<span class="muted">Black Sea, {e(bs.get("as_of", ""))}</span></p>'
-                   f'<p class="rhead"><a href="./#blacksea">{e(bs.get("headline", ""))}</a></p>')
-    if counts:
-        order = [("open", "open"), ("limited", "limited"), ("disrupted", "disrupted"), ("stopped", "all but stopped"), ("closed", "closed")]
-        cells = "".join(f'<li class="s-{k}"><b>{counts.get(k, 0)}</b> {lab}</li>' for k, lab in order if counts.get(k))
-        out.append(f'<p class="rlab">Grain corridors today</p><ul class="rcounts">{cells}</ul>'
-                   f'<p class="rlinks"><a href="./corridors.html">Open the corridor map</a></p>')
-    out.append("</section>")
-    return "".join(out)
-
-
-def _story(r, big=False):
-    desk = r["desk"]
-    parts = [f'<li class="story{" major" if big else ""}">']
-    if big:
-        parts.append(f'<span class="desk">{e(DESK_NAMES.get(desk, desk))}</span>')
-    parts.append(f'<a class="h" href="{e(r["url"])}" target="_blank" rel="noopener">{e(_head(r))}</a>')
-    if r.get("what"):
-        parts.append(f'<p class="what">{e(r["what"])}</p>')
-    if big and r.get("why"):
-        parts.append(f'<p class="why"><b>Why it matters.</b> {e(r["why"])}</p>')
-    parts.append(f'<p class="src">{e(_sources(r, 3 if big else 2))} <time datetime="{r["time"]}" data-t="{r["time"]}"></time></p>')
-    parts.append("</li>")
-    return "".join(parts)
-
-
-DESK_NAMES = {}
-
-
-def render_page(ed, wk, cfg, latest=None):
-    DESK_NAMES.update({k: v["name"] for k, v in cfg["desks"].items()})
-    byid = {r["id"]: r for r in ed["ranked"]}
-    upd = _when(ed["updated"])
-    st = ed["stats"]
-    meta = (f'{_long_date(upd)}. Updated <time datetime="{ed["updated"]}">{upd:%H:%M}</time> UTC from '
-            f'{st["outlets"]} outlets; {st["stories"]} stories made the cut.')
-    lead = ""
-    if ed.get("lead"):
-        lead = '<section class="brief"><h2>The day in brief</h2>' + "".join(f"<p>{e(s)}</p>" for s in ed["lead"]) + "</section>"
-    tops = "".join(_story(byid[i], big=True) for i in ed["top"] if i in byid)
-    desks = []
-    for key, d in cfg["desks"].items():
-        items = [byid[i] for i in ed["desks"].get(key, []) if i in byid]
-        body = "".join(_story(r) for r in items) or '<li class="empty">Nothing big here in the last 24 hours.</li>'
-        desks.append(f'<section class="deskp" id="{key}"><h2>{e(d["name"])}</h2><p class="blurb">{e(d["blurb"])}</p><ul>{body}</ul></section>')
-    week = ""
-    if wk and wk.get("top"):
-        wl = ""
-        if wk.get("lead"):
-            wl = "".join(f"<p>{e(s)}</p>" for s in wk["lead"])
-        rows = []
-        for r in wk["top"]:
-            days = len(r["days"])
-            rows.append(f'<li><a class="h" href="{e(r["url"])}" target="_blank" rel="noopener">{e(_head(r))}</a>'
-                        f'<p class="src">{e(DESK_NAMES.get(r["desk"], r["desk"]))}. {e(_sources(r))}. '
-                        f'In the news {days} day{"s" if days != 1 else ""}.</p></li>')
-        span = f'{wk["from"]} to {wk["to"]}' if wk["from"] != wk["to"] else wk["to"]
-        week = (f'<section class="week" id="week"><div class="weekhead"><h2>This week</h2><p class="muted">{e(span)}. '
-                f'Ranked by how big each story was and how many days it stayed in the news.</p></div>{wl}'
-                f'<ol class="wlist">{"".join(rows)}</ol></section>')
-    ai = ""
-    if ed.get("written_by"):
-        ai = " Headlines are rewritten and the short summaries written with AI, from the outlets' own headlines and teasers only; follow the link for the full story."
-    tpl = (ROOT / "templates" / "news.html").read_text(encoding="utf-8")
-    return (tpl.replace("__META__", meta).replace("__LEAD__", lead).replace("__TOPS__", tops)
-            .replace("__RADAR__", _radar_box(latest)).replace("__DESKS__", "".join(desks)).replace("__WEEK__", week)
-            .replace("__AI__", ai).replace("__SUBSCRIBE__", SUBSCRIBE).replace("__FEEDS__", str(ed.get("feeds_ok") or st["outlets"])))
-
-
 def render_markdown(ed, cfg, latest=None):
     names = {k: v["name"] for k, v in cfg["desks"].items()}
     byid = {r["id"]: r for r in ed["ranked"]}
@@ -141,7 +62,7 @@ def render_markdown(ed, cfg, latest=None):
     bs = ((latest or {}).get("black_sea") or {}).get("read") or {}
     if bs:
         out += ["## From the Radar", "", f"Black Sea: **{bs.get('status', '')}**. {bs.get('headline', '')}. "
-                f"[Black Sea read]({SITE_URL}#blacksea) · [Corridor map]({SITE_URL}corridors.html)", ""]
+                f"[Black Sea read]({SITE_URL}blacksea.html) · [Corridor map]({SITE_URL}corridors.html)", ""]
     out += [f"Full list, updated through the day: {SITE_URL}news.html", ""]
     return "\n".join(out)
 
@@ -182,14 +103,18 @@ def feed_json(ed, wk):
     """A compact copy of the edition for other tools (Instagram or email automations): site/news.json."""
     byid = {r["id"]: r for r in ed["ranked"]}
 
+    from radar import places
+
     def item(r):
         return {"headline": _head(r), "what": r.get("what") or "", "why": r.get("why") or "", "url": r["url"],
-                "sources": r["sources"][:5], "n_sources": r["n_sources"], "desk": r["desk"], "time": r["time"]}
+                "sources": r["sources"][:5], "n_sources": r["n_sources"], "desk": r["desk"], "time": r["time"],
+                "countries": places.countries(r["headline"], r.get("teaser", ""))}
     return {"date": ed["date"], "updated": ed["updated"], "lead": ed.get("lead", []),
             "top": [item(byid[i]) for i in ed["top"] if i in byid],
             "desks": {d: [item(byid[i]) for i in ids if i in byid] for d, ids in ed["desks"].items()},
             "week": [{"headline": _head(r), "url": r["url"], "desk": r["desk"], "days": len(r["days"]),
                       "sources": r["sources"][:5]} for r in (wk or {}).get("top", [])],
+            "stories": [item(r) for r in ed["ranked"]],
             "page": SITE_URL + "news.html"}
 
 
@@ -200,8 +125,9 @@ def publish(ed, wk, cfg, now):
         latest = None
     site = ROOT / "site"
     site.mkdir(exist_ok=True)
-    (site / "news.html").write_text(render_page(ed, wk, cfg, latest), encoding="utf-8")
     (site / "news.json").write_text(json.dumps(feed_json(ed, wk), ensure_ascii=False, indent=1), encoding="utf-8")
+    from radar import site as reader
+    reader.rebuild_news_pages()  # Today, News and Black Sea pages show the news
     briefs = ROOT / "briefs" / "daily"
     briefs.mkdir(parents=True, exist_ok=True)
     (briefs / f"{ed['date']}.md").write_text(render_markdown(ed, cfg, latest), encoding="utf-8")
@@ -209,8 +135,7 @@ def publish(ed, wk, cfg, now):
 
 
 def rebuild_from_disk():
-    """Re-renders the Today page from the last saved edition, without fetching anything."""
-    from radar.sources import feeds
+    """Re-renders the pages that show news from the last saved edition, without fetching anything."""
     days = sorted((ROOT / "data" / "news").glob("20??-??-??.json"))
     if not days:
         return
@@ -219,9 +144,6 @@ def rebuild_from_disk():
         wk = json.load(open(ROOT / "data" / "news" / "week.json", encoding="utf-8"))
     except (OSError, ValueError):
         wk = None
-    try:
-        latest = json.load(open(ROOT / "data" / "latest.json", encoding="utf-8"))
-    except (OSError, ValueError):
-        latest = None
-    (ROOT / "site" / "news.html").write_text(render_page(ed, wk, feeds.load_config(), latest), encoding="utf-8")
     (ROOT / "site" / "news.json").write_text(json.dumps(feed_json(ed, wk), ensure_ascii=False, indent=1), encoding="utf-8")
+    from radar import site as reader
+    reader.rebuild_news_pages()

@@ -136,10 +136,14 @@ THEATRE = re.compile(r"ukrain|russia|kremlin|putin|zelensk|black sea|crimea|iran
                      r"\bg20\b|\bg7\b|\bopec|\bwto\b|tariff|sanction", re.I)
 STRONG_FOOD = re.compile(r"\bwheat\b|\bcorn\b|maize|\bsoy|\brice\b|\bgrain|fertili[sz]|food|famine|hunger|harvest|"
                          r"sunflower|oilseed|\bcrops?\b|cocoa|coffee|\bsugar\b|farm", re.I)
-NOISE = re.compile(r"\bgold\b|\bsilver\b|copper|lithium|platinum|bitcoin|crypto|nasdaq composite|s&p 500|dow jones|"
+NOISE = re.compile(r"cocaine|drug (?:traffick|smuggl|cartel)|\bgold\b|\bsilver\b|copper|lithium|platinum|bitcoin|crypto|nasdaq composite|s&p 500|dow jones|"
                    r"stocks? to (buy|watch)|\betfs?\b|dividend|football|soccer|cricket|tennis|\bnba\b|\bnfl\b|golf\b|"
                    r"celebrit|oscars?|grammy|royal family|murder|stabbing|horoscope|recipe|quiz|crossword|podcast|"
                    r"obituar|\bdies at\b|fashion|movie|box office|netflix", re.I)
+# Ukraine and the Black Sea lead the edition every day
+HOME = re.compile(r"ukrain|\bodes+a\b|chornomorsk|pivdenn|\bizmail\b|\bdanube\b|black sea|bosp(?:h)?or|\bkyiv\b|zelensk|"
+                  r"constan[tț]a|\bazov\b|novorossiysk|\bkerch\b", re.I)
+HOME_BOOST = 2.0
 BIG = re.compile(r"\brecord\b|\bbans?\b|\bbanned\b|halt|suspend|surge|soar|jump|spike|plunge|slump|tumble|crash|"
                  r"crisis|attack|strikes?\b|collapse|default|emergency|shortage|famine|\bwar\b|sanction|tariff|"
                  r"\bdeal\b|ceasefire|blockade|seize|closes?|closure|reopen", re.I)
@@ -261,6 +265,8 @@ def score_cluster(c, now):
     newest = max(m["time"] for m in members)
     age = max(_hours(now.strftime(ISO), newest), 0)
     base = coverage * 1.4 + rel * 1.0 + big * 1.0
+    if HOME.search(" ".join(m["title"] for m in members[:6])):
+        base += HOME_BOOST
     return {"score": round(base, 2), "fresh": round(base * 0.5 ** (age / 16), 2), "desk_scores": dict(sc),
             "sources": sorted(by_source, key=lambda s: -by_source[s]), "newest": newest,
             "oldest": min(m["time"] for m in members), "text": text}
@@ -338,7 +344,7 @@ def carry_text(ranked, prev):
         for u in r["urls"]:
             if u in written:
                 w = written[u]
-                for k in ("ai_headline", "what", "why", "lang_ok"):
+                for k in ("ai_headline", "what", "why", "lang_ok", "cards"):
                     if w.get(k):
                         r[k] = w[k]
                 break

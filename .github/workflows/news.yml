@@ -9,7 +9,7 @@ on:
   workflow_dispatch: {}
   push:
     branches: [main]
-    paths: ["radar/newsdesk.py", "radar/newsout.py", "radar/writer.py", "templates/news.html", ".github/workflows/news.yml"]
+    paths: ["radar/newsdesk.py", "radar/newsout.py", "radar/writer.py", ".github/workflows/news.yml"]
 
 permissions:
   contents: write
@@ -39,7 +39,7 @@ jobs:
       - run: pip install -r requirements.txt
 
       - name: Tests
-        run: python -m pytest -q tests/test_newsdesk.py
+        run: python -m pytest -q tests/test_newsdesk.py tests/test_site.py
 
       # stories seen in the last 48 hours, kept between runs without committing them
       - uses: actions/cache/restore@v4
@@ -66,7 +66,7 @@ jobs:
         run: |
           git config user.name "radar-bot"
           git config user.email "radar-bot@users.noreply.github.com"
-          git add data/news briefs/daily site/news.html site/news.json
+          git add data/news briefs/daily site/news.json site/index.html site/news.html site/blacksea.html site/app.css
           git diff --cached --quiet && exit 0
           git commit -m "News $(date -u +'%F %H:%M')"
           for i in 1 2 3; do git pull --rebase -X theirs -q && git push -q && break; sleep 10; done
