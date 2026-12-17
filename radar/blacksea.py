@@ -10,7 +10,7 @@ Everything here is computed from the data the radar already holds:
 No sentence is written unless the number behind it exists.
 """
 import csv
-from datetime import date
+from datetime import date, datetime
 from pathlib import Path
 
 from . import corridors, offers
@@ -136,6 +136,18 @@ def _low(s):
     return s[0].lower() + s[1:] if s else s
 
 
+def _first_days(iso):
+    """'The first four days of December', so a figure never reads as newer than it is."""
+    try:
+        d = datetime.strptime(iso[:10], "%Y-%m-%d")
+    except (TypeError, ValueError):
+        return "The first days of the month"
+    words = ["", "first day", "first two days", "first three days", "first four days", "first five days", "first six days",
+             "first seven days", "first eight days", "first nine days", "first ten days"]
+    n = d.day
+    return f"The {words[n] if n < len(words) else f'first {n} days'} of {d.strftime('%B')}"
+
+
 def assess(bs, ua_hist, exp, rows, prices, as_of, note=None, corr=None):
     ua = ukraine_pace(ua_hist)
     lvl = level_of((ua or {}).get("ratio"))
@@ -153,11 +165,12 @@ def assess(bs, ua_hist, exp, rows, prices, as_of, note=None, corr=None):
             s = (f"In {lm['month']} Ukraine shipped {_mt(lm['kt'])} of grain, against {_mt(lm['ly_kt'])} a year earlier "
                  f"({lm['ratio'] * 100:.0f}%).")
             if ua.get("mtd_kt") is not None and ua.get("ly_mtd_kt"):
-                s += f" The first days of this month look no better: {ua['mtd_kt']:,.0f} kt against {ua['ly_mtd_kt']:,.0f} kt." \
+                span = _first_days(ua["date"])
+                s += f" {span} look no better: {ua['mtd_kt']:,.0f} kt against {ua['ly_mtd_kt']:,.0f} kt." \
                     if ua["mtd_kt"] / ua["ly_mtd_kt"] <= lm["ratio"] + 0.1 else \
-                    f" The first days of this month are a little better: {ua['mtd_kt']:,.0f} kt against {ua['ly_mtd_kt']:,.0f} kt."
+                    f" {span} are a little better: {ua['mtd_kt']:,.0f} kt against {ua['ly_mtd_kt']:,.0f} kt."
         elif ua.get("ratio_basis") == "month":
-            s = (f"So far this month Ukraine has shipped {ua['mtd_kt']:,.0f} kt of grain, against {ua['ly_mtd_kt']:,.0f} kt "
+            s = (f"{_first_days(ua['date'])}, Ukraine shipped {ua['mtd_kt']:,.0f} kt of grain, against {ua['ly_mtd_kt']:,.0f} kt "
                  f"by the same point last year ({ua['ratio'] * 100:.0f}%).")
         if ua.get("yoy") is not None:
             s += f" Since July: {_mt(ua['total_kt'])} of grain and pulses, {_pct(ua['yoy'])} on last season (customs data to {ua['date']})."

@@ -149,6 +149,29 @@ def _spark(values, w=260, h=56, colour="#F2C14E", label=""):
             f'<circle cx="{x}" cy="{y}" r="4" fill="{colour}"/></svg>')
 
 
+def _short(iso):
+    """4 Dec"""
+    try:
+        d = datetime.strptime(iso[:10], "%Y-%m-%d")
+    except (TypeError, ValueError):
+        return ""
+    return f"{d.day} {d.strftime('%b')}"
+
+
+def _group_date(snap, key):
+    for g in ((snap.get("black_sea") or {}).get("groups") or []):
+        if g.get("key") == key:
+            return ((g.get("dry_bulk_calls") or {}).get("latest")) or ""
+    return ""
+
+
+def _choke_date(snap, prefix):
+    for c in ((snap.get("black_sea") or {}).get("chokepoints") or []):
+        if c.get("name", "").startswith(prefix):
+            return ((c.get("dry_bulk") or {}).get("latest")) or ""
+    return ""
+
+
 def _corridors(snap):
     return {c["id"]: c for c in ((snap.get("corridors") or {}).get("corridors") or [])}
 
@@ -267,8 +290,10 @@ def now_strip(snap, ed, depth=0):
         cls = STATUS_CLASS.get(bs.get("level"), "limited")
         parts.append(f'<a href="{p}blacksea.html"><span class="lab">Black Sea</span><span class="pill s-{cls}">{e(bs.get("status", ""))}</span></a>')
         ua = bs.get("ukraine") or {}
+        lm = ua.get("last_month") or {}
         if ua.get("ratio") is not None:
-            parts.append(f'<a href="{p}blacksea.html"><span class="lab">Ukraine shipping</span><b>{round(ua["ratio"] * 100)}% of last year</b></a>')
+            when = f'in {lm["month"][:3]}' if ua.get("ratio_basis") == "last month" and lm.get("month") else f'to {_short(ua.get("date"))}'
+            parts.append(f'<a href="{p}blacksea.html"><span class="lab">Ukraine shipped {when}</span><b>{round(ua["ratio"] * 100)}% of last year</b></a>')
     for cid, label in (("hormuz", "Hormuz"), ("suez_red_sea", "Red Sea")):
         c = cor.get(cid)
         if c:
@@ -440,49 +465,55 @@ def _board(snap, ids=BOARD, title="Grain route board", sub="Like an airport boar
         if not c:
             continue
         note = _first_sentences(c.get("status_note", ""), 70)
+        if not c.get("fresh", True):
+            note = f"As of {_short(c.get('verified'))}: " + note
         rows.append(f'<li><span class="nm">{e(short)}</span><span class="nt">{e(note)}</span>'
                     f'<span class="flap s-{e(c["status"])}">{e(c["label"])}</span></li>')
-    checked = max((c.get("verified") or "" for c in cor.values()), default="")
+    seen = sorted({cor[cid].get("verified") or "" for cid, _ in ids if cid in cor} - {""})
+    checked = (f"Checked {_long(seen[0])}" if len(seen) == 1 else
+               f"Checked {_short(seen[0])} to {_long(seen[-1])}" if seen else "")
     return (f'<section class="board" aria-labelledby="bh"><div class="sec" style="margin:0"><h2 id="bh">{e(title)}</h2>'
-            f'<span class="muted">Checked {_long(checked)}</span></div><p class="muted" style="margin:4px 0 0">{e(sub)}</p>'
+            f'<span class="muted">{e(checked)}</span></div><p class="muted" style="margin:4px 0 0">{e(sub)}</p>'
             f'<ul>{"".join(rows)}</ul><p style="margin:14px 0 0"><a class="gold" href="corridors.html" style="font-weight:700;text-decoration:none">'
             'Every route on the map</a></p></section>')
 
 
 def _chain(snap):
+    """From Odesa to your plate. Every reading carries the date it describes, so nothing old reads as now."""
     read = ((snap.get("black_sea") or {}).get("read")) or {}
     cor = _corridors(snap)
     ua = read.get("ukraine") or {}
-    steps = []
+    steps = []  # (step, when, reading, hot)
     if ua.get("total_kt") is not None:
-        steps.append(("Farmers in Ukraine harvest and sell their grain",
-                      f"Exports since July: {_mt(ua['total_kt'])}, {_pct(ua.get('yoy'))} on last season", (ua.get("yoy") or 0) < -0.1))
+        steps.append(("Farmers in Ukraine harvest and sell their grain", _short(ua.get("date")),
+                      f"exports since July {_mt(ua['total_kt'])}, {_pct(ua.get('yoy'))} on last season", (ua.get("yoy") or 0) < -0.1))
     od = cor.get("ua_odesa_sea")
     if od:
-        steps.append(("Ships load at Odesa, Chornomorsk and Pivdennyi", _first_sentences(od.get("status_note", ""), 110), od.get("level", 0) >= 2))
+        steps.append(("Ships load at Odesa, Chornomorsk and Pivdennyi", _short(od.get("verified")),
+                      _first_sentences(od.get("status_note", ""), 120), od.get("level", 0) >= 2))
     ro = _key_number(read, "Romanian")
-    alt = [f"{name}: {cor[cid]['label'].lower()}" for cid, name in (("ua_danube", "Danube"), ("ua_constanta", "Constanța"), ("ua_rail_poland", "rail to Poland")) if cid in cor]
-    if ro or alt:
-        now = tidy(f"Romanian ports: {ro['value']} in the week, {ro['sub']}" if ro else "; ".join(alt).capitalize())
-        steps.append(("Some grain goes by the Danube, rail and Romania instead", now, False))
+    if ro:
+        steps.append(("Some grain goes by the Danube, rail and Romania instead", "Week to " + _short(_group_date(snap, "ro")),
+                      tidy(f"Romanian ports {ro['value']}, {ro['sub']}"), False))
     bo = _key_number(read, "Bosphorus")
     if bo:
-        steps.append(("Ships pass the Bosphorus to buyers in Egypt, Turkey and Asia",
-                      tidy(f"Grain-type ships through the Bosphorus: {bo['value']}, {bo['sub']}"), bool(bo.get("bad"))))
+        steps.append(("Ships pass the Bosphorus to buyers in Egypt, Turkey and Asia", "Week to " + _short(_choke_date(snap, "Bosp")),
+                      tidy(f"grain-type ships through the Bosphorus {bo['value']}, {bo['sub']}"), bool(bo.get("bad"))))
     wheat = (snap.get("global_prices") or {}).get("Wheat, US HRW") or []
     if len(wheat) >= 2:
         ch = wheat[-1]["value"] / wheat[-2]["value"] - 1
-        steps.append(("Traders set the world price of wheat",
-                      f"${wheat[-1]['value']:.0f} a tonne, {'up' if ch > 0 else 'down'} {abs(ch) * 100:.0f}% in {_month(wheat[-1]['month'])}", ch > 0.03))
+        steps.append(("Traders set the world price of wheat", _month(wheat[-1]["month"]),
+                      f"${wheat[-1]['value']:.0f} a tonne, {'up' if ch > 0 else 'down'} {abs(ch) * 100:.0f}% on the month", ch > 0.03))
     fao = snap.get("fao_index") or []
     if len(fao) >= 2 and fao[-1].get("cereals"):
         ch = fao[-1]["cereals"] / fao[-2]["cereals"] - 1
-        steps.append(("Mills buy, and bread and flour prices follow months later",
-                      f"UN cereal price index {fao[-1]['cereals']:.1f}, {'up' if ch > 0 else 'down'} {abs(ch) * 100:.1f}% in {_month(fao[-1]['month'])}", ch > 0.02))
+        steps.append(("Mills buy, and bread and flour prices follow months later", _month(fao[-1]["month"]),
+                      f"UN cereal price index {fao[-1]['cereals']:.1f}, {'up' if ch > 0 else 'down'} {abs(ch) * 100:.1f}% on the month", ch > 0.02))
     items = "".join(f'<li><div class="n"><b class="{"hot" if hot else ""}">{i}</b><i></i></div><div class="t"><p class="st">{e(st)}</p>'
-                    f'<p class="nw{" hot" if hot else ""}">Now: {e(now)}</p></div></li>' for i, (st, now, hot) in enumerate(steps, 1))
+                    f'<p class="nw{" hot" if hot else ""}"><b>{e(when)}:</b> {e(now[:1].upper() + now[1:])}</p></div></li>'
+                    for i, (st, when, now, hot) in enumerate(steps, 1))
     return ('<section class="panel chainwide" aria-labelledby="ch"><h2 id="ch" style="font-size:26px;font-weight:800">From Odesa to your plate</h2>'
-            '<p class="muted" style="margin:6px 0 0">How Ukraine\'s grain reaches the world, with where each step stands this morning.</p>'
+            '<p class="muted" style="margin:6px 0 0">How Ukraine\'s grain reaches the world, and the latest reading for each step, with its date.</p>'
             f'<ol class="chain" style="grid-template-columns:repeat({len(steps)},minmax(0,1fr))">{items}</ol></section>')
 
 
@@ -1061,6 +1092,54 @@ def country_summary(c):
             moves.append({"k": n, "v": parts[k], "d": d})
     moves.sort(key=lambda m: -m["v"])
     return {"line": line, "tiles": tiles[:4], "moves": moves}
+
+
+# ---------- what needs a fresh look ----------
+
+def stale_report(snap):
+    """Everything on the site whose facts are older than they should be, for the person who checks them."""
+    out = []
+    as_of = snap.get("as_of") or ""
+    try:
+        today = date.fromisoformat(as_of[:10])
+    except ValueError:
+        return out
+
+    def age(iso):
+        try:
+            return (today - date.fromisoformat(str(iso)[:10])).days
+        except ValueError:
+            return None
+    for c in ((snap.get("corridors") or {}).get("corridors") or []):
+        for f in c.get("flags") or []:
+            if f.startswith("Re-check due"):
+                out.append(f"Route **{c['name']}**: {f[len('Re-check due: '):]}. Note: \"{c.get('status_note', '')}\"")
+    ua = (((snap.get("black_sea") or {}).get("read")) or {}).get("ukraine") or {}
+    a = age(ua.get("date"))
+    if a is not None and a > 7:
+        out.append(f"Ukraine's export figures are {a} days old (to {_long(ua['date'])}); look for a newer ministry update")
+    for name, s in ((snap.get("global_prices") or {}).items()):
+        if s and age(s[-1]["month"] + "-01") is not None and age(s[-1]["month"] + "-01") > 62:
+            out.append(f"World Bank price for {name} stops at {_month(s[-1]['month'], True)}")
+    read = ((snap.get("black_sea") or {}).get("read")) or {}
+    a = age(read.get("as_of"))
+    if a is not None and a > 2:
+        out.append(f"The Black Sea read is {a} days old")
+    return out
+
+
+def write_stale_report(snap, path=None):
+    import os
+    items = stale_report(snap)
+    text = "## Due for a re-check\n\n" + ("\n".join(f"- {i}" for i in items) if items else "Nothing: every note is up to date.") + "\n"
+    (Path(path) if path else ROOT / "data" / "recheck.md").write_text(text, encoding="utf-8")
+    summary = os.environ.get("GITHUB_STEP_SUMMARY")
+    if summary:
+        with open(summary, "a", encoding="utf-8") as f:
+            f.write(text)
+    for i in items:
+        print("re-check:", i)
+    return items
 
 
 # ---------- old pages: new masthead and tab bar ----------

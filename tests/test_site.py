@@ -35,7 +35,7 @@ def snap():
                                "headline": "Ukrainian grain exports are severely disrupted",
                                "paragraphs": ["In November Ukraine shipped 1.31 Mt of grain, against 2.76 Mt (to 2026-12-04)."],
                                "key_numbers": [{"label": "Romanian ports, exports in the week", "value": "620 kt", "sub": "+18% against the norm"}],
-                               "ukraine": {"total_kt": 8434, "yoy": -0.342, "ratio": 0.48,
+                               "ukraine": {"total_kt": 8434, "yoy": -0.342, "ratio": 0.48, "date": "2026-12-04",
                                            "last_month": {"month": "November", "kt": 1313, "ly_kt": 2758, "ratio": 0.48}},
                                "buyers": [{"iso3": "SDN", "name": "Sudan", "tender": "High", "imports_kt": 2700, "risk": 78}]},
                       "exporters": [{"name": n, "route": "x", "wheat_kt": w, "wheat_vs_avg": 1.0, "corn_kt": 1000}
@@ -112,3 +112,16 @@ def test_retrofit_swaps_masthead_and_adds_tabs():
     old = '<body><header class="mast"><div>old</div></header><main></main></body>'
     new = site.retrofit(old, "traders", depth=1)
     assert "old" not in new and 'href="../traders.html" aria-current=page' in new and 'class="tabbar"' in new
+
+
+def test_old_figures_say_their_date():
+    from radar.blacksea import _first_days
+    assert _first_days("2026-12-04") == "The first four days of December"
+    s = snap()
+    s["corridors"]["corridors"][0]["fresh"] = False
+    board = site._board(s)
+    assert "As of 14 Dec: " in board
+    chain = site._chain(s)
+    assert "<b>14 Dec:</b>" in chain and "Now:" not in chain
+    items = site.stale_report({**s, "as_of": "2026-12-30"})
+    assert any("export figures are" in i for i in items)

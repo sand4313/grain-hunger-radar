@@ -41,5 +41,7 @@ def build(snap, out=ROOT, history=None):
         html = ctpl.replace("__NAME__", c["name"].replace("<", "")).replace("__DATA__", _embed(page))
         (site / "c" / f"{c['iso3']}.html").write_text(reader.retrofit(html, "countries", depth=1))
     reader.build(snap, site)  # Today, News, Map, Black Sea, Prices, Countries
+    if Path(out).resolve() == ROOT:
+        reader.write_stale_report(snap)  # data/recheck.md and the run's summary page
     (site / ".nojekyll").write_text("")
     return site / "index.html"

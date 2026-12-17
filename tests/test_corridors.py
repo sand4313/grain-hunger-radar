@@ -84,5 +84,16 @@ def test_status_change_and_new_flag_alerts(tmp_path):
 
 def test_summary_sentence():
     s = co.summary_sentence(co.build(CFG, bs(), "2026-12-14"))
-    assert s.startswith("Ukraine's routes. Odesa sea ports: all but stopped since late July")
+    assert s.startswith("Ukraine's routes. Odesa sea ports: no large ships since 22 July")
     assert "Danube: working at about 0.7 Mt a month" in s and "Belarus route to the Baltic: closed" in s
+
+
+def test_dated_note_is_flagged_but_ongoing_states_are_not():
+    from datetime import date
+    v = date(2026, 12, 14)
+    assert co.dated_month("All but stopped since late July; first signs of a restart in late November", v) == "November"
+    assert co.dated_month("No large ships since 22 July; rail deliveries picked up in early December", v) is None
+    assert co.dated_month("Effectively closed since 28 February 2026", v) is None
+    assert co.dated_month("Port reopened in December", date(2027, 1, 5)) == "December"
+    old = {"verified": "2026-12-01", "status_note": "Open"}
+    assert not co.is_fresh(old, "2026-12-17") and co.is_fresh({**old, "verified": "2026-12-15"}, "2026-12-17")

@@ -29,15 +29,23 @@ corridors:
     route: Odesa, Chornomorsk and Pivdennyi, along the Romanian and Bulgarian coast to the Bosphorus
     status: stopped
     trend: improving
-    status_note: All but stopped since late July; first signs of a restart in late November
+    status_note: No large ships since 22 July; rail deliveries to the ports picked up a little in early December
     capacity: 3–4 Mt a month before the blockade
-    verified: 2026-12-14
+    verified: 2026-12-17
     lines:
       - [[30.74, 46.48], [30.3, 45.6], [29.95, 44.9], [29.4, 43.9], [29.2, 42.6], [29.05, 41.2]]
     live:
       portwatch: ua_sea
       news: "odes+a|chornomorsk|pivdennyi|yuzhny"
     factors:
+      - text: Large cargo ships have not called at Odesa, Chornomorsk and Pivdennyi since 22 July. Between 3,500 and 4,000 grain wagons are stuck on the railways.
+        source: S Ziņas, citing Strana.ua
+        url: https://szinas.com/en/ekonomika/ukrainian-farmers-hit-by-port-blockade-grain-stuck-prices-below-cost/
+        date: 2026-12-15
+      - text: Rail deliveries of grain to the Greater Odesa ports reached 37,800 t in the first eight days of December, against 400 t in the same days of November (Spike Brokers data). Small next to the 3–4 Mt a month the ports handled before.
+        source: Interfax-Ukraine
+        url: https://en.interfax.com.ua/news/economic/1252710.html
+        date: 2026-12-15
       - text: Shipments from the Odesa ports have all but stopped since late July, after Russia sharply intensified attacks on grain terminals and merchant vessels. Kyiv has not banned port operations; shipowners stay away because of the risk and the cost of insurance.
         source: Reuters
         url: https://www.usnews.com/news/world/articles/2026-11-26/ukraine-says-russia-hits-two-grain-ships-near-odesa-ports
@@ -514,8 +522,8 @@ corridors:
     route: US Gulf grain to Asia (off this map)
     status: limited
     trend: worsening
-    status_note: Open, with draft limits after the driest November on record
-    verified: 2026-12-14
+    status_note: Open; the draft limit for the largest ships drops to 49 ft on 27 December as the lakes run low
+    verified: 2026-12-17
     offmap: true
     live:
       chokepoint: panama

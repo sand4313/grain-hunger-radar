@@ -15,7 +15,9 @@ from pathlib import Path
 
 LEVELS = ["open", "limited", "disrupted", "stopped", "closed"]
 LABEL = {"open": "Open", "limited": "Limited", "disrupted": "Disrupted", "stopped": "All but stopped", "closed": "Closed"}
-STALE_DAYS = 21
+STALE_DAYS = 7  # a route note older than a week is due for a re-check
+MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September",
+          "October", "November", "December"]
 ATTACK = re.compile(r"\b(attack\w*|strikes?|struck|drones?|missiles?|shell(ing|ed)|blasts?|mines?|sank|sunk|"
                     r"fire|ablaze|damag\w*|explosions?|usvs?)\b", re.I)
 HISTORY_FIELDS = ["date", "id", "status", "flags"]
@@ -93,6 +95,37 @@ def headlines_for(c, news, as_of, days=14):
     return hits[:4], len(week)
 
 
+def dated_month(note, verified):
+    """The month a note's newest news comes from, if that is before the month it was checked in.
+
+    "Since July" describes a state that still holds, so it does not count; "in late November" is news from
+    November, and a note checked in December that still leads with it is out of date.
+    """
+    if not note or not verified:
+        return None
+    found = []
+    for i, m in enumerate(MONTHS, 1):
+        for hit in re.finditer(r"\b" + m + r"\b", note):
+            before = note[max(0, hit.start() - 18):hit.start()].lower()
+            if re.search(r"since (?:early |mid-|late |the end of |\d{1,2} )?$", before):
+                continue
+            found.append(i)
+    if not found:
+        return None
+    # months after the check month belong to last year
+    newest = max(found, key=lambda i: i if i <= verified.month else i - 12)
+    newest_order = newest if newest <= verified.month else newest - 12
+    return MONTHS[newest - 1] if newest_order < verified.month else None
+
+
+def is_fresh(c, as_of):
+    """True when a route's note can be shown as how things stand now."""
+    v, today = _d(c.get("verified")), _d(as_of)
+    if not v or not today or (today - v).days > STALE_DAYS:
+        return False
+    return dated_month(c.get("status_note"), v) is None
+
+
 def checks(c, ratio, attacks, as_of):
     """Reasons to re-check a corridor's status. Never changes the status itself."""
     flags = []
@@ -100,6 +133,9 @@ def checks(c, ratio, attacks, as_of):
     today = _d(as_of)
     if v and today and (today - v).days > STALE_DAYS:
         flags.append(f"Re-check due: last verified {v.isoformat()}")
+    old = dated_month(c.get("status_note"), v)
+    if old:
+        flags.append(f"Re-check due: the note's newest news is from {old}")
     st = c.get("status")
     if ratio is not None:
         if st in ("open", "limited") and ratio < 0.15:
@@ -128,6 +164,7 @@ def build(cfg, bs, as_of):
         row["headlines"] = heads
         row["attacks_7d"] = attacks
         row["flags"] = checks(c, ratio, attacks, as_of)
+        row["fresh"] = is_fresh({**c, "verified": row["verified"]}, as_of)
         out.append(row)
     counts = {s: sum(1 for r in out if r["status"] == s) for s in LEVELS}
     drivers = [{**d, "facts": [{**f, "date": str(f["date"]) if f.get("date") else None} for f in d.get("facts") or []]}
