@@ -3,33 +3,6 @@
  "to": "2026-12-17",
  "top": [
   {
-   "id": "s8",
-   "headline": "India, EU Sign Landmark Trade Agreement",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-17/india-eu-sign-landmark-trade-agreement-video",
-   "source": "Bloomberg",
-   "desk": "politics",
-   "ai_headline": null,
-   "what": null,
-   "why": null,
-   "time": "2026-12-17T03:35:09Z",
-   "sources": [
-    "Bloomberg",
-    "Al Jazeera",
-    "Politico Europe",
-    "DW",
-    "France 24",
-    "Nikkei Asia",
-    "The National",
-    "Feedstuffs"
-   ],
-   "n_sources": 8,
-   "days": [
-    "2026-12-16",
-    "2026-12-17"
-   ],
-   "weight": 22.4
-  },
-  {
    "id": "s1",
    "headline": "US, Vietnam Set for Trade Deal as Hanoi Aims to Avert 35% Tariff",
    "url": "https://www.bloomberg.com/news/articles/2026-12-14/us-vietnam-trade-deal-trump-washington-hanoi-aims-to-avert-tariff",
@@ -45,17 +18,22 @@
     "DW",
     "Nikkei Asia",
     "Daily Sabah",
-    "The National"
+    "Al Jazeera",
+    "Politico Europe",
+    "The National",
+    "Feedstuffs"
    ],
-   "n_sources": 6,
+   "n_sources": 9,
    "days": [
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17"
    ],
-   "weight": 19.54
+   "weight": 23.54
   },
   {
-   "id": "s36",
+   "id": "s39",
    "headline": "Zelenskyy offers to step down: What will it take to end Russia-Ukraine war?",
    "url": "https://www.aljazeera.com/news/2026/12/16/zelenskyy-offers-to-step-down-what-will-it-take-to-end-russia-ukraine-war?traffic_source=rss",
    "source": "Al Jazeera",
@@ -79,6 +57,28 @@
    "weight": 18.08
   },
   {
+   "id": "s24",
+   "headline": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
+   "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "desk": "politics",
+   "ai_headline": null,
+   "what": null,
+   "why": null,
+   "time": "2026-12-17T05:13:55Z",
+   "sources": [
+    "BBC",
+    "France 24"
+   ],
+   "n_sources": 2,
+   "days": [
+    "2026-12-14",
+    "2026-12-16",
+    "2026-12-17"
+   ],
+   "weight": 17.64
+  },
+  {
    "id": "s23",
    "headline": "Iran steps up attacks on tankers around Strait of Hormuz to squeeze oil trade",
    "url": "https://www.ft.com/content/4cd7dc53-ae26-4334-bc1f-3c11f7c075c6?syn-25a6b1a6=1",
@@ -99,10 +99,10 @@
     "2026-12-16",
     "2026-12-17"
    ],
-   "weight": 15.8
+   "weight": 14.68
   },
   {
-   "id": "s80",
+   "id": "s77",
    "headline": "Oil holds near 4-mth lows amid supply glut concerns; U.S. inventory in focus",
    "url": "https://www.hellenicshippingnews.com/oil-holds-near-4-mth-lows-amid-supply-glut-concerns-u-s-inventory-in-focus/",
    "source": "Hellenic Shipping News",
@@ -127,7 +127,7 @@
    "weight": 13.77
   },
   {
-   "id": "s86",
+   "id": "s84",
    "headline": "Russian drone strike on car in Poltava region kills two people",
    "url": "https://www.ukrinform.net/rubric-ato/4196085-russian-drone-strike-on-car-in-poltava-region-kills-two-people.html",
    "source": "Ukrinform",
@@ -148,7 +148,7 @@
    "weight": 12.8
   },
   {
-   "id": "s114",
+   "id": "s112",
    "headline": "Tankers Struck Off Iraq and near Hormuz as Iran Accelerates Attacks",
    "url": "https://maritime-executive.com/article/tankers-struck-off-iraq-and-near-hormuz-as-iran-accelerates-attacks",
    "source": "The Maritime Executive",
@@ -168,7 +168,7 @@
    "weight": 11.9
   },
   {
-   "id": "s138",
+   "id": "s148",
    "headline": "December dandelions, corn nitrogen gains, and soybean seed fill | Wheat Pete's Word, Dec 16, 2026",
    "url": "https://www.realagriculture.com/2026/12/december-dandelions-corn-nitrogen-gains-and-soybean-seed-fill-wheat-petes-word-dec-16-2026/",
    "source": "RealAgriculture",
@@ -247,26 +247,6 @@
     "weight": 9.69
    },
    {
-    "id": "s137",
-    "headline": "Feds put funding toward Manitoba hog manure biogas, Alberta straw SAF, and Saskatchewan canola residue projects",
-    "url": "https://www.realagriculture.com/2026/12/feds-put-funding-toward-manitoba-hog-manure-biogas-alberta-straw-saf-and-saskatchewan-canola-residue-projects/",
-    "source": "RealAgriculture",
-    "desk": "markets",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-16T15:09:07Z",
-    "sources": [
-     "RealAgriculture"
-    ],
-    "n_sources": 1,
-    "days": [
-     "2026-12-16",
-     "2026-12-17"
-    ],
-    "weight": 9.26
-   },
-   {
     "id": "s176",
     "headline": "Where do corn and soybean markets stand?",
     "url": "https://www.farmprogress.com/marketing/where-do-corn-and-soybean-markets-stand-",
@@ -305,6 +285,25 @@
      "2026-12-15"
     ],
     "weight": 8.9
+   },
+   {
+    "id": "s110",
+    "headline": "UK cereal output hits lowest level in four decades",
+    "url": "https://www.agriland.ie/farming-news/uk-cereal-output-hits-lowest-level-in-four-decades/",
+    "source": "Agriland",
+    "desk": "markets",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-14T15:00:00Z",
+    "sources": [
+     "Agriland"
+    ],
+    "n_sources": 1,
+    "days": [
+     "2026-12-14"
+    ],
+    "weight": 8.12
    }
   ],
   "blacksea": [
@@ -368,24 +367,23 @@
     "weight": 11.15
    },
    {
-    "id": "s11",
-    "headline": "Qatar Seeks Older LNG Ships to Boost Flows Through Hormuz",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-16/qatar-seeks-older-lng-ships-to-boost-flows-through-hormuz",
-    "source": "Bloomberg",
+    "id": "s136",
+    "headline": "EU demands safe Black Sea shipping",
+    "url": "https://splash247.com/eu-demands-safe-black-sea-shipping/",
+    "source": "Splash247",
     "desk": "blacksea",
     "ai_headline": null,
     "what": null,
     "why": null,
-    "time": "2026-12-16T17:08:23Z",
+    "time": "2026-12-17T07:40:40Z",
     "sources": [
-     "Bloomberg"
+     "Splash247"
     ],
     "n_sources": 1,
     "days": [
-     "2026-12-16",
      "2026-12-17"
     ],
-    "weight": 9.6
+    "weight": 10.9
    }
   ],
   "politics": [
@@ -458,24 +456,25 @@
     "weight": 14.08
    },
    {
-    "id": "s53",
-    "headline": "Trump says he believes Zelensky doesn't want deal as Ukraine war overshadows G20",
-    "url": "https://www.france24.com/en/video/20261216-trump-says-he-believes-zelensky-doesn-t-want-deal-as-ukraine-war-overshadows-g20",
-    "source": "France 24",
+    "id": "s1",
+    "headline": "Trump Says US Will Probably Make Trade Deal With Canada",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-15/trump-says-us-will-probably-make-trade-deal-with-canada-video",
+    "source": "Bloomberg",
     "desk": "politics",
     "ai_headline": null,
     "what": null,
     "why": null,
-    "time": "2026-12-16T14:07:09Z",
+    "time": "2026-12-16T21:00:40Z",
     "sources": [
-     "France 24"
+     "Bloomberg",
+     "The Guardian",
+     "Investing.com"
     ],
-    "n_sources": 1,
+    "n_sources": 3,
     "days": [
-     "2026-12-16",
      "2026-12-17"
     ],
-    "weight": 13.68
+    "weight": 12.82
    }
   ],
   "food": [
@@ -499,6 +498,25 @@
      "2026-12-16"
     ],
     "weight": 8.94
+   },
+   {
+    "id": "s25",
+    "headline": "Rising food prices deepen pressure on families",
+    "url": "https://www.bbc.co.uk/news/articles/c6205rlzw8dyo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "desk": "food",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-17T06:15:52Z",
+    "sources": [
+     "BBC"
+    ],
+    "n_sources": 1,
+    "days": [
+     "2026-12-17"
+    ],
+    "weight": 7.46
    },
    {
     "id": "s30",
@@ -537,25 +555,6 @@
      "2026-12-15"
     ],
     "weight": 6.9
-   },
-   {
-    "id": "s64",
-    "headline": "El Niño is already costing Southeast Asia’s farmers millions – but there is still time to protect the next harvest, FAO warns",
-    "url": "https://www.fao.org/newsroom/detail/el-nino-is-already-costing-southeast-asia-s-farmers-millions-but-there-is-still-time-to-protect-the-next-harvest-fao-warns/en",
-    "source": "FAO",
-    "desk": "food",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-15T12:00:00Z",
-    "sources": [
-     "FAO"
-    ],
-    "n_sources": 1,
-    "days": [
-     "2026-12-15"
-    ],
-    "weight": 6.54
    }
   ]
  },

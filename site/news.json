@@ -1,8 +1,42 @@
 {
  "date": "2026-12-17",
- "updated": "2026-12-17T06:07:19Z",
+ "updated": "2026-12-17T08:40:33Z",
  "lead": [],
  "top": [
+  {
+   "headline": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
+   "what": "",
+   "why": "",
+   "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    "BBC",
+    "France 24"
+   ],
+   "n_sources": 2,
+   "desk": "politics",
+   "time": "2026-12-17T05:13:55Z",
+   "countries": [
+    "USA",
+    "UKR",
+    "RUS"
+   ]
+  },
+  {
+   "headline": "EU demands safe Black Sea shipping",
+   "what": "",
+   "why": "",
+   "url": "https://splash247.com/eu-demands-safe-black-sea-shipping/",
+   "sources": [
+    "Splash247"
+   ],
+   "n_sources": 1,
+   "desk": "blacksea",
+   "time": "2026-12-17T07:40:40Z",
+   "countries": [
+    "UKR",
+    "RUS"
+   ]
+  },
   {
    "headline": "India, EU Sign Landmark Trade Agreement",
    "what": "",
@@ -10,34 +44,14 @@
    "url": "https://www.bloomberg.com/news/videos/2026-12-17/india-eu-sign-landmark-trade-agreement-video",
    "sources": [
     "Bloomberg",
-    "Al Jazeera",
     "Politico Europe",
-    "DW",
-    "France 24"
+    "DW"
    ],
-   "n_sources": 7,
+   "n_sources": 3,
    "desk": "politics",
-   "time": "2026-12-17T03:35:09Z",
+   "time": "2026-12-17T01:03:46Z",
    "countries": [
     "IND"
-   ]
-  },
-  {
-   "headline": "Former NATO Chief on War, Putin and Trump",
-   "what": "",
-   "why": "",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-17/former-nato-chief-on-war-putin-and-trump-video",
-   "sources": [
-    "Bloomberg",
-    "Financial Times"
-   ],
-   "n_sources": 2,
-   "desk": "politics",
-   "time": "2026-12-17T05:02:02Z",
-   "countries": [
-    "RUS",
-    "USA",
-    "UKR"
    ]
   },
   {
@@ -57,41 +71,34 @@
    ]
   },
   {
-   "headline": "Iran steps up attacks on tankers around Strait of Hormuz to squeeze oil trade",
+   "headline": "Rising food prices deepen pressure on families",
    "what": "",
    "why": "",
-   "url": "https://www.ft.com/content/4cd7dc53-ae26-4334-bc1f-3c11f7c075c6?syn-25a6b1a6=1",
+   "url": "https://www.bbc.co.uk/news/articles/c6205rlzw8dyo?at_medium=RSS&at_campaign=rss",
    "sources": [
-    "Financial Times",
-    "Al Jazeera",
-    "The Maritime Executive",
-    "OilPrice.com"
-   ],
-   "n_sources": 4,
-   "desk": "blacksea",
-   "time": "2026-12-16T16:36:33Z",
-   "countries": [
-    "IRN",
-    "USA",
-    "ISR"
-   ]
-  },
-  {
-   "headline": "December dandelions, corn nitrogen gains, and soybean seed fill | Wheat Pete's Word, Dec 16, 2026",
-   "what": "",
-   "why": "",
-   "url": "https://www.realagriculture.com/2026/12/december-dandelions-corn-nitrogen-gains-and-soybean-seed-fill-wheat-petes-word-dec-16-2026/",
-   "sources": [
-    "RealAgriculture"
+    "BBC"
    ],
    "n_sources": 1,
-   "desk": "markets",
-   "time": "2026-12-16T21:13:12Z",
+   "desk": "food",
+   "time": "2026-12-17T06:15:52Z",
    "countries": []
   }
  ],
  "desks": {
   "markets": [
+   {
+    "headline": "December dandelions, corn nitrogen gains, and soybean seed fill | Wheat Pete's Word, Dec 16, 2026",
+    "what": "",
+    "why": "",
+    "url": "https://www.realagriculture.com/2026/12/december-dandelions-corn-nitrogen-gains-and-soybean-seed-fill-wheat-petes-word-dec-16-2026/",
+    "sources": [
+     "RealAgriculture"
+    ],
+    "n_sources": 1,
+    "desk": "markets",
+    "time": "2026-12-16T21:13:12Z",
+    "countries": []
+   },
    {
     "headline": "Oil prices extend gains as Middle East tanker attacks fan supply concerns",
     "what": "",
@@ -170,24 +177,43 @@
      "USA",
      "MEX"
     ]
-   },
-   {
-    "headline": "Fendt combine ‘leaves less grain on the ground’ during US farm tour",
-    "what": "",
-    "why": "",
-    "url": "https://www.agriland.ie/farming-news/fendt-combine-leaves-less-grain-on-the-ground-during-us-farm-tour/",
-    "sources": [
-     "Agriland"
-    ],
-    "n_sources": 1,
-    "desk": "markets",
-    "time": "2026-12-16T10:30:00Z",
-    "countries": [
-     "USA"
-    ]
    }
   ],
   "blacksea": [
+   {
+    "headline": "Zelenska Foundation gives generators to 5 Odesa schools",
+    "what": "",
+    "why": "",
+    "url": "https://en.interfax.com.ua/news/general/1253734.html",
+    "sources": [
+     "Interfax-Ukraine"
+    ],
+    "n_sources": 1,
+    "desk": "blacksea",
+    "time": "2026-12-17T08:36:54Z",
+    "countries": [
+     "UKR"
+    ]
+   },
+   {
+    "headline": "Iran steps up attacks on tankers around Strait of Hormuz to squeeze oil trade",
+    "what": "",
+    "why": "",
+    "url": "https://www.ft.com/content/4cd7dc53-ae26-4334-bc1f-3c11f7c075c6?syn-25a6b1a6=1",
+    "sources": [
+     "Financial Times",
+     "Al Jazeera",
+     "The Maritime Executive"
+    ],
+    "n_sources": 3,
+    "desk": "blacksea",
+    "time": "2026-12-16T16:36:33Z",
+    "countries": [
+     "IRN",
+     "USA",
+     "ISR"
+    ]
+   },
    {
     "headline": "Russian drone strike on car in Poltava region kills two people",
     "what": "",
@@ -235,51 +261,74 @@
     ]
    },
    {
-    "headline": "Tankers Struck Off Iraq and near Hormuz as Iran Accelerates Attacks",
+    "headline": "Greek owner Andriaki reveals suezmax pair at Hengli",
     "what": "",
     "why": "",
-    "url": "https://maritime-executive.com/article/tankers-struck-off-iraq-and-near-hormuz-as-iran-accelerates-attacks",
+    "url": "https://splash247.com/greek-owner-andriaki-reveals-suezmax-pair-at-hengli/",
     "sources": [
-     "The Maritime Executive"
+     "Splash247"
     ],
     "n_sources": 1,
     "desk": "blacksea",
-    "time": "2026-12-16T18:35:49Z",
+    "time": "2026-12-17T06:10:02Z",
     "countries": [
-     "IRQ",
-     "IRN",
-     "SAU",
-     "ARE"
+     "GRC",
+     "CHN"
     ]
-   },
-   {
-    "headline": "Tanker Sinks With Four Seafarers Missing After Attack in the Red Sea",
-    "what": "",
-    "why": "",
-    "url": "https://maritime-executive.com/article/tanker-sinks-after-attack-in-the-red-sea",
-    "sources": [
-     "The Maritime Executive"
-    ],
-    "n_sources": 1,
-    "desk": "blacksea",
-    "time": "2026-12-16T19:21:11Z",
-    "countries": []
-   },
-   {
-    "headline": "Veson Nautical Releases 2026 End-of-Year Shipping Market Report as Hormuz Crisis Reshapes Tanker Sector",
-    "what": "",
-    "why": "",
-    "url": "https://www.hellenicshippingnews.com/veson-nautical-releases-2026-end-of-year-shipping-market-report-as-hormuz-crisis-reshapes-tanker-sector/",
-    "sources": [
-     "Hellenic Shipping News"
-    ],
-    "n_sources": 1,
-    "desk": "blacksea",
-    "time": "2026-12-16T22:00:58Z",
-    "countries": []
    }
   ],
   "politics": [
+   {
+    "headline": "Former NATO Chief on War, Putin and Trump",
+    "what": "",
+    "why": "",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-17/former-nato-chief-on-war-putin-and-trump-video",
+    "sources": [
+     "Bloomberg",
+     "Financial Times"
+    ],
+    "n_sources": 2,
+    "desk": "politics",
+    "time": "2026-12-17T05:02:02Z",
+    "countries": [
+     "RUS",
+     "USA",
+     "UKR"
+    ]
+   },
+   {
+    "headline": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+    "what": "",
+    "why": "",
+    "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+    "sources": [
+     "BBC",
+     "France 24"
+    ],
+    "n_sources": 2,
+    "desk": "politics",
+    "time": "2026-12-17T06:22:05Z",
+    "countries": [
+     "IND",
+     "USA"
+    ]
+   },
+   {
+    "headline": "EU to adopt 22nd Russia sanctions package this week",
+    "what": "",
+    "why": "",
+    "url": "https://en.interfax.com.ua/news/general/1253683.html",
+    "sources": [
+     "Interfax-Ukraine"
+    ],
+    "n_sources": 1,
+    "desk": "politics",
+    "time": "2026-12-17T07:26:45Z",
+    "countries": [
+     "RUS",
+     "UKR"
+    ]
+   },
    {
     "headline": "US to Scrap Tariffs on Colombia as Ties With Trump Deepen",
     "what": "",
@@ -295,6 +344,22 @@
     "countries": [
      "USA",
      "COL"
+    ]
+   },
+   {
+    "headline": "Russian attack on Ukrainian museum destroys three priceless 18th-century warships",
+    "what": "",
+    "why": "",
+    "url": "https://www.theguardian.com/world/2026/dec/17/russian-attack-on-ukrainian-museum-destroys-three-priceless-18th-century-warships",
+    "sources": [
+     "The Guardian"
+    ],
+    "n_sources": 1,
+    "desk": "politics",
+    "time": "2026-12-17T07:00:07Z",
+    "countries": [
+     "RUS",
+     "UKR"
     ]
    },
    {
@@ -314,107 +379,9 @@
      "USA",
      "CAN"
     ]
-   },
-   {
-    "headline": "Zelenskyy offers to step down: What will it take to end Russia-Ukraine war?",
-    "what": "",
-    "why": "",
-    "url": "https://www.aljazeera.com/news/2026/12/16/zelenskyy-offers-to-step-down-what-will-it-take-to-end-russia-ukraine-war?traffic_source=rss",
-    "sources": [
-     "Al Jazeera",
-     "France 24",
-     "CNBC",
-     "Ukrinform"
-    ],
-    "n_sources": 4,
-    "desk": "politics",
-    "time": "2026-12-16T14:04:07Z",
-    "countries": [
-     "RUS",
-     "UKR"
-    ]
-   },
-   {
-    "headline": "Injury toll in Russian attack on Zaporizhzhia rises to 23, including children",
-    "what": "",
-    "why": "",
-    "url": "https://www.ukrinform.net/rubric-ato/4196133-injury-toll-in-russian-attack-on-zaporizhzhia-rises-to-23-including-children.html",
-    "sources": [
-     "Ukrinform"
-    ],
-    "n_sources": 1,
-    "desk": "politics",
-    "time": "2026-12-17T05:18:00Z",
-    "countries": [
-     "RUS"
-    ]
-   },
-   {
-    "headline": "Houthis attack Saudi power plant, Israel strikes UN base in Syria and Fifa delays Dubai awards event",
-    "what": "",
-    "why": "",
-    "url": "https://www.thenationalnews.com/podcasts/trending-middle-east/2026/12/17/houthis-attack-saudi-power-plant-israel-strikes-un-base-in-syria-and-fifa-delays-dubai-awards-event/",
-    "sources": [
-     "The National"
-    ],
-    "n_sources": 1,
-    "desk": "politics",
-    "time": "2026-12-17T05:36:30Z",
-    "countries": [
-     "SAU",
-     "ISR",
-     "SYR"
-    ]
-   },
-   {
-    "headline": "ECB Will Hike Again to Tame Iran War Inflation: Decision Guide",
-    "what": "",
-    "why": "",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-17/ecb-interest-rates-iran-war-inflation-decision-guide",
-    "sources": [
-     "Bloomberg"
-    ],
-    "n_sources": 1,
-    "desk": "politics",
-    "time": "2026-12-17T05:15:00Z",
-    "countries": [
-     "IRN"
-    ]
    }
   ],
   "food": [
-   {
-    "headline": "MPs ‘deeply disturbed’ UK’s has no plan for food supply disruptions",
-    "what": "",
-    "why": "",
-    "url": "https://www.theguardian.com/environment/2026/dec/16/mp-deeply-disturbed-uk-no-plan-for-food-supply-disruptions",
-    "sources": [
-     "The Guardian"
-    ],
-    "n_sources": 1,
-    "desk": "food",
-    "time": "2026-12-16T07:00:31Z",
-    "countries": [
-     "GBR"
-    ]
-   },
-   {
-    "headline": "Children are dying of hunger in Sudan as war , drought and cuts to aid inflict toll",
-    "what": "",
-    "why": "",
-    "url": "https://kdhnews.com/news/world/children-are-dying-of-hunger-in-sudan-as-war-drought-and-cuts-to-aid-inflict/article_6efe3dfe-f99b-5fd8-b903-7ab74a5d4d3d.html",
-    "sources": [
-     "winnipegfreepress.com",
-     "goskagit.com",
-     "kdhnews.com"
-    ],
-    "n_sources": 3,
-    "desk": "food",
-    "time": "2026-12-16T07:30:00Z",
-    "countries": [
-     "SDN"
-    ]
-   },
    {
     "headline": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
     "what": "",
@@ -434,23 +401,10 @@
  },
  "week": [
   {
-   "headline": "India, EU Sign Landmark Trade Agreement",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-17/india-eu-sign-landmark-trade-agreement-video",
-   "desk": "politics",
-   "days": 2,
-   "sources": [
-    "Bloomberg",
-    "Al Jazeera",
-    "Politico Europe",
-    "DW",
-    "France 24"
-   ]
-  },
-  {
    "headline": "US, Vietnam Set for Trade Deal as Hanoi Aims to Avert 35% Tariff",
    "url": "https://www.bloomberg.com/news/articles/2026-12-14/us-vietnam-trade-deal-trump-washington-hanoi-aims-to-avert-tariff",
    "desk": "politics",
-   "days": 2,
+   "days": 4,
    "sources": [
     "Bloomberg",
     "BBC",
@@ -470,6 +424,16 @@
     "CNBC",
     "Ukrinform",
     "BBC"
+   ]
+  },
+  {
+   "headline": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
+   "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+   "desk": "politics",
+   "days": 3,
+   "sources": [
+    "BBC",
+    "France 24"
    ]
   },
   {
@@ -546,20 +510,52 @@
  ],
  "stories": [
   {
+   "headline": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
+   "what": "",
+   "why": "",
+   "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    "BBC",
+    "France 24"
+   ],
+   "n_sources": 2,
+   "desk": "politics",
+   "time": "2026-12-17T05:13:55Z",
+   "countries": [
+    "USA",
+    "UKR",
+    "RUS"
+   ]
+  },
+  {
+   "headline": "EU demands safe Black Sea shipping",
+   "what": "",
+   "why": "",
+   "url": "https://splash247.com/eu-demands-safe-black-sea-shipping/",
+   "sources": [
+    "Splash247"
+   ],
+   "n_sources": 1,
+   "desk": "blacksea",
+   "time": "2026-12-17T07:40:40Z",
+   "countries": [
+    "UKR",
+    "RUS"
+   ]
+  },
+  {
    "headline": "India, EU Sign Landmark Trade Agreement",
    "what": "",
    "why": "",
    "url": "https://www.bloomberg.com/news/videos/2026-12-17/india-eu-sign-landmark-trade-agreement-video",
    "sources": [
     "Bloomberg",
-    "Al Jazeera",
     "Politico Europe",
-    "DW",
-    "France 24"
+    "DW"
    ],
-   "n_sources": 7,
+   "n_sources": 3,
    "desk": "politics",
-   "time": "2026-12-17T03:35:09Z",
+   "time": "2026-12-17T01:03:46Z",
    "countries": [
     "IND"
    ]
@@ -583,6 +579,39 @@
    ]
   },
   {
+   "headline": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+   "what": "",
+   "why": "",
+   "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    "BBC",
+    "France 24"
+   ],
+   "n_sources": 2,
+   "desk": "politics",
+   "time": "2026-12-17T06:22:05Z",
+   "countries": [
+    "IND",
+    "USA"
+   ]
+  },
+  {
+   "headline": "EU to adopt 22nd Russia sanctions package this week",
+   "what": "",
+   "why": "",
+   "url": "https://en.interfax.com.ua/news/general/1253683.html",
+   "sources": [
+    "Interfax-Ukraine"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-17T07:26:45Z",
+   "countries": [
+    "RUS",
+    "UKR"
+   ]
+  },
+  {
    "headline": "US to Scrap Tariffs on Colombia as Ties With Trump Deepen",
    "what": "",
    "why": "",
@@ -597,6 +626,22 @@
    "countries": [
     "USA",
     "COL"
+   ]
+  },
+  {
+   "headline": "Russian attack on Ukrainian museum destroys three priceless 18th-century warships",
+   "what": "",
+   "why": "",
+   "url": "https://www.theguardian.com/world/2026/dec/17/russian-attack-on-ukrainian-museum-destroys-three-priceless-18th-century-warships",
+   "sources": [
+    "The Guardian"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-17T07:00:07Z",
+   "countries": [
+    "RUS",
+    "UKR"
    ]
   },
   {
@@ -618,6 +663,22 @@
    ]
   },
   {
+   "headline": "Live: Russian strikes batter Zaporizhzhia, target southeastern Ukraine",
+   "what": "",
+   "why": "",
+   "url": "https://www.france24.com/en/europe/20261217-live-russian-strikes-batter-zaporizhzhia-target-southeastern-ukraine",
+   "sources": [
+    "France 24"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-17T06:57:08Z",
+   "countries": [
+    "RUS",
+    "UKR"
+   ]
+  },
+  {
    "headline": "Ukraine secures record UN support for Crimea Resolution, but many countries still abstain",
    "what": "",
    "why": "",
@@ -631,6 +692,37 @@
    "countries": [
     "UKR",
     "RUS"
+   ]
+  },
+  {
+   "headline": "Air defenses neutralize 105 drones used by Russia to attack Ukraine overnight",
+   "what": "",
+   "why": "",
+   "url": "https://www.ukrinform.net/rubric-ato/4196152-air-defenses-neutralize-105-drones-used-by-russia-to-attack-ukraine-overnight.html",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-17T07:17:00Z",
+   "countries": [
+    "RUS",
+    "UKR"
+   ]
+  },
+  {
+   "headline": "Zelenska Foundation gives generators to 5 Odesa schools",
+   "what": "",
+   "why": "",
+   "url": "https://en.interfax.com.ua/news/general/1253734.html",
+   "sources": [
+    "Interfax-Ukraine"
+   ],
+   "n_sources": 1,
+   "desk": "blacksea",
+   "time": "2026-12-17T08:36:54Z",
+   "countries": [
+    "UKR"
    ]
   },
   {
@@ -653,23 +745,50 @@
    ]
   },
   {
-   "headline": "Iran steps up attacks on tankers around Strait of Hormuz to squeeze oil trade",
+   "headline": "Russia’s war casualty toll in Ukraine up by 1,766 over past day",
    "what": "",
    "why": "",
-   "url": "https://www.ft.com/content/4cd7dc53-ae26-4334-bc1f-3c11f7c075c6?syn-25a6b1a6=1",
+   "url": "https://www.ukrinform.net/rubric-ato/4196140-russias-war-casualty-toll-in-ukraine-up-by-1766-over-past-day.html",
    "sources": [
-    "Financial Times",
-    "Al Jazeera",
-    "The Maritime Executive",
-    "OilPrice.com"
+    "Ukrinform"
    ],
-   "n_sources": 4,
-   "desk": "blacksea",
-   "time": "2026-12-16T16:36:33Z",
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-17T06:15:00Z",
    "countries": [
-    "IRN",
-    "USA",
-    "ISR"
+    "RUS",
+    "UKR"
+   ]
+  },
+  {
+   "headline": "Ukraine plans to bring home 700 more troops by year-end",
+   "what": "",
+   "why": "",
+   "url": "https://en.interfax.com.ua/news/general/1253694.html",
+   "sources": [
+    "Interfax-Ukraine"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-17T07:41:10Z",
+   "countries": [
+    "UKR",
+    "RUS"
+   ]
+  },
+  {
+   "headline": "India and EU sign trade deal covering 2 billion people",
+   "what": "",
+   "why": "",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/india-and-eu-sign-trade-deal-covering-2-billion-people?traffic_source=rss",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-17T03:35:09Z",
+   "countries": [
+    "IND"
    ]
   },
   {
@@ -685,6 +804,70 @@
    "time": "2026-12-17T05:18:00Z",
    "countries": [
     "RUS"
+   ]
+  },
+  {
+   "headline": "Rising food prices deepen pressure on families",
+   "what": "",
+   "why": "",
+   "url": "https://www.bbc.co.uk/news/articles/c6205rlzw8dyo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    "BBC"
+   ],
+   "n_sources": 1,
+   "desk": "food",
+   "time": "2026-12-17T06:15:52Z",
+   "countries": []
+  },
+  {
+   "headline": "Deal on Russian terms unrealistic for Trump",
+   "what": "",
+   "why": "",
+   "url": "https://en.interfax.com.ua/news/general/1253700.html",
+   "sources": [
+    "Interfax-Ukraine"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-17T07:53:21Z",
+   "countries": [
+    "RUS",
+    "USA",
+    "UKR"
+   ]
+  },
+  {
+   "headline": "Ukraine downs 105 of 152 drones, 19 sites hit",
+   "what": "",
+   "why": "",
+   "url": "https://en.interfax.com.ua/news/general/1253664.html",
+   "sources": [
+    "Interfax-Ukraine"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-17T07:08:19Z",
+   "countries": [
+    "UKR"
+   ]
+  },
+  {
+   "headline": "Iran steps up attacks on tankers around Strait of Hormuz to squeeze oil trade",
+   "what": "",
+   "why": "",
+   "url": "https://www.ft.com/content/4cd7dc53-ae26-4334-bc1f-3c11f7c075c6?syn-25a6b1a6=1",
+   "sources": [
+    "Financial Times",
+    "Al Jazeera",
+    "The Maritime Executive"
+   ],
+   "n_sources": 3,
+   "desk": "blacksea",
+   "time": "2026-12-16T16:36:33Z",
+   "countries": [
+    "IRN",
+    "USA",
+    "ISR"
    ]
   },
   {
@@ -734,6 +917,21 @@
    ]
   },
   {
+   "headline": "Russian forces attack energy infrastructure in Vinnytsia region overnight",
+   "what": "",
+   "why": "",
+   "url": "https://www.ukrinform.net/rubric-ato/4196185-russian-forces-attack-energy-infrastructure-in-vinnytsia-region-overnight.html",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-17T08:40:00Z",
+   "countries": [
+    "RUS"
+   ]
+  },
+  {
    "headline": "Another Drone-Damaged Cargo Ship Drifts Aground on Turkish Shores",
    "what": "",
    "why": "",
@@ -746,6 +944,51 @@
    "time": "2026-12-17T01:41:00Z",
    "countries": [
     "TUR"
+   ]
+  },
+  {
+   "headline": "Manus on Markets: Hormuz attacks fuel fresh oil market fears",
+   "what": "",
+   "why": "",
+   "url": "https://www.thenationalnews.com/business/markets/2026/12/17/manus-on-markets-hormuz-attacks-fuel-fresh-oil-market-fears/",
+   "sources": [
+    "The National"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-17T08:25:27Z",
+   "countries": []
+  },
+  {
+   "headline": "Four killed, 36 injured in Russian attacks on Kharkiv region over past day",
+   "what": "",
+   "why": "",
+   "url": "https://www.ukrinform.net/rubric-ato/4196161-four-killed-36-injured-in-russian-attacks-on-kharkiv-region-over-past-day.html",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-17T07:59:00Z",
+   "countries": [
+    "RUS"
+   ]
+  },
+  {
+   "headline": "Middle East shipping crisis deepens with tanker sinking and missing crews",
+   "what": "",
+   "why": "",
+   "url": "https://splash247.com/middle-east-shipping-crisis-deepens-with-tanker-sinking-and-missing-crews/",
+   "sources": [
+    "Splash247"
+   ],
+   "n_sources": 1,
+   "desk": "blacksea",
+   "time": "2026-12-17T08:00:39Z",
+   "countries": [
+    "SAU",
+    "DJI",
+    "OMN"
    ]
   },
   {
@@ -792,6 +1035,37 @@
    "countries": [
     "IND",
     "USA"
+   ]
+  },
+  {
+   "headline": "Greek owner Andriaki reveals suezmax pair at Hengli",
+   "what": "",
+   "why": "",
+   "url": "https://splash247.com/greek-owner-andriaki-reveals-suezmax-pair-at-hengli/",
+   "sources": [
+    "Splash247"
+   ],
+   "n_sources": 1,
+   "desk": "blacksea",
+   "time": "2026-12-17T06:10:02Z",
+   "countries": [
+    "GRC",
+    "CHN"
+   ]
+  },
+  {
+   "headline": "Russia’s Ryazan attacked by drones, railway traction substation reportedly hit",
+   "what": "",
+   "why": "",
+   "url": "https://www.ukrinform.net/rubric-ato/4196150-russias-ryazan-attacked-by-drones-railway-traction-substation-reportedly-hit.html",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-17T06:56:00Z",
+   "countries": [
+    "RUS"
    ]
   },
   {
@@ -858,23 +1132,6 @@
    ]
   },
   {
-   "headline": "Trump says he believes Zelensky doesn't want deal as Ukraine war overshadows G20",
-   "what": "",
-   "why": "",
-   "url": "https://www.france24.com/en/video/20261216-trump-says-he-believes-zelensky-doesn-t-want-deal-as-ukraine-war-overshadows-g20",
-   "sources": [
-    "France 24"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-16T14:07:09Z",
-   "countries": [
-    "USA",
-    "UKR",
-    "RUS"
-   ]
-  },
-  {
    "headline": "Ukraine wants to boost mobilization despite war fatigue",
    "what": "",
    "why": "",
@@ -887,6 +1144,23 @@
    "time": "2026-12-16T20:36:00Z",
    "countries": [
     "UKR"
+   ]
+  },
+  {
+   "headline": "Modi in Brussels: What’s on the agenda as EU, India set to sign trade deal?",
+   "what": "",
+   "why": "",
+   "url": "https://www.aljazeera.com/economy/2026/12/16/modi-in-brussels-whats-on-the-agenda-as-eu-india-set-to-sign-trade-deal?traffic_source=rss",
+   "sources": [
+    "Al Jazeera",
+    "Nikkei Asia",
+    "The National"
+   ],
+   "n_sources": 3,
+   "desk": "politics",
+   "time": "2026-12-16T11:38:08Z",
+   "countries": [
+    "IND"
    ]
   },
   {
@@ -917,6 +1191,22 @@
    "desk": "markets",
    "time": "2026-12-17T05:40:00Z",
    "countries": []
+  },
+  {
+   "headline": "U.S. LNG Attracts Another Japanese Energy Giant",
+   "what": "",
+   "why": "",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/US-LNG-Attracts-Another-Japanese-Energy-Giant.html",
+   "sources": [
+    "OilPrice.com"
+   ],
+   "n_sources": 1,
+   "desk": "markets",
+   "time": "2026-12-17T08:30:00Z",
+   "countries": [
+    "USA",
+    "JPN"
+   ]
   },
   {
    "headline": "Oil prices climb for a second day as tanker attacks spread across the Gulf",
@@ -1009,6 +1299,21 @@
    "desk": "blacksea",
    "time": "2026-12-16T22:00:58Z",
    "countries": []
+  },
+  {
+   "headline": "Russia accumulates up to 70,000 troops in Huliaipole sector",
+   "what": "",
+   "why": "",
+   "url": "https://www.ukrinform.net/rubric-ato/4196164-russia-accumulates-up-to-70000-troops-in-huliaipole-sector-military.html",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-17T08:20:00Z",
+   "countries": [
+    "RUS"
+   ]
   },
   {
    "headline": "Houthi attack disrupts power supplies in Saudi Arabia’s Jazan region",
@@ -1203,6 +1508,22 @@
    ]
   },
   {
+   "headline": "India’s Reliance Joins $7.5 Billion Oil Project in Venezuela",
+   "what": "",
+   "why": "",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Indias-Reliance-Joins-75-Billion-Oil-Project-in-Venezuela.html",
+   "sources": [
+    "OilPrice.com"
+   ],
+   "n_sources": 1,
+   "desk": "markets",
+   "time": "2026-12-17T07:30:00Z",
+   "countries": [
+    "IND",
+    "VEN"
+   ]
+  },
+  {
    "headline": "Japanese Oil Trader Idemitsu Eyes LNG Opportunities in the US",
    "what": "",
    "why": "",
@@ -1280,6 +1601,19 @@
    "countries": [
     "IRN"
    ]
+  },
+  {
+   "headline": "3 farmers say weather rewrote the 2026 cotton season",
+   "what": "",
+   "why": "",
+   "url": "https://www.farmprogress.com/cotton/3-farmers-say-weather-rewrote-the-2026-cotton-season",
+   "sources": [
+    "Farm Progress"
+   ],
+   "n_sources": 1,
+   "desk": "markets",
+   "time": "2026-12-17T08:00:00Z",
+   "countries": []
   },
   {
    "headline": "Hybrid war: 'we have to have consequences that matter to Russia', former CIA officer says",
@@ -1411,6 +1745,21 @@
    ]
   },
   {
+   "headline": "Doubling Oil Exports Could Add 837,000 Jobs and Boost Canada’s GDP by 7.3%",
+   "what": "",
+   "why": "",
+   "url": "https://oilprice.com/Energy/Crude-Oil/Doubling-Oil-Exports-Could-Add-837000-Jobs-and-Boost-Canadas-GDP-by-73.html",
+   "sources": [
+    "OilPrice.com"
+   ],
+   "n_sources": 1,
+   "desk": "markets",
+   "time": "2026-12-17T01:00:00Z",
+   "countries": [
+    "CAN"
+   ]
+  },
+  {
    "headline": "Israel’s Elbit Seals Biggest Defense Deal on Record With Germany",
    "what": "",
    "why": "",
@@ -1424,21 +1773,6 @@
    "countries": [
     "ISR",
     "DEU"
-   ]
-  },
-  {
-   "headline": "Doubling Oil Exports Could Add 837,000 Jobs and Boost Canada’s GDP by 7.3%",
-   "what": "",
-   "why": "",
-   "url": "https://oilprice.com/Energy/Crude-Oil/Doubling-Oil-Exports-Could-Add-837000-Jobs-and-Boost-Canadas-GDP-by-73.html",
-   "sources": [
-    "OilPrice.com"
-   ],
-   "n_sources": 1,
-   "desk": "markets",
-   "time": "2026-12-17T01:00:00Z",
-   "countries": [
-    "CAN"
    ]
   },
   {
@@ -1659,21 +1993,6 @@
    "countries": []
   },
   {
-   "headline": "MPs ‘deeply disturbed’ UK’s has no plan for food supply disruptions",
-   "what": "",
-   "why": "",
-   "url": "https://www.theguardian.com/environment/2026/dec/16/mp-deeply-disturbed-uk-no-plan-for-food-supply-disruptions",
-   "sources": [
-    "The Guardian"
-   ],
-   "n_sources": 1,
-   "desk": "food",
-   "time": "2026-12-16T07:00:31Z",
-   "countries": [
-    "GBR"
-   ]
-  },
-  {
    "headline": "Iraq's Counter-Terrorism Service seizes six Iranian-made Hadid-110 drones",
    "what": "",
    "why": "",
@@ -1687,23 +2006,6 @@
    "countries": [
     "IRQ",
     "IRN"
-   ]
-  },
-  {
-   "headline": "Children are dying of hunger in Sudan as war , drought and cuts to aid inflict toll",
-   "what": "",
-   "why": "",
-   "url": "https://kdhnews.com/news/world/children-are-dying-of-hunger-in-sudan-as-war-drought-and-cuts-to-aid-inflict/article_6efe3dfe-f99b-5fd8-b903-7ab74a5d4d3d.html",
-   "sources": [
-    "winnipegfreepress.com",
-    "goskagit.com",
-    "kdhnews.com"
-   ],
-   "n_sources": 3,
-   "desk": "food",
-   "time": "2026-12-16T07:30:00Z",
-   "countries": [
-    "SDN"
    ]
   },
   {
@@ -1747,21 +2049,6 @@
    "desk": "food",
    "time": "2026-12-16T23:01:00Z",
    "countries": []
-  },
-  {
-   "headline": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
-   "what": "",
-   "why": "",
-   "url": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_medium=RSS&at_campaign=rss",
-   "sources": [
-    "BBC"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-16T07:38:40Z",
-   "countries": [
-    "RWA"
-   ]
   },
   {
    "headline": "Six Weeks That Will Decide Namibia's Oil Future",
@@ -1884,22 +2171,6 @@
    ]
   },
   {
-   "headline": "Air defense forces neutralize 116 drones used by Russia to attack Ukraine overnight",
-   "what": "",
-   "why": "",
-   "url": "https://www.ukrinform.net/rubric-ato/4195721-air-defense-forces-neutralize-116-drones-used-by-russia-to-attack-ukraine-overnight.html",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-16T07:02:00Z",
-   "countries": [
-    "RUS",
-    "UKR"
-   ]
-  },
-  {
    "headline": "AFU General Staff confirms strikes on Russian gunpowder plant in Perm",
    "what": "",
    "why": "",
@@ -1928,22 +2199,6 @@
    "time": "2026-12-16T14:25:59Z",
    "countries": [
     "YEM"
-   ]
-  },
-  {
-   "headline": "Russia’s war casualty toll in Ukraine up by 1,570 over past day",
-   "what": "",
-   "why": "",
-   "url": "https://www.ukrinform.net/rubric-ato/4195712-russias-war-casualty-toll-in-ukraine-up-by-1570-over-past-day.html",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-16T06:10:00Z",
-   "countries": [
-    "RUS",
-    "UKR"
    ]
   },
   {
@@ -2134,262 +2389,6 @@
     "PAK",
     "IND"
    ]
-  },
-  {
-   "headline": "Japan’s Crude Oil Import Prices Soar 82% to Record High",
-   "what": "",
-   "why": "",
-   "url": "https://oilprice.com/Latest-Energy-News/World-News/Japans-Crude-Oil-Import-Prices-Soar-82-to-Record-High.html",
-   "sources": [
-    "OilPrice.com"
-   ],
-   "n_sources": 1,
-   "desk": "markets",
-   "time": "2026-12-16T07:30:00Z",
-   "countries": [
-    "JPN"
-   ]
-  },
-  {
-   "headline": "Canadian Oil and Gas M&A Hits Highest Level Since 2014",
-   "what": "",
-   "why": "",
-   "url": "https://oilprice.com/Latest-Energy-News/World-News/Canadian-Oil-and-Gas-MA-Hits-Highest-Level-Since-2014.html",
-   "sources": [
-    "OilPrice.com"
-   ],
-   "n_sources": 1,
-   "desk": "markets",
-   "time": "2026-12-16T16:30:00Z",
-   "countries": [
-    "CAN"
-   ]
-  },
-  {
-   "headline": "Argentina's Shale Boom Leaves Its Refineries Short of Heavy Crude",
-   "what": "",
-   "why": "",
-   "url": "https://oilprice.com/Latest-Energy-News/World-News/Argentinas-Shale-Boom-Leaves-Its-Refineries-Short-of-Heavy-Crude.html",
-   "sources": [
-    "OilPrice.com"
-   ],
-   "n_sources": 1,
-   "desk": "markets",
-   "time": "2026-12-16T17:30:00Z",
-   "countries": [
-    "ARG"
-   ]
-  },
-  {
-   "headline": "U.S. Crude Oil Inventories Unexpectedly Fall By 2.1 Million Barrels",
-   "what": "",
-   "why": "",
-   "url": "https://www.nasdaq.com/articles/us-crude-oil-inventories-unexpectedly-fall-21-million-barrels",
-   "sources": [
-    "Nasdaq"
-   ],
-   "n_sources": 1,
-   "desk": "markets",
-   "time": "2026-12-16T15:38:35Z",
-   "countries": [
-    "USA"
-   ]
-  },
-  {
-   "headline": "Australia exports 380,450t canola in Oct, China key market",
-   "what": "",
-   "why": "",
-   "url": "https://www.graincentral.com/markets/australia-exports-380450t-canola-in-oct-china-key-market/",
-   "sources": [
-    "Grain Central"
-   ],
-   "n_sources": 1,
-   "desk": "markets",
-   "time": "2026-12-16T07:13:29Z",
-   "countries": [
-    "AUS",
-    "CHN"
-   ]
-  },
-  {
-   "headline": "Baltic Dry Index falls to 3193 down 30 points",
-   "what": "",
-   "why": "",
-   "url": "https://www.hellenicshippingnews.com/baltic-dry-index-falls-to-3193-down-30-points/",
-   "sources": [
-    "Hellenic Shipping News"
-   ],
-   "n_sources": 1,
-   "desk": "markets",
-   "time": "2026-12-16T13:00:03Z",
-   "countries": [
-    "GBR"
-   ]
-  },
-  {
-   "headline": "Brazilian Ranchers with Labor Violations Continue to Sell Cattle into International Supply Chains",
-   "what": "",
-   "why": "",
-   "url": "https://farmdocdaily.illinois.edu/2026/12/brazilian-ranchers-with-labor-violations-continue-to-sell-cattle-into-international-supply-chains.html",
-   "sources": [
-    "farmdoc daily"
-   ],
-   "n_sources": 1,
-   "desk": "markets",
-   "time": "2026-12-16T14:33:16Z",
-   "countries": [
-    "BRA",
-    "USA"
-   ]
-  },
-  {
-   "headline": "20-bushel jump: How a farmer rewrote his soybean playbook",
-   "what": "",
-   "why": "",
-   "url": "https://www.farmprogress.com/soybean/20-bushel-jump-how-a-farmer-rewrote-his-soybean-playbook",
-   "sources": [
-    "Farm Progress"
-   ],
-   "n_sources": 1,
-   "desk": "markets",
-   "time": "2026-12-16T08:00:00Z",
-   "countries": []
-  },
-  {
-   "headline": "Splash Crew latest: The men who survived this burning tanker only to be robbed at sea",
-   "what": "",
-   "why": "",
-   "url": "https://splash247.com/splash-crew-latest-the-men-who-survived-this-burning-tanker-only-to-be-robbed-at-sea/",
-   "sources": [
-    "Splash247"
-   ],
-   "n_sources": 1,
-   "desk": "blacksea",
-   "time": "2026-12-16T09:32:40Z",
-   "countries": []
-  },
-  {
-   "headline": "US Oil Inventory Rise Falters",
-   "what": "",
-   "why": "",
-   "url": "https://oilprice.com/Energy/Crude-Oil/US-Oil-Inventory-Rise-Falters.html",
-   "sources": [
-    "OilPrice.com"
-   ],
-   "n_sources": 1,
-   "desk": "markets",
-   "time": "2026-12-16T15:45:00Z",
-   "countries": [
-    "USA"
-   ]
-  },
-  {
-   "headline": "Goldman Sachs Predicts Global Energy Investment Boom After Hormuz Crisis",
-   "what": "",
-   "why": "",
-   "url": "https://oilprice.com/Latest-Energy-News/World-News/1-Goldman-Sachs-Predicts-Global-Energy-Investment-Boom-After-Hormuz-Crisis.html",
-   "sources": [
-    "OilPrice.com"
-   ],
-   "n_sources": 1,
-   "desk": "blacksea",
-   "time": "2026-12-16T10:20:00Z",
-   "countries": []
-  },
-  {
-   "headline": "Russian strike hits residential building in Kropyvnytskyi overnight, killing two",
-   "what": "",
-   "why": "",
-   "url": "https://www.ukrinform.net/rubric-ato/4195715-russian-strike-hits-residential-building-in-kropyvnytskyi-overnight-killing-two.html",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-16T06:45:00Z",
-   "countries": [
-    "RUS"
-   ]
-  },
-  {
-   "headline": "Canola growers keen to progress TruFlex class action",
-   "what": "",
-   "why": "",
-   "url": "https://www.graincentral.com/news/canola-growers-keen-to-progress-truflex-class-action/",
-   "sources": [
-    "Grain Central"
-   ],
-   "n_sources": 1,
-   "desk": "markets",
-   "time": "2026-12-16T06:08:48Z",
-   "countries": []
-  },
-  {
-   "headline": "Save the date, farmers: Key ag items for your 2027 watchlist",
-   "what": "",
-   "why": "",
-   "url": "https://www.farmprogress.com/markets-and-quotes/morning-market-review",
-   "sources": [
-    "Farm Progress"
-   ],
-   "n_sources": 1,
-   "desk": "markets",
-   "time": "2026-12-16T13:29:17Z",
-   "countries": [
-    "USA"
-   ]
-  },
-  {
-   "headline": "Sign up now to see if cover crops cut your nitrogen needs",
-   "what": "",
-   "why": "",
-   "url": "https://www.farmprogress.com/cover-crops/sign-up-now-to-see-if-cover-crops-cut-your-nitrogen-needs",
-   "sources": [
-    "Farm Progress"
-   ],
-   "n_sources": 1,
-   "desk": "markets",
-   "time": "2026-12-16T08:00:00Z",
-   "countries": []
-  },
-  {
-   "headline": "Feedgrain Focus: North ready for sorghum, southern sites fill",
-   "what": "",
-   "why": "",
-   "url": "https://www.graincentral.com/news/feedgrain-focus-north-ready-for-sorghum-southern-sites-fill/",
-   "sources": [
-    "Grain Central"
-   ],
-   "n_sources": 1,
-   "desk": "markets",
-   "time": "2026-12-16T07:17:25Z",
-   "countries": []
-  },
-  {
-   "headline": "Organic rice study aims to boost profitability, resolve challenges",
-   "what": "",
-   "why": "",
-   "url": "https://www.farmprogress.com/rice/organic-rice-study-aims-to-boost-profitability-resolve-challenges",
-   "sources": [
-    "Farm Progress"
-   ],
-   "n_sources": 1,
-   "desk": "markets",
-   "time": "2026-12-16T08:00:00Z",
-   "countries": []
-  },
-  {
-   "headline": "From 19 to 119 bushels: Soybean trials tell story of extremes",
-   "what": "",
-   "why": "",
-   "url": "https://www.farmprogress.com/soybean/from-19-to-119-bushels-soybean-trials-tell-story-of-extremes",
-   "sources": [
-    "Farm Progress"
-   ],
-   "n_sources": 1,
-   "desk": "markets",
-   "time": "2026-12-16T08:00:00Z",
-   "countries": []
   }
  ],
  "page": "https://sand4313.github.io/grain-hunger-radar/news.html"
