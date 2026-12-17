@@ -1,7 +1,34 @@
 {
  "from": "2026-12-14",
- "to": "2026-12-16",
+ "to": "2026-12-17",
  "top": [
+  {
+   "id": "s10",
+   "headline": "India, EU Sign Landmark Trade Agreement",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-17/india-eu-sign-landmark-trade-agreement-video",
+   "source": "Bloomberg",
+   "desk": "politics",
+   "ai_headline": null,
+   "what": null,
+   "why": null,
+   "time": "2026-12-17T01:03:46Z",
+   "sources": [
+    "Bloomberg",
+    "Al Jazeera",
+    "Politico Europe",
+    "DW",
+    "France 24",
+    "Nikkei Asia",
+    "The National",
+    "Feedstuffs"
+   ],
+   "n_sources": 8,
+   "days": [
+    "2026-12-16",
+    "2026-12-17"
+   ],
+   "weight": 22.4
+  },
   {
    "id": "s1",
    "headline": "US, Vietnam Set for Trade Deal as Hanoi Aims to Avert 35% Tariff",
@@ -18,18 +45,14 @@
     "DW",
     "Nikkei Asia",
     "Daily Sabah",
-    "Al Jazeera",
-    "Politico Europe",
-    "The National",
-    "Feedstuffs"
+    "The National"
    ],
-   "n_sources": 9,
+   "n_sources": 6,
    "days": [
     "2026-12-14",
-    "2026-12-15",
-    "2026-12-16"
+    "2026-12-15"
    ],
-   "weight": 21.54
+   "weight": 19.54
   },
   {
    "id": "s13",
@@ -55,50 +78,72 @@
    "weight": 16.28
   },
   {
-   "id": "s3",
-   "headline": "Russia Agrees to Another Holiday Ceasefire on Catholic Christmas",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-14/russia-agrees-to-another-holiday-ceasefire-on-catholic-christmas",
-   "source": "Bloomberg",
-   "desk": "politics",
-   "ai_headline": null,
-   "what": null,
-   "why": null,
-   "time": "2026-12-15T07:16:20Z",
-   "sources": [
-    "Bloomberg",
-    "BBC",
-    "France 24",
-    "DW",
-    "Interfax-Ukraine"
-   ],
-   "n_sources": 5,
-   "days": [
-    "2026-12-14",
-    "2026-12-15"
-   ],
-   "weight": 15.32
-  },
-  {
-   "id": "s32",
-   "headline": "Who’s in control of the Strait of Hormuz?",
-   "url": "https://www.aljazeera.com/video/inside-story/2026/12/15/whos-in-control-of-the-strait-of-hormuz?traffic_source=rss",
-   "source": "Al Jazeera",
+   "id": "s24",
+   "headline": "Iran steps up attacks on tankers around Strait of Hormuz to squeeze oil trade",
+   "url": "https://www.ft.com/content/4cd7dc53-ae26-4334-bc1f-3c11f7c075c6?syn-25a6b1a6=1",
+   "source": "Financial Times",
    "desk": "blacksea",
    "ai_headline": null,
    "what": null,
    "why": null,
-   "time": "2026-12-16T16:30:20Z",
+   "time": "2026-12-16T16:36:33Z",
    "sources": [
+    "Financial Times",
     "Al Jazeera",
     "The Maritime Executive",
     "OilPrice.com"
    ],
-   "n_sources": 3,
+   "n_sources": 4,
+   "days": [
+    "2026-12-16",
+    "2026-12-17"
+   ],
+   "weight": 15.8
+  },
+  {
+   "id": "s93",
+   "headline": "Oil holds near 4-mth lows amid supply glut concerns; U.S. inventory in focus",
+   "url": "https://www.hellenicshippingnews.com/oil-holds-near-4-mth-lows-amid-supply-glut-concerns-u-s-inventory-in-focus/",
+   "source": "Hellenic Shipping News",
+   "desk": "markets",
+   "ai_headline": null,
+   "what": null,
+   "why": null,
+   "time": "2026-12-16T13:30:00Z",
+   "sources": [
+    "Investing.com",
+    "Nasdaq",
+    "Hellenic Shipping News",
+    "OilPrice.com",
+    "The National"
+   ],
+   "n_sources": 5,
    "days": [
     "2026-12-15",
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-17"
    ],
-   "weight": 12.09
+   "weight": 13.77
+  },
+  {
+   "id": "s127",
+   "headline": "Tankers Struck Off Iraq and near Hormuz as Iran Accelerates Attacks",
+   "url": "https://maritime-executive.com/article/tankers-struck-off-iraq-and-near-hormuz-as-iran-accelerates-attacks",
+   "source": "The Maritime Executive",
+   "desk": "blacksea",
+   "ai_headline": null,
+   "what": null,
+   "why": null,
+   "time": "2026-12-16T18:35:49Z",
+   "sources": [
+    "The Maritime Executive"
+   ],
+   "n_sources": 1,
+   "days": [
+    "2026-12-16",
+    "2026-12-17"
+   ],
+   "weight": 11.9
   },
   {
    "id": "s29",
@@ -122,45 +167,7 @@
    "weight": 11.7
   },
   {
-   "id": "s74",
-   "headline": "Black Sea Drone Strikes Hit Two Ships Sailing Dark to Russia",
-   "url": "https://www.hellenicshippingnews.com/black-sea-drone-strikes-hit-two-ships-sailing-dark-to-russia/",
-   "source": "Hellenic Shipping News",
-   "desk": "blacksea",
-   "ai_headline": null,
-   "what": null,
-   "why": null,
-   "time": "2026-12-14T11:00:51Z",
-   "sources": [
-    "Hellenic Shipping News"
-   ],
-   "n_sources": 1,
-   "days": [
-    "2026-12-14"
-   ],
-   "weight": 11.4
-  },
-  {
-   "id": "s154",
-   "headline": "Rolling emerged soybeans, testing tech for canola, and drone-seeded clover",
-   "url": "https://www.realagriculture.com/2026/12/rolling-emerged-soybeans-testing-tech-for-canola-and-drone-seeded-clover-realag-radio-dec-14-26/",
-   "source": "RealAgriculture",
-   "desk": "markets",
-   "ai_headline": null,
-   "what": null,
-   "why": null,
-   "time": "2026-12-14T22:48:11Z",
-   "sources": [
-    "RealAgriculture"
-   ],
-   "n_sources": 1,
-   "days": [
-    "2026-12-15"
-   ],
-   "weight": 10.26
-  },
-  {
-   "id": "s184",
+   "id": "s169",
    "headline": "Brazil’s crop risks could spark winter rally in corn and soybeans",
    "url": "https://www.farmprogress.com/marketing/brazil-s-crop-risks-could-spark-winter-rally-in-corn-and-soybeans",
    "source": "Farm Progress",
@@ -174,34 +181,13 @@
    ],
    "n_sources": 1,
    "days": [
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-17"
    ],
-   "weight": 9.69
+   "weight": 11.69
   },
   {
-   "id": "s80",
-   "headline": "Oil Prices Hover Near Four-month Lows On Surplus Concerns",
-   "url": "https://www.nasdaq.com/articles/oil-prices-hover-near-four-month-lows-surplus-concerns",
-   "source": "Nasdaq",
-   "desk": "markets",
-   "ai_headline": null,
-   "what": null,
-   "why": null,
-   "time": "2026-12-15T09:34:25Z",
-   "sources": [
-    "The National",
-    "Nasdaq",
-    "OilPrice.com"
-   ],
-   "n_sources": 3,
-   "days": [
-    "2026-12-15",
-    "2026-12-16"
-   ],
-   "weight": 9.5
-  },
-  {
-   "id": "s63",
+   "id": "s52",
    "headline": "MPs ‘deeply disturbed’ UK’s has no plan for food supply disruptions",
    "url": "https://www.theguardian.com/environment/2026/dec/16/mp-deeply-disturbed-uk-no-plan-for-food-supply-disruptions",
    "source": "The Guardian",
@@ -215,13 +201,94 @@
    ],
    "n_sources": 1,
    "days": [
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-17"
    ],
-   "weight": 9.18
+   "weight": 11.18
+  },
+  {
+   "id": "s164",
+   "headline": "Children are dying of hunger in Sudan as war , drought and cuts to aid inflict toll",
+   "url": "https://kdhnews.com/news/world/children-are-dying-of-hunger-in-sudan-as-war-drought-and-cuts-to-aid-inflict/article_6efe3dfe-f99b-5fd8-b903-7ab74a5d4d3d.html",
+   "source": "kdhnews.com",
+   "desk": "food",
+   "ai_headline": null,
+   "what": null,
+   "why": null,
+   "time": "2026-12-16T07:30:00Z",
+   "sources": [
+    "winnipegfreepress.com",
+    "goskagit.com",
+    "kdhnews.com"
+   ],
+   "n_sources": 3,
+   "days": [
+    "2026-12-16",
+    "2026-12-17"
+   ],
+   "weight": 10.94
   }
  ],
  "desks": {
   "markets": [
+   {
+    "id": "s144",
+    "headline": "December dandelions, corn nitrogen gains, and soybean seed fill | Wheat Pete's Word, Dec 16, 2026",
+    "url": "https://www.realagriculture.com/2026/12/december-dandelions-corn-nitrogen-gains-and-soybean-seed-fill-wheat-petes-word-dec-16-2026/",
+    "source": "RealAgriculture",
+    "desk": "markets",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-16T21:13:12Z",
+    "sources": [
+     "RealAgriculture"
+    ],
+    "n_sources": 1,
+    "days": [
+     "2026-12-17"
+    ],
+    "weight": 10.26
+   },
+   {
+    "id": "s154",
+    "headline": "Rolling emerged soybeans, testing tech for canola, and drone-seeded clover",
+    "url": "https://www.realagriculture.com/2026/12/rolling-emerged-soybeans-testing-tech-for-canola-and-drone-seeded-clover-realag-radio-dec-14-26/",
+    "source": "RealAgriculture",
+    "desk": "markets",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-14T22:48:11Z",
+    "sources": [
+     "RealAgriculture"
+    ],
+    "n_sources": 1,
+    "days": [
+     "2026-12-15"
+    ],
+    "weight": 10.26
+   },
+   {
+    "id": "s143",
+    "headline": "Feds put funding toward Manitoba hog manure biogas, Alberta straw SAF, and Saskatchewan canola residue projects",
+    "url": "https://www.realagriculture.com/2026/12/feds-put-funding-toward-manitoba-hog-manure-biogas-alberta-straw-saf-and-saskatchewan-canola-residue-projects/",
+    "source": "RealAgriculture",
+    "desk": "markets",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-16T15:09:07Z",
+    "sources": [
+     "RealAgriculture"
+    ],
+    "n_sources": 1,
+    "days": [
+     "2026-12-16",
+     "2026-12-17"
+    ],
+    "weight": 9.26
+   },
    {
     "id": "s176",
     "headline": "Where do corn and soybean markets stand?",
@@ -240,68 +307,28 @@
      "2026-12-15"
     ],
     "weight": 9.19
-   },
+   }
+  ],
+  "blacksea": [
    {
-    "id": "s105",
-    "headline": "Oil holds near 4-month lows as supply glut fears outweigh Middle East risks",
-    "url": "https://www.hellenicshippingnews.com/oil-holds-near-4-month-lows-as-supply-glut-fears-outweigh-middle-east-risks/",
+    "id": "s74",
+    "headline": "Black Sea Drone Strikes Hit Two Ships Sailing Dark to Russia",
+    "url": "https://www.hellenicshippingnews.com/black-sea-drone-strikes-hit-two-ships-sailing-dark-to-russia/",
     "source": "Hellenic Shipping News",
-    "desk": "markets",
+    "desk": "blacksea",
     "ai_headline": null,
     "what": null,
     "why": null,
-    "time": "2026-12-15T11:00:29Z",
+    "time": "2026-12-14T11:00:51Z",
     "sources": [
-     "Investing.com",
      "Hellenic Shipping News"
-    ],
-    "n_sources": 2,
-    "days": [
-     "2026-12-14",
-     "2026-12-15"
-    ],
-    "weight": 8.9
-   },
-   {
-    "id": "s110",
-    "headline": "UK cereal output hits lowest level in four decades",
-    "url": "https://www.agriland.ie/farming-news/uk-cereal-output-hits-lowest-level-in-four-decades/",
-    "source": "Agriland",
-    "desk": "markets",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-14T15:00:00Z",
-    "sources": [
-     "Agriland"
     ],
     "n_sources": 1,
     "days": [
      "2026-12-14"
     ],
-    "weight": 8.12
+    "weight": 11.4
    },
-   {
-    "id": "s128",
-    "headline": "Argentina wheat export finds strong demand",
-    "url": "https://www.graincentral.com/markets/argentina-wheat-export-finds-strong-demand/",
-    "source": "Grain Central",
-    "desk": "markets",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-15T04:16:43Z",
-    "sources": [
-     "Grain Central"
-    ],
-    "n_sources": 1,
-    "days": [
-     "2026-12-15"
-    ],
-    "weight": 8.1
-   }
-  ],
-  "blacksea": [
    {
     "id": "s73",
     "headline": "Ukraine war threatens Black Sea trade as Russian territorial gains slow",
@@ -322,66 +349,50 @@
     "weight": 11.15
    },
    {
-    "id": "s153",
-    "headline": "Tankers Struck Off Iraq and near Hormuz as Iran Accelerates Attacks",
-    "url": "https://maritime-executive.com/article/tankers-struck-off-iraq-and-near-hormuz-as-iran-accelerates-attacks",
-    "source": "The Maritime Executive",
+    "id": "s99",
+    "headline": "Russian drone strike on car in Poltava region kills two people",
+    "url": "https://www.ukrinform.net/rubric-ato/4196085-russian-drone-strike-on-car-in-poltava-region-kills-two-people.html",
+    "source": "Ukrinform",
     "desk": "blacksea",
     "ai_headline": null,
     "what": null,
     "why": null,
-    "time": "2026-12-16T18:35:49Z",
+    "time": "2026-12-16T19:30:00Z",
     "sources": [
-     "The Maritime Executive"
+     "Ukrinform",
+     "Interfax-Ukraine"
     ],
-    "n_sources": 1,
+    "n_sources": 2,
     "days": [
-     "2026-12-16"
+     "2026-12-16",
+     "2026-12-17"
     ],
-    "weight": 9.9
+    "weight": 10.8
    },
    {
-    "id": "s31",
-    "headline": "Iran steps up attacks on tankers around Strait of Hormuz to squeeze oil trade",
-    "url": "https://www.ft.com/content/4cd7dc53-ae26-4334-bc1f-3c11f7c075c6?syn-25a6b1a6=1",
-    "source": "Financial Times",
+    "id": "s13",
+    "headline": "Qatar Seeks Older LNG Ships to Boost Flows Through Hormuz",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-16/qatar-seeks-older-lng-ships-to-boost-flows-through-hormuz",
+    "source": "Bloomberg",
     "desk": "blacksea",
     "ai_headline": null,
     "what": null,
     "why": null,
-    "time": "2026-12-16T16:36:33Z",
+    "time": "2026-12-16T17:08:23Z",
     "sources": [
-     "Financial Times"
+     "Bloomberg"
     ],
     "n_sources": 1,
     "days": [
-     "2026-12-16"
+     "2026-12-16",
+     "2026-12-17"
     ],
-    "weight": 9.46
-   },
-   {
-    "id": "s53",
-    "headline": "Three Turkish Freighters Hit by Drone Attacks in Black Sea",
-    "url": "https://maritime-executive.com/article/three-turkish-freighters-hit-by-drone-attacks-in-black-sea",
-    "source": "The Maritime Executive",
-    "desk": "blacksea",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-14T03:44:00Z",
-    "sources": [
-     "The Maritime Executive"
-    ],
-    "n_sources": 1,
-    "days": [
-     "2026-12-14"
-    ],
-    "weight": 9.4
+    "weight": 9.6
    }
   ],
   "politics": [
    {
-    "id": "s50",
+    "id": "s39",
     "headline": "Zelenskyy offers to step down: What will it take to end Russia-Ukraine war?",
     "url": "https://www.aljazeera.com/news/2026/12/16/zelenskyy-offers-to-step-down-what-will-it-take-to-end-russia-ukraine-war?traffic_source=rss",
     "source": "Al Jazeera",
@@ -399,9 +410,34 @@
     ],
     "n_sources": 5,
     "days": [
-     "2026-12-16"
+     "2026-12-16",
+     "2026-12-17"
     ],
-    "weight": 14.08
+    "weight": 16.08
+   },
+   {
+    "id": "s3",
+    "headline": "Russia Agrees to Another Holiday Ceasefire on Catholic Christmas",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-14/russia-agrees-to-another-holiday-ceasefire-on-catholic-christmas",
+    "source": "Bloomberg",
+    "desk": "politics",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-15T07:16:20Z",
+    "sources": [
+     "Bloomberg",
+     "BBC",
+     "France 24",
+     "DW",
+     "Interfax-Ukraine"
+    ],
+    "n_sources": 5,
+    "days": [
+     "2026-12-14",
+     "2026-12-15"
+    ],
+    "weight": 15.32
    },
    {
     "id": "s45",
@@ -425,69 +461,27 @@
     "weight": 14.08
    },
    {
-    "id": "s24",
-    "headline": "Russia and Ukraine begin largest prisoner exchange of the war",
-    "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC",
+    "id": "s19",
+    "headline": "EU and UK close to steel tariffs deal, says Brussels trade negotiator",
+    "url": "https://www.ft.com/content/eda016ec-f37c-49dc-9dff-201f8d81d844?syn-25a6b1a6=1",
+    "source": "Financial Times",
     "desk": "politics",
     "ai_headline": null,
     "what": null,
     "why": null,
-    "time": "2026-12-16T02:09:22Z",
+    "time": "2026-12-16T05:00:15Z",
     "sources": [
-     "BBC",
-     "Al Jazeera",
-     "France 24"
+     "Financial Times"
     ],
-    "n_sources": 3,
+    "n_sources": 1,
     "days": [
-     "2026-12-16"
+     "2026-12-16",
+     "2026-12-17"
     ],
-    "weight": 12.21
-   },
-   {
-    "id": "s7",
-    "headline": "US-China Trade Truce Headed for ‘Shorter’ Extensions, Greer Says",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-15/us-trade-chief-greer-says-china-trade-truce-headed-for-extension",
-    "source": "Bloomberg",
-    "desk": "politics",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-15T21:30:40Z",
-    "sources": [
-     "Bloomberg",
-     "Investing.com"
-    ],
-    "n_sources": 2,
-    "days": [
-     "2026-12-16"
-    ],
-    "weight": 11.5
+    "weight": 12.96
    }
   ],
   "food": [
-   {
-    "id": "s179",
-    "headline": "Children are dying of hunger in Sudan as war , drought and cuts to aid inflict toll",
-    "url": "https://kdhnews.com/news/world/children-are-dying-of-hunger-in-sudan-as-war-drought-and-cuts-to-aid-inflict/article_6efe3dfe-f99b-5fd8-b903-7ab74a5d4d3d.html",
-    "source": "kdhnews.com",
-    "desk": "food",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-16T07:30:00Z",
-    "sources": [
-     "winnipegfreepress.com",
-     "goskagit.com",
-     "kdhnews.com"
-    ],
-    "n_sources": 3,
-    "days": [
-     "2026-12-16"
-    ],
-    "weight": 8.94
-   },
    {
     "id": "s30",
     "headline": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
@@ -544,8 +538,27 @@
      "2026-12-15"
     ],
     "weight": 6.54
+   },
+   {
+    "id": "s21",
+    "headline": "Fifteen Australian sea lions to be given H5 bird flu vaccine in trial on Kangaroo Island",
+    "url": "https://www.theguardian.com/environment/2026/dec/15/fifteen-australian-sea-lions-to-be-given-h5-bird-flu-vaccine-in-trial-on-kangaroo-island",
+    "source": "The Guardian",
+    "desk": "food",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-14T14:00:54Z",
+    "sources": [
+     "The Guardian"
+    ],
+    "n_sources": 1,
+    "days": [
+     "2026-12-14"
+    ],
+    "weight": 5.82
    }
   ]
  },
- "n_days": 3
+ "n_days": 4
 }
