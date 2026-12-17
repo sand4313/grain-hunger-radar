@@ -3,34 +3,6 @@
  "to": "2026-12-17",
  "top": [
   {
-   "id": "s2",
-   "headline": "India, EU Sign Landmark Trade Agreement",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-17/india-eu-sign-landmark-trade-agreement-video",
-   "source": "Bloomberg",
-   "desk": "politics",
-   "ai_headline": null,
-   "what": null,
-   "why": null,
-   "time": "2026-12-17T06:22:05Z",
-   "sources": [
-    "Bloomberg",
-    "BBC",
-    "Al Jazeera",
-    "Politico Europe",
-    "DW",
-    "France 24",
-    "The National",
-    "Nikkei Asia",
-    "Feedstuffs"
-   ],
-   "n_sources": 9,
-   "days": [
-    "2026-12-16",
-    "2026-12-17"
-   ],
-   "weight": 22.82
-  },
-  {
    "id": "s1",
    "headline": "US, Vietnam Set for Trade Deal as Hanoi Aims to Avert 35% Tariff",
    "url": "https://www.bloomberg.com/news/articles/2026-12-14/us-vietnam-trade-deal-trump-washington-hanoi-aims-to-avert-tariff",
@@ -46,17 +18,22 @@
     "DW",
     "Nikkei Asia",
     "Daily Sabah",
-    "The National"
+    "Al Jazeera",
+    "Politico Europe",
+    "The National",
+    "Feedstuffs"
    ],
-   "n_sources": 6,
+   "n_sources": 9,
    "days": [
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17"
    ],
-   "weight": 19.54
+   "weight": 23.54
   },
   {
-   "id": "s17",
+   "id": "s14",
    "headline": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
    "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
@@ -78,25 +55,27 @@
    "weight": 17.64
   },
   {
-   "id": "s62",
-   "headline": "Russian drone strike on car in Poltava region kills two people",
-   "url": "https://www.ukrinform.net/rubric-ato/4196085-russian-drone-strike-on-car-in-poltava-region-kills-two-people.html",
-   "source": "Ukrinform",
-   "desk": "blacksea",
+   "id": "s13",
+   "headline": "Trump’s G20 Takeaways: China, Trade and Ukraine",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-16/trump-s-g20-takeaways-china-trade-and-ukraine-video",
+   "source": "Bloomberg",
+   "desk": "politics",
    "ai_headline": null,
    "what": null,
    "why": null,
-   "time": "2026-12-16T19:30:00Z",
+   "time": "2026-12-16T05:05:00Z",
    "sources": [
-    "Ukrinform",
-    "Interfax-Ukraine"
+    "Bloomberg",
+    "Al Jazeera",
+    "CNBC",
+    "Politico Europe"
    ],
-   "n_sources": 2,
+   "n_sources": 4,
    "days": [
-    "2026-12-16",
-    "2026-12-17"
+    "2026-12-15",
+    "2026-12-16"
    ],
-   "weight": 12.8
+   "weight": 16.28
   },
   {
    "id": "s12",
@@ -107,16 +86,17 @@
    "ai_headline": null,
    "what": null,
    "why": null,
-   "time": "2026-12-17T16:20:00Z",
+   "time": "2026-12-17T19:37:30Z",
    "sources": [
     "Bloomberg",
-    "Ukrinform"
+    "Ukrinform",
+    "Investing.com"
    ],
-   "n_sources": 2,
+   "n_sources": 3,
    "days": [
     "2026-12-17"
    ],
-   "weight": 12.25
+   "weight": 13.65
   },
   {
    "id": "s32",
@@ -141,23 +121,25 @@
    "weight": 12.09
   },
   {
-   "id": "s144",
-   "headline": "December dandelions, corn nitrogen gains, and soybean seed fill | Wheat Pete's Word, Dec 16, 2026",
-   "url": "https://www.realagriculture.com/2026/12/december-dandelions-corn-nitrogen-gains-and-soybean-seed-fill-wheat-petes-word-dec-16-2026/",
-   "source": "RealAgriculture",
-   "desk": "markets",
+   "id": "s29",
+   "headline": "U.S. disputes Iran's claim that five oil tankers hit mines and caught fire in the Strait of Hormuz",
+   "url": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
+   "source": "CNBC",
+   "desk": "blacksea",
    "ai_headline": null,
    "what": null,
    "why": null,
-   "time": "2026-12-16T21:13:12Z",
+   "time": "2026-12-14T10:30:00Z",
    "sources": [
-    "RealAgriculture"
+    "CNBC",
+    "gCaptain",
+    "OilPrice.com"
    ],
-   "n_sources": 1,
+   "n_sources": 3,
    "days": [
-    "2026-12-17"
+    "2026-12-14"
    ],
-   "weight": 10.26
+   "weight": 11.7
   },
   {
    "id": "s154",
@@ -198,6 +180,28 @@
    "weight": 9.69
   },
   {
+   "id": "s80",
+   "headline": "Oil Prices Hover Near Four-month Lows On Surplus Concerns",
+   "url": "https://www.nasdaq.com/articles/oil-prices-hover-near-four-month-lows-surplus-concerns",
+   "source": "Nasdaq",
+   "desk": "markets",
+   "ai_headline": null,
+   "what": null,
+   "why": null,
+   "time": "2026-12-15T09:34:25Z",
+   "sources": [
+    "The National",
+    "Nasdaq",
+    "OilPrice.com"
+   ],
+   "n_sources": 3,
+   "days": [
+    "2026-12-15",
+    "2026-12-16"
+   ],
+   "weight": 9.5
+  },
+  {
    "id": "s63",
    "headline": "MPs ‘deeply disturbed’ UK’s has no plan for food supply disruptions",
    "url": "https://www.theguardian.com/environment/2026/dec/16/mp-deeply-disturbed-uk-no-plan-for-food-supply-disruptions",
@@ -219,28 +223,6 @@
  ],
  "desks": {
   "markets": [
-   {
-    "id": "s80",
-    "headline": "Oil Prices Hover Near Four-month Lows On Surplus Concerns",
-    "url": "https://www.nasdaq.com/articles/oil-prices-hover-near-four-month-lows-surplus-concerns",
-    "source": "Nasdaq",
-    "desk": "markets",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-15T09:34:25Z",
-    "sources": [
-     "The National",
-     "Nasdaq",
-     "OilPrice.com"
-    ],
-    "n_sources": 3,
-    "days": [
-     "2026-12-15",
-     "2026-12-16"
-    ],
-    "weight": 9.5
-   },
    {
     "id": "s176",
     "headline": "Where do corn and soybean markets stand?",
@@ -299,30 +281,28 @@
      "2026-12-14"
     ],
     "weight": 8.12
-   }
-  ],
-  "blacksea": [
+   },
    {
-    "id": "s29",
-    "headline": "U.S. disputes Iran's claim that five oil tankers hit mines and caught fire in the Strait of Hormuz",
-    "url": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
-    "source": "CNBC",
-    "desk": "blacksea",
+    "id": "s128",
+    "headline": "Argentina wheat export finds strong demand",
+    "url": "https://www.graincentral.com/markets/argentina-wheat-export-finds-strong-demand/",
+    "source": "Grain Central",
+    "desk": "markets",
     "ai_headline": null,
     "what": null,
     "why": null,
-    "time": "2026-12-14T10:30:00Z",
+    "time": "2026-12-15T04:16:43Z",
     "sources": [
-     "CNBC",
-     "gCaptain",
-     "OilPrice.com"
+     "Grain Central"
     ],
-    "n_sources": 3,
+    "n_sources": 1,
     "days": [
-     "2026-12-14"
+     "2026-12-15"
     ],
-    "weight": 11.7
-   },
+    "weight": 8.1
+   }
+  ],
+  "blacksea": [
    {
     "id": "s57",
     "headline": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
@@ -381,32 +361,29 @@
      "2026-12-14"
     ],
     "weight": 11.15
-   }
-  ],
-  "politics": [
+   },
    {
-    "id": "s13",
-    "headline": "Trump’s G20 Takeaways: China, Trade and Ukraine",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-16/trump-s-g20-takeaways-china-trade-and-ukraine-video",
-    "source": "Bloomberg",
-    "desk": "politics",
+    "id": "s115",
+    "headline": "EU demands safe Black Sea shipping",
+    "url": "https://splash247.com/eu-demands-safe-black-sea-shipping/",
+    "source": "Splash247",
+    "desk": "blacksea",
     "ai_headline": null,
     "what": null,
     "why": null,
-    "time": "2026-12-16T05:05:00Z",
+    "time": "2026-12-17T07:40:40Z",
     "sources": [
-     "Bloomberg",
-     "Al Jazeera",
-     "CNBC",
-     "Politico Europe"
+     "Splash247",
+     "Interfax-Ukraine"
     ],
-    "n_sources": 4,
+    "n_sources": 2,
     "days": [
-     "2026-12-15",
-     "2026-12-16"
+     "2026-12-17"
     ],
-    "weight": 16.28
-   },
+    "weight": 10.9
+   }
+  ],
+  "politics": [
    {
     "id": "s3",
     "headline": "Russia Agrees to Another Holiday Ceasefire on Catholic Christmas",
@@ -476,6 +453,27 @@
      "2026-12-16"
     ],
     "weight": 14.08
+   },
+   {
+    "id": "s45",
+    "headline": "EU, UK sanction Russia over hybrid attacks",
+    "url": "https://www.politico.eu/article/eu-uk-sanction-russia-hybrid-attacks/",
+    "source": "Politico Europe",
+    "desk": "politics",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-15T02:33:00Z",
+    "sources": [
+     "Politico Europe",
+     "Ukrinform"
+    ],
+    "n_sources": 2,
+    "days": [
+     "2026-12-14",
+     "2026-12-15"
+    ],
+    "weight": 14.08
    }
   ],
   "food": [
@@ -499,25 +497,6 @@
      "2026-12-16"
     ],
     "weight": 8.94
-   },
-   {
-    "id": "s18",
-    "headline": "Rising food prices deepen pressure on families",
-    "url": "https://www.bbc.co.uk/news/articles/c6205rlzw8dyo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC",
-    "desk": "food",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-17T06:15:52Z",
-    "sources": [
-     "BBC"
-    ],
-    "n_sources": 1,
-    "days": [
-     "2026-12-17"
-    ],
-    "weight": 7.46
    },
    {
     "id": "s30",
@@ -556,6 +535,25 @@
      "2026-12-15"
     ],
     "weight": 6.9
+   },
+   {
+    "id": "s64",
+    "headline": "El Niño is already costing Southeast Asia’s farmers millions – but there is still time to protect the next harvest, FAO warns",
+    "url": "https://www.fao.org/newsroom/detail/el-nino-is-already-costing-southeast-asia-s-farmers-millions-but-there-is-still-time-to-protect-the-next-harvest-fao-warns/en",
+    "source": "FAO",
+    "desk": "food",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-15T12:00:00Z",
+    "sources": [
+     "FAO"
+    ],
+    "n_sources": 1,
+    "days": [
+     "2026-12-15"
+    ],
+    "weight": 6.54
    }
   ]
  },
