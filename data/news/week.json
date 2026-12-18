@@ -1,6 +1,6 @@
 {
  "from": "2026-12-14",
- "to": "2026-12-17",
+ "to": "2026-12-18",
  "top": [
   {
    "id": "s1",
@@ -28,9 +28,10 @@
     "2026-12-14",
     "2026-12-15",
     "2026-12-16",
-    "2026-12-17"
+    "2026-12-17",
+    "2026-12-18"
    ],
-   "weight": 23.54
+   "weight": 25.54
   },
   {
    "id": "s14",
@@ -50,9 +51,10 @@
    "days": [
     "2026-12-14",
     "2026-12-16",
-    "2026-12-17"
+    "2026-12-17",
+    "2026-12-18"
    ],
-   "weight": 17.64
+   "weight": 19.64
   },
   {
    "id": "s13",
@@ -78,7 +80,7 @@
    "weight": 16.28
   },
   {
-   "id": "s12",
+   "id": "s11",
    "headline": "Wheat Steady as Russia Says Holiday Truce to Cover Black Sea",
    "url": "https://www.bloomberg.com/news/articles/2026-12-17/russia-says-truce-to-cover-black-sea-if-kyiv-abides-ifx-reports",
    "source": "Bloomberg",
@@ -94,52 +96,52 @@
    ],
    "n_sources": 3,
    "days": [
-    "2026-12-17"
+    "2026-12-17",
+    "2026-12-18"
    ],
-   "weight": 13.65
+   "weight": 15.65
   },
   {
-   "id": "s32",
-   "headline": "Who’s in control of the Strait of Hormuz?",
-   "url": "https://www.aljazeera.com/video/inside-story/2026/12/15/whos-in-control-of-the-strait-of-hormuz?traffic_source=rss",
-   "source": "Al Jazeera",
-   "desk": "blacksea",
-   "ai_headline": null,
-   "what": null,
-   "why": null,
-   "time": "2026-12-16T16:30:20Z",
-   "sources": [
-    "Al Jazeera",
-    "The Maritime Executive",
-    "OilPrice.com"
-   ],
-   "n_sources": 3,
-   "days": [
-    "2026-12-15",
-    "2026-12-16"
-   ],
-   "weight": 12.09
-  },
-  {
-   "id": "s29",
-   "headline": "U.S. disputes Iran's claim that five oil tankers hit mines and caught fire in the Strait of Hormuz",
-   "url": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
+   "id": "s45",
+   "headline": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
+   "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
    "source": "CNBC",
    "desk": "blacksea",
    "ai_headline": null,
    "what": null,
    "why": null,
-   "time": "2026-12-14T10:30:00Z",
+   "time": "2026-12-17T16:04:38Z",
    "sources": [
     "CNBC",
-    "gCaptain",
-    "OilPrice.com"
+    "Investing.com",
+    "Nasdaq"
    ],
    "n_sources": 3,
    "days": [
-    "2026-12-14"
+    "2026-12-17",
+    "2026-12-18"
    ],
-   "weight": 11.7
+   "weight": 13.48
+  },
+  {
+   "id": "s32",
+   "headline": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
+   "source": "Al Jazeera",
+   "desk": "blacksea",
+   "ai_headline": null,
+   "what": null,
+   "why": null,
+   "time": "2026-12-18T00:00:00Z",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "days": [
+    "2026-12-17",
+    "2026-12-18"
+   ],
+   "weight": 13.32
   },
   {
    "id": "s154",
@@ -304,25 +306,68 @@
   ],
   "blacksea": [
    {
-    "id": "s57",
-    "headline": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
-    "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
+    "id": "s88",
+    "headline": "EU demands safe Black Sea shipping",
+    "url": "https://splash247.com/eu-demands-safe-black-sea-shipping/",
+    "source": "Splash247",
+    "desk": "blacksea",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-17T07:40:40Z",
+    "sources": [
+     "Splash247",
+     "Interfax-Ukraine"
+    ],
+    "n_sources": 2,
+    "days": [
+     "2026-12-17",
+     "2026-12-18"
+    ],
+    "weight": 12.9
+   },
+   {
+    "id": "s32",
+    "headline": "Who’s in control of the Strait of Hormuz?",
+    "url": "https://www.aljazeera.com/video/inside-story/2026/12/15/whos-in-control-of-the-strait-of-hormuz?traffic_source=rss",
+    "source": "Al Jazeera",
+    "desk": "blacksea",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-16T16:30:20Z",
+    "sources": [
+     "Al Jazeera",
+     "The Maritime Executive",
+     "OilPrice.com"
+    ],
+    "n_sources": 3,
+    "days": [
+     "2026-12-15",
+     "2026-12-16"
+    ],
+    "weight": 12.09
+   },
+   {
+    "id": "s29",
+    "headline": "U.S. disputes Iran's claim that five oil tankers hit mines and caught fire in the Strait of Hormuz",
+    "url": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
     "source": "CNBC",
     "desk": "blacksea",
     "ai_headline": null,
     "what": null,
     "why": null,
-    "time": "2026-12-17T16:04:38Z",
+    "time": "2026-12-14T10:30:00Z",
     "sources": [
      "CNBC",
-     "Investing.com",
-     "Nasdaq"
+     "gCaptain",
+     "OilPrice.com"
     ],
     "n_sources": 3,
     "days": [
-     "2026-12-17"
+     "2026-12-14"
     ],
-    "weight": 11.48
+    "weight": 11.7
    },
    {
     "id": "s74",
@@ -342,48 +387,56 @@
      "2026-12-14"
     ],
     "weight": 11.4
-   },
-   {
-    "id": "s73",
-    "headline": "Ukraine war threatens Black Sea trade as Russian territorial gains slow",
-    "url": "https://www.hellenicshippingnews.com/ukraine-war-threatens-black-sea-trade-as-russian-territorial-gains-slow/",
-    "source": "Hellenic Shipping News",
-    "desk": "blacksea",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-14T11:00:49Z",
-    "sources": [
-     "Hellenic Shipping News"
-    ],
-    "n_sources": 1,
-    "days": [
-     "2026-12-14"
-    ],
-    "weight": 11.15
-   },
-   {
-    "id": "s115",
-    "headline": "EU demands safe Black Sea shipping",
-    "url": "https://splash247.com/eu-demands-safe-black-sea-shipping/",
-    "source": "Splash247",
-    "desk": "blacksea",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-17T07:40:40Z",
-    "sources": [
-     "Splash247",
-     "Interfax-Ukraine"
-    ],
-    "n_sources": 2,
-    "days": [
-     "2026-12-17"
-    ],
-    "weight": 10.9
    }
   ],
   "politics": [
+   {
+    "id": "s24",
+    "headline": "Russia and Ukraine begin largest prisoner exchange of the war",
+    "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "desk": "politics",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-16T02:09:22Z",
+    "sources": [
+     "BBC",
+     "Al Jazeera",
+     "France 24",
+     "OilPrice.com"
+    ],
+    "n_sources": 4,
+    "days": [
+     "2026-12-16",
+     "2026-12-17",
+     "2026-12-18"
+    ],
+    "weight": 16.21
+   },
+   {
+    "id": "s7",
+    "headline": "US-China Trade Truce Headed for ‘Shorter’ Extensions, Greer Says",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-15/us-trade-chief-greer-says-china-trade-truce-headed-for-extension",
+    "source": "Bloomberg",
+    "desk": "politics",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-15T21:30:40Z",
+    "sources": [
+     "Bloomberg",
+     "Investing.com",
+     "Financial Times"
+    ],
+    "n_sources": 3,
+    "days": [
+     "2026-12-16",
+     "2026-12-17",
+     "2026-12-18"
+    ],
+    "weight": 15.5
+   },
    {
     "id": "s3",
     "headline": "Russia Agrees to Another Holiday Ceasefire on Catholic Christmas",
@@ -409,71 +462,26 @@
     "weight": 15.32
    },
    {
-    "id": "s24",
-    "headline": "Russia and Ukraine begin largest prisoner exchange of the war",
-    "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC",
+    "id": "s3",
+    "headline": "The latest on Trump tariff refunds",
+    "url": "https://www.bloomberg.com/news/newsletters/2026-12-17/the-latest-on-trump-tariff-refunds",
+    "source": "Bloomberg",
     "desk": "politics",
     "ai_headline": null,
     "what": null,
     "why": null,
-    "time": "2026-12-16T02:09:22Z",
+    "time": "2026-12-17T12:00:01Z",
     "sources": [
-     "BBC",
-     "Al Jazeera",
-     "France 24",
-     "OilPrice.com"
-    ],
-    "n_sources": 4,
-    "days": [
-     "2026-12-16",
-     "2026-12-17"
-    ],
-    "weight": 14.21
-   },
-   {
-    "id": "s50",
-    "headline": "Zelenskyy offers to step down: What will it take to end Russia-Ukraine war?",
-    "url": "https://www.aljazeera.com/news/2026/12/16/zelenskyy-offers-to-step-down-what-will-it-take-to-end-russia-ukraine-war?traffic_source=rss",
-    "source": "Al Jazeera",
-    "desk": "politics",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-16T14:04:07Z",
-    "sources": [
-     "Al Jazeera",
-     "France 24",
-     "CNBC",
-     "Ukrinform",
+     "Bloomberg",
      "BBC"
-    ],
-    "n_sources": 5,
-    "days": [
-     "2026-12-16"
-    ],
-    "weight": 14.08
-   },
-   {
-    "id": "s45",
-    "headline": "EU, UK sanction Russia over hybrid attacks",
-    "url": "https://www.politico.eu/article/eu-uk-sanction-russia-hybrid-attacks/",
-    "source": "Politico Europe",
-    "desk": "politics",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-15T02:33:00Z",
-    "sources": [
-     "Politico Europe",
-     "Ukrinform"
     ],
     "n_sources": 2,
     "days": [
-     "2026-12-14",
-     "2026-12-15"
+     "2026-12-16",
+     "2026-12-17",
+     "2026-12-18"
     ],
-    "weight": 14.08
+    "weight": 15.06
    }
   ],
   "food": [
@@ -557,5 +565,5 @@
    }
   ]
  },
- "n_days": 4
+ "n_days": 5
 }
