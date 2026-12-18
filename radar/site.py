@@ -979,7 +979,7 @@ def build_prices(snap, ed):
 <h1>Prices</h1>
 <p class="lede">World prices for grain, cooking oil and fertiliser, month by month from the World Bank, and the UN's food price index from FAO. Red means dearer than the month before.</p>
 <div class="grid3" style="margin-top:22px">{"".join(cards)}</div>
-<p class="muted" style="font-size:13.5px;margin-top:18px">Monthly averages, published in the first days of each month. For daily futures and the CIF calculator, see <a href="traders.html#prices">For traders</a>.</p>"""
+<p class="muted" style="font-size:13.5px;margin-top:18px">Monthly averages, published in the first days of each month. For the delivered-price (CIF) calculator, tenders and export opportunities, see <a href="traders.html#calc">For traders</a>.</p>"""
     return page("prices", "Grain, oil and fertiliser prices | Grain Radar",
                 "World prices for wheat, corn, sunflower oil and fertiliser over the last 12 months, and the UN food price index.", body, snap, ed)
 
