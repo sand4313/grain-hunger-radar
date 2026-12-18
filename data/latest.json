@@ -11,7 +11,7 @@
     "fao": "ok",
     "portwatch": "ok",
     "news": "failed: RuntimeError: GDELT: HTTP 429",
-    "minagro": "ok",
+    "minagro": "ok (showing figures to 2026-12-18)",
     "fx_history": "ok",
     "reliefweb": "ok",
     "backtest": "ok"
@@ -1055,10 +1055,10 @@
       },
       "psd": {
         "corn": {
-          "ending_stocks": 56.0,
-          "exports": 10.0,
-          "imports": 600.0,
           "production": 65.0,
+          "imports": 600.0,
+          "exports": 10.0,
+          "ending_stocks": 56.0,
           "consumption": 650.0,
           "stocks_to_use": 0.086,
           "import_dependence": 0.923,
@@ -1072,11 +1072,11 @@
           "production_vs_avg": 0.945
         },
         "rice": {
-          "imports": 700.0,
           "production": 0.0,
-          "consumption": 700.0,
-          "ending_stocks": 0.0,
+          "imports": 700.0,
           "exports": 0.0,
+          "ending_stocks": 0.0,
+          "consumption": 700.0,
           "stocks_to_use": 0.0,
           "import_dependence": 1.0,
           "market_year": 2026,
@@ -1087,11 +1087,11 @@
           "import_momentum": 1.072
         },
         "wheat": {
-          "consumption": 4250.0,
           "ending_stocks": 343.0,
+          "consumption": 4250.0,
+          "production": 110.0,
           "imports": 4150.0,
           "exports": 0.0,
-          "production": 110.0,
           "stocks_to_use": 0.081,
           "import_dependence": 0.976,
           "market_year": 2026,
@@ -1135,10 +1135,10 @@
       },
       "reports": [
         {
-          "title": "Yemen Displacement Tops 400,000 as Humanitarian Access Narrows",
-          "url": "https://reliefweb.int/report/yemen/yemen-displacement-tops-400000-humanitarian-access-narrows",
+          "title": "Nearly 400,000 people displaced as Yemen crisis deepens, with families sleeping in the open and children going hungry, warns action for humanity",
+          "url": "https://reliefweb.int/report/yemen/nearly-400000-people-displaced-yemen-crisis-deepens-families-sleeping-open-and-children-going-hungry-warns-action-humanity",
           "date": "2026-12-18",
-          "source": "IOM"
+          "source": "Action for Humanity"
         },
         {
           "title": "Yemen | Population Movement - Operation Update (MDRYE018)",
@@ -1185,20 +1185,20 @@
       },
       "psd": {
         "rice": {
-          "ending_stocks": 0.0,
-          "exports": 0.0,
-          "imports": 0.0,
           "production": 0.0,
+          "imports": 0.0,
+          "exports": 0.0,
+          "ending_stocks": 0.0,
           "consumption": 0.0,
           "market_year": 2026,
           "avg5_imports": 0.0
         },
         "wheat": {
+          "imports": 2700.0,
+          "exports": 0.0,
+          "production": 300.0,
           "ending_stocks": 255.0,
           "consumption": 3050.0,
-          "exports": 0.0,
-          "imports": 2700.0,
-          "production": 300.0,
           "stocks_to_use": 0.084,
           "import_dependence": 0.885,
           "market_year": 2026,
@@ -1286,11 +1286,11 @@
       "ipc": null,
       "psd": {
         "corn": {
-          "ending_stocks": 0.0,
-          "exports": 0.0,
-          "imports": 50.0,
-          "production": 13.0,
           "consumption": 63.0,
+          "production": 13.0,
+          "imports": 50.0,
+          "exports": 0.0,
+          "ending_stocks": 0.0,
           "stocks_to_use": 0.0,
           "import_dependence": 0.794,
           "market_year": 2026,
@@ -1301,10 +1301,10 @@
           "import_momentum": 1.111
         },
         "wheat": {
-          "ending_stocks": 0.0,
-          "exports": 0.0,
-          "imports": 350.0,
           "production": 0.0,
+          "imports": 350.0,
+          "exports": 0.0,
+          "ending_stocks": 0.0,
           "consumption": 350.0,
           "stocks_to_use": 0.0,
           "import_dependence": 1.0,
@@ -1396,11 +1396,11 @@
       },
       "psd": {
         "rice": {
-          "consumption": 560.0,
-          "ending_stocks": 59.0,
-          "exports": 0.0,
-          "imports": 520.0,
           "production": 50.0,
+          "imports": 520.0,
+          "exports": 0.0,
+          "ending_stocks": 59.0,
+          "consumption": 560.0,
           "stocks_to_use": 0.105,
           "import_dependence": 0.929,
           "market_year": 2026,
@@ -1413,11 +1413,11 @@
           "production_vs_avg": 0.871
         },
         "corn": {
-          "consumption": 255.0,
-          "ending_stocks": 4.0,
-          "exports": 0.0,
-          "imports": 5.0,
           "production": 250.0,
+          "imports": 5.0,
+          "exports": 0.0,
+          "ending_stocks": 4.0,
+          "consumption": 255.0,
           "stocks_to_use": 0.016,
           "import_dependence": 0.02,
           "market_year": 2026,
@@ -1431,10 +1431,10 @@
         },
         "wheat": {
           "exports": 0.0,
-          "imports": 480.0,
-          "production": 0.0,
-          "consumption": 465.0,
           "ending_stocks": 84.0,
+          "consumption": 465.0,
+          "production": 0.0,
+          "imports": 480.0,
           "stocks_to_use": 0.181,
           "import_dependence": 1.032,
           "market_year": 2026,
@@ -1476,6 +1476,24 @@
       },
       "reports": [
         {
+          "title": "Am\u00e9rica Latina y el Caribe: An\u00e1lisis regional El Ni\u00f1o-Oscilaci\u00f3n del Sur (ENOS) \u2013 a noviembre 2026",
+          "url": "https://reliefweb.int/report/honduras/america-latina-y-el-caribe-analisis-regional-el-nino-oscilacion-del-sur-enos-noviembre-2026",
+          "date": "2026-12-18",
+          "source": "OCHA"
+        },
+        {
+          "title": "Latin America & The Caribbean Weekly Situation Update as of 18 December 2026",
+          "url": "https://reliefweb.int/report/ecuador/latin-america-caribbean-weekly-situation-update-18-december-2026",
+          "date": "2026-12-18",
+          "source": "OCHA"
+        },
+        {
+          "title": "Latinoam\u00e9rica y El Caribe Resumen de Situaci\u00f3n Semanal al 18 de diciembre 2026",
+          "url": "https://reliefweb.int/report/ecuador/latinoamerica-y-el-caribe-resumen-de-situacion-semanal-al-18-de-diciembre-2026",
+          "date": "2026-12-18",
+          "source": "OCHA"
+        },
+        {
           "title": "Haiti - Key Message Update: Food insecurity persists despite improvements in insecurity, November 2026 - May 2027",
           "url": "https://reliefweb.int/report/haiti/haiti-key-message-update-food-insecurity-persists-despite-improvements-insecurity-november-2026-may-2027",
           "date": "2026-12-18",
@@ -1485,24 +1503,6 @@
           "title": "Latin America and the Caribbean: El Ni\u00f1o - Southern Oscillation (ENSO) Regional Analysis - As of November 2026",
           "url": "https://reliefweb.int/report/honduras/latin-america-and-caribbean-el-nino-southern-oscillation-enso-regional-analysis-november-2026",
           "date": "2026-12-17",
-          "source": "OCHA"
-        },
-        {
-          "title": "Haiti: Violence and displacement in the communes of Port-au-Prince and Carrefour - Flash Update No. 2 (As of 15 December 2026)",
-          "url": "https://reliefweb.int/report/haiti/haiti-violence-and-displacement-communes-port-au-prince-and-carrefour-flash-update-no-2-15-december-2026",
-          "date": "2026-12-16",
-          "source": "OCHA"
-        },
-        {
-          "title": "UNICEF Haiti Humanitarian Flash Update No. 1 (Displacement Following Armed Confrontations in Carrefour and Port-au-Prince), 30 November \u2013 15 December 2026",
-          "url": "https://reliefweb.int/report/haiti/unicef-haiti-humanitarian-flash-update-no-1-displacement-following-armed-confrontations-carrefour-and-port-au-prince-30-november-15-december-2026",
-          "date": "2026-12-16",
-          "source": "UNICEF"
-        },
-        {
-          "title": "Ha\u00efti : Violences et d\u00e9placements dans les communes de Carrefour et de Port-au-Prince (Flash Update n\u00b0 2, au 15 d\u00e9cembre 2026)",
-          "url": "https://reliefweb.int/report/haiti/haiti-violences-et-deplacements-dans-les-communes-de-carrefour-et-de-port-au-prince-flash-update-ndeg-2-au-15-decembre-2026",
-          "date": "2026-12-15",
           "source": "OCHA"
         }
       ],
@@ -1542,6 +1542,18 @@
       "tender_detail": null,
       "reports": [
         {
+          "title": "oPt: Humanitarian Situation Report | 17 December 2026",
+          "url": "https://reliefweb.int/report/occupied-palestinian-territory/opt-humanitarian-situation-report-17-december-2026",
+          "date": "2026-12-18",
+          "source": "OCHA"
+        },
+        {
+          "title": "Reported impact snapshot | Gaza Strip (16 December 2026)",
+          "url": "https://reliefweb.int/report/occupied-palestinian-territory/reported-impact-snapshot-gaza-strip-16-december-2026",
+          "date": "2026-12-18",
+          "source": "OCHA"
+        },
+        {
           "title": "Humanitarian Action for Children 2027 - Europe, Central Asia, Middle East and North Africa Region",
           "url": "https://reliefweb.int/report/algeria/humanitarian-action-children-2027-europe-central-asia-middle-east-and-north-africa-region",
           "date": "2026-12-17",
@@ -1558,18 +1570,6 @@
           "url": "https://reliefweb.int/report/occupied-palestinian-territory/opt-humanitarian-situation-report-10-december-2026",
           "date": "2026-12-14",
           "source": "OCHA"
-        },
-        {
-          "title": "Turkish Red Crescent Monthly Activity Bulletin - November 2026",
-          "url": "https://reliefweb.int/report/world/turkish-red-crescent-monthly-activity-bulletin-november-2026",
-          "date": "2026-12-14",
-          "source": "Turkish Red Crescent"
-        },
-        {
-          "title": "WFP Palestine Emergency Response External Situation Report #101, 10 December (Reporting period: 1-30 November 2026)",
-          "url": "https://reliefweb.int/report/occupied-palestinian-territory/wfp-palestine-emergency-response-external-situation-report-101-10-december-reporting-period-1-30-november-2026",
-          "date": "2026-12-10",
-          "source": "WFP"
         }
       ],
       "risk_change": -9
@@ -1592,11 +1592,11 @@
       },
       "psd": {
         "wheat": {
-          "ending_stocks": 63.0,
-          "exports": 200.0,
-          "consumption": 850.0,
-          "imports": 1000.0,
           "production": 25.0,
+          "imports": 1000.0,
+          "exports": 200.0,
+          "ending_stocks": 63.0,
+          "consumption": 850.0,
           "stocks_to_use": 0.074,
           "import_dependence": 1.176,
           "market_year": 2026,
@@ -1609,11 +1609,11 @@
           "exports_vs_avg": 2.37
         },
         "rice": {
-          "consumption": 277.0,
-          "ending_stocks": 0.0,
-          "exports": 10.0,
-          "imports": 50.0,
           "production": 237.0,
+          "imports": 50.0,
+          "exports": 10.0,
+          "ending_stocks": 0.0,
+          "consumption": 277.0,
           "stocks_to_use": 0.0,
           "import_dependence": 0.181,
           "market_year": 2026,
@@ -1626,11 +1626,11 @@
           "production_vs_avg": 1.069
         },
         "corn": {
-          "consumption": 4600.0,
-          "ending_stocks": 646.0,
-          "exports": 500.0,
-          "imports": 5.0,
           "production": 5000.0,
+          "imports": 5.0,
+          "exports": 500.0,
+          "ending_stocks": 646.0,
+          "consumption": 4600.0,
           "stocks_to_use": 0.14,
           "import_dependence": 0.001,
           "market_year": 2026,
@@ -1721,19 +1721,19 @@
       "psd": {
         "rice": {
           "production": 0.0,
-          "consumption": 0.0,
-          "ending_stocks": 0.0,
-          "exports": 0.0,
           "imports": 0.0,
+          "exports": 0.0,
+          "ending_stocks": 0.0,
+          "consumption": 0.0,
           "market_year": 2026,
           "avg5_imports": 0.0
         },
         "wheat": {
-          "exports": 0.0,
-          "imports": 375.0,
           "production": 0.0,
-          "consumption": 400.0,
+          "imports": 375.0,
+          "exports": 0.0,
           "ending_stocks": 24.0,
+          "consumption": 400.0,
           "stocks_to_use": 0.06,
           "import_dependence": 0.938,
           "market_year": 2026,
@@ -1824,10 +1824,10 @@
       },
       "psd": {
         "rice": {
-          "ending_stocks": 0.0,
-          "exports": 0.0,
-          "imports": 60.0,
           "production": 290.0,
+          "imports": 60.0,
+          "exports": 0.0,
+          "ending_stocks": 0.0,
           "consumption": 350.0,
           "stocks_to_use": 0.0,
           "import_dependence": 0.171,
@@ -1841,10 +1841,10 @@
           "production_vs_avg": 1.079
         },
         "wheat": {
-          "ending_stocks": 1064.0,
-          "exports": 0.0,
-          "imports": 4700.0,
           "production": 4800.0,
+          "imports": 4700.0,
+          "exports": 0.0,
+          "ending_stocks": 1064.0,
           "consumption": 9500.0,
           "stocks_to_use": 0.112,
           "import_dependence": 0.495,
@@ -1858,11 +1858,11 @@
           "production_vs_avg": 1.101
         },
         "corn": {
-          "imports": 50.0,
           "ending_stocks": 0.0,
-          "exports": 1.0,
-          "production": 350.0,
           "consumption": 399.0,
+          "production": 350.0,
+          "imports": 50.0,
+          "exports": 1.0,
           "stocks_to_use": 0.0,
           "import_dependence": 0.125,
           "market_year": 2026,
@@ -1956,11 +1956,11 @@
       },
       "psd": {
         "corn": {
-          "imports": 5.0,
           "production": 75.0,
-          "consumption": 80.0,
-          "ending_stocks": 0.0,
+          "imports": 5.0,
           "exports": 0.0,
+          "ending_stocks": 0.0,
+          "consumption": 80.0,
           "stocks_to_use": 0.0,
           "import_dependence": 0.062,
           "market_year": 2026,
@@ -1973,10 +1973,10 @@
           "production_vs_avg": 1.0
         },
         "wheat": {
-          "production": 0.0,
-          "consumption": 1250.0,
-          "ending_stocks": 0.0,
           "exports": 0.0,
+          "ending_stocks": 0.0,
+          "consumption": 1250.0,
+          "production": 0.0,
           "imports": 1250.0,
           "stocks_to_use": 0.0,
           "import_dependence": 1.0,
@@ -1988,10 +1988,10 @@
           "import_momentum": 1.33
         },
         "rice": {
-          "ending_stocks": 0.0,
-          "exports": 0.0,
-          "imports": 700.0,
           "production": 1.0,
+          "imports": 700.0,
+          "exports": 0.0,
+          "ending_stocks": 0.0,
           "consumption": 701.0,
           "stocks_to_use": 0.0,
           "import_dependence": 0.999,
@@ -2077,25 +2077,12 @@
       "income": "LIC",
       "ipc": null,
       "psd": {
-        "corn": {
-          "imports": 0.0,
-          "production": 20.0,
-          "consumption": 20.0,
-          "ending_stocks": 0.0,
-          "exports": 0.0,
-          "stocks_to_use": 0.0,
-          "import_dependence": 0.0,
-          "market_year": 2026,
-          "begin_stu": 0.0,
-          "avg5_stu": 0.0,
-          "avg5_imports": 0.0
-        },
         "wheat": {
-          "consumption": 375.0,
-          "ending_stocks": 0.0,
-          "exports": 0.0,
-          "imports": 350.0,
           "production": 25.0,
+          "imports": 350.0,
+          "exports": 0.0,
+          "ending_stocks": 0.0,
+          "consumption": 375.0,
           "stocks_to_use": 0.0,
           "import_dependence": 0.933,
           "market_year": 2026,
@@ -2104,6 +2091,19 @@
           "avg5_imports": 264.2,
           "prev_imports": 355.0,
           "import_momentum": 1.344
+        },
+        "corn": {
+          "production": 20.0,
+          "imports": 0.0,
+          "exports": 0.0,
+          "ending_stocks": 0.0,
+          "consumption": 20.0,
+          "stocks_to_use": 0.0,
+          "import_dependence": 0.0,
+          "market_year": 2026,
+          "begin_stu": 0.0,
+          "avg5_stu": 0.0,
+          "avg5_imports": 0.0
         }
       },
       "fx_rate": 15,
@@ -2180,10 +2180,10 @@
       "ipc": null,
       "psd": {
         "corn": {
-          "consumption": 3200.0,
-          "ending_stocks": 113.0,
-          "exports": 0.0,
           "imports": 1600.0,
+          "exports": 0.0,
+          "ending_stocks": 113.0,
+          "consumption": 3200.0,
           "production": 1575.0,
           "stocks_to_use": 0.035,
           "import_dependence": 0.5,
@@ -2197,11 +2197,11 @@
           "production_vs_avg": 1.319
         },
         "rice": {
-          "exports": 0.0,
-          "imports": 375.0,
           "production": 373.0,
-          "consumption": 735.0,
+          "imports": 375.0,
+          "exports": 0.0,
           "ending_stocks": 128.0,
+          "consumption": 735.0,
           "stocks_to_use": 0.174,
           "import_dependence": 0.51,
           "market_year": 2026,
@@ -2214,10 +2214,10 @@
           "production_vs_avg": 1.253
         },
         "wheat": {
-          "consumption": 1600.0,
-          "ending_stocks": 143.0,
-          "exports": 0.0,
           "imports": 1550.0,
+          "exports": 0.0,
+          "ending_stocks": 143.0,
+          "consumption": 1600.0,
           "production": 0.0,
           "stocks_to_use": 0.089,
           "import_dependence": 0.969,
@@ -2259,6 +2259,12 @@
       },
       "reports": [
         {
+          "title": "Am\u00e9rica Latina y el Caribe: An\u00e1lisis regional El Ni\u00f1o-Oscilaci\u00f3n del Sur (ENOS) \u2013 a noviembre 2026",
+          "url": "https://reliefweb.int/report/honduras/america-latina-y-el-caribe-analisis-regional-el-nino-oscilacion-del-sur-enos-noviembre-2026",
+          "date": "2026-12-18",
+          "source": "OCHA"
+        },
+        {
           "title": "Latin America and the Caribbean: El Ni\u00f1o - Southern Oscillation (ENSO) Regional Analysis - As of November 2026",
           "url": "https://reliefweb.int/report/honduras/latin-america-and-caribbean-el-nino-southern-oscillation-enso-regional-analysis-november-2026",
           "date": "2026-12-17",
@@ -2281,12 +2287,6 @@
           "url": "https://reliefweb.int/report/venezuela-bolivarian-republic/reporte-de-situacion-venezuela-septiembre-octubre-2026",
           "date": "2026-12-07",
           "source": "OCHA"
-        },
-        {
-          "title": "School Meals - Venezuela Case Study",
-          "url": "https://reliefweb.int/report/venezuela-bolivarian-republic/school-meals-venezuela-case-study",
-          "date": "2026-12-04",
-          "source": "World Vision"
         }
       ],
       "risk_change": -5
@@ -2309,11 +2309,11 @@
       },
       "psd": {
         "corn": {
-          "exports": 0.0,
-          "imports": 125.0,
           "production": 46.0,
-          "consumption": 170.0,
+          "imports": 125.0,
+          "exports": 0.0,
           "ending_stocks": 7.0,
+          "consumption": 170.0,
           "stocks_to_use": 0.041,
           "import_dependence": 0.735,
           "market_year": 2026,
@@ -2326,11 +2326,11 @@
           "production_vs_avg": 0.584
         },
         "wheat": {
-          "consumption": 59.0,
-          "ending_stocks": 0.0,
-          "exports": 45.0,
-          "imports": 100.0,
           "production": 4.0,
+          "imports": 100.0,
+          "exports": 45.0,
+          "ending_stocks": 0.0,
+          "consumption": 59.0,
           "stocks_to_use": 0.0,
           "import_dependence": 1.695,
           "market_year": 2026,
@@ -2409,11 +2409,11 @@
       "ipc": null,
       "psd": {
         "wheat": {
-          "exports": 100.0,
-          "imports": 5800.0,
           "production": 1850.0,
-          "consumption": 7550.0,
+          "imports": 5800.0,
+          "exports": 100.0,
           "ending_stocks": 351.0,
+          "consumption": 7550.0,
           "stocks_to_use": 0.046,
           "import_dependence": 0.768,
           "market_year": 2026,
@@ -2428,11 +2428,11 @@
           "production_vs_avg": 0.628
         },
         "corn": {
-          "consumption": 51700.0,
-          "ending_stocks": 4487.0,
-          "exports": 20.0,
-          "imports": 26700.0,
           "production": 24000.0,
+          "imports": 26700.0,
+          "exports": 20.0,
+          "ending_stocks": 4487.0,
+          "consumption": 51700.0,
           "stocks_to_use": 0.087,
           "import_dependence": 0.516,
           "market_year": 2026,
@@ -2448,10 +2448,10 @@
         },
         "rice": {
           "production": 162.0,
-          "exports": 10.0,
           "imports": 850.0,
-          "consumption": 1020.0,
+          "exports": 10.0,
           "ending_stocks": 132.0,
+          "consumption": 1020.0,
           "stocks_to_use": 0.129,
           "import_dependence": 0.833,
           "market_year": 2026,
@@ -2544,11 +2544,11 @@
       },
       "psd": {
         "corn": {
-          "exports": 0.0,
-          "imports": 10.0,
           "production": 185.0,
-          "consumption": 195.0,
+          "imports": 10.0,
+          "exports": 0.0,
           "ending_stocks": 8.0,
+          "consumption": 195.0,
           "stocks_to_use": 0.041,
           "import_dependence": 0.051,
           "market_year": 2026,
@@ -2585,6 +2585,12 @@
       "tender_detail": null,
       "reports": [
         {
+          "title": "Multi-cluster advocacy: Saving lives in 2027 means doing things differently",
+          "url": "https://reliefweb.int/report/south-sudan/multi-cluster-advocacy-saving-lives-2027-means-doing-things-differently",
+          "date": "2026-12-18",
+          "source": "Nutrition Cluster"
+        },
+        {
           "title": "Norway provides US$8.2 million to WFP as millions face worsening hunger in South Sudan",
           "url": "https://reliefweb.int/report/south-sudan/norway-provides-us82-million-wfp-millions-face-worsening-hunger-south-sudan",
           "date": "2026-12-18",
@@ -2605,12 +2611,6 @@
         {
           "title": "Humanitarian needs rise in South Sudan as 11.7 million people require assistance in 2027",
           "url": "https://reliefweb.int/report/south-sudan/humanitarian-needs-rise-south-sudan-117-million-people-require-assistance-2027",
-          "date": "2026-12-16",
-          "source": "OCHA"
-        },
-        {
-          "title": "South Sudan: Humanitarian Needs and Response Plan 2027 (Issued: December 2026)",
-          "url": "https://reliefweb.int/report/south-sudan/south-sudan-humanitarian-needs-and-response-plan-2027-issued-december-2026",
           "date": "2026-12-16",
           "source": "OCHA"
         }
@@ -2635,11 +2635,11 @@
       },
       "psd": {
         "wheat": {
-          "consumption": 200.0,
-          "ending_stocks": 28.0,
-          "exports": 30.0,
           "production": 25.0,
           "imports": 200.0,
+          "exports": 30.0,
+          "ending_stocks": 28.0,
+          "consumption": 200.0,
           "stocks_to_use": 0.14,
           "import_dependence": 1.0,
           "market_year": 2026,
@@ -2650,10 +2650,10 @@
           "import_momentum": 1.347
         },
         "corn": {
-          "ending_stocks": 28.0,
-          "exports": 3.0,
-          "imports": 200.0,
           "production": 75.0,
+          "imports": 200.0,
+          "exports": 3.0,
+          "ending_stocks": 28.0,
           "consumption": 265.0,
           "stocks_to_use": 0.106,
           "import_dependence": 0.755,
@@ -2741,9 +2741,9 @@
       },
       "psd": {
         "corn": {
-          "exports": 0.0,
-          "imports": 160.0,
           "production": 70.0,
+          "imports": 160.0,
+          "exports": 0.0,
           "ending_stocks": 3.0,
           "consumption": 235.0,
           "stocks_to_use": 0.013,
@@ -2758,11 +2758,11 @@
           "production_vs_avg": 0.758
         },
         "rice": {
-          "exports": 0.0,
-          "imports": 0.0,
           "production": 0.0,
-          "consumption": 0.0,
+          "imports": 0.0,
+          "exports": 0.0,
           "ending_stocks": 0.0,
+          "consumption": 0.0,
           "market_year": 2026,
           "avg5_imports": 0.0
         }
@@ -2841,10 +2841,10 @@
       },
       "psd": {
         "wheat": {
+          "exports": 0.0,
+          "ending_stocks": 48.0,
           "consumption": 850.0,
           "production": 140.0,
-          "ending_stocks": 48.0,
-          "exports": 0.0,
           "imports": 700.0,
           "stocks_to_use": 0.056,
           "import_dependence": 0.824,
@@ -2858,19 +2858,19 @@
           "production_vs_avg": 1.0
         },
         "rice": {
-          "imports": 0.0,
           "production": 0.0,
+          "imports": 0.0,
           "exports": 0.0,
-          "consumption": 0.0,
           "ending_stocks": 0.0,
+          "consumption": 0.0,
           "market_year": 2026,
           "avg5_imports": 0.0
         },
         "corn": {
-          "ending_stocks": 50.0,
-          "exports": 0.0,
-          "imports": 500.0,
           "production": 3.0,
+          "imports": 500.0,
+          "exports": 0.0,
+          "ending_stocks": 50.0,
           "consumption": 500.0,
           "stocks_to_use": 0.1,
           "import_dependence": 1.0,
@@ -2957,11 +2957,11 @@
       "ipc": null,
       "psd": {
         "rice": {
-          "exports": 0.0,
-          "imports": 75.0,
           "production": 55.0,
-          "consumption": 130.0,
+          "imports": 75.0,
+          "exports": 0.0,
           "ending_stocks": 0.0,
+          "consumption": 130.0,
           "stocks_to_use": 0.0,
           "import_dependence": 0.577,
           "market_year": 2026,
@@ -2972,11 +2972,11 @@
           "import_momentum": 0.833
         },
         "corn": {
-          "imports": 3450.0,
           "production": 60.0,
-          "consumption": 3450.0,
-          "ending_stocks": 177.0,
+          "imports": 3450.0,
           "exports": 0.0,
+          "ending_stocks": 177.0,
+          "consumption": 3450.0,
           "stocks_to_use": 0.051,
           "import_dependence": 1.0,
           "market_year": 2026,
@@ -2988,10 +2988,10 @@
         },
         "wheat": {
           "production": 7500.0,
-          "consumption": 10300.0,
-          "ending_stocks": 1683.0,
-          "exports": 125.0,
           "imports": 3500.0,
+          "exports": 125.0,
+          "ending_stocks": 1683.0,
+          "consumption": 10300.0,
           "stocks_to_use": 0.163,
           "import_dependence": 0.34,
           "market_year": 2026,
@@ -3080,11 +3080,11 @@
       "ipc": null,
       "psd": {
         "corn": {
-          "consumption": 10100.0,
-          "ending_stocks": 459.0,
-          "exports": 2.0,
-          "imports": 8700.0,
           "production": 1350.0,
+          "imports": 8700.0,
+          "exports": 2.0,
+          "ending_stocks": 459.0,
+          "consumption": 10100.0,
           "stocks_to_use": 0.045,
           "import_dependence": 0.861,
           "market_year": 2026,
@@ -3097,11 +3097,11 @@
           "production_vs_avg": 0.829
         },
         "rice": {
-          "consumption": 2050.0,
-          "ending_stocks": 241.0,
-          "exports": 50.0,
-          "imports": 270.0,
           "production": 1925.0,
+          "imports": 270.0,
+          "exports": 50.0,
+          "ending_stocks": 241.0,
+          "consumption": 2050.0,
           "stocks_to_use": 0.118,
           "import_dependence": 0.132,
           "market_year": 2026,
@@ -3116,11 +3116,11 @@
           "production_vs_avg": 1.017
         },
         "wheat": {
-          "imports": 2000.0,
           "production": 4.0,
-          "consumption": 1920.0,
-          "ending_stocks": 194.0,
+          "imports": 2000.0,
           "exports": 25.0,
+          "ending_stocks": 194.0,
+          "consumption": 1920.0,
           "stocks_to_use": 0.101,
           "import_dependence": 1.042,
           "market_year": 2026,
@@ -3161,6 +3161,12 @@
       },
       "reports": [
         {
+          "title": "Am\u00e9rica Latina y el Caribe: An\u00e1lisis regional El Ni\u00f1o-Oscilaci\u00f3n del Sur (ENOS) \u2013 a noviembre 2026",
+          "url": "https://reliefweb.int/report/honduras/america-latina-y-el-caribe-analisis-regional-el-nino-oscilacion-del-sur-enos-noviembre-2026",
+          "date": "2026-12-18",
+          "source": "OCHA"
+        },
+        {
           "title": "Latin America and the Caribbean: El Ni\u00f1o - Southern Oscillation (ENSO) Regional Analysis - As of November 2026",
           "url": "https://reliefweb.int/report/honduras/latin-america-and-caribbean-el-nino-southern-oscillation-enso-regional-analysis-november-2026",
           "date": "2026-12-17",
@@ -3183,12 +3189,6 @@
           "url": "https://reliefweb.int/report/colombia/colombia-earthquake-emergency-response-three-month-update-december-2026",
           "date": "2026-12-10",
           "source": "IMC"
-        },
-        {
-          "title": "La Fundaci\u00f3n Rockefeller y el Programa Mundial de Alimentos impulsan el di\u00e1logo sobre alimentaci\u00f3n escolar como motor de desarrollo rural en Colombia",
-          "url": "https://reliefweb.int/report/colombia/la-fundacion-rockefeller-y-el-programa-mundial-de-alimentos-impulsan-el-dialogo-sobre-alimentacion-escolar-como-motor-de-desarrollo-rural-en-colombia",
-          "date": "2026-12-10",
-          "source": "The Rockefeller Foundation, WFP"
         }
       ],
       "risk_change": -7
@@ -3205,11 +3205,11 @@
       "ipc": null,
       "psd": {
         "corn": {
-          "consumption": 1400.0,
-          "ending_stocks": 57.0,
-          "exports": 0.0,
-          "imports": 1400.0,
           "production": 0.0,
+          "imports": 1400.0,
+          "exports": 0.0,
+          "ending_stocks": 57.0,
+          "consumption": 1400.0,
           "stocks_to_use": 0.041,
           "import_dependence": 1.0,
           "market_year": 2026,
@@ -3220,11 +3220,11 @@
           "import_momentum": 1.329
         },
         "wheat": {
-          "consumption": 3100.0,
-          "ending_stocks": 736.0,
           "production": 1300.0,
-          "exports": 20.0,
           "imports": 1850.0,
+          "exports": 20.0,
+          "ending_stocks": 736.0,
+          "consumption": 3100.0,
           "stocks_to_use": 0.237,
           "import_dependence": 0.597,
           "market_year": 2026,
@@ -3311,11 +3311,11 @@
       "ipc": null,
       "psd": {
         "rice": {
-          "ending_stocks": 82.0,
-          "exports": 0.0,
-          "imports": 800.0,
-          "production": 319.0,
           "consumption": 1200.0,
+          "production": 319.0,
+          "imports": 800.0,
+          "exports": 0.0,
+          "ending_stocks": 82.0,
           "stocks_to_use": 0.068,
           "import_dependence": 0.667,
           "market_year": 2026,
@@ -3328,11 +3328,11 @@
           "production_vs_avg": 1.046
         },
         "wheat": {
-          "consumption": 450.0,
-          "ending_stocks": 36.0,
-          "exports": 0.0,
-          "imports": 400.0,
           "production": 0.0,
+          "imports": 400.0,
+          "exports": 0.0,
+          "ending_stocks": 36.0,
+          "consumption": 450.0,
           "stocks_to_use": 0.08,
           "import_dependence": 0.889,
           "market_year": 2026,
@@ -3343,11 +3343,11 @@
           "import_momentum": 1.291
         },
         "corn": {
-          "consumption": 1925.0,
           "imports": 50.0,
           "production": 1850.0,
-          "ending_stocks": 172.0,
           "exports": 10.0,
+          "ending_stocks": 172.0,
+          "consumption": 1925.0,
           "stocks_to_use": 0.089,
           "import_dependence": 0.026,
           "market_year": 2026,
@@ -3441,11 +3441,11 @@
       "ipc": null,
       "psd": {
         "rice": {
-          "imports": 160.0,
           "production": 225.0,
-          "consumption": 390.0,
-          "ending_stocks": 62.0,
+          "imports": 160.0,
           "exports": 5.0,
+          "ending_stocks": 62.0,
+          "consumption": 390.0,
           "stocks_to_use": 0.159,
           "import_dependence": 0.41,
           "market_year": 2026,
@@ -3458,11 +3458,11 @@
           "production_vs_avg": 0.857
         },
         "wheat": {
-          "consumption": 300.0,
-          "ending_stocks": 46.0,
-          "exports": 5.0,
-          "imports": 300.0,
           "production": 0.0,
+          "imports": 300.0,
+          "exports": 5.0,
+          "ending_stocks": 46.0,
+          "consumption": 300.0,
           "stocks_to_use": 0.153,
           "import_dependence": 1.0,
           "market_year": 2026,
@@ -3473,10 +3473,10 @@
           "import_momentum": 1.127
         },
         "corn": {
-          "exports": 5.0,
-          "imports": 700.0,
-          "production": 370.0,
           "consumption": 1100.0,
+          "production": 370.0,
+          "imports": 700.0,
+          "exports": 5.0,
           "ending_stocks": 99.0,
           "stocks_to_use": 0.09,
           "import_dependence": 0.636,
@@ -3520,6 +3520,12 @@
       },
       "reports": [
         {
+          "title": "Am\u00e9rica Latina y el Caribe: An\u00e1lisis regional El Ni\u00f1o-Oscilaci\u00f3n del Sur (ENOS) \u2013 a noviembre 2026",
+          "url": "https://reliefweb.int/report/honduras/america-latina-y-el-caribe-analisis-regional-el-nino-oscilacion-del-sur-enos-noviembre-2026",
+          "date": "2026-12-18",
+          "source": "OCHA"
+        },
+        {
           "title": "Latin America and the Caribbean: El Ni\u00f1o - Southern Oscillation (ENSO) Regional Analysis - As of November 2026",
           "url": "https://reliefweb.int/report/honduras/latin-america-and-caribbean-el-nino-southern-oscillation-enso-regional-analysis-november-2026",
           "date": "2026-12-17",
@@ -3542,12 +3548,6 @@
           "url": "https://reliefweb.int/report/guatemala/el-nino-2026-2027-climate-risk-humanitarian-outlook-latin-america-and-caribbean-september-2026",
           "date": "2026-10-01",
           "source": "OCHA"
-        },
-        {
-          "title": "UNICEF Latin America and Caribbean Region Humanitarian Situation Report No.1 (El Ni\u00f1o Multi-Country Preparedness and Response), 11 June - 18 September 2026",
-          "url": "https://reliefweb.int/report/bolivia-plurinational-state/unicef-latin-america-and-caribbean-region-humanitarian-situation-report-no1-el-nino-multi-country-preparedness-and-response-11-june-18-september-2026",
-          "date": "2026-09-29",
-          "source": "UNICEF"
         }
       ],
       "risk_change": -1
@@ -3571,10 +3571,10 @@
       "psd": {
         "wheat": {
           "production": 130.0,
-          "consumption": 2810.0,
-          "ending_stocks": 221.0,
-          "exports": 20.0,
           "imports": 2600.0,
+          "exports": 20.0,
+          "ending_stocks": 221.0,
+          "consumption": 2810.0,
           "stocks_to_use": 0.079,
           "import_dependence": 0.925,
           "market_year": 2026,
@@ -3587,11 +3587,11 @@
           "production_vs_avg": 0.43
         },
         "rice": {
-          "consumption": 1100.0,
-          "ending_stocks": 246.0,
-          "exports": 0.0,
-          "imports": 800.0,
           "production": 225.0,
+          "imports": 800.0,
+          "exports": 0.0,
+          "ending_stocks": 246.0,
+          "consumption": 1100.0,
           "stocks_to_use": 0.224,
           "import_dependence": 0.727,
           "market_year": 2026,
@@ -3604,11 +3604,11 @@
           "production_vs_avg": 1.467
         },
         "corn": {
-          "consumption": 4100.0,
-          "ending_stocks": 126.0,
-          "exports": 5.0,
-          "imports": 1800.0,
           "production": 2200.0,
+          "imports": 1800.0,
+          "exports": 5.0,
+          "ending_stocks": 126.0,
+          "consumption": 4100.0,
           "stocks_to_use": 0.031,
           "import_dependence": 0.439,
           "market_year": 2026,
@@ -3652,6 +3652,12 @@
       },
       "reports": [
         {
+          "title": "Underlying Household Vulnerabilities to Climatic Shocks in Kenya (December 2026)",
+          "url": "https://reliefweb.int/report/kenya/underlying-household-vulnerabilities-climatic-shocks-kenya-december-2026",
+          "date": "2026-12-18",
+          "source": "REACH"
+        },
+        {
           "title": "WFP Kenya Country Brief, November 2026",
           "url": "https://reliefweb.int/report/kenya/wfp-kenya-country-brief-november-2026-0",
           "date": "2026-12-17",
@@ -3674,12 +3680,6 @@
           "url": "https://reliefweb.int/report/kenya/east-africa-seasonal-monitor-highly-variable-october-through-december-rainfall-conditions-across-east-africa-december-14-2026",
           "date": "2026-12-14",
           "source": "FEWS NET"
-        },
-        {
-          "title": "Fast facts: UNICEF marks 80 years of transforming children\u2019s lives, yet millions remain vulnerable to conflict, poverty, climate hazards, and inequality",
-          "url": "https://reliefweb.int/report/world/fast-facts-unicef-marks-80-years-transforming-childrens-lives-yet-millions-remain-vulnerable-conflict-poverty-climate-hazards-and-inequality",
-          "date": "2026-12-11",
-          "source": "UNICEF"
         }
       ],
       "risk_change": 1
@@ -3702,11 +3702,11 @@
       },
       "psd": {
         "corn": {
-          "exports": 0.0,
-          "imports": 0.0,
           "production": 200.0,
-          "consumption": 200.0,
+          "imports": 0.0,
+          "exports": 0.0,
           "ending_stocks": 10.0,
+          "consumption": 200.0,
           "stocks_to_use": 0.05,
           "import_dependence": 0.0,
           "market_year": 2026,
@@ -3741,6 +3741,12 @@
       "tender_detail": null,
       "reports": [
         {
+          "title": "WFP Central African Republic Country Brief, December 2026",
+          "url": "https://reliefweb.int/report/central-african-republic/wfp-central-african-republic-country-brief-december-2026",
+          "date": "2026-12-18",
+          "source": "WFP"
+        },
+        {
           "title": "Afrique de l\u2019Ouest et centrale : Derniers \u00e9v\u00e9nements en bref (du 8 au 14 d\u00e9cembre 2026)",
           "url": "https://reliefweb.int/report/nigeria/afrique-de-louest-et-centrale-derniers-evenements-en-bref-du-8-au-14-decembre-2026",
           "date": "2026-12-15",
@@ -3763,12 +3769,6 @@
           "url": "https://reliefweb.int/report/sudan/sudan-complex-emergency-emergency-appeal-no-mdrsd033-32-month-operational-update",
           "date": "2026-12-11",
           "source": "IFRC"
-        },
-        {
-          "title": "Central African Republic: Situation Report No. 97, as of 8 December 2026",
-          "url": "https://reliefweb.int/report/central-african-republic/central-african-republic-situation-report-no-97-8-december-2026",
-          "date": "2026-12-10",
-          "source": "OCHA"
         }
       ],
       "risk_change": -2
@@ -3785,10 +3785,10 @@
       "ipc": null,
       "psd": {
         "corn": {
-          "ending_stocks": 2083.0,
-          "exports": 1.0,
-          "imports": 12500.0,
           "production": 7000.0,
+          "imports": 12500.0,
+          "exports": 1.0,
+          "ending_stocks": 2083.0,
           "consumption": 19400.0,
           "stocks_to_use": 0.107,
           "import_dependence": 0.644,
@@ -3802,11 +3802,11 @@
           "production_vs_avg": 0.978
         },
         "rice": {
-          "exports": 150.0,
-          "imports": 200.0,
           "production": 4100.0,
-          "consumption": 4175.0,
+          "imports": 200.0,
+          "exports": 150.0,
           "ending_stocks": 461.0,
+          "consumption": 4175.0,
           "stocks_to_use": 0.11,
           "import_dependence": 0.048,
           "market_year": 2026,
@@ -3821,10 +3821,10 @@
           "production_vs_avg": 1.115
         },
         "wheat": {
+          "exports": 1700.0,
+          "ending_stocks": 3755.0,
           "consumption": 20700.0,
           "production": 10000.0,
-          "ending_stocks": 3755.0,
-          "exports": 1700.0,
           "imports": 11000.0,
           "stocks_to_use": 0.181,
           "import_dependence": 0.531,
@@ -3920,11 +3920,11 @@
       },
       "psd": {
         "wheat": {
-          "consumption": 230.0,
-          "ending_stocks": 0.0,
-          "exports": 0.0,
-          "imports": 230.0,
           "production": 0.0,
+          "imports": 230.0,
+          "exports": 0.0,
+          "ending_stocks": 0.0,
+          "consumption": 230.0,
           "stocks_to_use": 0.0,
           "import_dependence": 1.0,
           "market_year": 2026,
@@ -3935,11 +3935,11 @@
           "import_momentum": 0.887
         },
         "rice": {
-          "imports": 325.0,
           "production": 111.0,
-          "consumption": 436.0,
-          "ending_stocks": 0.0,
+          "imports": 325.0,
           "exports": 0.0,
+          "ending_stocks": 0.0,
+          "consumption": 436.0,
           "stocks_to_use": 0.0,
           "import_dependence": 0.745,
           "market_year": 2026,
@@ -3976,6 +3976,12 @@
       "tender_detail": null,
       "reports": [
         {
+          "title": "WFP Niger Country Brief, December 2026",
+          "url": "https://reliefweb.int/report/niger/wfp-niger-country-brief-december-2026",
+          "date": "2026-12-18",
+          "source": "WFP"
+        },
+        {
           "title": "Note d'alerte FSNWG : 49,5 millions de personnes projet\u00e9es en ins\u00e9curit\u00e9 alimentaire aigu\u00eb en Afrique de l'Ouest et au Sahel en 2027 (d\u00e9cembre. 2026)",
           "url": "https://reliefweb.int/report/burkina-faso/note-dalerte-fsnwg-495-millions-de-personnes-projetees-en-insecurite-alimentaire-aigue-en-afrique-de-louest-et-au-sahel-en-2027-decembre-2026",
           "date": "2026-12-17",
@@ -3997,12 +4003,6 @@
           "title": "West and Central Africa: Latest Events at a glance (8\u201314 December 2026)",
           "url": "https://reliefweb.int/report/nigeria/west-and-central-africa-latest-events-glance-8-14-december-2026",
           "date": "2026-12-15",
-          "source": "OCHA"
-        },
-        {
-          "title": "West and Central Africa: 2026 Monitoring of the Flooding Situation - As of 30 November 2026",
-          "url": "https://reliefweb.int/report/nigeria/west-and-central-africa-2026-monitoring-flooding-situation-30-november-2026",
-          "date": "2026-12-14",
           "source": "OCHA"
         }
       ],
@@ -4027,10 +4027,10 @@
       "psd": {
         "rice": {
           "production": 15.0,
-          "consumption": 160.0,
-          "ending_stocks": 17.0,
-          "exports": 10.0,
           "imports": 150.0,
+          "exports": 10.0,
+          "ending_stocks": 17.0,
+          "consumption": 160.0,
           "stocks_to_use": 0.106,
           "import_dependence": 0.938,
           "market_year": 2026,
@@ -4041,11 +4041,11 @@
           "import_momentum": 0.813
         },
         "corn": {
-          "exports": 5.0,
-          "imports": 1150.0,
-          "production": 660.0,
-          "ending_stocks": 165.0,
           "consumption": 1850.0,
+          "production": 660.0,
+          "imports": 1150.0,
+          "exports": 5.0,
+          "ending_stocks": 165.0,
           "stocks_to_use": 0.089,
           "import_dependence": 0.622,
           "market_year": 2026,
@@ -4058,11 +4058,11 @@
           "production_vs_avg": 0.963
         },
         "wheat": {
-          "consumption": 330.0,
-          "ending_stocks": 12.0,
-          "exports": 35.0,
-          "imports": 360.0,
           "production": 0.0,
+          "imports": 360.0,
+          "exports": 35.0,
+          "ending_stocks": 12.0,
+          "consumption": 330.0,
           "stocks_to_use": 0.036,
           "import_dependence": 1.091,
           "market_year": 2026,
@@ -4104,6 +4104,12 @@
       },
       "reports": [
         {
+          "title": "Am\u00e9rica Latina y el Caribe: An\u00e1lisis regional El Ni\u00f1o-Oscilaci\u00f3n del Sur (ENOS) \u2013 a noviembre 2026",
+          "url": "https://reliefweb.int/report/honduras/america-latina-y-el-caribe-analisis-regional-el-nino-oscilacion-del-sur-enos-noviembre-2026",
+          "date": "2026-12-18",
+          "source": "OCHA"
+        },
+        {
           "title": "Latin America and the Caribbean: El Ni\u00f1o - Southern Oscillation (ENSO) Regional Analysis - As of November 2026",
           "url": "https://reliefweb.int/report/honduras/latin-america-and-caribbean-el-nino-southern-oscillation-enso-regional-analysis-november-2026",
           "date": "2026-12-17",
@@ -4126,12 +4132,6 @@
           "url": "https://reliefweb.int/report/world/public-health-situation-analysis-el-nino-americas-2026-2027-updated-8-december-2026",
           "date": "2026-12-08",
           "source": "PAHO"
-        },
-        {
-          "title": "Honduras: Key Message Update - Labor is increasing seasonally, but below-average harvests continue to limit food access, November 2026 - May 2027",
-          "url": "https://reliefweb.int/report/honduras/honduras-key-message-update-labor-increasing-seasonally-below-average-harvests-continue-limit-food-access-november-2026-may-2027",
-          "date": "2026-12-08",
-          "source": "FEWS NET"
         }
       ],
       "risk_change": 0
@@ -4147,27 +4147,12 @@
       "income": "LMC",
       "ipc": null,
       "psd": {
-        "wheat": {
-          "exports": 0.0,
-          "consumption": 1500.0,
-          "ending_stocks": 159.0,
-          "imports": 1350.0,
-          "production": 40.0,
-          "stocks_to_use": 0.106,
-          "import_dependence": 0.9,
-          "market_year": 2026,
-          "begin_stu": 0.192,
-          "avg5_stu": 0.139,
-          "avg5_imports": 1188.4,
-          "prev_imports": 1346.0,
-          "import_momentum": 1.133
-        },
         "rice": {
-          "consumption": 588.0,
-          "ending_stocks": 0.0,
-          "exports": 0.0,
-          "imports": 550.0,
           "production": 38.0,
+          "imports": 550.0,
+          "exports": 0.0,
+          "ending_stocks": 0.0,
+          "consumption": 588.0,
           "stocks_to_use": 0.0,
           "import_dependence": 0.935,
           "market_year": 2026,
@@ -4177,12 +4162,27 @@
           "prev_imports": 450.0,
           "import_momentum": 0.887
         },
-        "corn": {
-          "consumption": 3400.0,
-          "ending_stocks": 447.0,
+        "wheat": {
+          "consumption": 1500.0,
+          "production": 40.0,
+          "imports": 1350.0,
           "exports": 0.0,
-          "imports": 250.0,
+          "ending_stocks": 159.0,
+          "stocks_to_use": 0.106,
+          "import_dependence": 0.9,
+          "market_year": 2026,
+          "begin_stu": 0.192,
+          "avg5_stu": 0.139,
+          "avg5_imports": 1188.4,
+          "prev_imports": 1346.0,
+          "import_momentum": 1.133
+        },
+        "corn": {
           "production": 2750.0,
+          "imports": 250.0,
+          "exports": 0.0,
+          "ending_stocks": 447.0,
+          "consumption": 3400.0,
           "stocks_to_use": 0.131,
           "import_dependence": 0.074,
           "market_year": 2026,
@@ -4282,11 +4282,11 @@
       },
       "psd": {
         "wheat": {
-          "exports": 0.0,
-          "imports": 725.0,
           "production": 9.0,
-          "consumption": 775.0,
+          "imports": 725.0,
+          "exports": 0.0,
           "ending_stocks": 88.0,
+          "consumption": 775.0,
           "stocks_to_use": 0.114,
           "import_dependence": 0.935,
           "market_year": 2026,
@@ -4297,11 +4297,11 @@
           "import_momentum": 1.264
         },
         "rice": {
-          "ending_stocks": 0.0,
-          "exports": 0.0,
-          "consumption": 1697.0,
-          "imports": 500.0,
           "production": 1197.0,
+          "imports": 500.0,
+          "exports": 0.0,
+          "ending_stocks": 0.0,
+          "consumption": 1697.0,
           "stocks_to_use": 0.0,
           "import_dependence": 0.295,
           "market_year": 2026,
@@ -4314,10 +4314,10 @@
           "production_vs_avg": 1.064
         },
         "corn": {
-          "ending_stocks": 134.0,
-          "exports": 0.0,
-          "imports": 50.0,
           "production": 2250.0,
+          "imports": 50.0,
+          "exports": 0.0,
+          "ending_stocks": 134.0,
           "consumption": 2350.0,
           "stocks_to_use": 0.057,
           "import_dependence": 0.021,
@@ -4362,6 +4362,12 @@
       },
       "reports": [
         {
+          "title": "Crisis Analysis Team - Rapport mensuel sur les d\u00e9placements \u2013 Est de la RDC | Novembre 2026",
+          "url": "https://reliefweb.int/report/democratic-republic-congo/crisis-analysis-team-rapport-mensuel-sur-les-deplacements-est-de-la-rdc-novembre-2026",
+          "date": "2026-12-18",
+          "source": "Mercy Corps"
+        },
+        {
           "title": "Humanitarian Action for Children 2027 - Eastern and Southern Africa Region",
           "url": "https://reliefweb.int/report/angola/humanitarian-action-children-2027-eastern-and-southern-africa-region",
           "date": "2026-12-17",
@@ -4384,12 +4390,6 @@
           "url": "https://reliefweb.int/report/democratic-republic-congo/democratic-republic-congo-humanitarian-dashboard-september-2026",
           "date": "2026-12-16",
           "source": "OCHA"
-        },
-        {
-          "title": "RD Congo Cluster Nutrition : Bulletin d\u2019information (Juillet - Septembre 2026)",
-          "url": "https://reliefweb.int/report/democratic-republic-congo/rd-congo-cluster-nutrition-bulletin-dinformation-juillet-septembre-2026",
-          "date": "2026-12-16",
-          "source": "Nutrition Cluster, UNICEF"
         }
       ],
       "risk_change": 0
@@ -4406,20 +4406,20 @@
       "ipc": null,
       "psd": {
         "rice": {
-          "ending_stocks": 0.0,
-          "exports": 0.0,
-          "imports": 0.0,
           "production": 0.0,
+          "imports": 0.0,
+          "exports": 0.0,
+          "ending_stocks": 0.0,
           "consumption": 0.0,
           "market_year": 2026,
           "avg5_imports": 0.0
         },
         "wheat": {
-          "consumption": 270.0,
-          "ending_stocks": 55.0,
-          "exports": 80.0,
-          "imports": 300.0,
           "production": 15.0,
+          "imports": 300.0,
+          "exports": 80.0,
+          "ending_stocks": 55.0,
+          "consumption": 270.0,
           "stocks_to_use": 0.204,
           "import_dependence": 1.111,
           "market_year": 2026,
@@ -4432,11 +4432,11 @@
           "exports_vs_avg": 0.705
         },
         "corn": {
-          "consumption": 700.0,
-          "ending_stocks": 81.0,
-          "exports": 10.0,
-          "imports": 215.0,
           "production": 500.0,
+          "imports": 215.0,
+          "exports": 10.0,
+          "ending_stocks": 81.0,
+          "consumption": 700.0,
           "stocks_to_use": 0.116,
           "import_dependence": 0.307,
           "market_year": 2026,
@@ -4522,21 +4522,12 @@
       "income": "LMC",
       "ipc": null,
       "psd": {
-        "rice": {
-          "consumption": 0.0,
-          "ending_stocks": 0.0,
-          "exports": 0.0,
-          "imports": 0.0,
-          "production": 0.0,
-          "market_year": 2026,
-          "avg5_imports": 0.0
-        },
         "wheat": {
-          "production": 880.0,
-          "ending_stocks": 335.0,
-          "exports": 0.0,
-          "imports": 1375.0,
           "consumption": 2325.0,
+          "production": 880.0,
+          "imports": 1375.0,
+          "exports": 0.0,
+          "ending_stocks": 335.0,
           "stocks_to_use": 0.144,
           "import_dependence": 0.591,
           "market_year": 2026,
@@ -4549,11 +4540,11 @@
           "production_vs_avg": 1.009
         },
         "corn": {
-          "consumption": 535.0,
-          "ending_stocks": 47.0,
-          "exports": 0.0,
-          "imports": 60.0,
           "production": 475.0,
+          "imports": 60.0,
+          "exports": 0.0,
+          "ending_stocks": 47.0,
+          "consumption": 535.0,
           "stocks_to_use": 0.088,
           "import_dependence": 0.112,
           "market_year": 2026,
@@ -4564,6 +4555,15 @@
           "import_momentum": 1.467,
           "avg5_production": 401.8,
           "production_vs_avg": 1.182
+        },
+        "rice": {
+          "production": 0.0,
+          "imports": 0.0,
+          "exports": 0.0,
+          "ending_stocks": 0.0,
+          "consumption": 0.0,
+          "market_year": 2026,
+          "avg5_imports": 0.0
         }
       },
       "fx_rate": 9.274853,
@@ -4639,29 +4639,12 @@
       "income": "LMC",
       "ipc": null,
       "psd": {
-        "rice": {
-          "consumption": 340.0,
-          "ending_stocks": 76.0,
-          "exports": 0.0,
-          "imports": 80.0,
-          "production": 245.0,
-          "stocks_to_use": 0.224,
-          "import_dependence": 0.235,
-          "market_year": 2026,
-          "begin_stu": 0.276,
-          "avg5_stu": 0.288,
-          "avg5_imports": 83.6,
-          "prev_imports": 80.0,
-          "import_momentum": 0.957,
-          "avg5_production": 226.4,
-          "production_vs_avg": 1.082
-        },
         "corn": {
           "production": 800.0,
-          "consumption": 865.0,
-          "ending_stocks": 89.0,
-          "exports": 0.0,
           "imports": 75.0,
+          "exports": 0.0,
+          "ending_stocks": 89.0,
+          "consumption": 865.0,
           "stocks_to_use": 0.103,
           "import_dependence": 0.087,
           "market_year": 2026,
@@ -4673,12 +4656,29 @@
           "avg5_production": 723.8,
           "production_vs_avg": 1.105
         },
+        "rice": {
+          "consumption": 340.0,
+          "production": 245.0,
+          "imports": 80.0,
+          "exports": 0.0,
+          "ending_stocks": 76.0,
+          "stocks_to_use": 0.224,
+          "import_dependence": 0.235,
+          "market_year": 2026,
+          "begin_stu": 0.276,
+          "avg5_stu": 0.288,
+          "avg5_imports": 83.6,
+          "prev_imports": 80.0,
+          "import_momentum": 0.957,
+          "avg5_production": 226.4,
+          "production_vs_avg": 1.082
+        },
         "wheat": {
-          "consumption": 9000.0,
-          "ending_stocks": 1246.0,
-          "exports": 2500.0,
-          "imports": 4000.0,
           "production": 7200.0,
+          "imports": 4000.0,
+          "exports": 2500.0,
+          "ending_stocks": 1246.0,
+          "consumption": 9000.0,
           "stocks_to_use": 0.138,
           "import_dependence": 0.444,
           "market_year": 2026,
@@ -4767,11 +4767,11 @@
       "ipc": null,
       "psd": {
         "rice": {
-          "consumption": 3100.0,
-          "ending_stocks": 216.0,
-          "exports": 125.0,
-          "imports": 1600.0,
           "production": 1650.0,
+          "imports": 1600.0,
+          "exports": 125.0,
+          "ending_stocks": 216.0,
+          "consumption": 3100.0,
           "stocks_to_use": 0.07,
           "import_dependence": 0.516,
           "market_year": 2026,
@@ -4785,12 +4785,27 @@
           "avg5_production": 1610.4,
           "production_vs_avg": 1.025
         },
-        "wheat": {
-          "consumption": 2000.0,
-          "ending_stocks": 242.0,
-          "exports": 160.0,
-          "imports": 2100.0,
+        "corn": {
           "production": 0.0,
+          "imports": 4150.0,
+          "consumption": 4200.0,
+          "exports": 10.0,
+          "ending_stocks": 146.0,
+          "stocks_to_use": 0.035,
+          "import_dependence": 0.988,
+          "market_year": 2026,
+          "begin_stu": 0.049,
+          "avg5_stu": 0.061,
+          "avg5_imports": 3833.0,
+          "prev_imports": 4080.0,
+          "import_momentum": 1.064
+        },
+        "wheat": {
+          "production": 0.0,
+          "imports": 2100.0,
+          "exports": 160.0,
+          "ending_stocks": 242.0,
+          "consumption": 2000.0,
           "stocks_to_use": 0.121,
           "import_dependence": 1.05,
           "market_year": 2026,
@@ -4801,21 +4816,6 @@
           "import_momentum": 1.096,
           "avg5_exports": 151.8,
           "exports_vs_avg": 1.054
-        },
-        "corn": {
-          "exports": 10.0,
-          "imports": 4150.0,
-          "production": 0.0,
-          "ending_stocks": 146.0,
-          "consumption": 4200.0,
-          "stocks_to_use": 0.035,
-          "import_dependence": 0.988,
-          "market_year": 2026,
-          "begin_stu": 0.049,
-          "avg5_stu": 0.061,
-          "avg5_imports": 3833.0,
-          "prev_imports": 4080.0,
-          "import_momentum": 1.064
         }
       },
       "fx_rate": 4.182155,
@@ -4898,10 +4898,10 @@
       },
       "psd": {
         "wheat": {
-          "ending_stocks": 10.0,
-          "exports": 0.0,
-          "imports": 1225.0,
           "production": 0.0,
+          "imports": 1225.0,
+          "exports": 0.0,
+          "ending_stocks": 10.0,
           "consumption": 1225.0,
           "stocks_to_use": 0.008,
           "import_dependence": 1.0,
@@ -4913,10 +4913,10 @@
           "import_momentum": 1.06
         },
         "rice": {
-          "ending_stocks": 0.0,
-          "exports": 0.0,
-          "imports": 450.0,
           "production": 246.0,
+          "imports": 450.0,
+          "exports": 0.0,
+          "ending_stocks": 0.0,
           "consumption": 696.0,
           "stocks_to_use": 0.0,
           "import_dependence": 0.647,
@@ -4930,11 +4930,11 @@
           "production_vs_avg": 1.091
         },
         "corn": {
-          "consumption": 2250.0,
-          "ending_stocks": 275.0,
-          "exports": 0.0,
-          "imports": 50.0,
           "production": 2200.0,
+          "imports": 50.0,
+          "exports": 0.0,
+          "ending_stocks": 275.0,
+          "consumption": 2250.0,
           "stocks_to_use": 0.122,
           "import_dependence": 0.022,
           "market_year": 2026,
@@ -5021,11 +5021,26 @@
       "income": "UMC",
       "ipc": null,
       "psd": {
-        "rice": {
+        "corn": {
+          "production": 3.0,
+          "imports": 325.0,
           "exports": 0.0,
-          "imports": 100.0,
-          "ending_stocks": 0.0,
+          "ending_stocks": 22.0,
+          "consumption": 320.0,
+          "stocks_to_use": 0.069,
+          "import_dependence": 1.016,
+          "market_year": 2026,
+          "begin_stu": 0.054,
+          "avg5_stu": 0.074,
+          "avg5_imports": 307.6,
+          "prev_imports": 248.0,
+          "import_momentum": 0.806
+        },
+        "rice": {
           "production": 0.0,
+          "imports": 100.0,
+          "exports": 0.0,
+          "ending_stocks": 0.0,
           "consumption": 100.0,
           "stocks_to_use": 0.0,
           "import_dependence": 1.0,
@@ -5036,26 +5051,11 @@
           "prev_imports": 100.0,
           "import_momentum": 1.0
         },
-        "corn": {
-          "consumption": 320.0,
-          "ending_stocks": 22.0,
-          "exports": 0.0,
-          "imports": 325.0,
-          "production": 3.0,
-          "stocks_to_use": 0.069,
-          "import_dependence": 1.016,
-          "market_year": 2026,
-          "begin_stu": 0.054,
-          "avg5_stu": 0.074,
-          "avg5_imports": 307.6,
-          "prev_imports": 248.0,
-          "import_momentum": 0.806
-        },
         "wheat": {
           "consumption": 198.0,
-          "exports": 2.0,
-          "imports": 200.0,
           "production": 0.0,
+          "imports": 200.0,
+          "exports": 2.0,
           "ending_stocks": 0.0,
           "stocks_to_use": 0.0,
           "import_dependence": 1.01,
@@ -5090,6 +5090,12 @@
       "tender_detail": null,
       "reports": [
         {
+          "title": "Am\u00e9rica Latina y el Caribe: An\u00e1lisis regional El Ni\u00f1o-Oscilaci\u00f3n del Sur (ENOS) \u2013 a noviembre 2026",
+          "url": "https://reliefweb.int/report/honduras/america-latina-y-el-caribe-analisis-regional-el-nino-oscilacion-del-sur-enos-noviembre-2026",
+          "date": "2026-12-18",
+          "source": "OCHA"
+        },
+        {
           "title": "Latin America and the Caribbean: El Ni\u00f1o - Southern Oscillation (ENSO) Regional Analysis - As of November 2026",
           "url": "https://reliefweb.int/report/honduras/latin-america-and-caribbean-el-nino-southern-oscillation-enso-regional-analysis-november-2026",
           "date": "2026-12-17",
@@ -5112,12 +5118,6 @@
           "url": "https://reliefweb.int/report/jamaica/hurricane-melissa-one-year-later",
           "date": "2026-11-06",
           "source": "Direct Relief"
-        },
-        {
-          "title": "Latinoam\u00e9rica y El Caribe Resumen de Situaci\u00f3n Semanal al 30 de octubre 2026",
-          "url": "https://reliefweb.int/report/haiti/latinoamerica-y-el-caribe-resumen-de-situacion-semanal-al-30-de-octubre-2026",
-          "date": "2026-10-30",
-          "source": "OCHA"
         }
       ],
       "risk_change": 0
@@ -5139,27 +5139,12 @@
         "period_end": "2025-12-31T23:59:59"
       },
       "psd": {
-        "wheat": {
-          "production": 0.0,
-          "consumption": 200.0,
-          "exports": 0.0,
-          "imports": 200.0,
-          "ending_stocks": 0.0,
-          "stocks_to_use": 0.0,
-          "import_dependence": 1.0,
-          "market_year": 2026,
-          "begin_stu": 0.0,
-          "avg5_stu": 0.0,
-          "avg5_imports": 127.2,
-          "prev_imports": 176.0,
-          "import_momentum": 1.384
-        },
         "rice": {
-          "exports": 0.0,
-          "imports": 450.0,
           "production": 882.0,
-          "consumption": 1332.0,
+          "imports": 450.0,
+          "exports": 0.0,
           "ending_stocks": 0.0,
+          "consumption": 1332.0,
           "stocks_to_use": 0.0,
           "import_dependence": 0.338,
           "market_year": 2026,
@@ -5171,12 +5156,27 @@
           "avg5_production": 898.6,
           "production_vs_avg": 0.982
         },
-        "corn": {
-          "consumption": 25.0,
-          "ending_stocks": 0.0,
+        "wheat": {
+          "production": 0.0,
+          "imports": 200.0,
           "exports": 0.0,
-          "imports": 0.0,
+          "ending_stocks": 0.0,
+          "consumption": 200.0,
+          "stocks_to_use": 0.0,
+          "import_dependence": 1.0,
+          "market_year": 2026,
+          "begin_stu": 0.0,
+          "avg5_stu": 0.0,
+          "avg5_imports": 127.2,
+          "prev_imports": 176.0,
+          "import_momentum": 1.384
+        },
+        "corn": {
           "production": 25.0,
+          "imports": 0.0,
+          "exports": 0.0,
+          "ending_stocks": 0.0,
+          "consumption": 25.0,
           "stocks_to_use": 0.0,
           "import_dependence": 0.0,
           "market_year": 2026,
@@ -5261,11 +5261,11 @@
       },
       "psd": {
         "wheat": {
-          "consumption": 900.0,
-          "ending_stocks": 124.0,
-          "exports": 50.0,
-          "imports": 900.0,
           "production": 17.0,
+          "imports": 900.0,
+          "exports": 50.0,
+          "ending_stocks": 124.0,
+          "consumption": 900.0,
           "stocks_to_use": 0.138,
           "import_dependence": 1.0,
           "market_year": 2026,
@@ -5276,11 +5276,11 @@
           "import_momentum": 1.242
         },
         "rice": {
-          "consumption": 1124.0,
-          "ending_stocks": 0.0,
           "production": 124.0,
-          "exports": 0.0,
           "imports": 1000.0,
+          "exports": 0.0,
+          "ending_stocks": 0.0,
+          "consumption": 1124.0,
           "stocks_to_use": 0.0,
           "import_dependence": 0.89,
           "market_year": 2026,
@@ -5293,11 +5293,11 @@
           "production_vs_avg": 1.0
         },
         "corn": {
-          "consumption": 2400.0,
-          "ending_stocks": 197.0,
-          "exports": 0.0,
-          "imports": 250.0,
           "production": 2000.0,
+          "imports": 250.0,
+          "exports": 0.0,
+          "ending_stocks": 197.0,
+          "consumption": 2400.0,
           "stocks_to_use": 0.082,
           "import_dependence": 0.104,
           "market_year": 2026,
@@ -5391,11 +5391,11 @@
       },
       "psd": {
         "corn": {
-          "consumption": 11700.0,
-          "ending_stocks": 181.0,
-          "exports": 50.0,
-          "imports": 500.0,
           "production": 11100.0,
+          "imports": 500.0,
+          "exports": 50.0,
+          "ending_stocks": 181.0,
+          "consumption": 11700.0,
           "stocks_to_use": 0.015,
           "import_dependence": 0.043,
           "market_year": 2026,
@@ -5410,11 +5410,11 @@
           "production_vs_avg": 0.93
         },
         "rice": {
-          "consumption": 8800.0,
-          "exports": 0.0,
-          "imports": 2900.0,
           "production": 5670.0,
+          "imports": 2900.0,
+          "exports": 0.0,
           "ending_stocks": 2263.0,
+          "consumption": 8800.0,
           "stocks_to_use": 0.257,
           "import_dependence": 0.33,
           "market_year": 2026,
@@ -5427,11 +5427,11 @@
           "production_vs_avg": 1.015
         },
         "wheat": {
-          "consumption": 5600.0,
-          "ending_stocks": 401.0,
-          "exports": 350.0,
-          "imports": 5700.0,
           "production": 120.0,
+          "imports": 5700.0,
+          "exports": 350.0,
+          "ending_stocks": 401.0,
+          "consumption": 5600.0,
           "stocks_to_use": 0.072,
           "import_dependence": 1.018,
           "market_year": 2026,
@@ -5521,11 +5521,11 @@
       "ipc": null,
       "psd": {
         "rice": {
-          "consumption": 465.0,
-          "exports": 0.0,
-          "imports": 425.0,
           "production": 40.0,
+          "imports": 425.0,
+          "exports": 0.0,
           "ending_stocks": 0.0,
+          "consumption": 465.0,
           "stocks_to_use": 0.0,
           "import_dependence": 0.914,
           "market_year": 2026,
@@ -5538,11 +5538,11 @@
           "production_vs_avg": 0.501
         },
         "corn": {
-          "consumption": 120.0,
-          "ending_stocks": 8.0,
-          "exports": 0.0,
-          "imports": 50.0,
           "production": 70.0,
+          "imports": 50.0,
+          "exports": 0.0,
+          "ending_stocks": 8.0,
+          "consumption": 120.0,
           "stocks_to_use": 0.067,
           "import_dependence": 0.417,
           "market_year": 2026,
@@ -5555,11 +5555,11 @@
           "production_vs_avg": 0.426
         },
         "wheat": {
-          "consumption": 475.0,
-          "ending_stocks": 0.0,
-          "exports": 0.0,
-          "imports": 475.0,
           "production": 0.0,
+          "imports": 475.0,
+          "exports": 0.0,
+          "ending_stocks": 0.0,
+          "consumption": 475.0,
           "stocks_to_use": 0.0,
           "import_dependence": 1.0,
           "market_year": 2026,
@@ -5600,6 +5600,12 @@
       },
       "reports": [
         {
+          "title": "Am\u00e9rica Latina y el Caribe: An\u00e1lisis regional El Ni\u00f1o-Oscilaci\u00f3n del Sur (ENOS) \u2013 a noviembre 2026",
+          "url": "https://reliefweb.int/report/honduras/america-latina-y-el-caribe-analisis-regional-el-nino-oscilacion-del-sur-enos-noviembre-2026",
+          "date": "2026-12-18",
+          "source": "OCHA"
+        },
+        {
           "title": "Latin America and the Caribbean: El Ni\u00f1o - Southern Oscillation (ENSO) Regional Analysis - As of November 2026",
           "url": "https://reliefweb.int/report/honduras/latin-america-and-caribbean-el-nino-southern-oscillation-enso-regional-analysis-november-2026",
           "date": "2026-12-17",
@@ -5620,12 +5626,6 @@
         {
           "title": "Cuba: United Nations Plan of Action Monthly Monitoring (October 2026)",
           "url": "https://reliefweb.int/report/cuba/cuba-united-nations-plan-action-monthly-monitoring-october-2026",
-          "date": "2026-12-02",
-          "source": "OCHA"
-        },
-        {
-          "title": "Cuba: Monitoreo Mensual - Plan de Acci\u00f3n de Naciones Unidas (octubre 2026)",
-          "url": "https://reliefweb.int/report/cuba/cuba-monitoreo-mensual-plan-de-accion-de-naciones-unidas-octubre-2026",
           "date": "2026-12-02",
           "source": "OCHA"
         }
@@ -5650,11 +5650,11 @@
       },
       "psd": {
         "corn": {
-          "exports": 0.0,
-          "imports": 30.0,
           "production": 20.0,
-          "consumption": 50.0,
+          "imports": 30.0,
+          "exports": 0.0,
           "ending_stocks": 0.0,
+          "consumption": 50.0,
           "stocks_to_use": 0.0,
           "import_dependence": 0.6,
           "market_year": 2026,
@@ -5664,12 +5664,27 @@
           "prev_imports": 25.0,
           "import_momentum": 0.735
         },
-        "rice": {
-          "consumption": 355.0,
-          "ending_stocks": 57.0,
+        "wheat": {
+          "production": 0.0,
+          "imports": 850.0,
           "exports": 0.0,
-          "imports": 50.0,
+          "ending_stocks": 73.0,
+          "consumption": 875.0,
+          "stocks_to_use": 0.083,
+          "import_dependence": 0.971,
+          "market_year": 2026,
+          "begin_stu": 0.112,
+          "avg5_stu": 0.119,
+          "avg5_imports": 751.0,
+          "prev_imports": 854.0,
+          "import_momentum": 1.137
+        },
+        "rice": {
           "production": 300.0,
+          "imports": 50.0,
+          "exports": 0.0,
+          "ending_stocks": 57.0,
+          "consumption": 355.0,
           "stocks_to_use": 0.161,
           "import_dependence": 0.141,
           "market_year": 2026,
@@ -5680,21 +5695,6 @@
           "import_momentum": 0.926,
           "avg5_production": 275.0,
           "production_vs_avg": 1.091
-        },
-        "wheat": {
-          "consumption": 875.0,
-          "ending_stocks": 73.0,
-          "exports": 0.0,
-          "imports": 850.0,
-          "production": 0.0,
-          "stocks_to_use": 0.083,
-          "import_dependence": 0.971,
-          "market_year": 2026,
-          "begin_stu": 0.112,
-          "avg5_stu": 0.119,
-          "avg5_imports": 751.0,
-          "prev_imports": 854.0,
-          "import_momentum": 1.137
         }
       },
       "fx_rate": 40.996638,
@@ -5777,31 +5777,12 @@
         "period_end": "2026-05-31T23:59:59"
       },
       "psd": {
-        "rice": {
-          "production": 2640.0,
-          "consumption": 2890.0,
-          "ending_stocks": 0.0,
-          "exports": 150.0,
-          "imports": 400.0,
-          "stocks_to_use": 0.0,
-          "import_dependence": 0.138,
-          "market_year": 2026,
-          "begin_stu": 0.0,
-          "avg5_stu": 0.0,
-          "avg5_imports": 300.0,
-          "prev_imports": 585.0,
-          "import_momentum": 1.95,
-          "avg5_exports": 191.0,
-          "exports_vs_avg": 0.785,
-          "avg5_production": 2291.4,
-          "production_vs_avg": 1.152
-        },
         "wheat": {
-          "consumption": 1700.0,
-          "ending_stocks": 118.0,
-          "exports": 80.0,
-          "imports": 1600.0,
           "production": 65.0,
+          "imports": 1600.0,
+          "exports": 80.0,
+          "ending_stocks": 118.0,
+          "consumption": 1700.0,
           "stocks_to_use": 0.069,
           "import_dependence": 0.941,
           "market_year": 2026,
@@ -5815,12 +5796,31 @@
           "avg5_production": 76.4,
           "production_vs_avg": 0.851
         },
+        "rice": {
+          "production": 2640.0,
+          "imports": 400.0,
+          "exports": 150.0,
+          "ending_stocks": 0.0,
+          "consumption": 2890.0,
+          "stocks_to_use": 0.0,
+          "import_dependence": 0.138,
+          "market_year": 2026,
+          "begin_stu": 0.0,
+          "avg5_stu": 0.0,
+          "avg5_imports": 300.0,
+          "prev_imports": 585.0,
+          "import_momentum": 1.95,
+          "avg5_exports": 191.0,
+          "exports_vs_avg": 0.785,
+          "avg5_production": 2291.4,
+          "production_vs_avg": 1.152
+        },
         "corn": {
-          "imports": 30.0,
           "production": 7300.0,
-          "consumption": 7200.0,
-          "ending_stocks": 191.0,
+          "imports": 30.0,
           "exports": 900.0,
+          "ending_stocks": 191.0,
+          "consumption": 7200.0,
           "stocks_to_use": 0.027,
           "import_dependence": 0.004,
           "market_year": 2026,
@@ -5916,11 +5916,11 @@
       },
       "psd": {
         "rice": {
-          "consumption": 251.0,
-          "ending_stocks": 0.0,
+          "production": 246.0,
           "imports": 5.0,
           "exports": 0.0,
-          "production": 246.0,
+          "ending_stocks": 0.0,
+          "consumption": 251.0,
           "stocks_to_use": 0.0,
           "import_dependence": 0.02,
           "market_year": 2026,
@@ -5933,10 +5933,10 @@
           "production_vs_avg": 1.327
         },
         "wheat": {
-          "consumption": 252.0,
           "ending_stocks": 0.0,
-          "imports": 250.0,
+          "consumption": 252.0,
           "production": 2.0,
+          "imports": 250.0,
           "exports": 0.0,
           "stocks_to_use": 0.0,
           "import_dependence": 0.992,
@@ -5948,11 +5948,11 @@
           "import_momentum": 1.192
         },
         "corn": {
-          "consumption": 415.0,
-          "ending_stocks": 50.0,
-          "exports": 0.0,
           "production": 380.0,
           "imports": 10.0,
+          "exports": 0.0,
+          "ending_stocks": 50.0,
+          "consumption": 415.0,
           "stocks_to_use": 0.12,
           "import_dependence": 0.024,
           "market_year": 2026,
@@ -6039,11 +6039,11 @@
       },
       "psd": {
         "rice": {
-          "consumption": 420.0,
-          "ending_stocks": 33.0,
-          "exports": 0.0,
-          "imports": 225.0,
           "production": 138.0,
+          "imports": 225.0,
+          "exports": 0.0,
+          "ending_stocks": 33.0,
+          "consumption": 420.0,
           "stocks_to_use": 0.079,
           "import_dependence": 0.536,
           "market_year": 2026,
@@ -6056,11 +6056,11 @@
           "production_vs_avg": 0.993
         },
         "corn": {
-          "exports": 0.0,
-          "imports": 0.0,
           "production": 25.0,
-          "consumption": 25.0,
+          "imports": 0.0,
+          "exports": 0.0,
           "ending_stocks": 0.0,
+          "consumption": 25.0,
           "stocks_to_use": 0.0,
           "import_dependence": 0.0,
           "market_year": 2026,
@@ -6138,10 +6138,10 @@
       "psd": {
         "rice": {
           "production": 2400.0,
-          "consumption": 2575.0,
-          "ending_stocks": 169.0,
-          "exports": 20.0,
           "imports": 170.0,
+          "exports": 20.0,
+          "ending_stocks": 169.0,
+          "consumption": 2575.0,
           "stocks_to_use": 0.066,
           "import_dependence": 0.066,
           "market_year": 2026,
@@ -6153,29 +6153,12 @@
           "avg5_production": 2401.0,
           "production_vs_avg": 1.0
         },
-        "wheat": {
-          "exports": 50.0,
-          "imports": 2150.0,
-          "production": 225.0,
-          "consumption": 2330.0,
-          "ending_stocks": 244.0,
-          "stocks_to_use": 0.105,
-          "import_dependence": 0.923,
-          "market_year": 2026,
-          "begin_stu": 0.109,
-          "avg5_stu": 0.139,
-          "avg5_imports": 2041.2,
-          "prev_imports": 2044.0,
-          "import_momentum": 1.001,
-          "avg5_production": 207.8,
-          "production_vs_avg": 1.083
-        },
         "corn": {
-          "ending_stocks": 453.0,
-          "imports": 5000.0,
-          "consumption": 6650.0,
-          "exports": 10.0,
           "production": 1700.0,
+          "imports": 5000.0,
+          "exports": 10.0,
+          "ending_stocks": 453.0,
+          "consumption": 6650.0,
           "stocks_to_use": 0.068,
           "import_dependence": 0.752,
           "market_year": 2026,
@@ -6186,6 +6169,23 @@
           "import_momentum": 1.197,
           "avg5_production": 1659.6,
           "production_vs_avg": 1.024
+        },
+        "wheat": {
+          "production": 225.0,
+          "imports": 2150.0,
+          "exports": 50.0,
+          "ending_stocks": 244.0,
+          "consumption": 2330.0,
+          "stocks_to_use": 0.105,
+          "import_dependence": 0.923,
+          "market_year": 2026,
+          "begin_stu": 0.109,
+          "avg5_stu": 0.139,
+          "avg5_imports": 2041.2,
+          "prev_imports": 2044.0,
+          "import_momentum": 1.001,
+          "avg5_production": 207.8,
+          "production_vs_avg": 1.083
         }
       },
       "fx_rate": 3.470079,
@@ -6218,6 +6218,24 @@
       },
       "reports": [
         {
+          "title": "Am\u00e9rica Latina y el Caribe: An\u00e1lisis regional El Ni\u00f1o-Oscilaci\u00f3n del Sur (ENOS) \u2013 a noviembre 2026",
+          "url": "https://reliefweb.int/report/honduras/america-latina-y-el-caribe-analisis-regional-el-nino-oscilacion-del-sur-enos-noviembre-2026",
+          "date": "2026-12-18",
+          "source": "OCHA"
+        },
+        {
+          "title": "Latin America & The Caribbean Weekly Situation Update as of 18 December 2026",
+          "url": "https://reliefweb.int/report/ecuador/latin-america-caribbean-weekly-situation-update-18-december-2026",
+          "date": "2026-12-18",
+          "source": "OCHA"
+        },
+        {
+          "title": "Latinoam\u00e9rica y El Caribe Resumen de Situaci\u00f3n Semanal al 18 de diciembre 2026",
+          "url": "https://reliefweb.int/report/ecuador/latinoamerica-y-el-caribe-resumen-de-situacion-semanal-al-18-de-diciembre-2026",
+          "date": "2026-12-18",
+          "source": "OCHA"
+        },
+        {
           "title": "Latin America and the Caribbean: El Ni\u00f1o - Southern Oscillation (ENSO) Regional Analysis - As of November 2026",
           "url": "https://reliefweb.int/report/honduras/latin-america-and-caribbean-el-nino-southern-oscillation-enso-regional-analysis-november-2026",
           "date": "2026-12-17",
@@ -6227,24 +6245,6 @@
           "title": "Latinoam\u00e9rica y El Caribe Resumen de Situaci\u00f3n Semanal al 11 de diciembre 2026",
           "url": "https://reliefweb.int/report/haiti/latinoamerica-y-el-caribe-resumen-de-situacion-semanal-al-11-de-diciembre-2026",
           "date": "2026-12-11",
-          "source": "OCHA"
-        },
-        {
-          "title": "Latin America & The Caribbean Weekly Situation Update as of 11 December 2026",
-          "url": "https://reliefweb.int/report/haiti/latin-america-caribbean-weekly-situation-update-11-december-2026",
-          "date": "2026-12-11",
-          "source": "OCHA"
-        },
-        {
-          "title": "Public Health Situation Analysis: El Ni\u00f1o in the Americas, 2026-2027 (Updated 8 December, 2026)",
-          "url": "https://reliefweb.int/report/world/public-health-situation-analysis-el-nino-americas-2026-2027-updated-8-december-2026",
-          "date": "2026-12-08",
-          "source": "PAHO"
-        },
-        {
-          "title": "Latinoam\u00e9rica y El Caribe Resumen de Situaci\u00f3n Semanal al 4 de diciembre 2026",
-          "url": "https://reliefweb.int/report/haiti/latinoamerica-y-el-caribe-resumen-de-situacion-semanal-al-4-de-diciembre-2026",
-          "date": "2026-12-04",
           "source": "OCHA"
         }
       ],
@@ -6269,10 +6269,10 @@
       "psd": {
         "wheat": {
           "consumption": 60.0,
-          "ending_stocks": 0.0,
-          "exports": 0.0,
-          "imports": 60.0,
           "production": 0.0,
+          "imports": 60.0,
+          "exports": 0.0,
+          "ending_stocks": 0.0,
           "stocks_to_use": 0.0,
           "import_dependence": 1.0,
           "market_year": 2026,
@@ -6283,11 +6283,11 @@
           "import_momentum": 0.977
         },
         "rice": {
-          "consumption": 625.0,
-          "ending_stocks": 70.0,
-          "exports": 0.0,
-          "imports": 425.0,
           "production": 208.0,
+          "imports": 425.0,
+          "exports": 0.0,
+          "ending_stocks": 70.0,
+          "consumption": 625.0,
           "stocks_to_use": 0.112,
           "import_dependence": 0.68,
           "market_year": 2026,
@@ -6368,11 +6368,11 @@
       "ipc": null,
       "psd": {
         "rice": {
-          "consumption": 3050.0,
-          "ending_stocks": 480.0,
-          "exports": 0.0,
-          "imports": 900.0,
           "production": 2000.0,
+          "imports": 900.0,
+          "exports": 0.0,
+          "ending_stocks": 480.0,
+          "consumption": 3050.0,
           "stocks_to_use": 0.157,
           "import_dependence": 0.295,
           "market_year": 2026,
@@ -6385,11 +6385,11 @@
           "production_vs_avg": 1.011
         },
         "wheat": {
-          "consumption": 17200.0,
-          "ending_stocks": 3461.0,
-          "exports": 200.0,
-          "imports": 2000.0,
           "production": 16000.0,
+          "imports": 2000.0,
+          "exports": 200.0,
+          "ending_stocks": 3461.0,
+          "consumption": 17200.0,
           "stocks_to_use": 0.201,
           "import_dependence": 0.116,
           "market_year": 2026,
@@ -6404,11 +6404,11 @@
           "production_vs_avg": 1.164
         },
         "corn": {
-          "consumption": 9850.0,
-          "ending_stocks": 1406.0,
           "production": 1400.0,
-          "exports": 0.0,
           "imports": 8500.0,
+          "exports": 0.0,
+          "ending_stocks": 1406.0,
+          "consumption": 9850.0,
           "stocks_to_use": 0.143,
           "import_dependence": 0.863,
           "market_year": 2026,
@@ -6469,10 +6469,10 @@
       },
       "psd": {
         "rice": {
-          "ending_stocks": 65.0,
-          "exports": 0.0,
-          "imports": 350.0,
           "production": 39.0,
+          "imports": 350.0,
+          "exports": 0.0,
+          "ending_stocks": 65.0,
           "consumption": 375.0,
           "stocks_to_use": 0.173,
           "import_dependence": 0.933,
@@ -6484,11 +6484,11 @@
           "import_momentum": 1.074
         },
         "corn": {
-          "imports": 0.0,
           "production": 25.0,
-          "consumption": 25.0,
-          "ending_stocks": 0.0,
+          "imports": 0.0,
           "exports": 0.0,
+          "ending_stocks": 0.0,
+          "consumption": 25.0,
           "stocks_to_use": 0.0,
           "import_dependence": 0.0,
           "market_year": 2026,
@@ -6539,10 +6539,10 @@
       },
       "psd": {
         "wheat": {
-          "imports": 550.0,
-          "production": 0.0,
-          "consumption": 510.0,
           "ending_stocks": 46.0,
+          "consumption": 510.0,
+          "production": 0.0,
+          "imports": 550.0,
           "exports": 60.0,
           "stocks_to_use": 0.09,
           "import_dependence": 1.078,
@@ -6554,11 +6554,11 @@
           "import_momentum": 0.966
         },
         "corn": {
-          "consumption": 950.0,
-          "ending_stocks": 84.0,
-          "exports": 0.0,
-          "imports": 25.0,
           "production": 950.0,
+          "imports": 25.0,
+          "exports": 0.0,
+          "ending_stocks": 84.0,
+          "consumption": 950.0,
           "stocks_to_use": 0.088,
           "import_dependence": 0.026,
           "market_year": 2026,
@@ -6571,11 +6571,11 @@
           "production_vs_avg": 1.112
         },
         "rice": {
-          "exports": 100.0,
-          "imports": 1150.0,
           "production": 2459.0,
-          "consumption": 3500.0,
+          "imports": 1150.0,
+          "exports": 100.0,
           "ending_stocks": 303.0,
+          "consumption": 3500.0,
           "stocks_to_use": 0.087,
           "import_dependence": 0.329,
           "market_year": 2026,
@@ -6633,11 +6633,11 @@
       "ipc": null,
       "psd": {
         "corn": {
-          "consumption": 900.0,
-          "ending_stocks": 57.0,
-          "exports": 0.0,
-          "imports": 900.0,
           "production": 0.0,
+          "imports": 900.0,
+          "exports": 0.0,
+          "ending_stocks": 57.0,
+          "consumption": 900.0,
           "stocks_to_use": 0.063,
           "import_dependence": 1.0,
           "market_year": 2026,
@@ -6648,11 +6648,11 @@
           "import_momentum": 1.144
         },
         "wheat": {
-          "ending_stocks": 511.0,
-          "exports": 0.0,
-          "consumption": 2300.0,
-          "imports": 1900.0,
           "production": 200.0,
+          "imports": 1900.0,
+          "exports": 0.0,
+          "ending_stocks": 511.0,
+          "consumption": 2300.0,
           "stocks_to_use": 0.222,
           "import_dependence": 0.826,
           "market_year": 2026,
@@ -6665,11 +6665,11 @@
           "production_vs_avg": 1.0
         },
         "rice": {
-          "consumption": 220.0,
-          "ending_stocks": 0.0,
-          "exports": 0.0,
-          "imports": 220.0,
           "production": 0.0,
+          "imports": 220.0,
+          "exports": 0.0,
+          "ending_stocks": 0.0,
+          "consumption": 220.0,
           "stocks_to_use": 0.0,
           "import_dependence": 1.0,
           "market_year": 2026,
@@ -6728,11 +6728,11 @@
       },
       "psd": {
         "wheat": {
-          "consumption": 1100.0,
-          "ending_stocks": 166.0,
-          "exports": 15.0,
-          "imports": 1000.0,
           "production": 0.0,
+          "imports": 1000.0,
+          "exports": 15.0,
+          "ending_stocks": 166.0,
+          "consumption": 1100.0,
           "stocks_to_use": 0.151,
           "import_dependence": 0.909,
           "market_year": 2026,
@@ -6743,11 +6743,11 @@
           "import_momentum": 1.157
         },
         "rice": {
-          "consumption": 1950.0,
-          "ending_stocks": 140.0,
-          "exports": 50.0,
-          "imports": 1250.0,
           "production": 670.0,
+          "imports": 1250.0,
+          "exports": 50.0,
+          "ending_stocks": 140.0,
+          "consumption": 1950.0,
           "stocks_to_use": 0.072,
           "import_dependence": 0.641,
           "market_year": 2026,
@@ -6762,10 +6762,10 @@
           "production_vs_avg": 0.857
         },
         "corn": {
-          "ending_stocks": 171.0,
-          "exports": 1.0,
-          "imports": 500.0,
           "production": 600.0,
+          "imports": 500.0,
+          "exports": 1.0,
+          "ending_stocks": 171.0,
           "consumption": 1125.0,
           "stocks_to_use": 0.152,
           "import_dependence": 0.444,
@@ -6855,10 +6855,10 @@
       "psd": {
         "rice": {
           "imports": 3100.0,
-          "production": 26100.0,
-          "consumption": 21900.0,
-          "ending_stocks": 1847.0,
           "exports": 7700.0,
+          "ending_stocks": 1847.0,
+          "consumption": 21900.0,
+          "production": 26100.0,
           "stocks_to_use": 0.084,
           "import_dependence": 0.142,
           "market_year": 2026,
@@ -6873,11 +6873,11 @@
           "production_vs_avg": 0.973
         },
         "wheat": {
-          "imports": 6400.0,
           "production": 0.0,
-          "consumption": 6100.0,
-          "ending_stocks": 790.0,
+          "imports": 6400.0,
           "exports": 600.0,
+          "ending_stocks": 790.0,
+          "consumption": 6100.0,
           "stocks_to_use": 0.13,
           "import_dependence": 1.049,
           "market_year": 2026,
@@ -6891,10 +6891,10 @@
         },
         "corn": {
           "production": 4100.0,
-          "consumption": 18200.0,
-          "ending_stocks": 902.0,
-          "exports": 500.0,
           "imports": 14600.0,
+          "exports": 500.0,
+          "ending_stocks": 902.0,
+          "consumption": 18200.0,
           "stocks_to_use": 0.05,
           "import_dependence": 0.802,
           "market_year": 2026,
@@ -6982,29 +6982,12 @@
       "income": "LIC",
       "ipc": null,
       "psd": {
-        "wheat": {
-          "imports": 1600.0,
-          "production": 5900.0,
-          "consumption": 7900.0,
-          "ending_stocks": 633.0,
-          "exports": 0.0,
-          "stocks_to_use": 0.08,
-          "import_dependence": 0.203,
-          "market_year": 2026,
-          "begin_stu": 0.132,
-          "avg5_stu": 0.123,
-          "avg5_imports": 1466.0,
-          "prev_imports": 1400.0,
-          "import_momentum": 0.955,
-          "avg5_production": 6020.0,
-          "production_vs_avg": 0.98
-        },
         "corn": {
-          "ending_stocks": 175.0,
-          "imports": 0.0,
-          "production": 8500.0,
-          "consumption": 9000.0,
           "exports": 0.0,
+          "ending_stocks": 175.0,
+          "consumption": 9000.0,
+          "production": 8500.0,
+          "imports": 0.0,
           "stocks_to_use": 0.019,
           "import_dependence": 0.0,
           "market_year": 2026,
@@ -7016,11 +6999,28 @@
           "avg5_production": 10290.2,
           "production_vs_avg": 0.826
         },
-        "rice": {
-          "ending_stocks": 0.0,
+        "wheat": {
+          "production": 5900.0,
+          "imports": 1600.0,
           "exports": 0.0,
-          "imports": 500.0,
+          "ending_stocks": 633.0,
+          "consumption": 7900.0,
+          "stocks_to_use": 0.08,
+          "import_dependence": 0.203,
+          "market_year": 2026,
+          "begin_stu": 0.132,
+          "avg5_stu": 0.123,
+          "avg5_imports": 1466.0,
+          "prev_imports": 1400.0,
+          "import_momentum": 0.955,
+          "avg5_production": 6020.0,
+          "production_vs_avg": 0.98
+        },
+        "rice": {
           "production": 273.0,
+          "imports": 500.0,
+          "exports": 0.0,
+          "ending_stocks": 0.0,
           "consumption": 773.0,
           "stocks_to_use": 0.0,
           "import_dependence": 0.647,
@@ -7082,11 +7082,11 @@
       },
       "psd": {
         "rice": {
-          "imports": 1000.0,
           "production": 36900.0,
-          "consumption": 38600.0,
-          "ending_stocks": 1767.0,
+          "imports": 1000.0,
           "exports": 10.0,
+          "ending_stocks": 1767.0,
+          "consumption": 38600.0,
           "stocks_to_use": 0.046,
           "import_dependence": 0.026,
           "market_year": 2026,
@@ -7099,11 +7099,11 @@
           "production_vs_avg": 1.006
         },
         "wheat": {
-          "consumption": 7700.0,
-          "ending_stocks": 1433.0,
           "exports": 0.0,
-          "imports": 6500.0,
+          "ending_stocks": 1433.0,
+          "consumption": 7700.0,
           "production": 1050.0,
+          "imports": 6500.0,
           "stocks_to_use": 0.186,
           "import_dependence": 0.844,
           "market_year": 2026,
@@ -7116,11 +7116,11 @@
           "production_vs_avg": 0.966
         },
         "corn": {
-          "ending_stocks": 174.0,
-          "exports": 0.0,
-          "consumption": 7600.0,
           "production": 6000.0,
           "imports": 1600.0,
+          "exports": 0.0,
+          "ending_stocks": 174.0,
+          "consumption": 7600.0,
           "stocks_to_use": 0.023,
           "import_dependence": 0.211,
           "market_year": 2026,
@@ -7176,11 +7176,11 @@
       "ipc": null,
       "psd": {
         "rice": {
-          "ending_stocks": 0.0,
-          "imports": 650.0,
           "production": 3900.0,
-          "consumption": 4550.0,
+          "imports": 650.0,
           "exports": 0.0,
+          "ending_stocks": 0.0,
+          "consumption": 4550.0,
           "stocks_to_use": 0.0,
           "import_dependence": 0.143,
           "market_year": 2026,
@@ -7193,11 +7193,11 @@
           "production_vs_avg": 1.046
         },
         "wheat": {
-          "ending_stocks": 0.0,
-          "imports": 400.0,
           "production": 2200.0,
-          "consumption": 2590.0,
+          "imports": 400.0,
           "exports": 10.0,
+          "ending_stocks": 0.0,
+          "consumption": 2590.0,
           "stocks_to_use": 0.0,
           "import_dependence": 0.154,
           "market_year": 2026,
@@ -7210,11 +7210,11 @@
           "production_vs_avg": 1.04
         },
         "corn": {
-          "consumption": 3400.0,
-          "ending_stocks": 218.0,
-          "exports": 0.0,
-          "imports": 300.0,
           "production": 3100.0,
+          "imports": 300.0,
+          "exports": 0.0,
+          "ending_stocks": 218.0,
+          "consumption": 3400.0,
           "stocks_to_use": 0.064,
           "import_dependence": 0.088,
           "market_year": 2026,
@@ -7268,11 +7268,11 @@
       },
       "psd": {
         "corn": {
-          "exports": 0.0,
           "consumption": 26.0,
-          "ending_stocks": 0.0,
-          "imports": 25.0,
           "production": 1.0,
+          "imports": 25.0,
+          "exports": 0.0,
+          "ending_stocks": 0.0,
           "stocks_to_use": 0.0,
           "import_dependence": 0.962,
           "market_year": 2026,
@@ -7325,11 +7325,11 @@
       },
       "psd": {
         "wheat": {
-          "exports": 0.0,
-          "imports": 450.0,
-          "consumption": 450.0,
-          "ending_stocks": 0.0,
           "production": 0.0,
+          "imports": 450.0,
+          "exports": 0.0,
+          "ending_stocks": 0.0,
+          "consumption": 450.0,
           "stocks_to_use": 0.0,
           "import_dependence": 1.0,
           "market_year": 2026,
@@ -7340,11 +7340,11 @@
           "import_momentum": 1.091
         },
         "rice": {
-          "consumption": 733.0,
           "ending_stocks": 0.0,
-          "exports": 0.0,
-          "imports": 400.0,
+          "consumption": 733.0,
           "production": 333.0,
+          "imports": 400.0,
+          "exports": 0.0,
           "stocks_to_use": 0.0,
           "import_dependence": 0.546,
           "market_year": 2026,
@@ -7357,11 +7357,11 @@
           "production_vs_avg": 1.021
         },
         "corn": {
-          "imports": 2.0,
           "production": 2100.0,
-          "consumption": 2150.0,
-          "ending_stocks": 221.0,
+          "imports": 2.0,
           "exports": 0.0,
+          "ending_stocks": 221.0,
+          "consumption": 2150.0,
           "stocks_to_use": 0.103,
           "import_dependence": 0.001,
           "market_year": 2026,
@@ -7417,11 +7417,11 @@
       "ipc": null,
       "psd": {
         "corn": {
-          "consumption": 1850.0,
-          "ending_stocks": 163.0,
-          "exports": 5.0,
-          "imports": 1700.0,
           "production": 80.0,
+          "imports": 1700.0,
+          "exports": 5.0,
+          "ending_stocks": 163.0,
+          "consumption": 1850.0,
           "stocks_to_use": 0.088,
           "import_dependence": 0.919,
           "market_year": 2026,
@@ -7435,10 +7435,10 @@
         },
         "rice": {
           "production": 670.0,
-          "consumption": 740.0,
-          "ending_stocks": 260.0,
-          "exports": 10.0,
           "imports": 25.0,
+          "exports": 10.0,
+          "ending_stocks": 260.0,
+          "consumption": 740.0,
           "stocks_to_use": 0.351,
           "import_dependence": 0.034,
           "market_year": 2026,
@@ -7451,11 +7451,11 @@
           "production_vs_avg": 1.032
         },
         "wheat": {
-          "consumption": 700.0,
-          "ending_stocks": 143.0,
-          "exports": 150.0,
           "production": 0.0,
           "imports": 820.0,
+          "exports": 150.0,
+          "ending_stocks": 143.0,
+          "consumption": 700.0,
           "stocks_to_use": 0.204,
           "import_dependence": 1.171,
           "market_year": 2026,
@@ -7523,10 +7523,10 @@
       },
       "psd": {
         "wheat": {
-          "exports": 0.0,
           "imports": 450.0,
-          "consumption": 450.0,
+          "exports": 0.0,
           "ending_stocks": 0.0,
+          "consumption": 450.0,
           "production": 0.0,
           "stocks_to_use": 0.0,
           "import_dependence": 1.0,
@@ -7538,10 +7538,10 @@
           "import_momentum": 1.208
         },
         "rice": {
-          "ending_stocks": 0.0,
-          "exports": 0.0,
-          "imports": 850.0,
           "production": 2688.0,
+          "imports": 850.0,
+          "exports": 0.0,
+          "ending_stocks": 0.0,
           "consumption": 3538.0,
           "stocks_to_use": 0.0,
           "import_dependence": 0.24,
@@ -7555,11 +7555,11 @@
           "production_vs_avg": 0.876
         },
         "corn": {
-          "consumption": 160.0,
-          "exports": 0.0,
-          "imports": 10.0,
           "production": 150.0,
+          "imports": 10.0,
+          "exports": 0.0,
           "ending_stocks": 4.0,
+          "consumption": 160.0,
           "stocks_to_use": 0.025,
           "import_dependence": 0.062,
           "market_year": 2026,
@@ -7614,29 +7614,12 @@
       "income": "LMC",
       "ipc": null,
       "psd": {
-        "corn": {
-          "consumption": 1150.0,
-          "ending_stocks": 139.0,
-          "exports": 5.0,
-          "imports": 5.0,
-          "production": 1150.0,
-          "stocks_to_use": 0.121,
-          "import_dependence": 0.004,
-          "market_year": 2026,
-          "begin_stu": 0.12,
-          "avg5_stu": 0.12,
-          "avg5_imports": 4.6,
-          "prev_imports": 1.0,
-          "import_momentum": 0.217,
-          "avg5_production": 1227.2,
-          "production_vs_avg": 0.937
-        },
         "wheat": {
-          "exports": 0.0,
-          "imports": 300.0,
           "production": 285.0,
-          "consumption": 615.0,
+          "imports": 300.0,
+          "exports": 0.0,
           "ending_stocks": 144.0,
+          "consumption": 615.0,
           "stocks_to_use": 0.234,
           "import_dependence": 0.488,
           "market_year": 2026,
@@ -7648,12 +7631,29 @@
           "avg5_production": 284.2,
           "production_vs_avg": 1.003
         },
+        "corn": {
+          "production": 1150.0,
+          "imports": 5.0,
+          "exports": 5.0,
+          "ending_stocks": 139.0,
+          "consumption": 1150.0,
+          "stocks_to_use": 0.121,
+          "import_dependence": 0.004,
+          "market_year": 2026,
+          "begin_stu": 0.12,
+          "avg5_stu": 0.12,
+          "avg5_imports": 4.6,
+          "prev_imports": 1.0,
+          "import_momentum": 0.217,
+          "avg5_production": 1227.2,
+          "production_vs_avg": 0.937
+        },
         "rice": {
           "production": 414.0,
-          "consumption": 439.0,
-          "ending_stocks": 0.0,
-          "exports": 0.0,
           "imports": 25.0,
+          "exports": 0.0,
+          "ending_stocks": 0.0,
+          "consumption": 439.0,
           "stocks_to_use": 0.0,
           "import_dependence": 0.057,
           "market_year": 2026,
@@ -7714,11 +7714,11 @@
       },
       "psd": {
         "wheat": {
-          "consumption": 300.0,
-          "ending_stocks": 32.0,
-          "exports": 35.0,
-          "imports": 325.0,
           "production": 0.0,
+          "imports": 325.0,
+          "exports": 35.0,
+          "ending_stocks": 32.0,
+          "consumption": 300.0,
           "stocks_to_use": 0.107,
           "import_dependence": 1.083,
           "market_year": 2026,
@@ -7729,11 +7729,11 @@
           "import_momentum": 1.164
         },
         "rice": {
-          "imports": 200.0,
           "production": 120.0,
-          "consumption": 320.0,
-          "ending_stocks": 0.0,
+          "imports": 200.0,
           "exports": 0.0,
+          "ending_stocks": 0.0,
+          "consumption": 320.0,
           "stocks_to_use": 0.0,
           "import_dependence": 0.625,
           "market_year": 2026,
@@ -7746,11 +7746,11 @@
           "production_vs_avg": 1.02
         },
         "corn": {
-          "imports": 5.0,
           "production": 1000.0,
-          "consumption": 1025.0,
-          "ending_stocks": 61.0,
+          "imports": 5.0,
           "exports": 0.0,
+          "ending_stocks": 61.0,
+          "consumption": 1025.0,
           "stocks_to_use": 0.06,
           "import_dependence": 0.005,
           "market_year": 2026,
@@ -7812,11 +7812,11 @@
       },
       "psd": {
         "rice": {
-          "consumption": 5000.0,
-          "ending_stocks": 2128.0,
-          "exports": 5200.0,
-          "imports": 20.0,
           "production": 10200.0,
+          "imports": 20.0,
+          "exports": 5200.0,
+          "ending_stocks": 2128.0,
+          "consumption": 5000.0,
           "stocks_to_use": 0.426,
           "import_dependence": 0.004,
           "market_year": 2026,
@@ -7831,11 +7831,11 @@
           "production_vs_avg": 1.103
         },
         "wheat": {
-          "consumption": 30500.0,
-          "ending_stocks": 2543.0,
-          "exports": 0.0,
-          "imports": 1350.0,
           "production": 29000.0,
+          "imports": 1350.0,
+          "exports": 0.0,
+          "ending_stocks": 2543.0,
+          "consumption": 30500.0,
           "stocks_to_use": 0.083,
           "import_dependence": 0.044,
           "market_year": 2026,
@@ -7851,10 +7851,10 @@
         },
         "corn": {
           "production": 9800.0,
-          "consumption": 9400.0,
-          "ending_stocks": 1276.0,
-          "exports": 300.0,
           "imports": 20.0,
+          "exports": 300.0,
+          "ending_stocks": 1276.0,
+          "consumption": 9400.0,
           "stocks_to_use": 0.136,
           "import_dependence": 0.002,
           "market_year": 2026,
@@ -7905,11 +7905,11 @@
       "ipc": null,
       "psd": {
         "wheat": {
-          "production": 280.0,
-          "consumption": 590.0,
-          "ending_stocks": 91.0,
-          "exports": 80.0,
           "imports": 400.0,
+          "exports": 80.0,
+          "ending_stocks": 91.0,
+          "consumption": 590.0,
+          "production": 280.0,
           "stocks_to_use": 0.154,
           "import_dependence": 0.678,
           "market_year": 2026,
@@ -7924,11 +7924,11 @@
           "production_vs_avg": 1.029
         },
         "corn": {
-          "consumption": 850.0,
-          "exports": 5.0,
-          "imports": 200.0,
           "production": 650.0,
+          "imports": 200.0,
+          "exports": 5.0,
           "ending_stocks": 115.0,
+          "consumption": 850.0,
           "stocks_to_use": 0.135,
           "import_dependence": 0.235,
           "market_year": 2026,
@@ -7990,10 +7990,10 @@
       "psd": {
         "rice": {
           "production": 1755.0,
-          "consumption": 3500.0,
-          "ending_stocks": 579.0,
-          "exports": 30.0,
           "imports": 1600.0,
+          "exports": 30.0,
+          "ending_stocks": 579.0,
+          "consumption": 3500.0,
           "stocks_to_use": 0.165,
           "import_dependence": 0.457,
           "market_year": 2026,
@@ -8007,10 +8007,10 @@
         },
         "corn": {
           "production": 1760.0,
-          "consumption": 1800.0,
-          "ending_stocks": 158.0,
-          "exports": 100.0,
           "imports": 125.0,
+          "exports": 100.0,
+          "ending_stocks": 158.0,
+          "consumption": 1800.0,
           "stocks_to_use": 0.088,
           "import_dependence": 0.069,
           "market_year": 2026,
@@ -8025,10 +8025,10 @@
           "production_vs_avg": 1.223
         },
         "wheat": {
-          "ending_stocks": 83.0,
-          "exports": 75.0,
-          "imports": 900.0,
           "production": 0.0,
+          "imports": 900.0,
+          "exports": 75.0,
+          "ending_stocks": 83.0,
           "consumption": 900.0,
           "stocks_to_use": 0.092,
           "import_dependence": 1.0,
@@ -8086,10 +8086,10 @@
       "psd": {
         "rice": {
           "production": 3.0,
-          "consumption": 100.0,
-          "ending_stocks": 27.0,
-          "exports": 20.0,
           "imports": 115.0,
+          "exports": 20.0,
+          "ending_stocks": 27.0,
+          "consumption": 100.0,
           "stocks_to_use": 0.27,
           "import_dependence": 1.15,
           "market_year": 2026,
@@ -8099,12 +8099,27 @@
           "prev_imports": 125.0,
           "import_momentum": 1.23
         },
+        "wheat": {
+          "imports": 400.0,
+          "exports": 50.0,
+          "ending_stocks": 73.0,
+          "consumption": 400.0,
+          "production": 0.0,
+          "stocks_to_use": 0.182,
+          "import_dependence": 1.0,
+          "market_year": 2026,
+          "begin_stu": 0.315,
+          "avg5_stu": 0.599,
+          "avg5_imports": 426.0,
+          "prev_imports": 311.0,
+          "import_momentum": 0.73
+        },
         "corn": {
-          "imports": 850.0,
           "production": 650.0,
-          "consumption": 1500.0,
-          "ending_stocks": 160.0,
+          "imports": 850.0,
           "exports": 5.0,
+          "ending_stocks": 160.0,
+          "consumption": 1500.0,
           "stocks_to_use": 0.107,
           "import_dependence": 0.567,
           "market_year": 2026,
@@ -8115,21 +8130,6 @@
           "import_momentum": 1.086,
           "avg5_production": 669.0,
           "production_vs_avg": 0.972
-        },
-        "wheat": {
-          "consumption": 400.0,
-          "ending_stocks": 73.0,
-          "imports": 400.0,
-          "production": 0.0,
-          "exports": 50.0,
-          "stocks_to_use": 0.182,
-          "import_dependence": 1.0,
-          "market_year": 2026,
-          "begin_stu": 0.315,
-          "avg5_stu": 0.599,
-          "avg5_imports": 426.0,
-          "prev_imports": 311.0,
-          "import_momentum": 0.73
         }
       },
       "ipc_stale": {
@@ -8181,11 +8181,11 @@
       "ipc": null,
       "psd": {
         "corn": {
-          "ending_stocks": 30.0,
-          "exports": 5.0,
-          "consumption": 260.0,
-          "imports": 60.0,
           "production": 205.0,
+          "imports": 60.0,
+          "exports": 5.0,
+          "ending_stocks": 30.0,
+          "consumption": 260.0,
           "stocks_to_use": 0.115,
           "import_dependence": 0.231,
           "market_year": 2026,
@@ -8198,11 +8198,11 @@
           "production_vs_avg": 1.039
         },
         "wheat": {
-          "consumption": 675.0,
-          "ending_stocks": 75.0,
-          "exports": 5.0,
-          "imports": 500.0,
           "production": 150.0,
+          "imports": 500.0,
+          "exports": 5.0,
+          "ending_stocks": 75.0,
+          "consumption": 675.0,
           "stocks_to_use": 0.111,
           "import_dependence": 0.741,
           "market_year": 2026,
@@ -8256,12 +8256,29 @@
       "income": "UMC",
       "ipc": null,
       "psd": {
+        "rice": {
+          "production": 0.0,
+          "imports": 1250.0,
+          "exports": 200.0,
+          "ending_stocks": 109.0,
+          "consumption": 1025.0,
+          "stocks_to_use": 0.106,
+          "import_dependence": 1.22,
+          "market_year": 2026,
+          "begin_stu": 0.084,
+          "avg5_stu": 0.074,
+          "avg5_imports": 1127.6,
+          "prev_imports": 1208.0,
+          "import_momentum": 1.071,
+          "avg5_exports": 158.0,
+          "exports_vs_avg": 1.266
+        },
         "corn": {
-          "consumption": 14700.0,
-          "ending_stocks": 2331.0,
-          "exports": 2200.0,
-          "imports": 0.0,
           "production": 15000.0,
+          "imports": 0.0,
+          "exports": 2200.0,
+          "ending_stocks": 2331.0,
+          "consumption": 14700.0,
           "stocks_to_use": 0.159,
           "import_dependence": 0.0,
           "market_year": 2026,
@@ -8275,29 +8292,12 @@
           "avg5_production": 16492.4,
           "production_vs_avg": 0.91
         },
-        "rice": {
-          "consumption": 1025.0,
-          "ending_stocks": 109.0,
-          "exports": 200.0,
-          "imports": 1250.0,
-          "production": 0.0,
-          "stocks_to_use": 0.106,
-          "import_dependence": 1.22,
-          "market_year": 2026,
-          "begin_stu": 0.084,
-          "avg5_stu": 0.074,
-          "avg5_imports": 1127.6,
-          "prev_imports": 1208.0,
-          "import_momentum": 1.071,
-          "avg5_exports": 158.0,
-          "exports_vs_avg": 1.266
-        },
         "wheat": {
-          "consumption": 3840.0,
-          "ending_stocks": 543.0,
-          "exports": 150.0,
-          "imports": 2200.0,
           "production": 1700.0,
+          "imports": 2200.0,
+          "exports": 150.0,
+          "ending_stocks": 543.0,
+          "consumption": 3840.0,
           "stocks_to_use": 0.141,
           "import_dependence": 0.573,
           "market_year": 2026,
@@ -8392,11 +8392,11 @@
       },
       "psd": {
         "corn": {
-          "exports": 0.0,
-          "imports": 10.0,
           "production": 600.0,
-          "consumption": 610.0,
+          "imports": 10.0,
+          "exports": 0.0,
           "ending_stocks": 37.0,
+          "consumption": 610.0,
           "stocks_to_use": 0.061,
           "import_dependence": 0.016,
           "market_year": 2026,
@@ -8451,11 +8451,11 @@
       },
       "psd": {
         "rice": {
-          "consumption": 148.0,
-          "ending_stocks": 0.0,
-          "exports": 0.0,
-          "imports": 130.0,
           "production": 18.0,
+          "imports": 130.0,
+          "exports": 0.0,
+          "ending_stocks": 0.0,
+          "consumption": 148.0,
           "stocks_to_use": 0.0,
           "import_dependence": 0.878,
           "market_year": 2026,
@@ -8466,11 +8466,11 @@
           "import_momentum": 0.954
         },
         "corn": {
-          "consumption": 3700.0,
-          "ending_stocks": 398.0,
-          "exports": 10.0,
-          "imports": 2000.0,
           "production": 1635.0,
+          "imports": 2000.0,
+          "exports": 10.0,
+          "ending_stocks": 398.0,
+          "consumption": 3700.0,
           "stocks_to_use": 0.108,
           "import_dependence": 0.541,
           "market_year": 2026,
@@ -8483,11 +8483,11 @@
           "production_vs_avg": 1.007
         },
         "wheat": {
-          "consumption": 1000.0,
-          "ending_stocks": 196.0,
           "exports": 50.0,
-          "imports": 900.0,
+          "ending_stocks": 196.0,
+          "consumption": 1000.0,
           "production": 0.0,
+          "imports": 900.0,
           "stocks_to_use": 0.196,
           "import_dependence": 0.9,
           "market_year": 2026,
@@ -8543,11 +8543,11 @@
       "ipc": null,
       "psd": {
         "wheat": {
-          "consumption": 1120.0,
-          "ending_stocks": 230.0,
           "exports": 5.0,
-          "imports": 375.0,
+          "ending_stocks": 230.0,
+          "consumption": 1120.0,
           "production": 700.0,
+          "imports": 375.0,
           "stocks_to_use": 0.205,
           "import_dependence": 0.335,
           "market_year": 2026,
@@ -8559,12 +8559,21 @@
           "avg5_production": 510.2,
           "production_vs_avg": 1.372
         },
+        "rice": {
+          "production": 0.0,
+          "imports": 0.0,
+          "exports": 0.0,
+          "ending_stocks": 0.0,
+          "consumption": 0.0,
+          "market_year": 2026,
+          "avg5_imports": 0.0
+        },
         "corn": {
-          "exports": 25.0,
           "production": 825.0,
-          "consumption": 815.0,
-          "ending_stocks": 73.0,
           "imports": 1.0,
+          "exports": 25.0,
+          "ending_stocks": 73.0,
+          "consumption": 815.0,
           "stocks_to_use": 0.09,
           "import_dependence": 0.001,
           "market_year": 2026,
@@ -8575,15 +8584,6 @@
           "import_momentum": 1.5,
           "avg5_production": 766.4,
           "production_vs_avg": 1.076
-        },
-        "rice": {
-          "consumption": 0.0,
-          "ending_stocks": 0.0,
-          "exports": 0.0,
-          "imports": 0.0,
-          "production": 0.0,
-          "market_year": 2026,
-          "avg5_imports": 0.0
         }
       },
       "fx_rate": 87.468197,
@@ -8627,12 +8627,27 @@
       "income": "UMC",
       "ipc": null,
       "psd": {
+        "wheat": {
+          "production": 0.0,
+          "imports": 7300.0,
+          "exports": 20.0,
+          "ending_stocks": 1030.0,
+          "consumption": 7350.0,
+          "stocks_to_use": 0.14,
+          "import_dependence": 0.993,
+          "market_year": 2026,
+          "begin_stu": 0.149,
+          "avg5_stu": 0.158,
+          "avg5_imports": 6740.4,
+          "prev_imports": 7800.0,
+          "import_momentum": 1.157
+        },
         "rice": {
-          "consumption": 17800.0,
-          "ending_stocks": 2998.0,
-          "exports": 0.0,
-          "imports": 6000.0,
           "production": 12100.0,
+          "imports": 6000.0,
+          "exports": 0.0,
+          "ending_stocks": 2998.0,
+          "consumption": 17800.0,
           "stocks_to_use": 0.168,
           "import_dependence": 0.337,
           "market_year": 2026,
@@ -8644,27 +8659,12 @@
           "avg5_production": 12442.0,
           "production_vs_avg": 0.973
         },
-        "wheat": {
-          "imports": 7300.0,
-          "production": 0.0,
-          "consumption": 7350.0,
-          "ending_stocks": 1030.0,
-          "exports": 20.0,
-          "stocks_to_use": 0.14,
-          "import_dependence": 0.993,
-          "market_year": 2026,
-          "begin_stu": 0.149,
-          "avg5_stu": 0.158,
-          "avg5_imports": 6740.4,
-          "prev_imports": 7800.0,
-          "import_momentum": 1.157
-        },
         "corn": {
           "production": 7850.0,
           "imports": 3000.0,
-          "consumption": 10900.0,
-          "ending_stocks": 334.0,
           "exports": 0.0,
+          "ending_stocks": 334.0,
+          "consumption": 10900.0,
           "stocks_to_use": 0.031,
           "import_dependence": 0.275,
           "market_year": 2026,
@@ -8719,11 +8719,11 @@
       "ipc": null,
       "psd": {
         "wheat": {
-          "consumption": 3250.0,
-          "ending_stocks": 319.0,
-          "exports": 20.0,
-          "imports": 1450.0,
           "production": 1850.0,
+          "imports": 1450.0,
+          "exports": 20.0,
+          "ending_stocks": 319.0,
+          "consumption": 3250.0,
           "stocks_to_use": 0.098,
           "import_dependence": 0.446,
           "market_year": 2026,
@@ -8737,10 +8737,10 @@
         },
         "rice": {
           "production": 10.0,
-          "consumption": 70.0,
-          "ending_stocks": 5.0,
-          "exports": 0.0,
           "imports": 60.0,
+          "exports": 0.0,
+          "ending_stocks": 5.0,
+          "consumption": 70.0,
           "stocks_to_use": 0.071,
           "import_dependence": 0.857,
           "market_year": 2026,
@@ -8751,11 +8751,11 @@
           "import_momentum": 1.056
         },
         "corn": {
-          "consumption": 335.0,
-          "ending_stocks": 34.0,
-          "exports": 0.0,
-          "imports": 50.0,
           "production": 290.0,
+          "imports": 50.0,
+          "exports": 0.0,
+          "ending_stocks": 34.0,
+          "consumption": 335.0,
           "stocks_to_use": 0.101,
           "import_dependence": 0.149,
           "market_year": 2026,
@@ -8816,10 +8816,10 @@
       },
       "psd": {
         "corn": {
-          "ending_stocks": 57.0,
-          "exports": 0.0,
-          "imports": 150.0,
           "production": 1650.0,
+          "imports": 150.0,
+          "exports": 0.0,
+          "ending_stocks": 57.0,
           "consumption": 1785.0,
           "stocks_to_use": 0.032,
           "import_dependence": 0.084,
@@ -8833,11 +8833,11 @@
           "production_vs_avg": 1.106
         },
         "rice": {
-          "exports": 50.0,
-          "imports": 50.0,
           "production": 1100.0,
-          "consumption": 1150.0,
+          "imports": 50.0,
+          "exports": 50.0,
           "ending_stocks": 214.0,
+          "consumption": 1150.0,
           "stocks_to_use": 0.186,
           "import_dependence": 0.043,
           "market_year": 2026,
@@ -8850,11 +8850,11 @@
           "production_vs_avg": 1.036
         },
         "wheat": {
-          "ending_stocks": 283.0,
-          "exports": 5.0,
-          "imports": 2300.0,
-          "production": 9.0,
           "consumption": 2325.0,
+          "production": 9.0,
+          "imports": 2300.0,
+          "exports": 5.0,
+          "ending_stocks": 283.0,
           "stocks_to_use": 0.122,
           "import_dependence": 0.989,
           "market_year": 2026,
@@ -8914,11 +8914,11 @@
       },
       "psd": {
         "rice": {
-          "consumption": 2400.0,
-          "ending_stocks": 158.0,
-          "exports": 0.0,
-          "imports": 425.0,
           "production": 1950.0,
+          "imports": 425.0,
+          "exports": 0.0,
+          "ending_stocks": 158.0,
+          "consumption": 2400.0,
           "stocks_to_use": 0.066,
           "import_dependence": 0.177,
           "market_year": 2026,
@@ -8930,26 +8930,11 @@
           "avg5_production": 1823.0,
           "production_vs_avg": 1.07
         },
-        "wheat": {
-          "consumption": 465.0,
-          "ending_stocks": 42.0,
-          "exports": 0.0,
-          "imports": 425.0,
-          "production": 30.0,
-          "stocks_to_use": 0.09,
-          "import_dependence": 0.914,
-          "market_year": 2026,
-          "begin_stu": 0.116,
-          "avg5_stu": 0.137,
-          "avg5_imports": 373.2,
-          "prev_imports": 449.0,
-          "import_momentum": 1.203
-        },
         "corn": {
-          "ending_stocks": 417.0,
-          "exports": 10.0,
-          "imports": 10.0,
           "production": 3800.0,
+          "imports": 10.0,
+          "exports": 10.0,
+          "ending_stocks": 417.0,
           "consumption": 3900.0,
           "stocks_to_use": 0.107,
           "import_dependence": 0.003,
@@ -8961,6 +8946,21 @@
           "import_momentum": 1.429,
           "avg5_production": 3769.6,
           "production_vs_avg": 1.008
+        },
+        "wheat": {
+          "production": 30.0,
+          "imports": 425.0,
+          "exports": 0.0,
+          "ending_stocks": 42.0,
+          "consumption": 465.0,
+          "stocks_to_use": 0.09,
+          "import_dependence": 0.914,
+          "market_year": 2026,
+          "begin_stu": 0.116,
+          "avg5_stu": 0.137,
+          "avg5_imports": 373.2,
+          "prev_imports": 449.0,
+          "import_momentum": 1.203
         }
       },
       "fx_rate": 612.24897,
@@ -9012,11 +9012,11 @@
       },
       "psd": {
         "wheat": {
-          "ending_stocks": 10.0,
           "exports": 0.0,
-          "imports": 100.0,
+          "ending_stocks": 10.0,
           "consumption": 110.0,
           "production": 1.0,
+          "imports": 100.0,
           "stocks_to_use": 0.091,
           "import_dependence": 0.909,
           "market_year": 2026,
@@ -9026,21 +9026,12 @@
           "prev_imports": 125.0,
           "import_momentum": 1.26
         },
-        "rice": {
-          "consumption": 0.0,
-          "ending_stocks": 0.0,
-          "exports": 0.0,
-          "imports": 0.0,
-          "production": 0.0,
-          "market_year": 2026,
-          "avg5_imports": 0.0
-        },
         "corn": {
           "production": 3300.0,
-          "consumption": 3250.0,
-          "ending_stocks": 200.0,
-          "exports": 25.0,
           "imports": 50.0,
+          "exports": 25.0,
+          "ending_stocks": 200.0,
+          "consumption": 3250.0,
           "stocks_to_use": 0.062,
           "import_dependence": 0.015,
           "market_year": 2026,
@@ -9053,6 +9044,15 @@
           "exports_vs_avg": 0.278,
           "avg5_production": 3476.0,
           "production_vs_avg": 0.949
+        },
+        "rice": {
+          "production": 0.0,
+          "imports": 0.0,
+          "exports": 0.0,
+          "ending_stocks": 0.0,
+          "consumption": 0.0,
+          "market_year": 2026,
+          "avg5_imports": 0.0
         }
       },
       "fx_rate": 1740.745835,
@@ -9091,11 +9091,11 @@
       "ipc": null,
       "psd": {
         "corn": {
-          "consumption": 14400.0,
-          "ending_stocks": 1066.0,
-          "exports": 5.0,
-          "imports": 1000.0,
           "production": 13500.0,
+          "imports": 1000.0,
+          "exports": 5.0,
+          "ending_stocks": 1066.0,
+          "consumption": 14400.0,
           "stocks_to_use": 0.074,
           "import_dependence": 0.069,
           "market_year": 2026,
@@ -9110,9 +9110,9 @@
           "production_vs_avg": 1.055
         },
         "rice": {
-          "exports": 0.0,
-          "imports": 500.0,
           "production": 33600.0,
+          "imports": 500.0,
+          "exports": 0.0,
           "ending_stocks": 3575.0,
           "consumption": 35000.0,
           "stocks_to_use": 0.102,
@@ -9127,11 +9127,11 @@
           "production_vs_avg": 0.993
         },
         "wheat": {
-          "consumption": 12700.0,
-          "ending_stocks": 1208.0,
-          "exports": 450.0,
-          "imports": 12500.0,
           "production": 0.0,
+          "imports": 12500.0,
+          "exports": 450.0,
+          "ending_stocks": 1208.0,
+          "consumption": 12700.0,
           "stocks_to_use": 0.095,
           "import_dependence": 0.984,
           "market_year": 2026,
@@ -9186,10 +9186,10 @@
       "ipc": null,
       "psd": {
         "rice": {
-          "ending_stocks": 1205.0,
-          "exports": 2100.0,
-          "imports": 5.0,
           "production": 11000.0,
+          "imports": 5.0,
+          "exports": 2100.0,
+          "ending_stocks": 1205.0,
           "consumption": 9100.0,
           "stocks_to_use": 0.132,
           "import_dependence": 0.001,
@@ -9205,11 +9205,11 @@
           "production_vs_avg": 0.911
         },
         "wheat": {
-          "consumption": 500.0,
+          "exports": 0.0,
           "ending_stocks": 51.0,
+          "consumption": 500.0,
           "production": 70.0,
           "imports": 400.0,
-          "exports": 0.0,
           "stocks_to_use": 0.102,
           "import_dependence": 0.8,
           "market_year": 2026,
@@ -9222,11 +9222,11 @@
           "production_vs_avg": 0.921
         },
         "corn": {
-          "consumption": 150.0,
-          "exports": 2400.0,
-          "imports": 10.0,
-          "ending_stocks": 164.0,
           "production": 2500.0,
+          "imports": 10.0,
+          "exports": 2400.0,
+          "ending_stocks": 164.0,
+          "consumption": 150.0,
           "stocks_to_use": 1.093,
           "import_dependence": 0.067,
           "market_year": 2026,
@@ -9283,11 +9283,11 @@
       "ipc": null,
       "psd": {
         "wheat": {
-          "production": 300.0,
-          "imports": 450.0,
           "exports": 0.0,
           "ending_stocks": 142.0,
           "consumption": 775.0,
+          "imports": 450.0,
+          "production": 300.0,
           "stocks_to_use": 0.183,
           "import_dependence": 0.581,
           "market_year": 2026,
@@ -9302,9 +9302,9 @@
         "corn": {
           "production": 1800.0,
           "imports": 700.0,
-          "consumption": 2450.0,
-          "ending_stocks": 563.0,
           "exports": 0.0,
+          "ending_stocks": 563.0,
+          "consumption": 2450.0,
           "stocks_to_use": 0.23,
           "import_dependence": 0.286,
           "market_year": 2026,
@@ -9359,10 +9359,10 @@
       "ipc": null,
       "psd": {
         "corn": {
-          "ending_stocks": 260.0,
-          "exports": 0.0,
-          "imports": 5000.0,
           "production": 12.0,
+          "imports": 5000.0,
+          "exports": 0.0,
+          "ending_stocks": 260.0,
           "consumption": 5000.0,
           "stocks_to_use": 0.052,
           "import_dependence": 1.0,
@@ -9373,12 +9373,27 @@
           "prev_imports": 5779.0,
           "import_momentum": 1.297
         },
-        "wheat": {
-          "consumption": 12575.0,
-          "ending_stocks": 5156.0,
+        "rice": {
+          "production": 0.0,
+          "imports": 120.0,
           "exports": 0.0,
-          "imports": 8300.0,
+          "ending_stocks": 0.0,
+          "consumption": 120.0,
+          "stocks_to_use": 0.0,
+          "import_dependence": 1.0,
+          "market_year": 2026,
+          "begin_stu": 0.0,
+          "avg5_stu": 0.0,
+          "avg5_imports": 184.8,
+          "prev_imports": 153.0,
+          "import_momentum": 0.828
+        },
+        "wheat": {
           "production": 4100.0,
+          "imports": 8300.0,
+          "exports": 0.0,
+          "ending_stocks": 5156.0,
+          "consumption": 12575.0,
           "stocks_to_use": 0.41,
           "import_dependence": 0.66,
           "market_year": 2026,
@@ -9389,21 +9404,6 @@
           "import_momentum": 0.978,
           "avg5_production": 3000.0,
           "production_vs_avg": 1.367
-        },
-        "rice": {
-          "consumption": 120.0,
-          "ending_stocks": 0.0,
-          "exports": 0.0,
-          "imports": 120.0,
-          "production": 0.0,
-          "stocks_to_use": 0.0,
-          "import_dependence": 1.0,
-          "market_year": 2026,
-          "begin_stu": 0.0,
-          "avg5_stu": 0.0,
-          "avg5_imports": 184.8,
-          "prev_imports": 153.0,
-          "import_momentum": 0.828
         }
       },
       "fx_rate": 139.866253,
@@ -9449,10 +9449,10 @@
       "psd": {
         "wheat": {
           "production": 170.0,
-          "consumption": 620.0,
-          "ending_stocks": 133.0,
-          "exports": 0.0,
           "imports": 410.0,
+          "exports": 0.0,
+          "ending_stocks": 133.0,
+          "consumption": 620.0,
           "stocks_to_use": 0.215,
           "import_dependence": 0.661,
           "market_year": 2026,
@@ -9513,11 +9513,11 @@
       },
       "psd": {
         "corn": {
-          "imports": 75.0,
           "production": 3300.0,
-          "consumption": 3700.0,
-          "ending_stocks": 645.0,
+          "imports": 75.0,
           "exports": 0.0,
+          "ending_stocks": 645.0,
+          "consumption": 3700.0,
           "stocks_to_use": 0.174,
           "import_dependence": 0.02,
           "market_year": 2026,
@@ -9529,11 +9529,26 @@
           "avg5_production": 3458.4,
           "production_vs_avg": 0.954
         },
+        "wheat": {
+          "production": 0.0,
+          "imports": 1050.0,
+          "exports": 10.0,
+          "ending_stocks": 259.0,
+          "consumption": 1165.0,
+          "stocks_to_use": 0.222,
+          "import_dependence": 0.901,
+          "market_year": 2026,
+          "begin_stu": 0.352,
+          "avg5_stu": 0.312,
+          "avg5_imports": 978.8,
+          "prev_imports": 1225.0,
+          "import_momentum": 1.252
+        },
         "rice": {
-          "imports": 900.0,
           "production": 932.0,
-          "ending_stocks": 300.0,
+          "imports": 900.0,
           "exports": 0.0,
+          "ending_stocks": 300.0,
           "consumption": 2000.0,
           "stocks_to_use": 0.15,
           "import_dependence": 0.45,
@@ -9545,21 +9560,6 @@
           "import_momentum": 1.157,
           "avg5_production": 882.4,
           "production_vs_avg": 1.056
-        },
-        "wheat": {
-          "imports": 1050.0,
-          "consumption": 1165.0,
-          "ending_stocks": 259.0,
-          "exports": 10.0,
-          "production": 0.0,
-          "stocks_to_use": 0.222,
-          "import_dependence": 0.901,
-          "market_year": 2026,
-          "begin_stu": 0.352,
-          "avg5_stu": 0.312,
-          "avg5_imports": 978.8,
-          "prev_imports": 1225.0,
-          "import_momentum": 1.252
         }
       },
       "fx_rate": 12.020953,
@@ -9605,11 +9605,11 @@
       "ipc": null,
       "psd": {
         "wheat": {
-          "consumption": 8275.0,
-          "ending_stocks": 2284.0,
-          "exports": 9500.0,
-          "imports": 1500.0,
           "production": 15800.0,
+          "imports": 1500.0,
+          "exports": 9500.0,
+          "ending_stocks": 2284.0,
+          "consumption": 8275.0,
           "stocks_to_use": 0.276,
           "import_dependence": 0.181,
           "market_year": 2026,
@@ -9623,31 +9623,12 @@
           "avg5_production": 15646.4,
           "production_vs_avg": 1.01
         },
-        "rice": {
-          "consumption": 450.0,
-          "ending_stocks": 0.0,
-          "exports": 130.0,
-          "imports": 310.0,
-          "production": 270.0,
-          "stocks_to_use": 0.0,
-          "import_dependence": 0.689,
-          "market_year": 2026,
-          "begin_stu": 0.0,
-          "avg5_stu": 0.0,
-          "avg5_imports": 221.6,
-          "prev_imports": 290.0,
-          "import_momentum": 1.309,
-          "avg5_exports": 116.0,
-          "exports_vs_avg": 1.121,
-          "avg5_production": 320.0,
-          "production_vs_avg": 0.844
-        },
         "corn": {
-          "exports": 225.0,
-          "imports": 10.0,
-          "consumption": 1300.0,
-          "ending_stocks": 259.0,
           "production": 1650.0,
+          "imports": 10.0,
+          "exports": 225.0,
+          "ending_stocks": 259.0,
+          "consumption": 1300.0,
           "stocks_to_use": 0.199,
           "import_dependence": 0.008,
           "market_year": 2026,
@@ -9660,6 +9641,25 @@
           "exports_vs_avg": 1.647,
           "avg5_production": 1084.6,
           "production_vs_avg": 1.521
+        },
+        "rice": {
+          "production": 270.0,
+          "imports": 310.0,
+          "exports": 130.0,
+          "ending_stocks": 0.0,
+          "consumption": 450.0,
+          "stocks_to_use": 0.0,
+          "import_dependence": 0.689,
+          "market_year": 2026,
+          "begin_stu": 0.0,
+          "avg5_stu": 0.0,
+          "avg5_imports": 221.6,
+          "prev_imports": 290.0,
+          "import_momentum": 1.309,
+          "avg5_exports": 116.0,
+          "exports_vs_avg": 1.121,
+          "avg5_production": 320.0,
+          "production_vs_avg": 0.844
         }
       },
       "fx_rate": 463.573223,
@@ -9697,11 +9697,11 @@
       "ipc": null,
       "psd": {
         "wheat": {
-          "consumption": 4200.0,
-          "ending_stocks": 1029.0,
-          "exports": 0.0,
-          "imports": 800.0,
           "production": 3800.0,
+          "imports": 800.0,
+          "exports": 0.0,
+          "ending_stocks": 1029.0,
+          "consumption": 4200.0,
           "stocks_to_use": 0.245,
           "import_dependence": 0.19,
           "market_year": 2026,
@@ -9713,27 +9713,12 @@
           "avg5_production": 2137.4,
           "production_vs_avg": 1.778
         },
-        "rice": {
-          "ending_stocks": 56.0,
-          "exports": 0.0,
-          "imports": 170.0,
-          "production": 0.0,
-          "consumption": 155.0,
-          "stocks_to_use": 0.361,
-          "import_dependence": 1.097,
-          "market_year": 2026,
-          "begin_stu": 0.265,
-          "avg5_stu": 0.237,
-          "avg5_imports": 151.0,
-          "prev_imports": 160.0,
-          "import_momentum": 1.06
-        },
         "corn": {
           "ending_stocks": 96.0,
-          "exports": 0.0,
-          "imports": 300.0,
-          "production": 500.0,
           "consumption": 800.0,
+          "production": 500.0,
+          "imports": 300.0,
+          "exports": 0.0,
           "stocks_to_use": 0.12,
           "import_dependence": 0.375,
           "market_year": 2026,
@@ -9744,6 +9729,21 @@
           "import_momentum": 1.154,
           "avg5_production": 435.4,
           "production_vs_avg": 1.148
+        },
+        "rice": {
+          "production": 0.0,
+          "imports": 170.0,
+          "exports": 0.0,
+          "ending_stocks": 56.0,
+          "consumption": 155.0,
+          "stocks_to_use": 0.361,
+          "import_dependence": 1.097,
+          "market_year": 2026,
+          "begin_stu": 0.265,
+          "avg5_stu": 0.237,
+          "avg5_imports": 151.0,
+          "prev_imports": 160.0,
+          "import_momentum": 1.06
         }
       },
       "fx_rate": 121.43604,
@@ -9787,30 +9787,11 @@
       "income": "UMC",
       "ipc": null,
       "psd": {
-        "corn": {
-          "exports": 600.0,
-          "imports": 3500.0,
-          "production": 7100.0,
-          "consumption": 10200.0,
-          "ending_stocks": 1132.0,
-          "stocks_to_use": 0.111,
-          "import_dependence": 0.343,
-          "market_year": 2026,
-          "begin_stu": 0.101,
-          "avg5_stu": 0.09,
-          "avg5_imports": 4213.8,
-          "prev_imports": 6015.0,
-          "import_momentum": 1.427,
-          "avg5_exports": 896.6,
-          "exports_vs_avg": 0.669,
-          "avg5_production": 7280.0,
-          "production_vs_avg": 0.975
-        },
         "wheat": {
+          "imports": 3000.0,
+          "exports": 6000.0,
           "ending_stocks": 4773.0,
           "consumption": 18750.0,
-          "exports": 6000.0,
-          "imports": 3000.0,
           "production": 23500.0,
           "stocks_to_use": 0.255,
           "import_dependence": 0.16,
@@ -9826,11 +9807,11 @@
           "production_vs_avg": 1.305
         },
         "rice": {
-          "exports": 250.0,
-          "imports": 450.0,
-          "consumption": 815.0,
-          "ending_stocks": 201.0,
           "production": 580.0,
+          "imports": 450.0,
+          "exports": 250.0,
+          "ending_stocks": 201.0,
+          "consumption": 815.0,
           "stocks_to_use": 0.247,
           "import_dependence": 0.552,
           "market_year": 2026,
@@ -9843,6 +9824,25 @@
           "exports_vs_avg": 1.006,
           "avg5_production": 565.2,
           "production_vs_avg": 1.026
+        },
+        "corn": {
+          "production": 7100.0,
+          "imports": 3500.0,
+          "exports": 600.0,
+          "ending_stocks": 1132.0,
+          "consumption": 10200.0,
+          "stocks_to_use": 0.111,
+          "import_dependence": 0.343,
+          "market_year": 2026,
+          "begin_stu": 0.101,
+          "avg5_stu": 0.09,
+          "avg5_imports": 4213.8,
+          "prev_imports": 6015.0,
+          "import_momentum": 1.427,
+          "avg5_exports": 896.6,
+          "exports_vs_avg": 0.669,
+          "avg5_production": 7280.0,
+          "production_vs_avg": 0.975
         }
       },
       "fx_rate": 51.387427,
@@ -9886,29 +9886,12 @@
       "income": "UMC",
       "ipc": null,
       "psd": {
-        "rice": {
-          "production": 225.0,
-          "consumption": 2150.0,
-          "ending_stocks": 270.0,
-          "exports": 0.0,
-          "imports": 1900.0,
-          "stocks_to_use": 0.126,
-          "import_dependence": 0.884,
-          "market_year": 2026,
-          "begin_stu": 0.134,
-          "avg5_stu": 0.251,
-          "avg5_imports": 1955.8,
-          "prev_imports": 1600.0,
-          "import_momentum": 0.818,
-          "avg5_production": 162.2,
-          "production_vs_avg": 1.387
-        },
         "corn": {
-          "exports": 0.0,
-          "imports": 1300.0,
           "production": 500.0,
-          "consumption": 1850.0,
+          "imports": 1300.0,
+          "exports": 0.0,
           "ending_stocks": 69.0,
+          "consumption": 1850.0,
           "stocks_to_use": 0.037,
           "import_dependence": 0.703,
           "market_year": 2026,
@@ -9920,12 +9903,29 @@
           "avg5_production": 476.0,
           "production_vs_avg": 1.05
         },
-        "wheat": {
-          "consumption": 8000.0,
-          "ending_stocks": 1839.0,
+        "rice": {
+          "production": 225.0,
+          "imports": 1900.0,
           "exports": 0.0,
-          "imports": 1700.0,
+          "ending_stocks": 270.0,
+          "consumption": 2150.0,
+          "stocks_to_use": 0.126,
+          "import_dependence": 0.884,
+          "market_year": 2026,
+          "begin_stu": 0.134,
+          "avg5_stu": 0.251,
+          "avg5_imports": 1955.8,
+          "prev_imports": 1600.0,
+          "import_momentum": 0.818,
+          "avg5_production": 162.2,
+          "production_vs_avg": 1.387
+        },
+        "wheat": {
           "production": 5800.0,
+          "imports": 1700.0,
+          "exports": 0.0,
+          "ending_stocks": 1839.0,
+          "consumption": 8000.0,
           "stocks_to_use": 0.23,
           "import_dependence": 0.212,
           "market_year": 2026,
@@ -9980,11 +9980,11 @@
       "ipc": null,
       "psd": {
         "rice": {
-          "consumption": 7300.0,
-          "ending_stocks": 671.0,
           "exports": 1400.0,
-          "imports": 950.0,
+          "ending_stocks": 671.0,
+          "consumption": 7300.0,
           "production": 7400.0,
+          "imports": 950.0,
           "stocks_to_use": 0.092,
           "import_dependence": 0.13,
           "market_year": 2026,
@@ -9999,11 +9999,11 @@
           "production_vs_avg": 0.985
         },
         "wheat": {
-          "consumption": 12500.0,
-          "ending_stocks": 1526.0,
-          "exports": 1700.0,
-          "imports": 8000.0,
           "production": 5000.0,
+          "imports": 8000.0,
+          "exports": 1700.0,
+          "ending_stocks": 1526.0,
+          "consumption": 12500.0,
           "stocks_to_use": 0.122,
           "import_dependence": 0.64,
           "market_year": 2026,
@@ -10018,11 +10018,11 @@
           "production_vs_avg": 0.594
         },
         "corn": {
-          "imports": 1800.0,
-          "production": 141000.0,
-          "consumption": 104000.0,
-          "ending_stocks": 11104.0,
           "exports": 43000.0,
+          "ending_stocks": 11104.0,
+          "consumption": 104000.0,
+          "production": 141000.0,
+          "imports": 1800.0,
           "stocks_to_use": 0.107,
           "import_dependence": 0.017,
           "market_year": 2026,
@@ -10079,11 +10079,11 @@
       "ipc": null,
       "psd": {
         "rice": {
-          "consumption": 265.0,
-          "ending_stocks": 22.0,
-          "exports": 0.0,
-          "imports": 265.0,
           "production": 0.0,
+          "imports": 265.0,
+          "exports": 0.0,
+          "ending_stocks": 22.0,
+          "consumption": 265.0,
           "stocks_to_use": 0.083,
           "import_dependence": 1.0,
           "market_year": 2026,
@@ -10093,27 +10093,12 @@
           "prev_imports": 260.0,
           "import_momentum": 1.06
         },
-        "corn": {
-          "exports": 0.0,
-          "imports": 1100.0,
-          "production": 11.0,
-          "consumption": 1110.0,
-          "ending_stocks": 17.0,
-          "stocks_to_use": 0.015,
-          "import_dependence": 0.991,
-          "market_year": 2026,
-          "begin_stu": 0.014,
-          "avg5_stu": 0.051,
-          "avg5_imports": 807.4,
-          "prev_imports": 1100.0,
-          "import_momentum": 1.362
-        },
         "wheat": {
-          "imports": 1100.0,
-          "production": 80.0,
-          "consumption": 1095.0,
           "ending_stocks": 823.0,
+          "consumption": 1095.0,
           "exports": 50.0,
+          "production": 80.0,
+          "imports": 1100.0,
           "stocks_to_use": 0.752,
           "import_dependence": 1.005,
           "market_year": 2026,
@@ -10124,6 +10109,21 @@
           "import_momentum": 0.967,
           "avg5_exports": 73.6,
           "exports_vs_avg": 0.679
+        },
+        "corn": {
+          "production": 11.0,
+          "imports": 1100.0,
+          "exports": 0.0,
+          "ending_stocks": 17.0,
+          "consumption": 1110.0,
+          "stocks_to_use": 0.015,
+          "import_dependence": 0.991,
+          "market_year": 2026,
+          "begin_stu": 0.014,
+          "avg5_stu": 0.051,
+          "avg5_imports": 807.4,
+          "prev_imports": 1100.0,
+          "import_momentum": 1.362
         }
       },
       "fx_rate": 0.709,
@@ -10168,11 +10168,11 @@
       "ipc": null,
       "psd": {
         "corn": {
-          "consumption": 1400.0,
-          "ending_stocks": 130.0,
-          "exports": 10.0,
-          "imports": 1450.0,
           "production": 0.0,
+          "imports": 1450.0,
+          "exports": 10.0,
+          "ending_stocks": 130.0,
+          "consumption": 1400.0,
           "stocks_to_use": 0.093,
           "import_dependence": 1.036,
           "market_year": 2026,
@@ -10183,10 +10183,10 @@
           "import_momentum": 1.093
         },
         "rice": {
-          "ending_stocks": 37.0,
-          "exports": 0.0,
-          "imports": 190.0,
           "production": 0.0,
+          "imports": 190.0,
+          "exports": 0.0,
+          "ending_stocks": 37.0,
           "consumption": 175.0,
           "stocks_to_use": 0.211,
           "import_dependence": 1.086,
@@ -10199,10 +10199,10 @@
         },
         "wheat": {
           "exports": 6.0,
-          "imports": 2400.0,
-          "production": 60.0,
-          "consumption": 2525.0,
           "ending_stocks": 598.0,
+          "consumption": 2525.0,
+          "production": 60.0,
+          "imports": 2400.0,
           "stocks_to_use": 0.237,
           "import_dependence": 0.95,
           "market_year": 2026,
@@ -10289,9 +10289,9 @@
       "ipc": null,
       "psd": {
         "rice": {
-          "exports": 10.0,
-          "imports": 200.0,
           "production": 3350.0,
+          "imports": 200.0,
+          "exports": 10.0,
           "ending_stocks": 880.0,
           "consumption": 3550.0,
           "stocks_to_use": 0.248,
@@ -10306,10 +10306,10 @@
           "production_vs_avg": 1.077
         },
         "wheat": {
-          "ending_stocks": 127.0,
-          "exports": 90.0,
-          "imports": 1300.0,
           "production": 0.0,
+          "imports": 1300.0,
+          "exports": 90.0,
+          "ending_stocks": 127.0,
           "consumption": 1250.0,
           "stocks_to_use": 0.102,
           "import_dependence": 1.04,
@@ -10323,11 +10323,11 @@
           "exports_vs_avg": 0.972
         },
         "corn": {
-          "exports": 0.0,
-          "imports": 250.0,
-          "production": 300.0,
           "ending_stocks": 38.0,
           "consumption": 550.0,
+          "production": 300.0,
+          "imports": 250.0,
+          "exports": 0.0,
           "stocks_to_use": 0.069,
           "import_dependence": 0.455,
           "market_year": 2026,
@@ -10382,11 +10382,11 @@
       "ipc": null,
       "psd": {
         "rice": {
-          "exports": 0.0,
-          "imports": 110.0,
           "production": 0.0,
-          "consumption": 110.0,
+          "imports": 110.0,
+          "exports": 0.0,
           "ending_stocks": 22.0,
+          "consumption": 110.0,
           "stocks_to_use": 0.2,
           "import_dependence": 1.0,
           "market_year": 2026,
@@ -10397,11 +10397,11 @@
           "import_momentum": 1.082
         },
         "corn": {
-          "consumption": 360.0,
-          "ending_stocks": 31.0,
-          "exports": 0.0,
-          "imports": 200.0,
           "production": 160.0,
+          "imports": 200.0,
+          "exports": 0.0,
+          "ending_stocks": 31.0,
+          "consumption": 360.0,
           "stocks_to_use": 0.086,
           "import_dependence": 0.556,
           "market_year": 2026,
@@ -10414,11 +10414,11 @@
           "production_vs_avg": 1.099
         },
         "wheat": {
-          "consumption": 1090.0,
-          "ending_stocks": 122.0,
-          "exports": 30.0,
-          "imports": 550.0,
           "production": 500.0,
+          "imports": 550.0,
+          "exports": 30.0,
+          "ending_stocks": 122.0,
+          "consumption": 1090.0,
           "stocks_to_use": 0.112,
           "import_dependence": 0.505,
           "market_year": 2026,
@@ -10472,12 +10472,29 @@
       "income": "UMC",
       "ipc": null,
       "psd": {
+        "corn": {
+          "exports": 50.0,
+          "ending_stocks": 200.0,
+          "consumption": 7200.0,
+          "production": 5300.0,
+          "imports": 1800.0,
+          "stocks_to_use": 0.028,
+          "import_dependence": 0.25,
+          "market_year": 2026,
+          "begin_stu": 0.052,
+          "avg5_stu": 0.068,
+          "avg5_imports": 1501.6,
+          "prev_imports": 1248.0,
+          "import_momentum": 0.831,
+          "avg5_production": 5330.0,
+          "production_vs_avg": 0.994
+        },
         "rice": {
           "production": 20300.0,
-          "consumption": 13000.0,
-          "ending_stocks": 3947.0,
-          "exports": 7300.0,
           "imports": 50.0,
+          "exports": 7300.0,
+          "ending_stocks": 3947.0,
+          "consumption": 13000.0,
           "stocks_to_use": 0.304,
           "import_dependence": 0.004,
           "market_year": 2026,
@@ -10491,29 +10508,12 @@
           "avg5_production": 20466.0,
           "production_vs_avg": 0.992
         },
-        "corn": {
-          "production": 5300.0,
-          "imports": 1800.0,
-          "consumption": 7200.0,
-          "ending_stocks": 200.0,
-          "exports": 50.0,
-          "stocks_to_use": 0.028,
-          "import_dependence": 0.25,
-          "market_year": 2026,
-          "begin_stu": 0.052,
-          "avg5_stu": 0.068,
-          "avg5_imports": 1501.6,
-          "prev_imports": 1248.0,
-          "import_momentum": 0.831,
-          "avg5_production": 5330.0,
-          "production_vs_avg": 0.994
-        },
         "wheat": {
-          "ending_stocks": 462.0,
-          "exports": 350.0,
-          "imports": 3500.0,
-          "consumption": 3400.0,
           "production": 0.0,
+          "imports": 3500.0,
+          "exports": 350.0,
+          "ending_stocks": 462.0,
+          "consumption": 3400.0,
           "stocks_to_use": 0.136,
           "import_dependence": 1.029,
           "market_year": 2026,
@@ -10574,11 +10574,11 @@
       },
       "psd": {
         "rice": {
-          "imports": 0.0,
           "production": 0.0,
-          "consumption": 0.0,
-          "ending_stocks": 0.0,
+          "imports": 0.0,
           "exports": 0.0,
+          "ending_stocks": 0.0,
+          "consumption": 0.0,
           "market_year": 2026,
           "avg5_imports": 0.0
         }
@@ -10613,10 +10613,10 @@
       "psd": {
         "rice": {
           "production": 80.0,
-          "consumption": 295.0,
-          "ending_stocks": 66.0,
-          "exports": 0.0,
           "imports": 225.0,
+          "exports": 0.0,
+          "ending_stocks": 66.0,
+          "consumption": 295.0,
           "stocks_to_use": 0.224,
           "import_dependence": 0.763,
           "market_year": 2026,
@@ -10629,11 +10629,11 @@
           "production_vs_avg": 1.072
         },
         "corn": {
-          "consumption": 3380.0,
-          "exports": 15.0,
-          "imports": 2850.0,
           "production": 525.0,
+          "imports": 2850.0,
+          "exports": 15.0,
           "ending_stocks": 150.0,
+          "consumption": 3380.0,
           "stocks_to_use": 0.044,
           "import_dependence": 0.843,
           "market_year": 2026,
@@ -10647,10 +10647,10 @@
         },
         "wheat": {
           "production": 1150.0,
-          "consumption": 2550.0,
-          "ending_stocks": 253.0,
-          "exports": 5.0,
           "imports": 1400.0,
+          "exports": 5.0,
+          "ending_stocks": 253.0,
+          "consumption": 2550.0,
           "stocks_to_use": 0.099,
           "import_dependence": 0.549,
           "market_year": 2026,
@@ -10705,11 +10705,11 @@
       "ipc": null,
       "psd": {
         "corn": {
-          "imports": 1.0,
           "production": 0.0,
-          "consumption": 1.0,
-          "ending_stocks": 0.0,
+          "imports": 1.0,
           "exports": 0.0,
+          "ending_stocks": 0.0,
+          "consumption": 1.0,
           "stocks_to_use": 0.0,
           "import_dependence": 1.0,
           "market_year": 2026,
@@ -10720,11 +10720,11 @@
           "import_momentum": 0.25
         },
         "rice": {
-          "consumption": 525.0,
-          "ending_stocks": 0.0,
-          "exports": 0.0,
-          "imports": 525.0,
           "production": 0.0,
+          "imports": 525.0,
+          "exports": 0.0,
+          "ending_stocks": 0.0,
+          "consumption": 525.0,
           "stocks_to_use": 0.0,
           "import_dependence": 1.0,
           "market_year": 2026,
@@ -10736,10 +10736,10 @@
         },
         "wheat": {
           "production": 0.0,
-          "consumption": 250.0,
-          "ending_stocks": 39.0,
-          "exports": 120.0,
           "imports": 390.0,
+          "exports": 120.0,
+          "ending_stocks": 39.0,
+          "consumption": 250.0,
           "stocks_to_use": 0.156,
           "import_dependence": 1.56,
           "market_year": 2026,
@@ -10794,11 +10794,11 @@
       "ipc": null,
       "psd": {
         "wheat": {
-          "exports": 500.0,
           "production": 12000.0,
-          "consumption": 15300.0,
-          "ending_stocks": 2383.0,
           "imports": 3600.0,
+          "exports": 500.0,
+          "ending_stocks": 2383.0,
+          "consumption": 15300.0,
           "stocks_to_use": 0.156,
           "import_dependence": 0.235,
           "market_year": 2026,
@@ -10813,11 +10813,11 @@
           "production_vs_avg": 0.901
         },
         "rice": {
-          "consumption": 675.0,
-          "ending_stocks": 66.0,
-          "exports": 30.0,
-          "imports": 725.0,
           "production": 0.0,
+          "imports": 725.0,
+          "exports": 30.0,
+          "ending_stocks": 66.0,
+          "consumption": 675.0,
           "stocks_to_use": 0.098,
           "import_dependence": 1.074,
           "market_year": 2026,
@@ -10828,11 +10828,11 @@
           "import_momentum": 1.035
         },
         "corn": {
-          "imports": 2500.0,
-          "consumption": 2400.0,
-          "ending_stocks": 178.0,
-          "exports": 150.0,
           "production": 30.0,
+          "imports": 2500.0,
+          "exports": 150.0,
+          "ending_stocks": 178.0,
+          "consumption": 2400.0,
           "stocks_to_use": 0.074,
           "import_dependence": 1.042,
           "market_year": 2026,
@@ -10887,11 +10887,11 @@
       "ipc": null,
       "psd": {
         "corn": {
-          "imports": 1100.0,
           "production": 7.0,
-          "consumption": 1125.0,
-          "ending_stocks": 65.0,
+          "imports": 1100.0,
           "exports": 0.0,
+          "ending_stocks": 65.0,
+          "consumption": 1125.0,
           "stocks_to_use": 0.058,
           "import_dependence": 0.978,
           "market_year": 2026,
@@ -10902,11 +10902,11 @@
           "import_momentum": 1.131
         },
         "rice": {
-          "exports": 25.0,
-          "imports": 260.0,
           "production": 35.0,
-          "consumption": 270.0,
+          "imports": 260.0,
+          "exports": 25.0,
           "ending_stocks": 56.0,
+          "consumption": 270.0,
           "stocks_to_use": 0.207,
           "import_dependence": 0.963,
           "market_year": 2026,
@@ -10919,11 +10919,11 @@
           "production_vs_avg": 0.597
         },
         "wheat": {
-          "consumption": 265.0,
-          "ending_stocks": 53.0,
-          "exports": 30.0,
-          "imports": 305.0,
           "production": 0.0,
+          "imports": 305.0,
+          "exports": 30.0,
+          "ending_stocks": 53.0,
+          "consumption": 265.0,
           "stocks_to_use": 0.2,
           "import_dependence": 1.151,
           "market_year": 2026,
@@ -10976,11 +10976,11 @@
       "ipc": null,
       "psd": {
         "corn": {
-          "consumption": 30.0,
-          "ending_stocks": 0.0,
-          "exports": 0.0,
-          "imports": 30.0,
           "production": 0.0,
+          "imports": 30.0,
+          "exports": 0.0,
+          "ending_stocks": 0.0,
+          "consumption": 30.0,
           "stocks_to_use": 0.0,
           "import_dependence": 1.0,
           "market_year": 2026,
@@ -10991,11 +10991,11 @@
           "import_momentum": 0.973
         },
         "rice": {
-          "imports": 300.0,
           "production": 0.0,
-          "consumption": 300.0,
-          "ending_stocks": 0.0,
+          "imports": 300.0,
           "exports": 0.0,
+          "ending_stocks": 0.0,
+          "consumption": 300.0,
           "stocks_to_use": 0.0,
           "import_dependence": 1.0,
           "market_year": 2026,
@@ -11006,10 +11006,10 @@
           "import_momentum": 1.033
         },
         "wheat": {
-          "ending_stocks": 0.0,
-          "exports": 40.0,
-          "imports": 410.0,
           "production": 0.0,
+          "imports": 410.0,
+          "exports": 40.0,
+          "ending_stocks": 0.0,
           "consumption": 370.0,
           "stocks_to_use": 0.0,
           "import_dependence": 1.108,
@@ -11062,27 +11062,12 @@
       "income": "HIC",
       "ipc": null,
       "psd": {
-        "rice": {
-          "consumption": 220.0,
-          "ending_stocks": 0.0,
-          "exports": 0.0,
-          "imports": 220.0,
-          "production": 0.0,
-          "stocks_to_use": 0.0,
-          "import_dependence": 1.0,
-          "market_year": 2026,
-          "begin_stu": 0.0,
-          "avg5_stu": 0.0,
-          "avg5_imports": 219.2,
-          "prev_imports": 225.0,
-          "import_momentum": 1.026
-        },
         "corn": {
-          "imports": 125.0,
           "production": 0.0,
-          "consumption": 125.0,
-          "ending_stocks": 10.0,
+          "imports": 125.0,
           "exports": 0.0,
+          "ending_stocks": 10.0,
+          "consumption": 125.0,
           "stocks_to_use": 0.08,
           "import_dependence": 1.0,
           "market_year": 2026,
@@ -11092,12 +11077,27 @@
           "prev_imports": 152.0,
           "import_momentum": 0.997
         },
-        "wheat": {
-          "consumption": 450.0,
-          "ending_stocks": 0.0,
-          "exports": 0.0,
-          "imports": 450.0,
+        "rice": {
           "production": 0.0,
+          "imports": 220.0,
+          "exports": 0.0,
+          "ending_stocks": 0.0,
+          "consumption": 220.0,
+          "stocks_to_use": 0.0,
+          "import_dependence": 1.0,
+          "market_year": 2026,
+          "begin_stu": 0.0,
+          "avg5_stu": 0.0,
+          "avg5_imports": 219.2,
+          "prev_imports": 225.0,
+          "import_momentum": 1.026
+        },
+        "wheat": {
+          "production": 0.0,
+          "imports": 450.0,
+          "exports": 0.0,
+          "ending_stocks": 0.0,
+          "consumption": 450.0,
           "stocks_to_use": 0.0,
           "import_dependence": 1.0,
           "market_year": 2026,
@@ -11149,29 +11149,12 @@
       "income": "HIC",
       "ipc": null,
       "psd": {
-        "wheat": {
-          "consumption": 1150.0,
-          "ending_stocks": 239.0,
-          "exports": 15.0,
-          "imports": 725.0,
-          "production": 430.0,
-          "stocks_to_use": 0.208,
-          "import_dependence": 0.63,
-          "market_year": 2026,
-          "begin_stu": 0.222,
-          "avg5_stu": 0.242,
-          "avg5_imports": 678.6,
-          "prev_imports": 699.0,
-          "import_momentum": 1.03,
-          "avg5_production": 429.2,
-          "production_vs_avg": 1.002
-        },
         "corn": {
-          "consumption": 275.0,
-          "exports": 1.0,
-          "imports": 50.0,
           "production": 225.0,
+          "imports": 50.0,
+          "exports": 1.0,
           "ending_stocks": 36.0,
+          "consumption": 275.0,
           "stocks_to_use": 0.131,
           "import_dependence": 0.182,
           "market_year": 2026,
@@ -11183,12 +11166,29 @@
           "avg5_production": 212.2,
           "production_vs_avg": 1.06
         },
+        "wheat": {
+          "production": 430.0,
+          "imports": 725.0,
+          "exports": 15.0,
+          "ending_stocks": 239.0,
+          "consumption": 1150.0,
+          "stocks_to_use": 0.208,
+          "import_dependence": 0.63,
+          "market_year": 2026,
+          "begin_stu": 0.222,
+          "avg5_stu": 0.242,
+          "avg5_imports": 678.6,
+          "prev_imports": 699.0,
+          "import_momentum": 1.03,
+          "avg5_production": 429.2,
+          "production_vs_avg": 1.002
+        },
         "rice": {
-          "consumption": 75.0,
-          "ending_stocks": 0.0,
-          "exports": 0.0,
-          "imports": 75.0,
           "production": 0.0,
+          "imports": 75.0,
+          "exports": 0.0,
+          "ending_stocks": 0.0,
+          "consumption": 75.0,
           "stocks_to_use": 0.0,
           "import_dependence": 1.0,
           "market_year": 2026,
@@ -11241,11 +11241,11 @@
       "ipc": null,
       "psd": {
         "corn": {
-          "exports": 0.0,
-          "imports": 100.0,
           "production": 0.0,
-          "consumption": 100.0,
+          "imports": 100.0,
+          "exports": 0.0,
           "ending_stocks": 0.0,
+          "consumption": 100.0,
           "stocks_to_use": 0.0,
           "import_dependence": 1.0,
           "market_year": 2026,
@@ -11256,11 +11256,11 @@
           "import_momentum": 0.968
         },
         "wheat": {
-          "exports": 0.0,
-          "imports": 450.0,
           "production": 420.0,
-          "consumption": 875.0,
+          "imports": 450.0,
+          "exports": 0.0,
           "ending_stocks": 272.0,
+          "consumption": 875.0,
           "stocks_to_use": 0.311,
           "import_dependence": 0.514,
           "market_year": 2026,
@@ -11314,31 +11314,12 @@
       "income": "HIC",
       "ipc": null,
       "psd": {
-        "rice": {
-          "ending_stocks": 315.0,
-          "exports": 125.0,
-          "imports": 115.0,
-          "consumption": 1050.0,
-          "production": 1050.0,
-          "stocks_to_use": 0.3,
-          "import_dependence": 0.11,
-          "market_year": 2026,
-          "begin_stu": 0.31,
-          "avg5_stu": 0.401,
-          "avg5_imports": 115.4,
-          "prev_imports": 115.0,
-          "import_momentum": 0.997,
-          "avg5_exports": 132.4,
-          "exports_vs_avg": 0.944,
-          "avg5_production": 1068.8,
-          "production_vs_avg": 0.982
-        },
         "corn": {
-          "ending_stocks": 357.0,
-          "imports": 4550.0,
-          "consumption": 4700.0,
-          "exports": 0.0,
           "production": 110.0,
+          "imports": 4550.0,
+          "exports": 0.0,
+          "ending_stocks": 357.0,
+          "consumption": 4700.0,
           "stocks_to_use": 0.076,
           "import_dependence": 0.968,
           "market_year": 2026,
@@ -11351,10 +11332,10 @@
           "production_vs_avg": 1.1
         },
         "wheat": {
-          "ending_stocks": 136.0,
-          "exports": 80.0,
-          "imports": 1390.0,
           "production": 2.0,
+          "imports": 1390.0,
+          "exports": 80.0,
+          "ending_stocks": 136.0,
           "consumption": 1300.0,
           "stocks_to_use": 0.105,
           "import_dependence": 1.069,
@@ -11366,6 +11347,25 @@
           "import_momentum": 0.971,
           "avg5_exports": 67.4,
           "exports_vs_avg": 1.187
+        },
+        "rice": {
+          "production": 1050.0,
+          "imports": 115.0,
+          "exports": 125.0,
+          "ending_stocks": 315.0,
+          "consumption": 1050.0,
+          "stocks_to_use": 0.3,
+          "import_dependence": 0.11,
+          "market_year": 2026,
+          "begin_stu": 0.31,
+          "avg5_stu": 0.401,
+          "avg5_imports": 115.4,
+          "prev_imports": 115.0,
+          "import_momentum": 0.997,
+          "avg5_exports": 132.4,
+          "exports_vs_avg": 0.944,
+          "avg5_production": 1068.8,
+          "production_vs_avg": 0.982
         }
       },
       "fx_rate": 33.085371,
@@ -11410,11 +11410,11 @@
       "ipc": null,
       "psd": {
         "corn": {
-          "imports": 15500.0,
           "production": 16.0,
-          "consumption": 15500.0,
-          "ending_stocks": 1362.0,
+          "imports": 15500.0,
           "exports": 0.0,
+          "ending_stocks": 1362.0,
+          "consumption": 15500.0,
           "stocks_to_use": 0.088,
           "import_dependence": 1.0,
           "market_year": 2026,
@@ -11425,11 +11425,11 @@
           "import_momentum": 1.026
         },
         "rice": {
-          "consumption": 7954.0,
-          "ending_stocks": 2437.0,
-          "exports": 80.0,
-          "imports": 700.0,
           "production": 7370.0,
+          "imports": 700.0,
+          "exports": 80.0,
+          "ending_stocks": 2437.0,
+          "consumption": 7954.0,
           "stocks_to_use": 0.306,
           "import_dependence": 0.088,
           "market_year": 2026,
@@ -11444,10 +11444,10 @@
           "production_vs_avg": 1.005
         },
         "wheat": {
-          "consumption": 6200.0,
           "ending_stocks": 1124.0,
-          "imports": 5550.0,
+          "consumption": 6200.0,
           "production": 1022.0,
+          "imports": 5550.0,
           "exports": 340.0,
           "stocks_to_use": 0.181,
           "import_dependence": 0.895,
@@ -11504,12 +11504,29 @@
       "income": "HIC",
       "ipc": null,
       "psd": {
+        "wheat": {
+          "production": 29.0,
+          "imports": 4700.0,
+          "exports": 700.0,
+          "ending_stocks": 1417.0,
+          "consumption": 4100.0,
+          "stocks_to_use": 0.346,
+          "import_dependence": 1.146,
+          "market_year": 2026,
+          "begin_stu": 0.354,
+          "avg5_stu": 0.393,
+          "avg5_imports": 4777.8,
+          "prev_imports": 4672.0,
+          "import_momentum": 0.978,
+          "avg5_exports": 532.4,
+          "exports_vs_avg": 1.315
+        },
         "rice": {
-          "exports": 175.0,
-          "imports": 408.0,
           "production": 3520.0,
-          "consumption": 3775.0,
+          "imports": 408.0,
+          "exports": 175.0,
           "ending_stocks": 580.0,
+          "consumption": 3775.0,
           "stocks_to_use": 0.154,
           "import_dependence": 0.108,
           "market_year": 2026,
@@ -11523,29 +11540,12 @@
           "avg5_production": 3694.4,
           "production_vs_avg": 0.953
         },
-        "wheat": {
-          "consumption": 4100.0,
-          "ending_stocks": 1417.0,
-          "imports": 4700.0,
-          "production": 29.0,
-          "exports": 700.0,
-          "stocks_to_use": 0.346,
-          "import_dependence": 1.146,
-          "market_year": 2026,
-          "begin_stu": 0.354,
-          "avg5_stu": 0.393,
-          "avg5_imports": 4777.8,
-          "prev_imports": 4672.0,
-          "import_momentum": 0.978,
-          "avg5_exports": 532.4,
-          "exports_vs_avg": 1.315
-        },
         "corn": {
-          "exports": 0.0,
-          "imports": 11300.0,
           "production": 94.0,
-          "consumption": 11500.0,
+          "imports": 11300.0,
+          "exports": 0.0,
           "ending_stocks": 1949.0,
+          "consumption": 11500.0,
           "stocks_to_use": 0.169,
           "import_dependence": 0.983,
           "market_year": 2026,
@@ -11600,10 +11600,10 @@
       "ipc": null,
       "psd": {
         "rice": {
-          "ending_stocks": 21.0,
-          "exports": 0.0,
-          "imports": 100.0,
           "production": 234.0,
+          "imports": 100.0,
+          "exports": 0.0,
+          "ending_stocks": 21.0,
           "consumption": 325.0,
           "stocks_to_use": 0.065,
           "import_dependence": 0.308,
@@ -11617,11 +11617,11 @@
           "production_vs_avg": 0.967
         },
         "corn": {
-          "ending_stocks": 87.0,
-          "exports": 0.0,
-          "imports": 700.0,
-          "consumption": 830.0,
           "production": 120.0,
+          "imports": 700.0,
+          "exports": 0.0,
+          "ending_stocks": 87.0,
+          "consumption": 830.0,
           "stocks_to_use": 0.105,
           "import_dependence": 0.843,
           "market_year": 2026,
@@ -11634,11 +11634,11 @@
           "production_vs_avg": 0.93
         },
         "wheat": {
-          "consumption": 180.0,
-          "ending_stocks": 5.0,
-          "exports": 0.0,
-          "imports": 175.0,
           "production": 0.0,
+          "imports": 175.0,
+          "exports": 0.0,
+          "ending_stocks": 5.0,
+          "consumption": 180.0,
           "stocks_to_use": 0.028,
           "import_dependence": 0.972,
           "market_year": 2026,
@@ -11723,11 +11723,11 @@
       "ipc": null,
       "psd": {
         "corn": {
-          "imports": 600.0,
           "production": 0.0,
-          "consumption": 600.0,
-          "ending_stocks": 9.0,
+          "imports": 600.0,
           "exports": 5.0,
+          "ending_stocks": 9.0,
+          "consumption": 600.0,
           "stocks_to_use": 0.015,
           "import_dependence": 1.0,
           "market_year": 2026,
@@ -11739,10 +11739,10 @@
         },
         "rice": {
           "production": 0.0,
-          "consumption": 1050.0,
-          "ending_stocks": 125.0,
-          "exports": 0.0,
           "imports": 1000.0,
+          "exports": 0.0,
+          "ending_stocks": 125.0,
+          "consumption": 1050.0,
           "stocks_to_use": 0.119,
           "import_dependence": 0.952,
           "market_year": 2026,
@@ -11753,11 +11753,11 @@
           "import_momentum": 1.053
         },
         "wheat": {
-          "consumption": 1700.0,
-          "ending_stocks": 471.0,
           "production": 0.0,
-          "exports": 250.0,
+          "ending_stocks": 471.0,
+          "consumption": 1700.0,
           "imports": 1850.0,
+          "exports": 250.0,
           "stocks_to_use": 0.277,
           "import_dependence": 1.088,
           "market_year": 2026,
@@ -11819,18 +11819,18 @@
       "psd": {
         "rice": {
           "exports": 0.0,
+          "ending_stocks": 0.0,
+          "consumption": 0.0,
           "imports": 0.0,
           "production": 0.0,
-          "consumption": 0.0,
-          "ending_stocks": 0.0,
           "market_year": 2026,
           "avg5_imports": 0.0
         },
         "corn": {
-          "consumption": 3150.0,
-          "ending_stocks": 2076.0,
-          "exports": 1000.0,
           "imports": 10.0,
+          "exports": 1000.0,
+          "ending_stocks": 2076.0,
+          "consumption": 3150.0,
           "production": 4938.0,
           "stocks_to_use": 0.659,
           "import_dependence": 0.003,
@@ -11847,10 +11847,10 @@
         },
         "wheat": {
           "production": 82.0,
-          "consumption": 530.0,
-          "ending_stocks": 79.0,
-          "exports": 5.0,
           "imports": 350.0,
+          "exports": 5.0,
+          "ending_stocks": 79.0,
+          "consumption": 530.0,
           "stocks_to_use": 0.149,
           "import_dependence": 0.66,
           "market_year": 2026,
@@ -11938,10 +11938,10 @@
       "ipc": null,
       "psd": {
         "corn": {
-          "production": 430.0,
-          "consumption": 345.0,
-          "ending_stocks": 47.0,
           "exports": 80.0,
+          "ending_stocks": 47.0,
+          "consumption": 345.0,
+          "production": 430.0,
           "imports": 1.0,
           "stocks_to_use": 0.136,
           "import_dependence": 0.003,
@@ -11957,10 +11957,10 @@
           "production_vs_avg": 1.107
         },
         "wheat": {
-          "ending_stocks": 5153.0,
-          "exports": 24500.0,
-          "imports": 235.0,
           "production": 32500.0,
+          "imports": 235.0,
+          "exports": 24500.0,
+          "ending_stocks": 5153.0,
           "consumption": 9650.0,
           "stocks_to_use": 0.534,
           "import_dependence": 0.024,
@@ -11976,10 +11976,10 @@
           "production_vs_avg": 0.94
         },
         "rice": {
-          "ending_stocks": 126.0,
-          "exports": 80.0,
-          "imports": 320.0,
           "production": 155.0,
+          "imports": 320.0,
+          "exports": 80.0,
+          "ending_stocks": 126.0,
           "consumption": 410.0,
           "stocks_to_use": 0.307,
           "import_dependence": 0.78,
@@ -12030,10 +12030,10 @@
       "ipc": null,
       "psd": {
         "corn": {
-          "ending_stocks": 21.0,
-          "exports": 0.0,
-          "imports": 350.0,
           "production": 15.0,
+          "imports": 350.0,
+          "exports": 0.0,
+          "ending_stocks": 21.0,
           "consumption": 380.0,
           "stocks_to_use": 0.055,
           "import_dependence": 0.921,
@@ -12045,11 +12045,11 @@
           "import_momentum": 0.984
         },
         "rice": {
-          "exports": 0.0,
-          "imports": 375.0,
           "production": 0.0,
-          "consumption": 370.0,
+          "imports": 375.0,
+          "exports": 0.0,
           "ending_stocks": 118.0,
+          "consumption": 370.0,
           "stocks_to_use": 0.319,
           "import_dependence": 1.014,
           "market_year": 2026,
@@ -12060,11 +12060,11 @@
           "import_momentum": 1.127
         },
         "wheat": {
-          "ending_stocks": 343.0,
-          "exports": 20.0,
-          "consumption": 880.0,
-          "imports": 840.0,
           "production": 0.0,
+          "imports": 840.0,
+          "exports": 20.0,
+          "ending_stocks": 343.0,
+          "consumption": 880.0,
           "stocks_to_use": 0.39,
           "import_dependence": 0.955,
           "market_year": 2026,
@@ -12117,11 +12117,11 @@
       "ipc": null,
       "psd": {
         "corn": {
+          "production": 135.0,
+          "imports": 4700.0,
           "exports": 0.0,
           "ending_stocks": 470.0,
           "consumption": 4850.0,
-          "imports": 4700.0,
-          "production": 135.0,
           "stocks_to_use": 0.097,
           "import_dependence": 0.969,
           "market_year": 2026,
@@ -12134,11 +12134,11 @@
           "production_vs_avg": 1.271
         },
         "wheat": {
-          "consumption": 5250.0,
-          "ending_stocks": 3539.0,
-          "exports": 150.0,
-          "imports": 4100.0,
           "production": 850.0,
+          "imports": 4100.0,
+          "exports": 150.0,
+          "ending_stocks": 3539.0,
+          "consumption": 5250.0,
           "stocks_to_use": 0.674,
           "import_dependence": 0.781,
           "market_year": 2026,
@@ -12154,10 +12154,10 @@
         },
         "rice": {
           "production": 0.0,
-          "ending_stocks": 708.0,
           "imports": 1800.0,
-          "consumption": 1800.0,
           "exports": 0.0,
+          "ending_stocks": 708.0,
+          "consumption": 1800.0,
           "stocks_to_use": 0.393,
           "import_dependence": 1.0,
           "market_year": 2026,
@@ -12210,11 +12210,11 @@
       "ipc": null,
       "psd": {
         "corn": {
-          "imports": 2000.0,
           "production": 16606.0,
           "consumption": 15700.0,
-          "ending_stocks": 1841.0,
+          "imports": 2000.0,
           "exports": 2800.0,
+          "ending_stocks": 1841.0,
           "stocks_to_use": 0.117,
           "import_dependence": 0.127,
           "market_year": 2026,
@@ -12229,11 +12229,11 @@
           "production_vs_avg": 1.11
         },
         "wheat": {
-          "exports": 30500.0,
-          "imports": 650.0,
           "production": 37336.0,
-          "consumption": 8850.0,
+          "imports": 650.0,
+          "exports": 30500.0,
           "ending_stocks": 5285.0,
+          "consumption": 8850.0,
           "stocks_to_use": 0.597,
           "import_dependence": 0.073,
           "market_year": 2026,
@@ -12248,11 +12248,11 @@
           "production_vs_avg": 1.116
         },
         "rice": {
-          "consumption": 475.0,
-          "ending_stocks": 0.0,
-          "exports": 25.0,
-          "imports": 500.0,
           "production": 0.0,
+          "imports": 500.0,
+          "exports": 25.0,
+          "ending_stocks": 0.0,
+          "consumption": 475.0,
           "stocks_to_use": 0.0,
           "import_dependence": 1.053,
           "market_year": 2026,
@@ -12297,10 +12297,29 @@
       "income": "HIC",
       "ipc": null,
       "psd": {
+        "corn": {
+          "consumption": 329707.0,
+          "production": 403711.0,
+          "imports": 635.0,
+          "exports": 80649.0,
+          "ending_stocks": 47207.0,
+          "stocks_to_use": 0.143,
+          "import_dependence": 0.002,
+          "market_year": 2026,
+          "begin_stu": 0.161,
+          "avg5_stu": 0.118,
+          "avg5_imports": 733.2,
+          "prev_imports": 797.0,
+          "import_momentum": 1.087,
+          "avg5_exports": 64472.6,
+          "exports_vs_avg": 1.251,
+          "avg5_production": 385407.8,
+          "production_vs_avg": 1.047
+        },
         "rice": {
           "production": 5006.0,
-          "exports": 2477.0,
           "imports": 1581.0,
+          "exports": 2477.0,
           "ending_stocks": 1266.0,
           "consumption": 4699.0,
           "stocks_to_use": 0.269,
@@ -12316,31 +12335,12 @@
           "avg5_production": 6337.2,
           "production_vs_avg": 0.79
         },
-        "corn": {
-          "consumption": 329707.0,
-          "ending_stocks": 47207.0,
-          "exports": 80649.0,
-          "imports": 635.0,
-          "production": 403711.0,
-          "stocks_to_use": 0.143,
-          "import_dependence": 0.002,
-          "market_year": 2026,
-          "begin_stu": 0.161,
-          "avg5_stu": 0.118,
-          "avg5_imports": 733.2,
-          "prev_imports": 797.0,
-          "import_momentum": 1.087,
-          "avg5_exports": 64472.6,
-          "exports_vs_avg": 1.251,
-          "avg5_production": 385407.8,
-          "production_vs_avg": 1.047
-        },
         "wheat": {
-          "ending_stocks": 20353.0,
-          "exports": 20412.0,
-          "imports": 4082.0,
-          "production": 41742.0,
           "consumption": 30100.0,
+          "production": 41742.0,
+          "imports": 4082.0,
+          "exports": 20412.0,
+          "ending_stocks": 20353.0,
           "stocks_to_use": 0.676,
           "import_dependence": 0.136,
           "market_year": 2026,
@@ -12389,11 +12389,30 @@
       "income": "HIC",
       "ipc": null,
       "psd": {
+        "corn": {
+          "production": 16500.0,
+          "imports": 50.0,
+          "exports": 3200.0,
+          "ending_stocks": 1808.0,
+          "consumption": 12200.0,
+          "stocks_to_use": 0.148,
+          "import_dependence": 0.004,
+          "market_year": 2026,
+          "begin_stu": 0.059,
+          "avg5_stu": 0.081,
+          "avg5_imports": 50.0,
+          "prev_imports": 50.0,
+          "import_momentum": 1.0,
+          "avg5_exports": 4700.0,
+          "exports_vs_avg": 0.681,
+          "avg5_production": 15291.4,
+          "production_vs_avg": 1.079
+        },
         "rice": {
-          "ending_stocks": 121.0,
-          "exports": 25.0,
-          "imports": 225.0,
           "production": 570.0,
+          "imports": 225.0,
+          "exports": 25.0,
+          "ending_stocks": 121.0,
           "consumption": 925.0,
           "stocks_to_use": 0.131,
           "import_dependence": 0.243,
@@ -12408,31 +12427,12 @@
           "avg5_production": 719.0,
           "production_vs_avg": 0.793
         },
-        "corn": {
-          "consumption": 12200.0,
-          "ending_stocks": 1808.0,
-          "exports": 3200.0,
-          "imports": 50.0,
-          "production": 16500.0,
-          "stocks_to_use": 0.148,
-          "import_dependence": 0.004,
-          "market_year": 2026,
-          "begin_stu": 0.059,
-          "avg5_stu": 0.081,
-          "avg5_imports": 50.0,
-          "prev_imports": 50.0,
-          "import_momentum": 1.0,
-          "avg5_exports": 4700.0,
-          "exports_vs_avg": 0.681,
-          "avg5_production": 15291.4,
-          "production_vs_avg": 1.079
-        },
         "wheat": {
-          "consumption": 41200.0,
-          "ending_stocks": 21088.0,
-          "imports": 300.0,
           "production": 88000.0,
+          "imports": 300.0,
           "exports": 38000.0,
+          "ending_stocks": 21088.0,
+          "consumption": 41200.0,
           "stocks_to_use": 0.512,
           "import_dependence": 0.007,
           "market_year": 2026,
@@ -12482,11 +12482,11 @@
       "ipc": null,
       "psd": {
         "corn": {
-          "consumption": 321000.0,
-          "ending_stocks": 166980.0,
-          "exports": 5.0,
-          "imports": 4000.0,
           "production": 307000.0,
+          "imports": 4000.0,
+          "exports": 5.0,
+          "ending_stocks": 166980.0,
+          "consumption": 321000.0,
           "stocks_to_use": 0.52,
           "import_dependence": 0.012,
           "market_year": 2026,
@@ -12499,11 +12499,11 @@
           "production_vs_avg": 1.07
         },
         "rice": {
-          "ending_stocks": 106500.0,
-          "exports": 2200.0,
-          "imports": 3000.0,
-          "consumption": 146800.0,
           "production": 147000.0,
+          "imports": 3000.0,
+          "exports": 2200.0,
+          "ending_stocks": 106500.0,
+          "consumption": 146800.0,
           "stocks_to_use": 0.725,
           "import_dependence": 0.02,
           "market_year": 2026,
@@ -12518,11 +12518,11 @@
           "production_vs_avg": 1.005
         },
         "wheat": {
-          "consumption": 149000.0,
-          "ending_stocks": 119204.0,
-          "exports": 1000.0,
-          "imports": 6000.0,
           "production": 141000.0,
+          "imports": 6000.0,
+          "exports": 1000.0,
+          "ending_stocks": 119204.0,
+          "consumption": 149000.0,
           "stocks_to_use": 0.8,
           "import_dependence": 0.04,
           "market_year": 2026,
@@ -12607,11 +12607,11 @@
       "ipc": null,
       "psd": {
         "wheat": {
-          "consumption": 9800.0,
-          "imports": 100.0,
-          "production": 26500.0,
-          "ending_stocks": 8300.0,
           "exports": 10500.0,
+          "consumption": 9800.0,
+          "production": 26500.0,
+          "imports": 100.0,
+          "ending_stocks": 8300.0,
           "stocks_to_use": 0.847,
           "import_dependence": 0.01,
           "market_year": 2026,
@@ -12626,11 +12626,11 @@
           "production_vs_avg": 1.06
         },
         "rice": {
-          "exports": 5.0,
-          "imports": 105.0,
           "production": 7.0,
-          "consumption": 107.0,
+          "imports": 105.0,
+          "exports": 5.0,
           "ending_stocks": 0.0,
+          "consumption": 107.0,
           "stocks_to_use": 0.0,
           "import_dependence": 0.981,
           "market_year": 2026,
@@ -12641,11 +12641,11 @@
           "import_momentum": 1.111
         },
         "corn": {
-          "exports": 19000.0,
+          "production": 30700.0,
           "imports": 10.0,
+          "exports": 19000.0,
           "ending_stocks": 7426.0,
           "consumption": 7200.0,
-          "production": 30700.0,
           "stocks_to_use": 1.031,
           "import_dependence": 0.001,
           "market_year": 2026,
@@ -12677,6 +12677,12 @@
       "tender_detail": null,
       "reports": [
         {
+          "title": "WFP Ukraine Country Brief, December 2026 [EN/UK]",
+          "url": "https://reliefweb.int/report/ukraine/wfp-ukraine-country-brief-december-2026-enuk",
+          "date": "2026-12-18",
+          "source": "WFP"
+        },
+        {
           "title": "Ukraine: IRC Multi-Sectoral Needs Assessment (December 2026)",
           "url": "https://reliefweb.int/report/ukraine/ukraine-irc-multi-sectoral-needs-assessment-december-2026",
           "date": "2026-12-09",
@@ -12699,12 +12705,6 @@
           "url": "https://reliefweb.int/report/ukraine/eu-releases-additional-eur37-million-grants-and-humanitarian-aid-protect-ukrainians",
           "date": "2026-12-08",
           "source": "ECHO"
-        },
-        {
-          "title": "The Middle East War\u2019s Long Shadow: How the Middle East conflict is straining food, livelihoods and aid across six countries",
-          "url": "https://reliefweb.int/report/somalia/middle-east-wars-long-shadow-how-middle-east-conflict-straining-food-livelihoods-and-aid-across-six-countries",
-          "date": "2026-12-08",
-          "source": "Prosper Global"
         }
       ],
       "risk_change": null
