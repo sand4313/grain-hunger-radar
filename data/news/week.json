@@ -21,9 +21,10 @@
     "Al Jazeera",
     "Politico Europe",
     "The National",
-    "Feedstuffs"
+    "Feedstuffs",
+    "France 24"
    ],
-   "n_sources": 9,
+   "n_sources": 10,
    "days": [
     "2026-12-14",
     "2026-12-15",
@@ -51,10 +52,9 @@
    "days": [
     "2026-12-14",
     "2026-12-16",
-    "2026-12-17",
-    "2026-12-18"
+    "2026-12-17"
    ],
-   "weight": 19.64
+   "weight": 17.64
   },
   {
    "id": "s13",
@@ -80,7 +80,53 @@
    "weight": 16.28
   },
   {
-   "id": "s11",
+   "id": "s34",
+   "headline": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
+   "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
+   "source": "CNBC",
+   "desk": "blacksea",
+   "ai_headline": null,
+   "what": null,
+   "why": null,
+   "time": "2026-12-18T04:10:33Z",
+   "sources": [
+    "CNBC",
+    "Investing.com",
+    "Nasdaq",
+    "The National",
+    "OilPrice.com"
+   ],
+   "n_sources": 5,
+   "days": [
+    "2026-12-17",
+    "2026-12-18"
+   ],
+   "weight": 15.88
+  },
+  {
+   "id": "s14",
+   "headline": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+   "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "desk": "blacksea",
+   "ai_headline": null,
+   "what": null,
+   "why": null,
+   "time": "2026-12-18T10:55:10Z",
+   "sources": [
+    "BBC",
+    "Al Jazeera",
+    "France 24",
+    "Ukrinform"
+   ],
+   "n_sources": 4,
+   "days": [
+    "2026-12-18"
+   ],
+   "weight": 15.86
+  },
+  {
+   "id": "s7",
    "headline": "Wheat Steady as Russia Says Holiday Truce to Cover Black Sea",
    "url": "https://www.bloomberg.com/news/articles/2026-12-17/russia-says-truce-to-cover-black-sea-if-kyiv-abides-ifx-reports",
    "source": "Bloomberg",
@@ -100,48 +146,6 @@
     "2026-12-18"
    ],
    "weight": 15.65
-  },
-  {
-   "id": "s45",
-   "headline": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
-   "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
-   "source": "CNBC",
-   "desk": "blacksea",
-   "ai_headline": null,
-   "what": null,
-   "why": null,
-   "time": "2026-12-17T16:04:38Z",
-   "sources": [
-    "CNBC",
-    "Investing.com",
-    "Nasdaq"
-   ],
-   "n_sources": 3,
-   "days": [
-    "2026-12-17",
-    "2026-12-18"
-   ],
-   "weight": 13.48
-  },
-  {
-   "id": "s32",
-   "headline": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
-   "source": "Al Jazeera",
-   "desk": "blacksea",
-   "ai_headline": null,
-   "what": null,
-   "why": null,
-   "time": "2026-12-18T00:00:00Z",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "days": [
-    "2026-12-17",
-    "2026-12-18"
-   ],
-   "weight": 13.32
   },
   {
    "id": "s154",
@@ -306,7 +310,28 @@
   ],
   "blacksea": [
    {
-    "id": "s88",
+    "id": "s27",
+    "headline": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
+    "source": "Al Jazeera",
+    "desk": "blacksea",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-18T08:00:56Z",
+    "sources": [
+     "Al Jazeera",
+     "Splash247"
+    ],
+    "n_sources": 2,
+    "days": [
+     "2026-12-17",
+     "2026-12-18"
+    ],
+    "weight": 14.72
+   },
+   {
+    "id": "s115",
     "headline": "EU demands safe Black Sea shipping",
     "url": "https://splash247.com/eu-demands-safe-black-sea-shipping/",
     "source": "Splash247",
@@ -325,6 +350,26 @@
      "2026-12-18"
     ],
     "weight": 12.9
+   },
+   {
+    "id": "s9",
+    "headline": "Russia Says Ukraine Attacks Crimean Bridge Before Ceasefire",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-18/ukraine-hits-russian-bridge-to-occupied-crimea-before-ceasefire",
+    "source": "Bloomberg",
+    "desk": "blacksea",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-18T08:50:33Z",
+    "sources": [
+     "Bloomberg",
+     "Politico Europe"
+    ],
+    "n_sources": 2,
+    "days": [
+     "2026-12-18"
+    ],
+    "weight": 12.78
    },
    {
     "id": "s32",
@@ -347,46 +392,6 @@
      "2026-12-16"
     ],
     "weight": 12.09
-   },
-   {
-    "id": "s29",
-    "headline": "U.S. disputes Iran's claim that five oil tankers hit mines and caught fire in the Strait of Hormuz",
-    "url": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
-    "source": "CNBC",
-    "desk": "blacksea",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-14T10:30:00Z",
-    "sources": [
-     "CNBC",
-     "gCaptain",
-     "OilPrice.com"
-    ],
-    "n_sources": 3,
-    "days": [
-     "2026-12-14"
-    ],
-    "weight": 11.7
-   },
-   {
-    "id": "s74",
-    "headline": "Black Sea Drone Strikes Hit Two Ships Sailing Dark to Russia",
-    "url": "https://www.hellenicshippingnews.com/black-sea-drone-strikes-hit-two-ships-sailing-dark-to-russia/",
-    "source": "Hellenic Shipping News",
-    "desk": "blacksea",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-14T11:00:51Z",
-    "sources": [
-     "Hellenic Shipping News"
-    ],
-    "n_sources": 1,
-    "days": [
-     "2026-12-14"
-    ],
-    "weight": 11.4
    }
   ],
   "politics": [
@@ -415,29 +420,6 @@
     "weight": 16.21
    },
    {
-    "id": "s7",
-    "headline": "US-China Trade Truce Headed for ‘Shorter’ Extensions, Greer Says",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-15/us-trade-chief-greer-says-china-trade-truce-headed-for-extension",
-    "source": "Bloomberg",
-    "desk": "politics",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-15T21:30:40Z",
-    "sources": [
-     "Bloomberg",
-     "Investing.com",
-     "Financial Times"
-    ],
-    "n_sources": 3,
-    "days": [
-     "2026-12-16",
-     "2026-12-17",
-     "2026-12-18"
-    ],
-    "weight": 15.5
-   },
-   {
     "id": "s3",
     "headline": "Russia Agrees to Another Holiday Ceasefire on Catholic Christmas",
     "url": "https://www.bloomberg.com/news/articles/2026-12-14/russia-agrees-to-another-holiday-ceasefire-on-catholic-christmas",
@@ -462,7 +444,7 @@
     "weight": 15.32
    },
    {
-    "id": "s3",
+    "id": "s0",
     "headline": "The latest on Trump tariff refunds",
     "url": "https://www.bloomberg.com/news/newsletters/2026-12-17/the-latest-on-trump-tariff-refunds",
     "source": "Bloomberg",
@@ -481,7 +463,27 @@
      "2026-12-17",
      "2026-12-18"
     ],
-    "weight": 15.06
+    "weight": 14.56
+   },
+   {
+    "id": "s22",
+    "headline": "Russian strikes kill 8 in Ukraine as EU responds with new sanctions",
+    "url": "https://www.aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions?traffic_source=rss",
+    "source": "Al Jazeera",
+    "desk": "politics",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-17T12:30:24Z",
+    "sources": [
+     "Al Jazeera"
+    ],
+    "n_sources": 1,
+    "days": [
+     "2026-12-17",
+     "2026-12-18"
+    ],
+    "weight": 14.32
    }
   ],
   "food": [
@@ -505,6 +507,25 @@
      "2026-12-16"
     ],
     "weight": 8.94
+   },
+   {
+    "id": "s38",
+    "headline": "Food insecurity is a serious and existential threat – but our governments are failing us",
+    "url": "https://www.theguardian.com/environment/2026/dec/17/food-insecurity-is-a-serious-and-existential-threat-but-our-governments-are-failing-us",
+    "source": "The Guardian",
+    "desk": "food",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-18T07:00:02Z",
+    "sources": [
+     "The Guardian"
+    ],
+    "n_sources": 1,
+    "days": [
+     "2026-12-18"
+    ],
+    "weight": 8.18
    },
    {
     "id": "s30",
@@ -543,25 +564,6 @@
      "2026-12-15"
     ],
     "weight": 6.9
-   },
-   {
-    "id": "s64",
-    "headline": "El Niño is already costing Southeast Asia’s farmers millions – but there is still time to protect the next harvest, FAO warns",
-    "url": "https://www.fao.org/newsroom/detail/el-nino-is-already-costing-southeast-asia-s-farmers-millions-but-there-is-still-time-to-protect-the-next-harvest-fao-warns/en",
-    "source": "FAO",
-    "desk": "food",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-15T12:00:00Z",
-    "sources": [
-     "FAO"
-    ],
-    "n_sources": 1,
-    "days": [
-     "2026-12-15"
-    ],
-    "weight": 6.54
    }
   ]
  },
