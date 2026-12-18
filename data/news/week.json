@@ -21,10 +21,9 @@
     "Al Jazeera",
     "Politico Europe",
     "The National",
-    "Feedstuffs",
-    "France 24"
+    "Feedstuffs"
    ],
-   "n_sources": 10,
+   "n_sources": 9,
    "days": [
     "2026-12-14",
     "2026-12-15",
@@ -33,6 +32,31 @@
     "2026-12-18"
    ],
    "weight": 25.54
+  },
+  {
+   "id": "s36",
+   "headline": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
+   "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
+   "source": "CNBC",
+   "desk": "blacksea",
+   "ai_headline": null,
+   "what": null,
+   "why": null,
+   "time": "2026-12-18T12:30:00Z",
+   "sources": [
+    "CNBC",
+    "Investing.com",
+    "Nasdaq",
+    "Hellenic Shipping News",
+    "The National",
+    "OilPrice.com"
+   ],
+   "n_sources": 6,
+   "days": [
+    "2026-12-17",
+    "2026-12-18"
+   ],
+   "weight": 18.4
   },
   {
    "id": "s14",
@@ -80,53 +104,29 @@
    "weight": 16.28
   },
   {
-   "id": "s34",
-   "headline": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
-   "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
-   "source": "CNBC",
+   "id": "s24",
+   "headline": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
+   "source": "Al Jazeera",
    "desk": "blacksea",
    "ai_headline": null,
    "what": null,
    "why": null,
-   "time": "2026-12-18T04:10:33Z",
+   "time": "2026-12-18T08:00:56Z",
    "sources": [
-    "CNBC",
-    "Investing.com",
-    "Nasdaq",
-    "The National",
-    "OilPrice.com"
+    "Al Jazeera",
+    "Splash247",
+    "The Maritime Executive"
    ],
-   "n_sources": 5,
+   "n_sources": 3,
    "days": [
     "2026-12-17",
     "2026-12-18"
    ],
-   "weight": 15.88
+   "weight": 15.72
   },
   {
-   "id": "s14",
-   "headline": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
-   "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "desk": "blacksea",
-   "ai_headline": null,
-   "what": null,
-   "why": null,
-   "time": "2026-12-18T10:55:10Z",
-   "sources": [
-    "BBC",
-    "Al Jazeera",
-    "France 24",
-    "Ukrinform"
-   ],
-   "n_sources": 4,
-   "days": [
-    "2026-12-18"
-   ],
-   "weight": 15.86
-  },
-  {
-   "id": "s7",
+   "id": "s12",
    "headline": "Wheat Steady as Russia Says Holiday Truce to Cover Black Sea",
    "url": "https://www.bloomberg.com/news/articles/2026-12-17/russia-says-truce-to-cover-black-sea-if-kyiv-abides-ifx-reports",
    "source": "Bloomberg",
@@ -138,9 +138,10 @@
    "sources": [
     "Bloomberg",
     "Ukrinform",
-    "Investing.com"
+    "Investing.com",
+    "Interfax-Ukraine"
    ],
-   "n_sources": 3,
+   "n_sources": 4,
    "days": [
     "2026-12-17",
     "2026-12-18"
@@ -310,49 +311,7 @@
   ],
   "blacksea": [
    {
-    "id": "s27",
-    "headline": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
-    "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
-    "source": "Al Jazeera",
-    "desk": "blacksea",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-18T08:00:56Z",
-    "sources": [
-     "Al Jazeera",
-     "Splash247"
-    ],
-    "n_sources": 2,
-    "days": [
-     "2026-12-17",
-     "2026-12-18"
-    ],
-    "weight": 14.72
-   },
-   {
-    "id": "s115",
-    "headline": "EU demands safe Black Sea shipping",
-    "url": "https://splash247.com/eu-demands-safe-black-sea-shipping/",
-    "source": "Splash247",
-    "desk": "blacksea",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-17T07:40:40Z",
-    "sources": [
-     "Splash247",
-     "Interfax-Ukraine"
-    ],
-    "n_sources": 2,
-    "days": [
-     "2026-12-17",
-     "2026-12-18"
-    ],
-    "weight": 12.9
-   },
-   {
-    "id": "s9",
+    "id": "s7",
     "headline": "Russia Says Ukraine Attacks Crimean Bridge Before Ceasefire",
     "url": "https://www.bloomberg.com/news/articles/2026-12-18/ukraine-hits-russian-bridge-to-occupied-crimea-before-ceasefire",
     "source": "Bloomberg",
@@ -392,33 +351,54 @@
      "2026-12-16"
     ],
     "weight": 12.09
-   }
-  ],
-  "politics": [
+   },
    {
-    "id": "s24",
-    "headline": "Russia and Ukraine begin largest prisoner exchange of the war",
-    "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC",
-    "desk": "politics",
+    "id": "s29",
+    "headline": "U.S. disputes Iran's claim that five oil tankers hit mines and caught fire in the Strait of Hormuz",
+    "url": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
+    "source": "CNBC",
+    "desk": "blacksea",
     "ai_headline": null,
     "what": null,
     "why": null,
-    "time": "2026-12-16T02:09:22Z",
+    "time": "2026-12-14T10:30:00Z",
     "sources": [
-     "BBC",
-     "Al Jazeera",
-     "France 24",
+     "CNBC",
+     "gCaptain",
      "OilPrice.com"
     ],
-    "n_sources": 4,
+    "n_sources": 3,
     "days": [
-     "2026-12-16",
-     "2026-12-17",
+     "2026-12-14"
+    ],
+    "weight": 11.7
+   },
+   {
+    "id": "s14",
+    "headline": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+    "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "desk": "blacksea",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-18T10:55:10Z",
+    "sources": [
+     "BBC",
+     "France 24",
+     "The Guardian",
+     "DW",
+     "Al Jazeera",
+     "Ukrinform"
+    ],
+    "n_sources": 6,
+    "days": [
      "2026-12-18"
     ],
-    "weight": 16.21
-   },
+    "weight": 11.64
+   }
+  ],
+  "politics": [
    {
     "id": "s3",
     "headline": "Russia Agrees to Another Holiday Ceasefire on Catholic Christmas",
@@ -444,46 +424,71 @@
     "weight": 15.32
    },
    {
-    "id": "s0",
-    "headline": "The latest on Trump tariff refunds",
-    "url": "https://www.bloomberg.com/news/newsletters/2026-12-17/the-latest-on-trump-tariff-refunds",
-    "source": "Bloomberg",
+    "id": "s112",
+    "headline": "EU, UK aim to strike deal on steel tariffs by year-end",
+    "url": "https://www.hellenicshippingnews.com/eu-uk-aim-to-strike-deal-on-steel-tariffs-by-year-end/",
+    "source": "Hellenic Shipping News",
     "desk": "politics",
     "ai_headline": null,
     "what": null,
     "why": null,
-    "time": "2026-12-17T12:00:01Z",
+    "time": "2026-12-18T11:00:27Z",
     "sources": [
-     "Bloomberg",
-     "BBC"
+     "Hellenic Shipping News",
+     "Financial Times"
     ],
     "n_sources": 2,
     "days": [
      "2026-12-16",
-     "2026-12-17",
      "2026-12-18"
     ],
-    "weight": 14.56
+    "weight": 14.4
    },
    {
-    "id": "s22",
-    "headline": "Russian strikes kill 8 in Ukraine as EU responds with new sanctions",
-    "url": "https://www.aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions?traffic_source=rss",
+    "id": "s24",
+    "headline": "Russia and Ukraine begin largest prisoner exchange of the war",
+    "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "desk": "politics",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-16T02:09:22Z",
+    "sources": [
+     "BBC",
+     "Al Jazeera",
+     "France 24",
+     "OilPrice.com"
+    ],
+    "n_sources": 4,
+    "days": [
+     "2026-12-16",
+     "2026-12-17"
+    ],
+    "weight": 14.21
+   },
+   {
+    "id": "s50",
+    "headline": "Zelenskyy offers to step down: What will it take to end Russia-Ukraine war?",
+    "url": "https://www.aljazeera.com/news/2026/12/16/zelenskyy-offers-to-step-down-what-will-it-take-to-end-russia-ukraine-war?traffic_source=rss",
     "source": "Al Jazeera",
     "desk": "politics",
     "ai_headline": null,
     "what": null,
     "why": null,
-    "time": "2026-12-17T12:30:24Z",
+    "time": "2026-12-16T14:04:07Z",
     "sources": [
-     "Al Jazeera"
+     "Al Jazeera",
+     "France 24",
+     "CNBC",
+     "Ukrinform",
+     "BBC"
     ],
-    "n_sources": 1,
+    "n_sources": 5,
     "days": [
-     "2026-12-17",
-     "2026-12-18"
+     "2026-12-16"
     ],
-    "weight": 14.32
+    "weight": 14.08
    }
   ],
   "food": [
@@ -509,7 +514,7 @@
     "weight": 8.94
    },
    {
-    "id": "s38",
+    "id": "s40",
     "headline": "Food insecurity is a serious and existential threat – but our governments are failing us",
     "url": "https://www.theguardian.com/environment/2026/dec/17/food-insecurity-is-a-serious-and-existential-threat-but-our-governments-are-failing-us",
     "source": "The Guardian",
