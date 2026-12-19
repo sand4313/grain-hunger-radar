@@ -3,6 +3,35 @@
  "to": "2026-12-19",
  "top": [
   {
+   "id": "s2",
+   "headline": "Romania Says Three Cargo Ships Struck by Drones in Black Sea",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-18/romania-says-three-cargo-ships-struck-by-drones-in-black-sea",
+   "source": "Bloomberg",
+   "desk": "blacksea",
+   "ai_headline": null,
+   "what": null,
+   "why": null,
+   "time": "2026-12-19T17:25:00Z",
+   "sources": [
+    "Bloomberg",
+    "BBC",
+    "Politico Europe",
+    "DW",
+    "Ukrinform",
+    "Interfax-Ukraine",
+    "Hellenic Shipping News",
+    "Investing.com",
+    "The Maritime Executive"
+   ],
+   "n_sources": 9,
+   "days": [
+    "2026-12-14",
+    "2026-12-18",
+    "2026-12-19"
+   ],
+   "weight": 25.72
+  },
+  {
    "id": "s1",
    "headline": "US, Vietnam Set for Trade Deal as Hanoi Aims to Avert 35% Tariff",
    "url": "https://www.bloomberg.com/news/articles/2026-12-14/us-vietnam-trade-deal-trump-washington-hanoi-aims-to-avert-tariff",
@@ -33,30 +62,52 @@
    "weight": 23.54
   },
   {
-   "id": "s4",
-   "headline": "Romania Says Three Cargo Ships Struck by Drones in Black Sea",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-18/romania-says-three-cargo-ships-struck-by-drones-in-black-sea",
-   "source": "Bloomberg",
+   "id": "s14",
+   "headline": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
+   "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "desk": "politics",
+   "ai_headline": null,
+   "what": null,
+   "why": null,
+   "time": "2026-12-17T05:13:55Z",
+   "sources": [
+    "BBC",
+    "France 24"
+   ],
+   "n_sources": 2,
+   "days": [
+    "2026-12-14",
+    "2026-12-16",
+    "2026-12-17"
+   ],
+   "weight": 17.64
+  },
+  {
+   "id": "s31",
+   "headline": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
+   "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
+   "source": "CNBC",
    "desk": "blacksea",
    "ai_headline": null,
    "what": null,
    "why": null,
-   "time": "2026-12-19T10:38:40Z",
+   "time": "2026-12-18T12:30:00Z",
    "sources": [
-    "Bloomberg",
-    "Politico Europe",
-    "Ukrinform",
-    "Interfax-Ukraine",
-    "Hellenic Shipping News",
-    "The Maritime Executive"
+    "CNBC",
+    "The National",
+    "Investing.com",
+    "OilPrice.com",
+    "Nasdaq",
+    "Hellenic Shipping News"
    ],
    "n_sources": 6,
    "days": [
-    "2026-12-14",
+    "2026-12-17",
     "2026-12-18",
     "2026-12-19"
    ],
-   "weight": 22.08
+   "weight": 17.6
   },
   {
    "id": "s3",
@@ -80,79 +131,31 @@
    "days": [
     "2026-12-14",
     "2026-12-15",
-    "2026-12-18",
-    "2026-12-19"
+    "2026-12-18"
    ],
-   "weight": 19.32
+   "weight": 17.32
   },
   {
-   "id": "s12",
-   "headline": "Wheat Steady as Russia Says Holiday Truce to Cover Black Sea",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-17/russia-says-truce-to-cover-black-sea-if-kyiv-abides-ifx-reports",
-   "source": "Bloomberg",
+   "id": "s10",
+   "headline": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+   "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
    "desk": "blacksea",
    "ai_headline": null,
    "what": null,
    "why": null,
-   "time": "2026-12-17T19:37:30Z",
-   "sources": [
-    "Bloomberg",
-    "Ukrinform",
-    "Investing.com",
-    "Interfax-Ukraine"
-   ],
-   "n_sources": 4,
-   "days": [
-    "2026-12-17",
-    "2026-12-18",
-    "2026-12-19"
-   ],
-   "weight": 17.65
-  },
-  {
-   "id": "s14",
-   "headline": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
-   "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "desk": "politics",
-   "ai_headline": null,
-   "what": null,
-   "why": null,
-   "time": "2026-12-17T05:13:55Z",
+   "time": "2026-12-18T10:55:10Z",
    "sources": [
     "BBC",
-    "France 24"
-   ],
-   "n_sources": 2,
-   "days": [
-    "2026-12-14",
-    "2026-12-16",
-    "2026-12-17"
-   ],
-   "weight": 17.64
-  },
-  {
-   "id": "s1",
-   "headline": "Russia Says Ukraine Attacks Crimean Bridge Before Ceasefire",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-18/ukraine-hits-russian-bridge-to-occupied-crimea-before-ceasefire",
-   "source": "Bloomberg",
-   "desk": "blacksea",
-   "ai_headline": null,
-   "what": null,
-   "why": null,
-   "time": "2026-12-19T01:00:00Z",
-   "sources": [
-    "Bloomberg",
-    "Politico Europe",
-    "hngn.com",
-    "gdnonline.com"
+    "Al Jazeera",
+    "France 24",
+    "Ukrinform"
    ],
    "n_sources": 4,
    "days": [
-    "2026-12-18",
-    "2026-12-19"
+    "2026-12-18"
    ],
-   "weight": 16.74
+   "weight": 15.86
   },
   {
    "id": "s154",
@@ -318,28 +321,6 @@
   ],
   "blacksea": [
    {
-    "id": "s10",
-    "headline": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
-    "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-    "source": "BBC",
-    "desk": "blacksea",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-18T10:55:10Z",
-    "sources": [
-     "BBC",
-     "Al Jazeera",
-     "France 24",
-     "Ukrinform"
-    ],
-    "n_sources": 4,
-    "days": [
-     "2026-12-18"
-    ],
-    "weight": 15.86
-   },
-   {
     "id": "s19",
     "headline": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
     "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
@@ -361,32 +342,30 @@
     "weight": 15.72
    },
    {
-    "id": "s31",
-    "headline": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
-    "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
-    "source": "CNBC",
+    "id": "s12",
+    "headline": "Wheat Steady as Russia Says Holiday Truce to Cover Black Sea",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-17/russia-says-truce-to-cover-black-sea-if-kyiv-abides-ifx-reports",
+    "source": "Bloomberg",
     "desk": "blacksea",
     "ai_headline": null,
     "what": null,
     "why": null,
-    "time": "2026-12-18T12:30:00Z",
+    "time": "2026-12-17T19:37:30Z",
     "sources": [
-     "CNBC",
-     "The National",
+     "Bloomberg",
+     "Ukrinform",
      "Investing.com",
-     "OilPrice.com",
-     "Nasdaq",
-     "Hellenic Shipping News"
+     "Interfax-Ukraine"
     ],
-    "n_sources": 6,
+    "n_sources": 4,
     "days": [
      "2026-12-17",
      "2026-12-18"
     ],
-    "weight": 15.6
+    "weight": 15.65
    },
    {
-    "id": "s98",
+    "id": "s87",
     "headline": "Russian forces strike port and energy infrastructure in Mykolaiv region overnight",
     "url": "https://www.ukrinform.net/rubric-ato/4196944-russian-forces-strike-port-and-energy-infrastructure-in-mykolaiv-region-overnight.html",
     "source": "Ukrinform",
@@ -406,6 +385,28 @@
      "2026-12-19"
     ],
     "weight": 15.4
+   },
+   {
+    "id": "s4",
+    "headline": "Russia Says Ukraine Attacks Crimean Bridge Before Ceasefire",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-18/ukraine-hits-russian-bridge-to-occupied-crimea-before-ceasefire",
+    "source": "Bloomberg",
+    "desk": "blacksea",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-18T08:50:33Z",
+    "sources": [
+     "Bloomberg",
+     "Politico Europe",
+     "gdnonline.com"
+    ],
+    "n_sources": 3,
+    "days": [
+     "2026-12-18",
+     "2026-12-19"
+    ],
+    "weight": 14.78
    }
   ],
   "politics": [
@@ -561,23 +562,23 @@
     "weight": 7.46
    },
    {
-    "id": "s142",
-    "headline": "Sheikh Mansour announces fishing conservation project to boost UAE food security",
-    "url": "https://www.thenationalnews.com/news/uae/2026/12/15/sheikh-mansour-announces-fishing-conservation-project-to-boost-uae-food-security/",
-    "source": "The National",
+    "id": "s26",
+    "headline": "As the US slashes food aid, charities in its capital struggle to keep up",
+    "url": "https://www.aljazeera.com/news/2026/12/19/as-the-us-slashes-food-aid-charities-in-its-capital-struggle-to-keep-up?traffic_source=rss",
+    "source": "Al Jazeera",
     "desk": "food",
     "ai_headline": null,
     "what": null,
     "why": null,
-    "time": "2026-12-15T10:30:04Z",
+    "time": "2026-12-19T17:52:54Z",
     "sources": [
-     "The National"
+     "Al Jazeera"
     ],
     "n_sources": 1,
     "days": [
-     "2026-12-15"
+     "2026-12-19"
     ],
-    "weight": 6.9
+    "weight": 7.32
    }
   ]
  },
