@@ -1,6 +1,6 @@
 {
  "from": "2026-12-14",
- "to": "2026-12-18",
+ "to": "2026-12-19",
  "top": [
   {
    "id": "s1",
@@ -33,28 +33,6 @@
    "weight": 23.54
   },
   {
-   "id": "s14",
-   "headline": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
-   "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "desk": "politics",
-   "ai_headline": null,
-   "what": null,
-   "why": null,
-   "time": "2026-12-17T05:13:55Z",
-   "sources": [
-    "BBC",
-    "France 24"
-   ],
-   "n_sources": 2,
-   "days": [
-    "2026-12-14",
-    "2026-12-16",
-    "2026-12-17"
-   ],
-   "weight": 17.64
-  },
-  {
    "id": "s3",
    "headline": "Russia Agrees to Another Holiday Ceasefire on Catholic Christmas",
    "url": "https://www.bloomberg.com/news/articles/2026-12-14/russia-agrees-to-another-holiday-ceasefire-on-catholic-christmas",
@@ -76,9 +54,10 @@
    "days": [
     "2026-12-14",
     "2026-12-15",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-19"
    ],
-   "weight": 17.32
+   "weight": 19.32
   },
   {
    "id": "s10",
@@ -98,12 +77,13 @@
    ],
    "n_sources": 4,
    "days": [
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-19"
    ],
-   "weight": 15.86
+   "weight": 17.86
   },
   {
-   "id": "s19",
+   "id": "s13",
    "headline": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
    "source": "Al Jazeera",
@@ -119,9 +99,10 @@
    "n_sources": 2,
    "days": [
     "2026-12-17",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-19"
    ],
-   "weight": 15.72
+   "weight": 17.72
   },
   {
    "id": "s12",
@@ -142,9 +123,32 @@
    "n_sources": 4,
    "days": [
     "2026-12-17",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-19"
    ],
-   "weight": 15.65
+   "weight": 17.65
+  },
+  {
+   "id": "s14",
+   "headline": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
+   "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "desk": "politics",
+   "ai_headline": null,
+   "what": null,
+   "why": null,
+   "time": "2026-12-17T05:13:55Z",
+   "sources": [
+    "BBC",
+    "France 24"
+   ],
+   "n_sources": 2,
+   "days": [
+    "2026-12-14",
+    "2026-12-16",
+    "2026-12-17"
+   ],
+   "weight": 17.64
   },
   {
    "id": "s154",
@@ -229,6 +233,26 @@
  "desks": {
   "markets": [
    {
+    "id": "s86",
+    "headline": "On January 29, 2027, Lviv will host inaugural Grain Storage Forum—Ukraine’s largest forum on storage, processing, logistics, and trading of agricultural products",
+    "url": "https://en.interfax.com.ua/news/press-release/1254730.html",
+    "source": "Interfax-Ukraine",
+    "desk": "markets",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-18T13:48:13Z",
+    "sources": [
+     "Interfax-Ukraine"
+    ],
+    "n_sources": 1,
+    "days": [
+     "2026-12-18",
+     "2026-12-19"
+    ],
+    "weight": 9.4
+   },
+   {
     "id": "s176",
     "headline": "Where do corn and soybean markets stand?",
     "url": "https://www.farmprogress.com/marketing/where-do-corn-and-soybean-markets-stand-",
@@ -269,47 +293,29 @@
     "weight": 8.9
    },
    {
-    "id": "s110",
-    "headline": "UK cereal output hits lowest level in four decades",
-    "url": "https://www.agriland.ie/farming-news/uk-cereal-output-hits-lowest-level-in-four-decades/",
-    "source": "Agriland",
+    "id": "s131",
+    "headline": "Unknown buys corn, Philippines buys soymeal",
+    "url": "https://www.farmprogress.com/marketing/flash-sales",
+    "source": "Farm Progress",
     "desk": "markets",
     "ai_headline": null,
     "what": null,
     "why": null,
-    "time": "2026-12-14T15:00:00Z",
+    "time": "2026-12-18T15:59:50Z",
     "sources": [
-     "Agriland"
+     "Farm Progress"
     ],
     "n_sources": 1,
     "days": [
-     "2026-12-14"
+     "2026-12-18",
+     "2026-12-19"
     ],
-    "weight": 8.12
-   },
-   {
-    "id": "s128",
-    "headline": "Argentina wheat export finds strong demand",
-    "url": "https://www.graincentral.com/markets/argentina-wheat-export-finds-strong-demand/",
-    "source": "Grain Central",
-    "desk": "markets",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-15T04:16:43Z",
-    "sources": [
-     "Grain Central"
-    ],
-    "n_sources": 1,
-    "days": [
-     "2026-12-15"
-    ],
-    "weight": 8.1
+    "weight": 8.84
    }
   ],
   "blacksea": [
    {
-    "id": "s31",
+    "id": "s29",
     "headline": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
     "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
     "source": "CNBC",
@@ -329,12 +335,13 @@
     "n_sources": 6,
     "days": [
      "2026-12-17",
-     "2026-12-18"
+     "2026-12-18",
+     "2026-12-19"
     ],
-    "weight": 15.6
+    "weight": 17.6
    },
    {
-    "id": "s4",
+    "id": "s1",
     "headline": "Russia Says Ukraine Attacks Crimean Bridge Before Ceasefire",
     "url": "https://www.bloomberg.com/news/articles/2026-12-18/ukraine-hits-russian-bridge-to-occupied-crimea-before-ceasefire",
     "source": "Bloomberg",
@@ -342,62 +349,86 @@
     "ai_headline": null,
     "what": null,
     "why": null,
-    "time": "2026-12-18T08:50:33Z",
+    "time": "2026-12-19T01:00:00Z",
     "sources": [
      "Bloomberg",
-     "Politico Europe"
+     "Politico Europe",
+     "hngn.com",
+     "gdnonline.com"
+    ],
+    "n_sources": 4,
+    "days": [
+     "2026-12-18",
+     "2026-12-19"
+    ],
+    "weight": 16.74
+   },
+   {
+    "id": "s0",
+    "headline": "India’s Modi Meets With Zelenskyy, Discusses Black Sea Security",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-18/india-s-modi-meets-with-zelenskyy-discusses-black-sea-security",
+    "source": "Bloomberg",
+    "desk": "blacksea",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-18T04:21:25Z",
+    "sources": [
+     "Bloomberg",
+     "Interfax-Ukraine"
     ],
     "n_sources": 2,
     "days": [
-     "2026-12-18"
+     "2026-12-17",
+     "2026-12-18",
+     "2026-12-19"
     ],
-    "weight": 12.78
+    "weight": 15.0
    },
    {
-    "id": "s32",
-    "headline": "Who’s in control of the Strait of Hormuz?",
-    "url": "https://www.aljazeera.com/video/inside-story/2026/12/15/whos-in-control-of-the-strait-of-hormuz?traffic_source=rss",
-    "source": "Al Jazeera",
+    "id": "s4",
+    "headline": "Romania Says Three Cargo Ships Struck by Drones in Black Sea",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-18/romania-says-three-cargo-ships-struck-by-drones-in-black-sea",
+    "source": "Bloomberg",
     "desk": "blacksea",
     "ai_headline": null,
     "what": null,
     "why": null,
-    "time": "2026-12-16T16:30:20Z",
+    "time": "2026-12-18T19:36:58Z",
     "sources": [
-     "Al Jazeera",
-     "The Maritime Executive",
-     "OilPrice.com"
+     "Bloomberg"
     ],
-    "n_sources": 3,
+    "n_sources": 1,
     "days": [
-     "2026-12-15",
-     "2026-12-16"
+     "2026-12-18",
+     "2026-12-19"
     ],
-    "weight": 12.09
-   },
-   {
-    "id": "s29",
-    "headline": "U.S. disputes Iran's claim that five oil tankers hit mines and caught fire in the Strait of Hormuz",
-    "url": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
-    "source": "CNBC",
-    "desk": "blacksea",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-14T10:30:00Z",
-    "sources": [
-     "CNBC",
-     "gCaptain",
-     "OilPrice.com"
-    ],
-    "n_sources": 3,
-    "days": [
-     "2026-12-14"
-    ],
-    "weight": 11.7
+    "weight": 13.6
    }
   ],
   "politics": [
+   {
+    "id": "s80",
+    "headline": "EU, UK aim to strike deal on steel tariffs by year-end",
+    "url": "https://www.hellenicshippingnews.com/eu-uk-aim-to-strike-deal-on-steel-tariffs-by-year-end/",
+    "source": "Hellenic Shipping News",
+    "desk": "politics",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-18T11:00:27Z",
+    "sources": [
+     "Hellenic Shipping News",
+     "Financial Times"
+    ],
+    "n_sources": 2,
+    "days": [
+     "2026-12-16",
+     "2026-12-18",
+     "2026-12-19"
+    ],
+    "weight": 16.4
+   },
    {
     "id": "s13",
     "headline": "Trump’s G20 Takeaways: China, Trade and Ukraine",
@@ -420,27 +451,6 @@
      "2026-12-16"
     ],
     "weight": 16.28
-   },
-   {
-    "id": "s97",
-    "headline": "EU, UK aim to strike deal on steel tariffs by year-end",
-    "url": "https://www.hellenicshippingnews.com/eu-uk-aim-to-strike-deal-on-steel-tariffs-by-year-end/",
-    "source": "Hellenic Shipping News",
-    "desk": "politics",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-18T11:00:27Z",
-    "sources": [
-     "Hellenic Shipping News",
-     "Financial Times"
-    ],
-    "n_sources": 2,
-    "days": [
-     "2026-12-16",
-     "2026-12-18"
-    ],
-    "weight": 14.4
    },
    {
     "id": "s24",
@@ -570,5 +580,5 @@
    }
   ]
  },
- "n_days": 5
+ "n_days": 6
 }

@@ -1,73 +1,74 @@
 {
- "date": "2026-12-18",
- "updated": "2026-12-18T21:15:20Z",
+ "date": "2026-12-19",
+ "updated": "2026-12-19T02:25:24Z",
  "lead": [],
  "top": [
   {
-   "headline": "Romania Says Three Cargo Ships Struck by Drones in Black Sea",
+   "headline": "Russia Says Ukraine Attacks Crimean Bridge Before Ceasefire",
    "what": "",
    "why": "",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-18/romania-says-three-cargo-ships-struck-by-drones-in-black-sea",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-18/ukraine-hits-russian-bridge-to-occupied-crimea-before-ceasefire",
    "sources": [
-    "Bloomberg"
+    "Bloomberg",
+    "Politico Europe",
+    "hngn.com",
+    "gdnonline.com"
    ],
-   "n_sources": 1,
+   "n_sources": 4,
    "desk": "blacksea",
-   "time": "2026-12-18T19:36:58Z",
+   "time": "2026-12-19T01:00:00Z",
    "countries": [
-    "ROU",
     "RUS",
     "UKR"
    ]
   },
   {
-   "headline": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+   "headline": "Russia accuses Ukraine of Black Sea escalation",
    "what": "",
    "why": "",
-   "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.investing.com/news/commodities-news/russia-accuses-ukraine-of-black-sea-escalation-5095983",
    "sources": [
-    "BBC",
-    "Al Jazeera",
-    "France 24",
-    "Ukrinform"
+    "Investing.com"
    ],
-   "n_sources": 4,
+   "n_sources": 1,
    "desk": "blacksea",
-   "time": "2026-12-18T10:55:10Z",
+   "time": "2026-12-19T00:36:36Z",
    "countries": [
-    "UKR",
-    "RUS"
-   ]
-  },
-  {
-   "headline": "Ukraine hopes to hold another prisoner exchange during holiday ceasefire",
-   "what": "",
-   "why": "",
-   "url": "https://www.ukrinform.net/rubric-polytics/4196826-ukraine-hopes-to-hold-another-prisoner-exchange-during-holiday-ceasefire-zelensky.html",
-   "sources": [
-    "Ukrinform",
-    "Interfax-Ukraine"
-   ],
-   "n_sources": 2,
-   "desk": "politics",
-   "time": "2026-12-18T16:59:00Z",
-   "countries": [
+    "RUS",
     "UKR"
    ]
   },
   {
-   "headline": "EU, UK aim to strike deal on steel tariffs by year-end",
+   "headline": "Canada, US ‘Almost There’ on Tariff Deal, Carney Tells CBC",
    "what": "",
    "why": "",
-   "url": "https://www.hellenicshippingnews.com/eu-uk-aim-to-strike-deal-on-steel-tariffs-by-year-end/",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-18/canada-us-almost-there-on-tariff-deal-carney-tells-cbc",
    "sources": [
-    "Hellenic Shipping News"
+    "Bloomberg"
    ],
    "n_sources": 1,
    "desk": "politics",
-   "time": "2026-12-18T11:00:27Z",
+   "time": "2026-12-18T23:00:57Z",
    "countries": [
-    "GBR"
+    "CAN",
+    "USA"
+   ]
+  },
+  {
+   "headline": "Trump Threatens to Withdraw Troops From Korea Over Trade Deficit",
+   "what": "",
+   "why": "",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-18/trump-threatens-to-withdraw-troops-from-korea-over-trade-deficit",
+   "sources": [
+    "Bloomberg",
+    "The Guardian"
+   ],
+   "n_sources": 2,
+   "desk": "politics",
+   "time": "2026-12-19T01:17:07Z",
+   "countries": [
+    "USA",
+    "KOR"
    ]
   },
   {
@@ -170,6 +171,23 @@
   ],
   "blacksea": [
    {
+    "headline": "Romania Says Three Cargo Ships Struck by Drones in Black Sea",
+    "what": "",
+    "why": "",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-18/romania-says-three-cargo-ships-struck-by-drones-in-black-sea",
+    "sources": [
+     "Bloomberg"
+    ],
+    "n_sources": 1,
+    "desk": "blacksea",
+    "time": "2026-12-18T19:36:58Z",
+    "countries": [
+     "ROU",
+     "RUS",
+     "UKR"
+    ]
+   },
+   {
     "headline": "Hormuz War Insurance Costs Rise After Latest Wave of Attacks",
     "what": "",
     "why": "",
@@ -204,6 +222,39 @@
     ]
    },
    {
+    "headline": "Drones hit three ships off Romania, leaving one captain missing",
+    "what": "",
+    "why": "",
+    "url": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss",
+    "sources": [
+     "Al Jazeera"
+    ],
+    "n_sources": 1,
+    "desk": "blacksea",
+    "time": "2026-12-18T23:24:58Z",
+    "countries": [
+     "ROU",
+     "UKR"
+    ]
+   },
+   {
+    "headline": "Goldman Sachs predicts oil shipping costs will remain high amid U.S.-Iran war",
+    "what": "",
+    "why": "",
+    "url": "https://www.hellenicshippingnews.com/goldman-sachs-predicts-oil-shipping-costs-will-remain-high-amid-u-s-iran-war/",
+    "sources": [
+     "Hellenic Shipping News",
+     "OilPrice.com"
+    ],
+    "n_sources": 2,
+    "desk": "blacksea",
+    "time": "2026-12-18T22:00:47Z",
+    "countries": [
+     "USA",
+     "IRN"
+    ]
+   },
+   {
     "headline": "Three Vessels Struck off Romania as Russia Accelerates Attacks Before Truce",
     "what": "",
     "why": "",
@@ -218,159 +269,100 @@
      "ROU",
      "RUS"
     ]
-   },
-   {
-    "headline": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
-    "what": "",
-    "why": "",
-    "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
-    "sources": [
-     "Al Jazeera",
-     "Splash247"
-    ],
-    "n_sources": 2,
-    "desk": "blacksea",
-    "time": "2026-12-18T08:00:56Z",
-    "countries": [
-     "IRN",
-     "USA",
-     "ISR"
-    ]
-   },
-   {
-    "headline": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
-    "what": "",
-    "why": "",
-    "url": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia",
-    "sources": [
-     "The Guardian",
-     "DW"
-    ],
-    "n_sources": 2,
-    "desk": "blacksea",
-    "time": "2026-12-18T11:22:10Z",
-    "countries": [
-     "UKR",
-     "RUS"
-    ]
-   },
-   {
-    "headline": "Russia Says Ukraine Attacks Crimean Bridge Before Ceasefire",
-    "what": "",
-    "why": "",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-18/ukraine-hits-russian-bridge-to-occupied-crimea-before-ceasefire",
-    "sources": [
-     "Bloomberg",
-     "Politico Europe"
-    ],
-    "n_sources": 2,
-    "desk": "blacksea",
-    "time": "2026-12-18T08:50:33Z",
-    "countries": [
-     "RUS",
-     "UKR"
-    ]
    }
   ],
   "politics": [
    {
-    "headline": "Zelenskyy discusses with Trump possibility of extending ceasefire beyond holidays",
+    "headline": "Ukraine hopes to hold another prisoner exchange during holiday ceasefire",
     "what": "",
     "why": "",
-    "url": "https://en.interfax.com.ua/news/general/1254786.html",
+    "url": "https://www.ukrinform.net/rubric-polytics/4196826-ukraine-hopes-to-hold-another-prisoner-exchange-during-holiday-ceasefire-zelensky.html",
     "sources": [
      "Ukrinform",
      "Interfax-Ukraine"
     ],
     "n_sources": 2,
     "desk": "politics",
-    "time": "2026-12-18T14:56:12Z",
+    "time": "2026-12-18T16:59:00Z",
     "countries": [
-     "USA",
      "UKR"
     ]
    },
    {
-    "headline": "New US Sanctions Target Cuba’s Reliance on Chinese Solar Panels",
+    "headline": "Judge Orders Trump Tariff Refunds in Class Action Opposed by US",
     "what": "",
     "why": "",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-18/new-us-sanctions-target-cuba-s-reliance-on-chinese-solar-panels",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-18/judge-orders-trump-tariff-refunds-in-class-action-opposed-by-us",
     "sources": [
      "Bloomberg"
     ],
     "n_sources": 1,
     "desk": "politics",
-    "time": "2026-12-18T18:59:40Z",
+    "time": "2026-12-18T22:02:06Z",
     "countries": [
-     "USA",
+     "USA"
+    ]
+   },
+   {
+    "headline": "Cuba’s GDP collapses, US imposes new sanctions: What we know",
+    "what": "",
+    "why": "",
+    "url": "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss",
+    "sources": [
+     "Al Jazeera"
+    ],
+    "n_sources": 1,
+    "desk": "politics",
+    "time": "2026-12-18T22:43:57Z",
+    "countries": [
      "CUB",
-     "CHN"
+     "USA"
     ]
    },
    {
-    "headline": "China-Japan row escalating over Tokyo-Taipei trade deal",
+    "headline": "US government to extend Trump tariff refunds to small importers",
     "what": "",
     "why": "",
-    "url": "https://www.dw.com/en/china-japan-row-escalating-over-tokyo-taipei-trade-deal/a-80263067?maca=en-rss-en-all-1573-rdf",
+    "url": "https://www.aljazeera.com/economy/2026/12/18/us-government-to-extend-trump-tariff-refunds-to-small-importers?traffic_source=rss",
     "sources": [
-     "DW"
+     "Al Jazeera"
     ],
     "n_sources": 1,
     "desk": "politics",
-    "time": "2026-12-18T14:51:00Z",
+    "time": "2026-12-18T22:14:40Z",
     "countries": [
-     "CHN",
-     "JPN",
-     "TWN"
+     "USA"
     ]
    },
    {
-    "headline": "Colombian president, Zelenskyy discuss progress on establishing anti-drone shield, countering illegal recruitment",
+    "headline": "Iran war live: Tehran accuses US of arming dissidents, seizes weapons",
     "what": "",
     "why": "",
-    "url": "https://en.interfax.com.ua/news/general/1254959.html",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons?traffic_source=rss",
     "sources": [
-     "Interfax-Ukraine"
+     "Al Jazeera"
     ],
     "n_sources": 1,
     "desk": "politics",
-    "time": "2026-12-18T19:05:31Z",
+    "time": "2026-12-19T00:00:00Z",
     "countries": [
-     "UKR",
-     "COL"
+     "IRN",
+     "USA"
     ]
    },
    {
-    "headline": "Citi duped by staff to take on client owned by sanctioned bank, US alleges",
+    "headline": "EU, UK aim to strike deal on steel tariffs by year-end",
     "what": "",
     "why": "",
-    "url": "https://www.ft.com/content/2c74d4a4-008d-412b-96cf-ba8b365b8aaa?syn-25a6b1a6=1",
+    "url": "https://www.hellenicshippingnews.com/eu-uk-aim-to-strike-deal-on-steel-tariffs-by-year-end/",
     "sources": [
-     "Financial Times"
+     "Hellenic Shipping News"
     ],
     "n_sources": 1,
     "desk": "politics",
-    "time": "2026-12-18T20:10:32Z",
+    "time": "2026-12-18T11:00:27Z",
     "countries": [
-     "USA",
-     "CZE",
-     "RUS"
-    ]
-   },
-   {
-    "headline": "Warsaw police investigating attack on Ukrainian man motivated by national hatred",
-    "what": "",
-    "why": "",
-    "url": "https://www.ukrinform.net/rubric-society/4196842-warsaw-police-investigating-attack-on-ukrainian-man-motivated-by-national-hatred.html",
-    "sources": [
-     "Ukrinform"
-    ],
-    "n_sources": 1,
-    "desk": "politics",
-    "time": "2026-12-18T18:00:00Z",
-    "countries": [
-     "POL",
-     "UKR"
+     "GBR"
     ]
    }
   ],
@@ -407,20 +399,10 @@
    ]
   },
   {
-   "headline": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
-   "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-   "desk": "politics",
-   "days": 3,
-   "sources": [
-    "BBC",
-    "France 24"
-   ]
-  },
-  {
    "headline": "Russia Agrees to Another Holiday Ceasefire on Catholic Christmas",
    "url": "https://www.bloomberg.com/news/articles/2026-12-14/russia-agrees-to-another-holiday-ceasefire-on-catholic-christmas",
    "desk": "politics",
-   "days": 3,
+   "days": 4,
    "sources": [
     "Bloomberg",
     "BBC",
@@ -433,7 +415,7 @@
    "headline": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
    "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
    "desk": "blacksea",
-   "days": 1,
+   "days": 2,
    "sources": [
     "BBC",
     "Al Jazeera",
@@ -445,7 +427,7 @@
    "headline": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
    "desk": "blacksea",
-   "days": 2,
+   "days": 3,
    "sources": [
     "Al Jazeera",
     "Splash247"
@@ -455,12 +437,22 @@
    "headline": "Wheat Steady as Russia Says Holiday Truce to Cover Black Sea",
    "url": "https://www.bloomberg.com/news/articles/2026-12-17/russia-says-truce-to-cover-black-sea-if-kyiv-abides-ifx-reports",
    "desk": "blacksea",
-   "days": 2,
+   "days": 3,
    "sources": [
     "Bloomberg",
     "Ukrinform",
     "Investing.com",
     "Interfax-Ukraine"
+   ]
+  },
+  {
+   "headline": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
+   "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+   "desk": "politics",
+   "days": 3,
+   "sources": [
+    "BBC",
+    "France 24"
    ]
   },
   {
@@ -504,6 +496,57 @@
  ],
  "stories": [
   {
+   "headline": "Russia Says Ukraine Attacks Crimean Bridge Before Ceasefire",
+   "what": "",
+   "why": "",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-18/ukraine-hits-russian-bridge-to-occupied-crimea-before-ceasefire",
+   "sources": [
+    "Bloomberg",
+    "Politico Europe",
+    "hngn.com",
+    "gdnonline.com"
+   ],
+   "n_sources": 4,
+   "desk": "blacksea",
+   "time": "2026-12-19T01:00:00Z",
+   "countries": [
+    "RUS",
+    "UKR"
+   ]
+  },
+  {
+   "headline": "Russia accuses Ukraine of Black Sea escalation",
+   "what": "",
+   "why": "",
+   "url": "https://www.investing.com/news/commodities-news/russia-accuses-ukraine-of-black-sea-escalation-5095983",
+   "sources": [
+    "Investing.com"
+   ],
+   "n_sources": 1,
+   "desk": "blacksea",
+   "time": "2026-12-19T00:36:36Z",
+   "countries": [
+    "RUS",
+    "UKR"
+   ]
+  },
+  {
+   "headline": "Canada, US ‘Almost There’ on Tariff Deal, Carney Tells CBC",
+   "what": "",
+   "why": "",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-18/canada-us-almost-there-on-tariff-deal-carney-tells-cbc",
+   "sources": [
+    "Bloomberg"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-18T23:00:57Z",
+   "countries": [
+    "CAN",
+    "USA"
+   ]
+  },
+  {
    "headline": "Romania Says Three Cargo Ships Struck by Drones in Black Sea",
    "what": "",
    "why": "",
@@ -521,22 +564,20 @@
    ]
   },
   {
-   "headline": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+   "headline": "Trump Threatens to Withdraw Troops From Korea Over Trade Deficit",
    "what": "",
    "why": "",
-   "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-18/trump-threatens-to-withdraw-troops-from-korea-over-trade-deficit",
    "sources": [
-    "BBC",
-    "Al Jazeera",
-    "France 24",
-    "Ukrinform"
+    "Bloomberg",
+    "The Guardian"
    ],
-   "n_sources": 4,
-   "desk": "blacksea",
-   "time": "2026-12-18T10:55:10Z",
+   "n_sources": 2,
+   "desk": "politics",
+   "time": "2026-12-19T01:17:07Z",
    "countries": [
-    "UKR",
-    "RUS"
+    "USA",
+    "KOR"
    ]
   },
   {
@@ -590,6 +631,84 @@
    ]
   },
   {
+   "headline": "Judge Orders Trump Tariff Refunds in Class Action Opposed by US",
+   "what": "",
+   "why": "",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-18/judge-orders-trump-tariff-refunds-in-class-action-opposed-by-us",
+   "sources": [
+    "Bloomberg"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-18T22:02:06Z",
+   "countries": [
+    "USA"
+   ]
+  },
+  {
+   "headline": "Cuba’s GDP collapses, US imposes new sanctions: What we know",
+   "what": "",
+   "why": "",
+   "url": "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-18T22:43:57Z",
+   "countries": [
+    "CUB",
+    "USA"
+   ]
+  },
+  {
+   "headline": "US government to extend Trump tariff refunds to small importers",
+   "what": "",
+   "why": "",
+   "url": "https://www.aljazeera.com/economy/2026/12/18/us-government-to-extend-trump-tariff-refunds-to-small-importers?traffic_source=rss",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-18T22:14:40Z",
+   "countries": [
+    "USA"
+   ]
+  },
+  {
+   "headline": "Iran war live: Tehran accuses US of arming dissidents, seizes weapons",
+   "what": "",
+   "why": "",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons?traffic_source=rss",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-19T00:00:00Z",
+   "countries": [
+    "IRN",
+    "USA"
+   ]
+  },
+  {
+   "headline": "Drones hit three ships off Romania, leaving one captain missing",
+   "what": "",
+   "why": "",
+   "url": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "desk": "blacksea",
+   "time": "2026-12-18T23:24:58Z",
+   "countries": [
+    "ROU",
+    "UKR"
+   ]
+  },
+  {
    "headline": "EU, UK aim to strike deal on steel tariffs by year-end",
    "what": "",
    "why": "",
@@ -602,6 +721,23 @@
    "time": "2026-12-18T11:00:27Z",
    "countries": [
     "GBR"
+   ]
+  },
+  {
+   "headline": "Goldman Sachs predicts oil shipping costs will remain high amid U.S.-Iran war",
+   "what": "",
+   "why": "",
+   "url": "https://www.hellenicshippingnews.com/goldman-sachs-predicts-oil-shipping-costs-will-remain-high-amid-u-s-iran-war/",
+   "sources": [
+    "Hellenic Shipping News",
+    "OilPrice.com"
+   ],
+   "n_sources": 2,
+   "desk": "blacksea",
+   "time": "2026-12-18T22:00:47Z",
+   "countries": [
+    "USA",
+    "IRN"
    ]
   },
   {
@@ -656,23 +792,6 @@
    ]
   },
   {
-   "headline": "Russia Says Ukraine Attacks Crimean Bridge Before Ceasefire",
-   "what": "",
-   "why": "",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-18/ukraine-hits-russian-bridge-to-occupied-crimea-before-ceasefire",
-   "sources": [
-    "Bloomberg",
-    "Politico Europe"
-   ],
-   "n_sources": 2,
-   "desk": "blacksea",
-   "time": "2026-12-18T08:50:33Z",
-   "countries": [
-    "RUS",
-    "UKR"
-   ]
-  },
-  {
    "headline": "Zelenskyy discusses with Trump possibility of extending ceasefire beyond holidays",
    "what": "",
    "why": "",
@@ -687,6 +806,23 @@
    "countries": [
     "USA",
     "UKR"
+   ]
+  },
+  {
+   "headline": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+   "what": "",
+   "why": "",
+   "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    "BBC",
+    "France 24"
+   ],
+   "n_sources": 2,
+   "desk": "blacksea",
+   "time": "2026-12-18T10:55:10Z",
+   "countries": [
+    "UKR",
+    "RUS"
    ]
   },
   {
@@ -740,6 +876,19 @@
    ]
   },
   {
+   "headline": "OFAC Sanctions the Greek Shipbrokers Who Arranged Charters for Already-Listed Tankers",
+   "what": "",
+   "why": "",
+   "url": "https://www.hellenicshippingnews.com/ofac-sanctions-the-greek-shipbrokers-who-arranged-charters-for-already-listed-tankers/",
+   "sources": [
+    "Hellenic Shipping News"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-18T22:00:53Z",
+   "countries": []
+  },
+  {
    "headline": "Citi duped by staff to take on client owned by sanctioned bank, US alleges",
    "what": "",
    "why": "",
@@ -753,6 +902,23 @@
    "countries": [
     "USA",
     "CZE",
+    "RUS"
+   ]
+  },
+  {
+   "headline": "Ukraine strikes key bridge that connects Russia with Crimea",
+   "what": "",
+   "why": "",
+   "url": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea?traffic_source=rss",
+   "sources": [
+    "Al Jazeera",
+    "Ukrinform"
+   ],
+   "n_sources": 2,
+   "desk": "blacksea",
+   "time": "2026-12-18T10:34:43Z",
+   "countries": [
+    "UKR",
     "RUS"
    ]
   },
@@ -944,6 +1110,37 @@
    ]
   },
   {
+   "headline": "Russian strike on Zhytomyr residential buildings injures four, including child",
+   "what": "",
+   "why": "",
+   "url": "https://www.ukrinform.net/rubric-ato/4196882-russian-strike-on-zhytomyr-residential-buildings-injures-four-including-child.html",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-18T21:02:00Z",
+   "countries": [
+    "RUS"
+   ]
+  },
+  {
+   "headline": "Trump administration maintains oil, gas leasing ban near New Mexico’s Chaco Canyon",
+   "what": "",
+   "why": "",
+   "url": "https://www.investing.com/news/commodities-news/trump-administration-maintains-oil-gas-leasing-ban-near-new-mexicos-chaco-canyon-5095842",
+   "sources": [
+    "Investing.com"
+   ],
+   "n_sources": 1,
+   "desk": "markets",
+   "time": "2026-12-18T22:42:41Z",
+   "countries": [
+    "USA",
+    "MEX"
+   ]
+  },
+  {
    "headline": "EU Naval Forces Board Second Sanctioned Tanker in Gulf of Aden",
    "what": "",
    "why": "",
@@ -970,6 +1167,22 @@
    "countries": []
   },
   {
+   "headline": "Houthis Claim Attacks on Two Saudi Oil Refineries",
+   "what": "",
+   "why": "",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Claim-Attacks-on-Two-Saudi-Oil-Refineries.html",
+   "sources": [
+    "OilPrice.com"
+   ],
+   "n_sources": 1,
+   "desk": "markets",
+   "time": "2026-12-18T21:30:00Z",
+   "countries": [
+    "SAU",
+    "YEM"
+   ]
+  },
+  {
    "headline": "Gulf Shipping Attacks Reach Wartime High",
    "what": "",
    "why": "",
@@ -981,6 +1194,24 @@
    "desk": "blacksea",
    "time": "2026-12-18T16:37:20Z",
    "countries": [
+    "IRN"
+   ]
+  },
+  {
+   "headline": "East of Suez bunker prices head into 2027 up by more than half on January",
+   "what": "",
+   "why": "",
+   "url": "https://www.hellenicshippingnews.com/east-of-suez-bunker-prices-head-into-2027-up-by-more-than-half-on-january/",
+   "sources": [
+    "Hellenic Shipping News"
+   ],
+   "n_sources": 1,
+   "desk": "blacksea",
+   "time": "2026-12-18T22:00:43Z",
+   "countries": [
+    "EGY",
+    "USA",
+    "ISR",
     "IRN"
    ]
   },
@@ -1061,18 +1292,21 @@
    ]
   },
   {
-   "headline": "Oil set for weekly gain above 5% as tanker attacks heighten supply fears",
+   "headline": "India’s Modi Meets With Zelenskyy, Discusses Black Sea Security",
    "what": "",
    "why": "",
-   "url": "https://www.hellenicshippingnews.com/oil-set-for-weekly-gain-above-5-as-tanker-attacks-heighten-supply-fears/",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-18/india-s-modi-meets-with-zelenskyy-discusses-black-sea-security",
    "sources": [
-    "Nasdaq",
-    "Hellenic Shipping News"
+    "Bloomberg",
+    "Interfax-Ukraine"
    ],
    "n_sources": 2,
    "desk": "blacksea",
-   "time": "2026-12-18T11:00:24Z",
-   "countries": []
+   "time": "2026-12-18T04:21:25Z",
+   "countries": [
+    "IND",
+    "UKR"
+   ]
   },
   {
    "headline": "Russian forces launch 35 attacks on Dnipropetrovsk region, civilian facilities damaged",
@@ -1119,6 +1353,21 @@
    "countries": []
   },
   {
+   "headline": "Cybersecurity risks, a beef market recap, & U.S. passes a Farm Bill",
+   "what": "",
+   "why": "",
+   "url": "https://www.realagriculture.com/2026/12/cybersecurity-risks-a-beef-market-recap-u-s-passes-a-farm-bill-realag-radio-dec-18-2026/",
+   "sources": [
+    "RealAgriculture"
+   ],
+   "n_sources": 1,
+   "desk": "markets",
+   "time": "2026-12-18T22:32:26Z",
+   "countries": [
+    "USA"
+   ]
+  },
+  {
    "headline": "Russia’s Subsidies for Fuel Producers Double to Record High",
    "what": "",
    "why": "",
@@ -1132,38 +1381,6 @@
    "countries": [
     "RUS",
     "UKR"
-   ]
-  },
-  {
-   "headline": "Oil prices on pace for 5 per cent weekly gain as Iran escalates Hormuz attacks",
-   "what": "",
-   "why": "",
-   "url": "https://www.thenationalnews.com/business/energy/2026/12/18/oil-prices-on-pace-for-5-per-cent-weekly-gain-as-iran-escalates-hormuz-attacks/",
-   "sources": [
-    "The National",
-    "OilPrice.com"
-   ],
-   "n_sources": 2,
-   "desk": "blacksea",
-   "time": "2026-12-18T08:30:55Z",
-   "countries": [
-    "IRN"
-   ]
-  },
-  {
-   "headline": "G7 countries see increased willingness to buy Ukrainian goods and invest in Ukraine, but confidence in its leaders declines",
-   "what": "",
-   "why": "",
-   "url": "https://en.interfax.com.ua/news/economic/1254694.html",
-   "sources": [
-    "Interfax-Ukraine"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-18T13:23:55Z",
-   "countries": [
-    "UKR",
-    "RUS"
    ]
   },
   {
@@ -1197,6 +1414,38 @@
    "time": "2026-12-18T09:26:18Z",
    "countries": [
     "UKR"
+   ]
+  },
+  {
+   "headline": "Oil prices on pace for 5 per cent weekly gain as Iran escalates Hormuz attacks",
+   "what": "",
+   "why": "",
+   "url": "https://www.thenationalnews.com/business/energy/2026/12/18/oil-prices-on-pace-for-5-per-cent-weekly-gain-as-iran-escalates-hormuz-attacks/",
+   "sources": [
+    "The National",
+    "OilPrice.com"
+   ],
+   "n_sources": 2,
+   "desk": "blacksea",
+   "time": "2026-12-18T08:30:55Z",
+   "countries": [
+    "IRN"
+   ]
+  },
+  {
+   "headline": "G7 countries see increased willingness to buy Ukrainian goods and invest in Ukraine, but confidence in its leaders declines",
+   "what": "",
+   "why": "",
+   "url": "https://en.interfax.com.ua/news/economic/1254694.html",
+   "sources": [
+    "Interfax-Ukraine"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-18T13:23:55Z",
+   "countries": [
+    "UKR",
+    "RUS"
    ]
   },
   {
@@ -1307,6 +1556,19 @@
    ]
   },
   {
+   "headline": "Oil set for weekly gain above 5% as tanker attacks heighten supply fears",
+   "what": "",
+   "why": "",
+   "url": "https://www.hellenicshippingnews.com/oil-set-for-weekly-gain-above-5-as-tanker-attacks-heighten-supply-fears/",
+   "sources": [
+    "Hellenic Shipping News"
+   ],
+   "n_sources": 1,
+   "desk": "blacksea",
+   "time": "2026-12-18T11:00:24Z",
+   "countries": []
+  },
+  {
    "headline": "Food insecurity is a serious and existential threat – but our governments are failing us",
    "what": "",
    "why": "",
@@ -1322,21 +1584,6 @@
    ]
   },
   {
-   "headline": "Automated interception systems needed to counter Russian jet-powered drones, NGU Commander says",
-   "what": "",
-   "why": "",
-   "url": "https://www.ukrinform.net/rubric-ato/4196844-automated-interception-systems-needed-to-counter-russian-jetpowered-drones-ngu-commander-says.html",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-18T18:21:00Z",
-   "countries": [
-    "RUS"
-   ]
-  },
-  {
    "headline": "Feds launch DNA testing pilot to curb poultry import fraud",
    "what": "",
    "why": "",
@@ -1349,6 +1596,21 @@
    "time": "2026-12-18T20:32:18Z",
    "countries": [
     "CAN"
+   ]
+  },
+  {
+   "headline": "Automated interception systems needed to counter Russian jet-powered drones, NGU Commander says",
+   "what": "",
+   "why": "",
+   "url": "https://www.ukrinform.net/rubric-ato/4196844-automated-interception-systems-needed-to-counter-russian-jetpowered-drones-ngu-commander-says.html",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-18T18:21:00Z",
+   "countries": [
+    "RUS"
    ]
   },
   {
@@ -1399,22 +1661,6 @@
     "SAU",
     "IRQ",
     "IRN"
-   ]
-  },
-  {
-   "headline": "India’s Modi Meets With Zelenskyy, Discusses Black Sea Security",
-   "what": "",
-   "why": "",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-18/india-s-modi-meets-with-zelenskyy-discusses-black-sea-security",
-   "sources": [
-    "Bloomberg"
-   ],
-   "n_sources": 1,
-   "desk": "blacksea",
-   "time": "2026-12-18T04:21:25Z",
-   "countries": [
-    "IND",
-    "UKR"
    ]
   },
   {
@@ -1477,21 +1723,6 @@
    "countries": []
   },
   {
-   "headline": "U.S. Oil Drilling Continues to Increase",
-   "what": "",
-   "why": "",
-   "url": "https://oilprice.com/Energy/Crude-Oil/US-Oil-Drilling-Continues-to-Increase.html",
-   "sources": [
-    "OilPrice.com"
-   ],
-   "n_sources": 1,
-   "desk": "markets",
-   "time": "2026-12-18T19:00:00Z",
-   "countries": [
-    "USA"
-   ]
-  },
-  {
    "headline": "NATO countries have provided nearly EUR 70B in aid to Ukraine",
    "what": "",
    "why": "",
@@ -1504,6 +1735,21 @@
    "time": "2026-12-18T07:05:00Z",
    "countries": [
     "UKR"
+   ]
+  },
+  {
+   "headline": "U.S. Oil Drilling Continues to Increase",
+   "what": "",
+   "why": "",
+   "url": "https://oilprice.com/Energy/Crude-Oil/US-Oil-Drilling-Continues-to-Increase.html",
+   "sources": [
+    "OilPrice.com"
+   ],
+   "n_sources": 1,
+   "desk": "markets",
+   "time": "2026-12-18T19:00:00Z",
+   "countries": [
+    "USA"
    ]
   },
   {
@@ -1690,39 +1936,6 @@
    ]
   },
   {
-   "headline": "Zelensky accuses Trump of 'taking Russia's side' after meeting EU chiefs",
-   "what": "",
-   "why": "",
-   "url": "https://www.france24.com/en/europe/20261218-zelensky-accuses-trump-of-taking-russia-side-after-meeting-eu-chiefs",
-   "sources": [
-    "France 24"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-18T01:12:50Z",
-   "countries": [
-    "UKR",
-    "USA",
-    "RUS"
-   ]
-  },
-  {
-   "headline": "EU Adds Tankers, Ports, and Services to Russian Sanctions",
-   "what": "",
-   "why": "",
-   "url": "https://maritime-executive.com/article/eu-adds-tankers-ports-and-services-to-russian-sanctions",
-   "sources": [
-    "The Maritime Executive"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-17T22:08:49Z",
-   "countries": [
-    "RUS",
-    "UKR"
-   ]
-  },
-  {
    "headline": "'Time running out' as China bends Taiwan Strait status quo: think tank",
    "what": "",
    "why": "",
@@ -1832,36 +2045,6 @@
    ]
   },
   {
-   "headline": "Why Oil Prices Could Remain Stubbornly High in 2027",
-   "what": "",
-   "why": "",
-   "url": "https://oilprice.com/Latest-Energy-News/World-News/Why-Oil-Prices-Could-Remain-Stubbornly-High-in-2027.html",
-   "sources": [
-    "OilPrice.com"
-   ],
-   "n_sources": 1,
-   "desk": "markets",
-   "time": "2026-12-18T07:30:00Z",
-   "countries": [
-    "IND"
-   ]
-  },
-  {
-   "headline": "Oil steady after two-day rally as Iran tanker attacks threaten supply",
-   "what": "",
-   "why": "",
-   "url": "https://www.investing.com/news/commodities-news/oil-steady-after-twoday-rally-as-iran-tanker-attacks-threaten-supply-5094053",
-   "sources": [
-    "Investing.com"
-   ],
-   "n_sources": 1,
-   "desk": "blacksea",
-   "time": "2026-12-18T02:04:41Z",
-   "countries": [
-    "IRN"
-   ]
-  },
-  {
    "headline": "Are clubroot resistant varieties the way forward for oilseed rape production?",
    "what": "",
    "why": "",
@@ -1872,19 +2055,6 @@
    "n_sources": 1,
    "desk": "markets",
    "time": "2026-12-18T06:45:00Z",
-   "countries": []
-  },
-  {
-   "headline": "Global coal demand rises in 2026 as Hormuz crisis pushes up natural gas prices",
-   "what": "",
-   "why": "",
-   "url": "https://www.hellenicshippingnews.com/global-coal-demand-rises-in-2026-as-hormuz-crisis-pushes-up-natural-gas-prices/",
-   "sources": [
-    "Hellenic Shipping News"
-   ],
-   "n_sources": 1,
-   "desk": "blacksea",
-   "time": "2026-12-17T22:00:29Z",
    "countries": []
   },
   {
@@ -1911,48 +2081,6 @@
    "n_sources": 1,
    "desk": "markets",
    "time": "2026-12-18T03:37:04Z",
-   "countries": []
-  },
-  {
-   "headline": "Oil's Wildest Trading Days of 2026",
-   "what": "",
-   "why": "",
-   "url": "https://oilprice.com/Energy/Crude-Oil/Oils-Wildest-Trading-Days-of-2026.html",
-   "sources": [
-    "OilPrice.com"
-   ],
-   "n_sources": 1,
-   "desk": "markets",
-   "time": "2026-12-18T01:00:00Z",
-   "countries": [
-    "IRN",
-    "USA"
-   ]
-  },
-  {
-   "headline": "Clearing a path to higher no-till yield",
-   "what": "",
-   "why": "",
-   "url": "https://www.realagriculture.com/2026/12/clearing-a-path-to-higher-no-till-yield-soybean-school/",
-   "sources": [
-    "RealAgriculture"
-   ],
-   "n_sources": 1,
-   "desk": "markets",
-   "time": "2026-12-17T21:40:50Z",
-   "countries": []
-  },
-  {
-   "headline": "Top Tips: Are soybeans ready to take the lead?",
-   "what": "",
-   "why": "",
-   "url": "https://www.farmprogress.com/management/top-tips-are-soybeans-ready-to-take-the-lead-",
-   "sources": [
-    "Farm Progress"
-   ],
-   "n_sources": 1,
-   "desk": "markets",
-   "time": "2026-12-17T21:55:48Z",
    "countries": []
   }
  ],
