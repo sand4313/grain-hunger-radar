@@ -83,28 +83,6 @@
    "weight": 17.86
   },
   {
-   "id": "s13",
-   "headline": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
-   "source": "Al Jazeera",
-   "desk": "blacksea",
-   "ai_headline": null,
-   "what": null,
-   "why": null,
-   "time": "2026-12-18T08:00:56Z",
-   "sources": [
-    "Al Jazeera",
-    "Splash247"
-   ],
-   "n_sources": 2,
-   "days": [
-    "2026-12-17",
-    "2026-12-18",
-    "2026-12-19"
-   ],
-   "weight": 17.72
-  },
-  {
    "id": "s12",
    "headline": "Wheat Steady as Russia Says Holiday Truce to Cover Black Sea",
    "url": "https://www.bloomberg.com/news/articles/2026-12-17/russia-says-truce-to-cover-black-sea-if-kyiv-abides-ifx-reports",
@@ -149,6 +127,29 @@
     "2026-12-17"
    ],
    "weight": 17.64
+  },
+  {
+   "id": "s1",
+   "headline": "Russia Says Ukraine Attacks Crimean Bridge Before Ceasefire",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-18/ukraine-hits-russian-bridge-to-occupied-crimea-before-ceasefire",
+   "source": "Bloomberg",
+   "desk": "blacksea",
+   "ai_headline": null,
+   "what": null,
+   "why": null,
+   "time": "2026-12-19T01:00:00Z",
+   "sources": [
+    "Bloomberg",
+    "Politico Europe",
+    "hngn.com",
+    "gdnonline.com"
+   ],
+   "n_sources": 4,
+   "days": [
+    "2026-12-18",
+    "2026-12-19"
+   ],
+   "weight": 16.74
   },
   {
    "id": "s154",
@@ -233,7 +234,7 @@
  "desks": {
   "markets": [
    {
-    "id": "s86",
+    "id": "s70",
     "headline": "On January 29, 2027, Lviv will host inaugural Grain Storage Forum—Ukraine’s largest forum on storage, processing, logistics, and trading of agricultural products",
     "url": "https://en.interfax.com.ua/news/press-release/1254730.html",
     "source": "Interfax-Ukraine",
@@ -293,7 +294,7 @@
     "weight": 8.9
    },
    {
-    "id": "s131",
+    "id": "s119",
     "headline": "Unknown buys corn, Philippines buys soymeal",
     "url": "https://www.farmprogress.com/marketing/flash-sales",
     "source": "Farm Progress",
@@ -315,7 +316,28 @@
   ],
   "blacksea": [
    {
-    "id": "s29",
+    "id": "s19",
+    "headline": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
+    "source": "Al Jazeera",
+    "desk": "blacksea",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-18T08:00:56Z",
+    "sources": [
+     "Al Jazeera",
+     "Splash247"
+    ],
+    "n_sources": 2,
+    "days": [
+     "2026-12-17",
+     "2026-12-18"
+    ],
+    "weight": 15.72
+   },
+   {
+    "id": "s31",
     "headline": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
     "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
     "source": "CNBC",
@@ -335,55 +357,9 @@
     "n_sources": 6,
     "days": [
      "2026-12-17",
-     "2026-12-18",
-     "2026-12-19"
+     "2026-12-18"
     ],
-    "weight": 17.6
-   },
-   {
-    "id": "s1",
-    "headline": "Russia Says Ukraine Attacks Crimean Bridge Before Ceasefire",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-18/ukraine-hits-russian-bridge-to-occupied-crimea-before-ceasefire",
-    "source": "Bloomberg",
-    "desk": "blacksea",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-19T01:00:00Z",
-    "sources": [
-     "Bloomberg",
-     "Politico Europe",
-     "hngn.com",
-     "gdnonline.com"
-    ],
-    "n_sources": 4,
-    "days": [
-     "2026-12-18",
-     "2026-12-19"
-    ],
-    "weight": 16.74
-   },
-   {
-    "id": "s0",
-    "headline": "India’s Modi Meets With Zelenskyy, Discusses Black Sea Security",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-18/india-s-modi-meets-with-zelenskyy-discusses-black-sea-security",
-    "source": "Bloomberg",
-    "desk": "blacksea",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-18T04:21:25Z",
-    "sources": [
-     "Bloomberg",
-     "Interfax-Ukraine"
-    ],
-    "n_sources": 2,
-    "days": [
-     "2026-12-17",
-     "2026-12-18",
-     "2026-12-19"
-    ],
-    "weight": 15.0
+    "weight": 15.6
    },
    {
     "id": "s4",
@@ -404,11 +380,32 @@
      "2026-12-19"
     ],
     "weight": 13.6
+   },
+   {
+    "id": "s16",
+    "headline": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
+    "url": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia",
+    "source": "The Guardian",
+    "desk": "blacksea",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-18T11:22:10Z",
+    "sources": [
+     "The Guardian",
+     "DW"
+    ],
+    "n_sources": 2,
+    "days": [
+     "2026-12-18",
+     "2026-12-19"
+    ],
+    "weight": 13.5
    }
   ],
   "politics": [
    {
-    "id": "s80",
+    "id": "s63",
     "headline": "EU, UK aim to strike deal on steel tariffs by year-end",
     "url": "https://www.hellenicshippingnews.com/eu-uk-aim-to-strike-deal-on-steel-tariffs-by-year-end/",
     "source": "Hellenic Shipping News",
