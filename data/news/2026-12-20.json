@@ -1,0 +1,1858 @@
+{
+ "date": "2026-12-20",
+ "updated": "2026-12-20T02:03:42Z",
+ "lead": [],
+ "top": [
+  "s14",
+  "s2",
+  "s17",
+  "s96",
+  "s29"
+ ],
+ "desks": {
+  "markets": [
+   "s105"
+  ],
+  "blacksea": [
+   "s33",
+   "s91",
+   "s85",
+   "s76",
+   "s20",
+   "s22"
+  ],
+  "politics": [
+   "s23",
+   "s35",
+   "s64",
+   "s34",
+   "s38",
+   "s4"
+  ],
+  "food": [
+   "s36",
+   "s21",
+   "s19"
+  ]
+ },
+ "stats": {
+  "read": 2636,
+  "relevant": 129,
+  "stories": 57,
+  "outlets": 15
+ },
+ "ranked": [
+  {
+   "id": "s14",
+   "headline": "Drones hit three ships off Romania, leaving one captain missing",
+   "url": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss",
+   "source": "Al Jazeera",
+   "sources": [
+    "Al Jazeera",
+    "Politico Europe",
+    "Ukrinform"
+   ],
+   "n_sources": 3,
+   "time": "2026-12-19T17:25:00Z",
+   "first_seen": "2026-12-18T23:24:58Z",
+   "desk": "blacksea",
+   "score": 16.4,
+   "rank": 11.28,
+   "lang": "en",
+   "teaser": "Attacks take place in two waves near the Romanian port of Sulina, close to the Ukrainian border.",
+   "urls": [
+    "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss",
+    "https://www.politico.eu/article/three-ships-hit-by-drones-black-sea-coast-romania/",
+    "https://www.ukrinform.net/rubric-ato/4196973-drones-strike-three-ships-in-black-sea-off-romanian-coast.html",
+    "https://www.ukrinform.net/rubric-ato/4197069-romanian-president-says-russian-drones-launched-from-crimea-attacked-ships-in-black-sea.html",
+    "https://www.ukrinform.net/rubric-ato/4197102-romanian-f16s-shoot-down-drone-over-black-sea.html"
+   ],
+   "tokens": [
+    "16s",
+    "attacked",
+    "black",
+    "captain",
+    "coast",
+    "crimea",
+    "drone",
+    "hit",
+    "launched",
+    "leaving",
+    "missing",
+    "one",
+    "president",
+    "romania",
+    "romanian",
+    "russia",
+    "sea",
+    "ship",
+    "shoot",
+    "strike",
+    "three"
+   ]
+  },
+  {
+   "id": "s2",
+   "headline": "Romania Says Three Cargo Ships Struck by Drones in Black Sea",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-18/romania-says-three-cargo-ships-struck-by-drones-in-black-sea",
+   "source": "Bloomberg",
+   "sources": [
+    "Bloomberg",
+    "BBC"
+   ],
+   "n_sources": 2,
+   "time": "2026-12-19T17:22:40Z",
+   "first_seen": "2026-12-18T19:36:58Z",
+   "desk": "blacksea",
+   "score": 14.56,
+   "rank": 9.99,
+   "lang": "en",
+   "teaser": "Romania said three cargo ships have been hit by aerial drones in its Black Sea waters, marking a serious escalation of incidents near its coast since Russia started its war against neighboring Ukraine.",
+   "urls": [
+    "https://www.bloomberg.com/news/articles/2026-12-18/romania-says-three-cargo-ships-struck-by-drones-in-black-sea",
+    "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
+   ],
+   "tokens": [
+    "accuse",
+    "attacking",
+    "black",
+    "cargo",
+    "country",
+    "drone",
+    "nato",
+    "romania",
+    "russia",
+    "sea",
+    "ship",
+    "struck",
+    "three",
+    "water"
+   ]
+  },
+  {
+   "id": "s17",
+   "headline": "Russian strike kills a child in Ukraine’s Zaporizhzhia",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/russian-strike-kills-a-child-in-ukraines-zaporizhzhia?traffic_source=rss",
+   "source": "Al Jazeera",
+   "sources": [
+    "Al Jazeera",
+    "Ukrinform"
+   ],
+   "n_sources": 2,
+   "time": "2026-12-19T19:15:00Z",
+   "first_seen": "2026-12-19T08:57:00Z",
+   "desk": "politics",
+   "score": 11.72,
+   "rank": 8.73,
+   "lang": "en",
+   "teaser": "Russian strike kills a child in Ukraine’s Zaporizhzhia",
+   "urls": [
+    "https://www.aljazeera.com/news/2026/12/19/russia-kills-one-injures-three-in-attacks-on-ukraines-zaporizhzhia?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/19/russian-strike-kills-a-child-in-ukraines-zaporizhzhia?traffic_source=rss",
+    "https://www.ukrinform.net/rubric-ato/4196939-russian-ballistic-missile-and-drone-strikes-on-cherkasy-kill-one-and-injure-four-overnight.html",
+    "https://www.ukrinform.net/rubric-ato/4197050-russian-attack-on-zaporizhzhia-kills-one-injures-another.html",
+    "https://www.ukrinform.net/rubric-ato/4197115-russian-attack-on-zaporizhzhia-kills-one-injures-four.html"
+   ],
+   "tokens": [
+    "another",
+    "attack",
+    "ballistic",
+    "cherkasy",
+    "child",
+    "drone",
+    "four",
+    "injure",
+    "kill",
+    "missile",
+    "one",
+    "overnight",
+    "russia",
+    "strike",
+    "three",
+    "ukraine",
+    "zaporizhzhia"
+   ]
+  },
+  {
+   "id": "s33",
+   "headline": "Romania says Russia is targeting ships in Black Sea drone attacks",
+   "url": "https://www.dw.com/en/romania-says-russia-is-targeting-ships-in-black-sea-drone-attacks/a-80266664?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "sources": [
+    "DW"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-19T16:48:00Z",
+   "first_seen": "2026-12-19T16:48:00Z",
+   "desk": "blacksea",
+   "score": 12.18,
+   "rank": 8.15,
+   "lang": "en",
+   "teaser": "Romania accuses Russia of targeting three merchant ships in Black Sea drone attacks, setting one vessel ablaze. An F-16 fighter jet also shot down a drone in Romanian airspace amid rising tensions.",
+   "urls": [
+    "https://www.dw.com/en/romania-says-russia-is-targeting-ships-in-black-sea-drone-attacks/a-80266664?maca=en-rss-en-all-1573-rdf"
+   ],
+   "tokens": [
+    "attack",
+    "black",
+    "drone",
+    "romania",
+    "russia",
+    "sea",
+    "ship",
+    "targeting"
+   ]
+  },
+  {
+   "id": "s91",
+   "headline": "Sybiha: Attacks on ships off Romania shows Russia has no intention of ending war",
+   "url": "https://www.ukrinform.net/rubric-ato/4197007-sybiha-attacks-on-ships-off-romania-shows-russia-has-no-intention-of-ending-war.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-19T23:28:00Z",
+   "first_seen": "2026-12-19T23:28:00Z",
+   "desk": "blacksea",
+   "score": 8.9,
+   "rank": 7.95,
+   "lang": "en",
+   "teaser": "Russian drone attacks on commercial vessels in the Black Sea off Romania is further proof that Moscow has no intention of ending the war, Ukrainian Foreign Minister Andrii Sybiha has said.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-ato/4197007-sybiha-attacks-on-ships-off-romania-shows-russia-has-no-intention-of-ending-war.html"
+   ],
+   "tokens": [
+    "attack",
+    "ending",
+    "intention",
+    "romania",
+    "russia",
+    "ship",
+    "show",
+    "sybiha",
+    "war"
+   ]
+  },
+  {
+   "id": "s85",
+   "headline": "Search For Missing Captain Continues After Black Sea Drone Strikes",
+   "url": "https://gcaptain.com/search-for-missing-captain-continues-after-black-sea-drone-strikes/",
+   "source": "gCaptain",
+   "sources": [
+    "gCaptain"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-19T17:05:06Z",
+   "first_seen": "2026-12-19T17:05:06Z",
+   "desk": "blacksea",
+   "score": 11.15,
+   "rank": 7.56,
+   "lang": "en",
+   "teaser": "By Luiza Ilie BUCHAREST, Dec 19 (Reuters) – Two more merchant vessels were struck by drones in Romania’s territorial waters in the Black Sea late on Friday, Deputy Interior Minister Raed Arafat...",
+   "urls": [
+    "https://gcaptain.com/search-for-missing-captain-continues-after-black-sea-drone-strikes/"
+   ],
+   "tokens": [
+    "black",
+    "captain",
+    "continue",
+    "drone",
+    "missing",
+    "sea",
+    "search",
+    "strike"
+   ]
+  },
+  {
+   "id": "s96",
+   "headline": "Canada-India deal, record beef demand, & a farmer check-in",
+   "url": "https://www.realagriculture.com/2026/12/canada-india-deal-record-beef-demand-a-farmer-check-in-realag-on-the-weekend-dec-19-20-26/",
+   "source": "RealAgriculture",
+   "sources": [
+    "RealAgriculture"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-20T01:01:32Z",
+   "first_seen": "2026-12-20T01:01:32Z",
+   "desk": "markets",
+   "score": 7.76,
+   "rank": 7.42,
+   "lang": "en",
+   "teaser": "Welcome to this week’s edition of RealAg on the Weekend with your host Shaun Haney! Today on the show, Haney is joined by Anne Wasko of the Gateway Livestock Exchange, and Lyndsey Smith speaks with Greg Cherewyk of Pulse Canada, and Emma Cowie of CANTERRA for a Spotlight…",
+   "urls": [
+    "https://www.realagriculture.com/2026/12/canada-india-deal-record-beef-demand-a-farmer-check-in-realag-on-the-weekend-dec-19-20-26/"
+   ],
+   "tokens": [
+    "beef",
+    "canada",
+    "check",
+    "deal",
+    "demand",
+    "farmer",
+    "india",
+    "record"
+   ]
+  },
+  {
+   "id": "s29",
+   "headline": "Raving in the face of war: Inside Ukraine’s wartime techno scene",
+   "url": "https://www.france24.com/en/video/20261219-raving-in-the-face-of-war-inside-ukraine-s-wartime-techno-scene",
+   "source": "France 24",
+   "sources": [
+    "France 24"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-19T22:56:56Z",
+   "first_seen": "2026-12-19T08:33:13Z",
+   "desk": "politics",
+   "score": 8.18,
+   "rank": 7.15,
+   "lang": "en",
+   "teaser": "In wartime Ukraine, the dance floor has become a place of resistance. From Kyiv to Kharkiv, despite air raids, blackouts and curfews, civilians and soldiers are finding refuge in techno music. France 24's Mélina Huet and Assiya Hamza went to explore Ukraine's underground music…",
+   "urls": [
+    "https://www.france24.com/en/europe/20261219-ukraine-raves-techno-music-coping-war",
+    "https://www.france24.com/en/video/20261219-raving-in-the-face-of-war-inside-ukraine-s-wartime-techno-scene"
+   ],
+   "tokens": [
+    "dancing",
+    "face",
+    "inside",
+    "keep",
+    "raving",
+    "scene",
+    "techno",
+    "ukraine",
+    "war",
+    "wartime"
+   ]
+  },
+  {
+   "id": "s76",
+   "headline": "Sybiha on Russian attack on ships in Black Sea near Romania: Aggressor must be stopped through strength and unity, not weakness or appeasement",
+   "url": "https://en.interfax.com.ua/news/general/1255058.html",
+   "source": "Interfax-Ukraine",
+   "sources": [
+    "Interfax-Ukraine"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-19T10:38:40Z",
+   "first_seen": "2026-12-19T10:38:40Z",
+   "desk": "blacksea",
+   "score": 11.9,
+   "rank": 6.1,
+   "lang": "en",
+   "teaser": "Ukrainian Foreign Minister Andriy Sybiha has called for unity and a forceful response to Russian aggression.",
+   "urls": [
+    "https://en.interfax.com.ua/news/general/1255058.html"
+   ],
+   "tokens": [
+    "aggressor",
+    "appeasement",
+    "attack",
+    "black",
+    "near",
+    "romania",
+    "russia",
+    "sea",
+    "ship",
+    "stopped",
+    "strength",
+    "sybiha",
+    "through",
+    "unity",
+    "weakness"
+   ]
+  },
+  {
+   "id": "s23",
+   "headline": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
+   "source": "Al Jazeera",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-20T00:00:26Z",
+   "first_seen": "2026-12-20T00:00:26Z",
+   "desk": "politics",
+   "score": 6.32,
+   "rank": 5.78,
+   "lang": "en",
+   "teaser": "Warning comes as Syria and Nepal demand accountability for an Israeli strike that killed four Nepali peacekeepers.",
+   "urls": [
+    "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss"
+   ],
+   "tokens": [
+    "fighting",
+    "greater",
+    "iran",
+    "resume",
+    "risk",
+    "tehran",
+    "us",
+    "war",
+    "warn"
+   ]
+  },
+  {
+   "id": "s35",
+   "headline": "Christmas in Ukraine: Bombarded by Russia and hoping for a miracle",
+   "url": "https://www.dw.com/en/christmas-in-ukraine-bombarded-by-russia-and-hoping-for-a-miracle/a-80256748?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "sources": [
+    "DW"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-19T20:47:00Z",
+   "first_seen": "2026-12-19T20:47:00Z",
+   "desk": "politics",
+   "score": 7.18,
+   "rank": 5.71,
+   "lang": "en",
+   "teaser": "In spite of power outages and the biting winter winds, Ukrainians are doing their best to spread a little holiday cheer. Many find hope in celebrating holiday traditions and spending time with others.",
+   "urls": [
+    "https://www.dw.com/en/christmas-in-ukraine-bombarded-by-russia-and-hoping-for-a-miracle/a-80256748?maca=en-rss-en-all-1573-rdf"
+   ],
+   "tokens": [
+    "bombarded",
+    "christma",
+    "hoping",
+    "miracle",
+    "russia",
+    "ukraine"
+   ]
+  },
+  {
+   "id": "s20",
+   "headline": "Houthis claim strikes on Saudi power stations, urge port evacuations",
+   "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss",
+   "source": "Al Jazeera",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-19T20:02:06Z",
+   "first_seen": "2026-12-19T17:19:35Z",
+   "desk": "blacksea",
+   "score": 7.32,
+   "rank": 5.64,
+   "lang": "en",
+   "teaser": "Houthi-run media blames Saudi Arabia for deadly strikes on Yemen’s capital as fighting intensifies.",
+   "urls": [
+    "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss"
+   ],
+   "tokens": [
+    "claim",
+    "evacuation",
+    "hit",
+    "houthi",
+    "led",
+    "port",
+    "power",
+    "sanaa",
+    "saudi",
+    "station",
+    "strike",
+    "target",
+    "urge"
+   ]
+  },
+  {
+   "id": "s36",
+   "headline": "Nigeria faces widespread electricity outage",
+   "url": "https://www.france24.com/en/nigeria-faces-widespread-electricity-outage",
+   "source": "France 24",
+   "sources": [
+    "France 24"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-19T21:17:44Z",
+   "first_seen": "2026-12-19T21:17:44Z",
+   "desk": "food",
+   "score": 6.93,
+   "rank": 5.64,
+   "lang": "en",
+   "teaser": "In tonight's edition, Nigeria plunged again into darkness as a second national grid collapse in just 48 hours leaves much of the country without power. Also, war and drought are driving Sudan deeper into a food crisis, leaving millions at risk of famine. And forced to flee…",
+   "urls": [
+    "https://www.france24.com/en/nigeria-faces-widespread-electricity-outage"
+   ],
+   "tokens": [
+    "electricity",
+    "face",
+    "nigeria",
+    "outage",
+    "widespread"
+   ]
+  },
+  {
+   "id": "s24",
+   "headline": "Iraqi militias protest government disarmament order",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/iraqi-militias-protest-government-disarmament-order?traffic_source=rss",
+   "source": "Al Jazeera",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-20T01:00:05Z",
+   "first_seen": "2026-12-20T01:00:05Z",
+   "desk": "politics",
+   "score": 5.82,
+   "rank": 5.56,
+   "lang": "en",
+   "teaser": "Supporters of Iraq’s Kataib Hezbollah rallied in Basra after the government issued a disarmament order.",
+   "urls": [
+    "https://www.aljazeera.com/video/newsfeed/2026/12/20/iraqi-militias-protest-government-disarmament-order?traffic_source=rss"
+   ],
+   "tokens": [
+    "disarmament",
+    "government",
+    "iraqi",
+    "militia",
+    "order",
+    "protest"
+   ]
+  },
+  {
+   "id": "s22",
+   "headline": "US strike on alleged drug vessel in Pacific Ocean leaves three survivors",
+   "url": "https://www.theguardian.com/us-news/2026/dec/19/us-strike-alleged-drug-vessel-survivors",
+   "source": "The Guardian",
+   "sources": [
+    "The Guardian"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-19T22:47:05Z",
+   "first_seen": "2026-12-19T22:47:05Z",
+   "desk": "blacksea",
+   "score": 6.32,
+   "rank": 5.48,
+   "lang": "en",
+   "teaser": "The attack is the latest in the Trump administration’s deadly campaign against alleged drug traffickers The US military says its latest attack on a small vessel in the eastern Pacific Ocean left three survivors, marking another strike in the Trump administration’s campaign…",
+   "urls": [
+    "https://www.theguardian.com/us-news/2026/dec/19/us-strike-alleged-drug-vessel-survivors"
+   ],
+   "tokens": [
+    "alleged",
+    "drug",
+    "leave",
+    "ocean",
+    "pacific",
+    "strike",
+    "survivor",
+    "three",
+    "us",
+    "vessel"
+   ]
+  },
+  {
+   "id": "s64",
+   "headline": "Russian strike sets apartment building ablaze in Zaporizhzhia, injuring three",
+   "url": "https://www.ukrinform.net/rubric-ato/4197105-russian-strike-sets-apartment-building-ablaze-in-zaporizhzhia-injuring-three.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-19T17:32:00Z",
+   "first_seen": "2026-12-19T06:32:00Z",
+   "desk": "politics",
+   "score": 7.9,
+   "rank": 5.46,
+   "lang": "en",
+   "teaser": "A Russian strike on a high-rise apartment building in Zaporizhzhia’s Voznesenivskyi district set apartments on the fifth through seventh floors and nearby parked cars ablaze, injuring three people.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-ato/4196904-russian-attack-on-zaporizhzhias-voznesenivskyi-district-injures-two-and-damages-apartment-block.html",
+    "https://www.ukrinform.net/rubric-ato/4196987-russian-attacks-hit-two-zaporizhzhia-districts-injuring-three.html",
+    "https://www.ukrinform.net/rubric-ato/4196989-russia-strikes-zaporizhzhia-again-injuring-two.html",
+    "https://www.ukrinform.net/rubric-ato/4197105-russian-strike-sets-apartment-building-ablaze-in-zaporizhzhia-injuring-three.html"
+   ],
+   "tokens": [
+    "ablaze",
+    "again",
+    "apartment",
+    "attack",
+    "block",
+    "building",
+    "damage",
+    "district",
+    "hit",
+    "injure",
+    "injuring",
+    "russia",
+    "strike",
+    "three",
+    "two",
+    "voznesenivskyi",
+    "zaporizhzhia"
+   ]
+  },
+  {
+   "id": "s34",
+   "headline": "Sudan war still world's largest humanitarian crisis",
+   "url": "https://www.dw.com/en/sudan-war-still-world-s-largest-humanitarian-crisis/a-80263413?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "sources": [
+    "DW"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-19T16:49:00Z",
+   "first_seen": "2026-12-19T16:49:00Z",
+   "desk": "politics",
+   "score": 7.93,
+   "rank": 5.31,
+   "lang": "en",
+   "teaser": "The war in Sudan looks to be no closer to any sort of peace deal. The humanitarian situation continues to devolve as foreign actors extend their damaging roles, backing one side or the other, in the conflict.",
+   "urls": [
+    "https://www.dw.com/en/sudan-war-still-world-s-largest-humanitarian-crisis/a-80263413?maca=en-rss-en-all-1573-rdf"
+   ],
+   "tokens": [
+    "crisi",
+    "humanitarian",
+    "largest",
+    "sudan",
+    "war",
+    "world"
+   ]
+  },
+  {
+   "id": "s70",
+   "headline": "Russian forces strike port and energy infrastructure in Mykolaiv region overnight",
+   "url": "https://www.ukrinform.net/rubric-ato/4196944-russian-forces-strike-port-and-energy-infrastructure-in-mykolaiv-region-overnight.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-19T08:15:00Z",
+   "first_seen": "2026-12-19T08:15:00Z",
+   "desk": "blacksea",
+   "score": 11.4,
+   "rank": 5.27,
+   "lang": "en",
+   "teaser": "On the night of 19 December, Russian forces launched drone attacks on port and energy infrastructure in the Mykolaiv region.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-ato/4196944-russian-forces-strike-port-and-energy-infrastructure-in-mykolaiv-region-overnight.html"
+   ],
+   "tokens": [
+    "energy",
+    "force",
+    "infrastructure",
+    "mykolaiv",
+    "overnight",
+    "port",
+    "region",
+    "russia",
+    "strike"
+   ]
+  },
+  {
+   "id": "s38",
+   "headline": "Rare reporting from inside Sudan's Darfur region amid civil war",
+   "url": "https://www.npr.org/2026/12/19/nx-s1-6081490/rare-reporting-from-inside-sudans-darfur-region-amid-civil-war",
+   "source": "NPR",
+   "sources": [
+    "NPR"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-19T22:27:10Z",
+   "first_seen": "2026-12-19T22:27:10Z",
+   "desk": "politics",
+   "score": 6.04,
+   "rank": 5.17,
+   "lang": "en",
+   "teaser": "NPR's Felix Contreras speaks with AP correspondent Sam Mednick about her recent reporting from the Darfur region of Sudan.",
+   "urls": [
+    "https://www.npr.org/2026/12/19/nx-s1-6081490/rare-reporting-from-inside-sudans-darfur-region-amid-civil-war"
+   ],
+   "tokens": [
+    "civil",
+    "darfur",
+    "inside",
+    "rare",
+    "region",
+    "reporting",
+    "sudan",
+    "war"
+   ]
+  },
+  {
+   "id": "s21",
+   "headline": "As the US slashes food aid, charities in its capital struggle to keep up",
+   "url": "https://www.aljazeera.com/news/2026/12/19/as-the-us-slashes-food-aid-charities-in-its-capital-struggle-to-keep-up?traffic_source=rss",
+   "source": "Al Jazeera",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-19T17:52:54Z",
+   "first_seen": "2026-12-19T17:52:54Z",
+   "desk": "food",
+   "score": 7.32,
+   "rank": 5.14,
+   "lang": "en",
+   "teaser": "Across the US, millions of people per month receive aid from the largest food assistance programme in the country.",
+   "urls": [
+    "https://www.aljazeera.com/news/2026/12/19/as-the-us-slashes-food-aid-charities-in-its-capital-struggle-to-keep-up?traffic_source=rss"
+   ],
+   "tokens": [
+    "aid",
+    "capital",
+    "charitie",
+    "food",
+    "keep",
+    "slashe",
+    "struggle",
+    "us"
+   ]
+  },
+  {
+   "id": "s4",
+   "headline": "Trump Threatens to Withdraw Troops From Korea Over Trade Deficit",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-18/trump-threatens-to-withdraw-troops-from-korea-over-trade-deficit",
+   "source": "Bloomberg",
+   "sources": [
+    "Bloomberg",
+    "The Guardian",
+    "Al Jazeera"
+   ],
+   "n_sources": 3,
+   "time": "2026-12-19T08:55:02Z",
+   "first_seen": "2026-12-18T22:57:06Z",
+   "desk": "politics",
+   "score": 10.74,
+   "rank": 5.11,
+   "lang": "en",
+   "teaser": "President Donald Trump warned he will pull American troops from South Korea if no deal is reached to address the US trade deficit with the Asian nation, seeking to tie the two countries’ military alliance to their trade relationship.",
+   "urls": [
+    "https://www.bloomberg.com/news/articles/2026-12-18/trump-threatens-to-withdraw-troops-from-korea-over-trade-deficit",
+    "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+    "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss"
+   ],
+   "tokens": [
+    "deficit",
+    "korea",
+    "korean",
+    "president",
+    "pull",
+    "pulled",
+    "reduced",
+    "south",
+    "tell",
+    "threaten",
+    "trade",
+    "troop",
+    "trump",
+    "unless",
+    "us",
+    "withdraw"
+   ]
+  },
+  {
+   "id": "s39",
+   "headline": "Ukrainian forces strike drone base in Russia’s Kuban region",
+   "url": "https://www.ukrinform.net/rubric-ato/4197078-ukrainian-forces-strike-drone-base-in-russias-kuban-region.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-19T15:58:00Z",
+   "first_seen": "2026-12-18T14:41:00Z",
+   "desk": "politics",
+   "score": 7.9,
+   "rank": 5.1,
+   "lang": "en",
+   "teaser": "The Ukrainian Defence Forces have struck a drone base in Primorsko-Akhtarsk, in the Krasnodar Krai of the Russian Federation, from where the enemy launches attack drones against Ukraine.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-ato/4196758-ukrainian-forces-strike-air-base-in-russias-bryansk-region.html",
+    "https://www.ukrinform.net/rubric-ato/4197078-ukrainian-forces-strike-drone-base-in-russias-kuban-region.html"
+   ],
+   "tokens": [
+    "air",
+    "base",
+    "bryansk",
+    "drone",
+    "force",
+    "kuban",
+    "region",
+    "russia",
+    "strike",
+    "ukraine"
+   ]
+  },
+  {
+   "id": "s88",
+   "headline": "US Treasury Lifts Sanctions On Six Companies And Nine Tankers",
+   "url": "https://gcaptain.com/us-treasury-lifts-sanctions-on-six-companies-and-nine-tankers/",
+   "source": "gCaptain",
+   "sources": [
+    "gCaptain"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-19T18:55:49Z",
+   "first_seen": "2026-12-19T18:55:49Z",
+   "desk": "politics",
+   "score": 6.9,
+   "rank": 5.07,
+   "lang": "en",
+   "teaser": "DUBAI, Dec 19 (Reuters) – The US Treasury Department on Friday lifted sanctions on six companies and nine tankers it had linked to a network accused of smuggling Iranian oil disguised as...",
+   "urls": [
+    "https://gcaptain.com/us-treasury-lifts-sanctions-on-six-companies-and-nine-tankers/"
+   ],
+   "tokens": [
+    "companie",
+    "lift",
+    "nine",
+    "sanction",
+    "six",
+    "tanker",
+    "treasury",
+    "us"
+   ]
+  },
+  {
+   "id": "s90",
+   "headline": "Russia attacks Naftogaz facilities eight times in one week",
+   "url": "https://www.ukrinform.net/rubric-economy/4197040-russia-attacks-naftogaz-facilities-eight-times-in-one-week.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-19T22:24:00Z",
+   "first_seen": "2026-12-19T22:24:00Z",
+   "desk": "politics",
+   "score": 5.9,
+   "rank": 5.03,
+   "lang": "en",
+   "teaser": "Russian forces attacked Naftogaz Group facilities every day over the past week, with eight strikes reported over five days. One employee was killed and another injured.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-economy/4197040-russia-attacks-naftogaz-facilities-eight-times-in-one-week.html"
+   ],
+   "tokens": [
+    "attack",
+    "eight",
+    "facilitie",
+    "naftogaz",
+    "one",
+    "russia",
+    "time"
+   ]
+  },
+  {
+   "id": "s32",
+   "headline": "EU chief condemns 'Russian drone attacks' on commercial vessels in Romanian waters",
+   "url": "https://www.france24.com/en/europe/20261219-eu-chief-condemns-russian-drone-attacks-on-commercial-vessels-in-romanian-waters",
+   "source": "France 24",
+   "sources": [
+    "France 24"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-19T13:42:54Z",
+   "first_seen": "2026-12-19T13:42:54Z",
+   "desk": "blacksea",
+   "score": 8.18,
+   "rank": 4.79,
+   "lang": "en",
+   "teaser": "European Council president Antonio Costa on Saturday condemned drone attacks against three merchant ships in the Black Sea, off the coast of Romania. Russia was “⁠without a doubt⁠” behind the drone strikes which were carried out on Friday, Romanian President Nicusor Dan said…",
+   "urls": [
+    "https://www.france24.com/en/europe/20261219-eu-chief-condemns-russian-drone-attacks-on-commercial-vessels-in-romanian-waters"
+   ],
+   "tokens": [
+    "attack",
+    "chief",
+    "commercial",
+    "condemn",
+    "drone",
+    "eu",
+    "romanian",
+    "russia",
+    "vessel",
+    "water"
+   ]
+  },
+  {
+   "id": "s74",
+   "headline": "Russia strikes Odesa and its suburbs in morning attack",
+   "url": "https://www.ukrinform.net/rubric-ato/4196979-russia-strikes-odesa-and-its-suburbs-in-morning-attack.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-19T09:35:00Z",
+   "first_seen": "2026-12-19T09:35:00Z",
+   "desk": "blacksea",
+   "score": 9.4,
+   "rank": 4.6,
+   "lang": "en",
+   "teaser": "Russian forces struck Odesa and its suburbs on the morning of December 19, damaging a private home and a warehouse and sparking fires.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-ato/4196979-russia-strikes-odesa-and-its-suburbs-in-morning-attack.html"
+   ],
+   "tokens": [
+    "attack",
+    "morning",
+    "odesa",
+    "russia",
+    "strike",
+    "suburb"
+   ]
+  },
+  {
+   "id": "s89",
+   "headline": "Russian attack injures one, damages infrastructure in Vinnytsia region",
+   "url": "https://www.ukrinform.net/rubric-ato/4197122-russian-attack-injures-one-damages-infrastructure-in-vinnytsia-region.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-19T20:17:21Z",
+   "first_seen": "2026-12-19T20:17:21Z",
+   "desk": "politics",
+   "score": 5.9,
+   "rank": 4.59,
+   "lang": "en",
+   "teaser": "A Russian attack on the Vinnytsia region on December 19 injured a 44-year-old man and damaged civilian infrastructure",
+   "urls": [
+    "https://www.ukrinform.net/rubric-ato/4197122-russian-attack-injures-one-damages-infrastructure-in-vinnytsia-region.html"
+   ],
+   "tokens": [
+    "attack",
+    "damage",
+    "infrastructure",
+    "injure",
+    "one",
+    "region",
+    "russia",
+    "vinnytsia"
+   ]
+  },
+  {
+   "id": "s92",
+   "headline": "Estonian intelligence sees no imminent Russian threat to NATO",
+   "url": "https://www.ukrinform.net/rubric-ato/4197028-estonian-intelligence-sees-no-imminent-russian-threat-to-nato.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-20T00:20:00Z",
+   "first_seen": "2026-12-20T00:20:00Z",
+   "desk": "politics",
+   "score": 4.9,
+   "rank": 4.55,
+   "lang": "en",
+   "teaser": "Estonia’s military intelligence sees no signs that Russia is planning to attack NATO countries anytime soon.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-ato/4197028-estonian-intelligence-sees-no-imminent-russian-threat-to-nato.html"
+   ],
+   "tokens": [
+    "estonian",
+    "imminent",
+    "intelligence",
+    "nato",
+    "russia",
+    "see",
+    "threat"
+   ]
+  },
+  {
+   "id": "s83",
+   "headline": "European Commission updates steel quota allocations, maintaining same low volumes for Ukraine despite Kyiv’s efforts to increase them",
+   "url": "https://en.interfax.com.ua/news/economic/1255113.html",
+   "source": "Interfax-Ukraine",
+   "sources": [
+    "Interfax-Ukraine"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-19T14:19:53Z",
+   "first_seen": "2026-12-19T14:19:53Z",
+   "desk": "politics",
+   "score": 7.4,
+   "rank": 4.45,
+   "lang": "en",
+   "teaser": "The European Commission has updated its allocation of EU tariff-rate quotas for steel, keeping the volumes of duty-free imports from Ukraine at the same low levels, totaling 1.050 million tonnes of metal products per year.",
+   "urls": [
+    "https://en.interfax.com.ua/news/economic/1255113.html"
+   ],
+   "tokens": [
+    "allocation",
+    "commission",
+    "despite",
+    "effort",
+    "eu",
+    "increase",
+    "low",
+    "maintaining",
+    "quota",
+    "same",
+    "steel",
+    "ukraine",
+    "volume"
+   ]
+  },
+  {
+   "id": "s31",
+   "headline": "Foreign fighters in the Russia-Ukraine war: Colombian soldiers train in Ukraine",
+   "url": "https://www.france24.com/en/foreign-fighters-in-the-russia-ukraine-war-colombian-soldiers-train-in-ukraine",
+   "source": "France 24",
+   "sources": [
+    "France 24"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-19T11:10:31Z",
+   "first_seen": "2026-12-19T11:10:31Z",
+   "desk": "politics",
+   "score": 8.18,
+   "rank": 4.29,
+   "lang": "en",
+   "teaser": "Many Colombian soldiers are now fighting in Ukraine, lured by the comparatively high salaries, but also by a sense of adventure and of helping a good cause.",
+   "urls": [
+    "https://www.france24.com/en/foreign-fighters-in-the-russia-ukraine-war-colombian-soldiers-train-in-ukraine"
+   ],
+   "tokens": [
+    "colombian",
+    "fighter",
+    "foreign",
+    "russia",
+    "soldier",
+    "train",
+    "ukraine",
+    "war"
+   ]
+  },
+  {
+   "id": "s30",
+   "headline": "War in Ukraine: Misleading jobs lure Southeast Asians to Russia's front lines",
+   "url": "https://www.france24.com/en/war-in-ukraine-misleading-jobs-lure-southeast-asians-to-russia-s-front-lines",
+   "source": "France 24",
+   "sources": [
+    "France 24"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-19T11:04:31Z",
+   "first_seen": "2026-12-19T11:04:31Z",
+   "desk": "politics",
+   "score": 8.18,
+   "rank": 4.27,
+   "lang": "en",
+   "teaser": "At a recruitment session for the Russian military, Filipino security guard Juan was promised a good salary and safety in exchange for \"general work\" digging trenches, repairing bunkers and possibly taking care of a cat.",
+   "urls": [
+    "https://www.france24.com/en/war-in-ukraine-misleading-jobs-lure-southeast-asians-to-russia-s-front-lines"
+   ],
+   "tokens": [
+    "asian",
+    "front",
+    "job",
+    "line",
+    "lure",
+    "misleading",
+    "russia",
+    "southeast",
+    "ukraine",
+    "war"
+   ]
+  },
+  {
+   "id": "s87",
+   "headline": "Russia launches more than 40 attacks on Dnipropetrovsk region on Saturday",
+   "url": "https://www.ukrinform.net/rubric-ato/4197107-russia-launches-more-than-40-attacks-on-dnipropetrovsk-region-on-saturday.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-19T17:56:00Z",
+   "first_seen": "2026-12-19T17:56:00Z",
+   "desk": "politics",
+   "score": 5.9,
+   "rank": 4.15,
+   "lang": "en",
+   "teaser": "Russian forces carried out more than 40 strikes across the Dnipropetrovsk region on December 19, injuring one person, according to local authorities.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-ato/4197107-russia-launches-more-than-40-attacks-on-dnipropetrovsk-region-on-saturday.html"
+   ],
+   "tokens": [
+    "attack",
+    "dnipropetrovsk",
+    "launche",
+    "region",
+    "russia",
+    "saturday"
+   ]
+  },
+  {
+   "id": "s56",
+   "headline": "One person killed, another injured in latest Russian attack on Zaporizhia",
+   "url": "https://en.interfax.com.ua/news/general/1255094.html",
+   "source": "Interfax-Ukraine",
+   "sources": [
+    "Ukrinform",
+    "Interfax-Ukraine"
+   ],
+   "n_sources": 2,
+   "time": "2026-12-19T12:49:11Z",
+   "first_seen": "2026-12-18T20:40:00Z",
+   "desk": "politics",
+   "score": 7.3,
+   "rank": 4.11,
+   "lang": "en",
+   "teaser": "One person has been killed and another injured following a strike by Russian forces on Voznesenivsky district of Zaporizhia, Mykhailo Semikin, acting head of Zaporizhia Regional Military Administration (RMA), reported on his Telegram channel.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-ato/4196878-russian-attack-on-dnipro-damages-college-building-leaves-one-person-injured.html",
+    "https://www.ukrinform.net/rubric-ato/4196902-russian-attack-on-dnipro-causes-casualties-and-damages-college-building.html",
+    "https://en.interfax.com.ua/news/general/1255094.html"
+   ],
+   "tokens": [
+    "another",
+    "attack",
+    "building",
+    "casualtie",
+    "cause",
+    "college",
+    "damage",
+    "dnipro",
+    "injured",
+    "killed",
+    "leave",
+    "one",
+    "person",
+    "russia",
+    "zaporizhia"
+   ]
+  },
+  {
+   "id": "s86",
+   "headline": "Russian drone strikes Angels of Salvation evacuation team’s vehicle in Donetsk region",
+   "url": "https://www.ukrinform.net/rubric-ato/4197106-russian-drone-strikes-angels-of-salvation-evacuation-teams-vehicle-in-donetsk-region.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-19T17:42:00Z",
+   "first_seen": "2026-12-19T17:42:00Z",
+   "desk": "politics",
+   "score": 5.9,
+   "rank": 4.11,
+   "lang": "en",
+   "teaser": "Russian forces targeted a vehicle belonging to the Angels of Salvation charity’s evacuation team with a drone in the Donetsk region.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-ato/4197106-russian-drone-strikes-angels-of-salvation-evacuation-teams-vehicle-in-donetsk-region.html"
+   ],
+   "tokens": [
+    "angel",
+    "donetsk",
+    "drone",
+    "evacuation",
+    "region",
+    "russia",
+    "salvation",
+    "strike",
+    "team",
+    "vehicle"
+   ]
+  },
+  {
+   "id": "s6",
+   "headline": "Ukraine Says It Struck Ilsky Refinery in Southern Russia",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-19/ilsky-refinery-in-southern-russia-may-be-on-fire-nasa-data-show",
+   "source": "Bloomberg",
+   "sources": [
+    "Bloomberg"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-19T11:12:01Z",
+   "first_seen": "2026-12-19T11:12:01Z",
+   "desk": "politics",
+   "score": 7.6,
+   "rank": 3.99,
+   "lang": "en",
+   "teaser": "Ukraine says its armed forces hit the Ilsky refinery in Russia’s southern Krasnodar region overnight after local authorities there reported a blaze at an unspecified industrial facility in the area following a drone attack.",
+   "urls": [
+    "https://www.bloomberg.com/news/articles/2026-12-19/ilsky-refinery-in-southern-russia-may-be-on-fire-nasa-data-show"
+   ],
+   "tokens": [
+    "ilsky",
+    "refinery",
+    "russia",
+    "southern",
+    "struck",
+    "ukraine"
+   ]
+  },
+  {
+   "id": "s84",
+   "headline": "Russian attack sets high-rise building ablaze in Zaporizhzhia, causing casualties",
+   "url": "https://www.ukrinform.net/rubric-ato/4197097-russian-attack-sets-highrise-building-ablaze-in-zaporizhzhia-causing-casualties.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-19T16:59:00Z",
+   "first_seen": "2026-12-19T16:59:00Z",
+   "desk": "politics",
+   "score": 5.9,
+   "rank": 3.98,
+   "lang": "en",
+   "teaser": "Russian troops have struck a high-rise block in the Voznesenivskyi district of Zaporizhzhia, causing flats on the 5th to 7th floors and cars parked nearby to catch fire.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-ato/4197097-russian-attack-sets-highrise-building-ablaze-in-zaporizhzhia-causing-casualties.html"
+   ],
+   "tokens": [
+    "ablaze",
+    "attack",
+    "building",
+    "casualtie",
+    "causing",
+    "high",
+    "rise",
+    "russia",
+    "zaporizhzhia"
+   ]
+  },
+  {
+   "id": "s81",
+   "headline": "Russian drone attack on community in Mykolaiv region injures two and damages several shops",
+   "url": "https://www.ukrinform.net/rubric-ato/4197059-russian-drone-attack-on-community-in-mykolaiv-region-injures-two-and-damages-several-shops.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-19T13:29:00Z",
+   "first_seen": "2026-12-19T13:29:00Z",
+   "desk": "blacksea",
+   "score": 6.4,
+   "rank": 3.71,
+   "lang": "en",
+   "teaser": "In the Mykolaiv region, on the morning of 19 December, two men were injured as a result of a Russian drone strike.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-ato/4197059-russian-drone-attack-on-community-in-mykolaiv-region-injures-two-and-damages-several-shops.html"
+   ],
+   "tokens": [
+    "attack",
+    "community",
+    "damage",
+    "drone",
+    "injure",
+    "mykolaiv",
+    "region",
+    "russia",
+    "several",
+    "shop",
+    "two"
+   ]
+  },
+  {
+   "id": "s18",
+   "headline": "Iran targets ship-to-ship transfers – can it drive down Hormuz shipping?",
+   "url": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping?traffic_source=rss",
+   "source": "Al Jazeera",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-19T13:29:43Z",
+   "first_seen": "2026-12-19T13:29:43Z",
+   "desk": "blacksea",
+   "score": 6.32,
+   "rank": 3.67,
+   "lang": "en",
+   "teaser": "The IRGC says tankers swapping cargo at sea will be watched 'with greater sensitivity and seriousness'.",
+   "urls": [
+    "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping?traffic_source=rss"
+   ],
+   "tokens": [
+    "drive",
+    "hormuz",
+    "iran",
+    "ship",
+    "shipping",
+    "target",
+    "transfer"
+   ]
+  },
+  {
+   "id": "s66",
+   "headline": "Ukrainian drones strike Russian Uragan rocket system in Zaporizhzhia region",
+   "url": "https://www.ukrinform.net/rubric-ato/4196933-ukrainian-drones-strike-russian-uragan-rocket-system-in-zaporizhzhia-region.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-19T07:32:00Z",
+   "first_seen": "2026-12-19T07:32:00Z",
+   "desk": "politics",
+   "score": 7.9,
+   "rank": 3.54,
+   "lang": "en",
+   "teaser": "Operators from the 413th Regiment of the Ukrainian Armed Forces’ Unmanned Systems Forces, ‘Raid’, destroyed a BM-27 ‘Uragan’ multiple launch rocket system belonging to the Russian invaders in the temporarily occupied territory of Zaporizhzhia region.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-ato/4196933-ukrainian-drones-strike-russian-uragan-rocket-system-in-zaporizhzhia-region.html"
+   ],
+   "tokens": [
+    "drone",
+    "region",
+    "rocket",
+    "russia",
+    "strike",
+    "system",
+    "ukraine",
+    "uragan",
+    "zaporizhzhia"
+   ]
+  },
+  {
+   "id": "s82",
+   "headline": "Russian strike damages Centre for Contemporary Culture building in Dnipro",
+   "url": "https://www.ukrinform.net/rubric-ato/4197060-russian-strike-damages-centre-for-contemporary-culture-building-in-dnipro.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-19T13:59:00Z",
+   "first_seen": "2026-12-19T13:59:00Z",
+   "desk": "politics",
+   "score": 5.9,
+   "rank": 3.5,
+   "lang": "en",
+   "teaser": "In Dnipro, as a result of a Russian attack on the evening of 18 December, an architectural monument of local significance was damaged; the building houses the Centre for Contemporary Culture (DCCC), the ‘Artsvit’ gallery and the French cultural centre ‘Alliance Française’.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-ato/4197060-russian-strike-damages-centre-for-contemporary-culture-building-in-dnipro.html"
+   ],
+   "tokens": [
+    "building",
+    "centre",
+    "contemporary",
+    "culture",
+    "damage",
+    "dnipro",
+    "russia",
+    "strike"
+   ]
+  },
+  {
+   "id": "s65",
+   "headline": "Russia loses 1,718 more soldiers in war against Ukraine",
+   "url": "https://www.ukrinform.net/rubric-ato/4196930-russia-loses-1718-more-soldiers-in-war-against-ukraine.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-19T06:59:00Z",
+   "first_seen": "2026-12-19T06:59:00Z",
+   "desk": "politics",
+   "score": 7.9,
+   "rank": 3.46,
+   "lang": "en",
+   "teaser": "Total combat losses among Russian troops from 24 February 2022 to 19 December 2026 amounted to approximately 1,694,757 personnel, of whom 1,718 were lost by the enemy in the last 24 hours.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-ato/4196930-russia-loses-1718-more-soldiers-in-war-against-ukraine.html"
+   ],
+   "tokens": [
+    "718",
+    "lose",
+    "russia",
+    "soldier",
+    "ukraine",
+    "war"
+   ]
+  },
+  {
+   "id": "s95",
+   "headline": "U.S.-China tensions, India's trade push, and 2027 geopolitical forecasts",
+   "url": "https://www.realagriculture.com/2026/12/u-s-china-tensions-indias-trade-push-and-2027-geopolitical-forecasts-frontlines/",
+   "source": "RealAgriculture",
+   "sources": [
+    "RealAgriculture"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-19T15:35:50Z",
+   "first_seen": "2026-12-19T15:35:50Z",
+   "desk": "politics",
+   "score": 5.26,
+   "rank": 3.34,
+   "lang": "en",
+   "teaser": "As 2026 winds down, host of the Frontlines podcast, Shaun Haney is joined by geopolitical analyst Jacob Shapiro to examine shifting global trade alignments, reflect on 2026 predictions, and outline key geopolitical risks heading into 2027. In this episode, Haney and Shapiro…",
+   "urls": [
+    "https://www.realagriculture.com/2026/12/u-s-china-tensions-indias-trade-push-and-2027-geopolitical-forecasts-frontlines/"
+   ],
+   "tokens": [
+    "china",
+    "forecast",
+    "geopolitical",
+    "india",
+    "push",
+    "tension",
+    "trade",
+    "u.s"
+   ]
+  },
+  {
+   "id": "s80",
+   "headline": "Russian drone attack on Kharkiv injures 12-year-old girl",
+   "url": "https://www.ukrinform.net/rubric-ato/4197034-russian-drone-attack-on-kharkiv-injures-12yearold-girl.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-19T12:15:00Z",
+   "first_seen": "2026-12-19T12:15:00Z",
+   "desk": "politics",
+   "score": 5.9,
+   "rank": 3.24,
+   "lang": "en",
+   "teaser": "A Russian drone strike on Kharkiv’s Kyivskyi district on December 19 left a 12-year-old girl injured.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-ato/4197034-russian-drone-attack-on-kharkiv-injures-12yearold-girl.html"
+   ],
+   "tokens": [
+    "attack",
+    "drone",
+    "girl",
+    "injure",
+    "kharkiv",
+    "old",
+    "russia"
+   ]
+  },
+  {
+   "id": "s79",
+   "headline": "Woman killed in Russian drone attack on Kherson",
+   "url": "https://en.interfax.com.ua/news/general/1255078.html",
+   "source": "Interfax-Ukraine",
+   "sources": [
+    "Interfax-Ukraine"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-19T11:47:48Z",
+   "first_seen": "2026-12-19T11:47:48Z",
+   "desk": "politics",
+   "score": 5.9,
+   "rank": 3.18,
+   "lang": "en",
+   "teaser": "On Saturday, Russian forces carried out a drone attack on Dniprovsky district of Kherson, resulting in the death of a 60-year-old woman, Kherson Regional Prosecutor's Office reported on its Telegram channel.",
+   "urls": [
+    "https://en.interfax.com.ua/news/general/1255078.html"
+   ],
+   "tokens": [
+    "attack",
+    "drone",
+    "kherson",
+    "killed",
+    "russia",
+    "woman"
+   ]
+  },
+  {
+   "id": "s78",
+   "headline": "Evacuation team comes under Russian airstrike in Kharkiv region",
+   "url": "https://www.ukrinform.net/rubric-ato/4197024-evacuation-team-comes-under-russian-airstrike-in-kharkiv-region.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-19T11:42:00Z",
+   "first_seen": "2026-12-19T11:42:00Z",
+   "desk": "politics",
+   "score": 5.9,
+   "rank": 3.17,
+   "lang": "en",
+   "teaser": "A crew from the Proliska humanitarian mission came under a Russian airstrike in the Kharkiv region while evacuating a family with children from Donetsk region.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-ato/4197024-evacuation-team-comes-under-russian-airstrike-in-kharkiv-region.html"
+   ],
+   "tokens": [
+    "airstrike",
+    "come",
+    "evacuation",
+    "kharkiv",
+    "region",
+    "russia",
+    "team",
+    "under"
+   ]
+  },
+  {
+   "id": "s69",
+   "headline": "Air defences shoot down 126 Russian drones launched against Ukraine since evening",
+   "url": "https://www.ukrinform.net/rubric-ato/4196934-air-defences-shoot-down-126-russian-drones-launched-against-ukraine-since-evening.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-19T07:58:00Z",
+   "first_seen": "2026-12-19T07:58:00Z",
+   "desk": "politics",
+   "score": 6.9,
+   "rank": 3.15,
+   "lang": "en",
+   "teaser": "Air defence forces have shot down 126 of the 155 drones used by Russian invaders to attack Ukraine since the evening of 18 December.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-ato/4196934-air-defences-shoot-down-126-russian-drones-launched-against-ukraine-since-evening.html"
+   ],
+   "tokens": [
+    "126",
+    "air",
+    "defence",
+    "drone",
+    "evening",
+    "launched",
+    "russia",
+    "shoot",
+    "since",
+    "ukraine"
+   ]
+  },
+  {
+   "id": "s77",
+   "headline": "Russian strike sets fire to agricultural college in Kharkiv region",
+   "url": "https://www.ukrinform.net/rubric-ato/4197019-russian-strike-sets-fire-to-agricultural-college-in-kharkiv-region.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-19T11:30:00Z",
+   "first_seen": "2026-12-19T11:30:00Z",
+   "desk": "politics",
+   "score": 5.9,
+   "rank": 3.14,
+   "lang": "en",
+   "teaser": "Russian forces struck the educational and production facilities of Lypkuvatу Agricultural Vocational College in the Kharkiv region on December 19, sparking a fire.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-ato/4197019-russian-strike-sets-fire-to-agricultural-college-in-kharkiv-region.html"
+   ],
+   "tokens": [
+    "agricultural",
+    "college",
+    "fire",
+    "kharkiv",
+    "region",
+    "russia",
+    "strike"
+   ]
+  },
+  {
+   "id": "s68",
+   "headline": "Debris from Russian drone falls in Kyiv’s Podilskyi district",
+   "url": "https://www.ukrinform.net/rubric-ato/4196943-debris-from-russian-drone-falls-in-kyivs-podilskyi-district.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-19T07:46:00Z",
+   "first_seen": "2026-12-19T07:46:00Z",
+   "desk": "politics",
+   "score": 6.9,
+   "rank": 3.12,
+   "lang": "en",
+   "teaser": "Debris from a Russian drone fell in an open area in the Podilskyi district of Kyiv on the morning of 19 December.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-ato/4196943-debris-from-russian-drone-falls-in-kyivs-podilskyi-district.html"
+   ],
+   "tokens": [
+    "debri",
+    "district",
+    "drone",
+    "fall",
+    "podilskyi",
+    "russia",
+    "ukraine"
+   ]
+  },
+  {
+   "id": "s75",
+   "headline": "One man killed, four people injured in overnight Russian attack on Cherkasy region",
+   "url": "https://en.interfax.com.ua/news/general/1255037.html",
+   "source": "Interfax-Ukraine",
+   "sources": [
+    "Interfax-Ukraine"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-19T09:35:07Z",
+   "first_seen": "2026-12-19T09:35:07Z",
+   "desk": "politics",
+   "score": 5.9,
+   "rank": 2.89,
+   "lang": "en",
+   "teaser": "Overnight into Saturday, Russian forces attacked Cherkasy region using ballistic missiles and jet-powered drones.",
+   "urls": [
+    "https://en.interfax.com.ua/news/general/1255037.html"
+   ],
+   "tokens": [
+    "attack",
+    "cherkasy",
+    "four",
+    "injured",
+    "killed",
+    "man",
+    "one",
+    "overnight",
+    "people",
+    "region",
+    "russia"
+   ]
+  },
+  {
+   "id": "s19",
+   "headline": "San Francisco hunger striker nears fourth week outside Anthropic: ‘It’s empowering’",
+   "url": "https://www.theguardian.com/us-news/2026/dec/19/san-francisco-hunger-striker-anthropic",
+   "source": "The Guardian",
+   "sources": [
+    "The Guardian"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-19T14:00:39Z",
+   "first_seen": "2026-12-19T14:00:39Z",
+   "desk": "food",
+   "score": 4.82,
+   "rank": 2.86,
+   "lang": "en",
+   "teaser": "Elliot Callender, 22, says the OpenAI Hugging Face hack moved him to dedicate his time to activism Elliot Callender has been stationed on a busy street corner in downtown San Francisco for nearly a month. On Thursday, the 22-year-old was sitting in a wheelchair, wearing a black…",
+   "urls": [
+    "https://www.theguardian.com/us-news/2026/dec/19/san-francisco-hunger-striker-anthropic"
+   ],
+   "tokens": [
+    "anthropic",
+    "empowering",
+    "fourth",
+    "francisco",
+    "hunger",
+    "near",
+    "outside",
+    "san",
+    "striker"
+   ]
+  },
+  {
+   "id": "s73",
+   "headline": "Oil prices post 5 per cent weekly gain as Iran escalates Hormuz attacks",
+   "url": "https://www.thenationalnews.com/business/energy/2026/12/19/oil-prices-post-5-per-cent-weekly-gain-as-iran-escalates-hormuz-attacks/",
+   "source": "The National",
+   "sources": [
+    "The National"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-19T09:11:26Z",
+   "first_seen": "2026-12-19T09:11:26Z",
+   "desk": "politics",
+   "score": 5.9,
+   "rank": 2.84,
+   "lang": "en",
+   "teaser": "",
+   "urls": [
+    "https://www.thenationalnews.com/business/energy/2026/12/19/oil-prices-post-5-per-cent-weekly-gain-as-iran-escalates-hormuz-attacks/"
+   ],
+   "tokens": [
+    "attack",
+    "cent",
+    "escalate",
+    "gain",
+    "hormuz",
+    "iran",
+    "oil",
+    "post",
+    "price",
+    "weekly"
+   ]
+  },
+  {
+   "id": "s105",
+   "headline": "Insufficient potash availability reportedly impacting on crop yields",
+   "url": "https://www.agriland.ie/farming-news/insufficient-potash-availability-reportedly-impacting-on-crop-yields/",
+   "source": "Agriland",
+   "sources": [
+    "Agriland"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-19T06:30:00Z",
+   "first_seen": "2026-12-19T06:30:00Z",
+   "desk": "markets",
+   "score": 6.48,
+   "rank": 2.78,
+   "lang": "en",
+   "teaser": "Insufficient potash has been applied to cereal crops relative to the quantities of nutrient removed in cereal grain and straw. This has been confirmed by trial work carried out over the past 30 years across the UK and Ireland. The trend has resulted in an inevitable reduction of…",
+   "urls": [
+    "https://www.agriland.ie/farming-news/insufficient-potash-availability-reportedly-impacting-on-crop-yields/"
+   ],
+   "tokens": [
+    "availability",
+    "crop",
+    "impacting",
+    "insufficient",
+    "potash",
+    "reportedly",
+    "yield"
+   ]
+  },
+  {
+   "id": "s72",
+   "headline": "Three injured, fire breaks out at enterprise in drone attacks on southern Russia, authorities say",
+   "url": "https://www.investing.com/news/commodities-news/three-injured-fire-breaks-out-at-enterprise-in-drone-attacks-on-southern-russia-authorities-say-5096341",
+   "source": "Investing.com",
+   "sources": [
+    "Investing.com"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-19T08:36:03Z",
+   "first_seen": "2026-12-19T08:36:03Z",
+   "desk": "politics",
+   "score": 5.9,
+   "rank": 2.77,
+   "lang": "en",
+   "teaser": "",
+   "urls": [
+    "https://www.investing.com/news/commodities-news/three-injured-fire-breaks-out-at-enterprise-in-drone-attacks-on-southern-russia-authorities-say-5096341"
+   ],
+   "tokens": [
+    "attack",
+    "authoritie",
+    "break",
+    "drone",
+    "enterprise",
+    "fire",
+    "injured",
+    "russia",
+    "southern",
+    "three"
+   ]
+  },
+  {
+   "id": "s71",
+   "headline": "Russian attacks on Dnipro and surrounding region injure six, including two children",
+   "url": "https://www.ukrinform.net/rubric-ato/4196938-russian-attacks-on-dnipro-and-surrounding-region-injure-six-including-two-children.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-19T08:31:00Z",
+   "first_seen": "2026-12-19T08:31:00Z",
+   "desk": "politics",
+   "score": 5.9,
+   "rank": 2.76,
+   "lang": "en",
+   "teaser": "Six people were injured as a result of enemy strikes on Dnipro and the surrounding region. Two children were among the injured.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-ato/4196938-russian-attacks-on-dnipro-and-surrounding-region-injure-six-including-two-children.html"
+   ],
+   "tokens": [
+    "attack",
+    "children",
+    "dnipro",
+    "including",
+    "injure",
+    "region",
+    "russia",
+    "six",
+    "surrounding",
+    "two"
+   ]
+  },
+  {
+   "id": "s16",
+   "headline": "Will Russia attack Europe? Spy agencies on what could happen next",
+   "url": "https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato",
+   "source": "The Guardian",
+   "sources": [
+    "The Guardian"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-19T05:00:28Z",
+   "first_seen": "2026-12-19T05:00:28Z",
+   "desk": "politics",
+   "score": 6.32,
+   "rank": 2.54,
+   "lang": "en",
+   "teaser": "As Russian rhetoric hardens, and its sabotage campaign becomes more brazen, there are fears that Putin will test Nato’s boundaries For the first time since the cold war, the prospect of a broad European conflict with Russia has reached the top of the political agenda, with…",
+   "urls": [
+    "https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato"
+   ],
+   "tokens": [
+    "agencie",
+    "attack",
+    "europe",
+    "happen",
+    "russia",
+    "spy"
+   ]
+  },
+  {
+   "id": "s63",
+   "headline": "Ilsk oil refinery in Russia on fire after attack, social media reports",
+   "url": "https://www.ukrinform.net/rubric-ato/4196903-ilsk-oil-refinery-in-russia-on-fire-after-attack-social-media-reports.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-19T06:05:00Z",
+   "first_seen": "2026-12-19T06:05:00Z",
+   "desk": "politics",
+   "score": 5.9,
+   "rank": 2.48,
+   "lang": "en",
+   "teaser": "An oil refinery has been hit in the Krasnodar Krai of the Russian Federation. A fire broke out at the facility following the attack.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-ato/4196903-ilsk-oil-refinery-in-russia-on-fire-after-attack-social-media-reports.html"
+   ],
+   "tokens": [
+    "attack",
+    "fire",
+    "ilsk",
+    "media",
+    "oil",
+    "refinery",
+    "russia",
+    "social"
+   ]
+  },
+  {
+   "id": "s67",
+   "headline": "115 clashes reported on front line, with most Russian assaults in Kostiantynivka sector",
+   "url": "https://www.ukrinform.net/rubric-ato/4196945-115-clashes-reported-on-front-line-with-most-russian-assaults-in-kostiantynivka-sector.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-19T07:38:00Z",
+   "first_seen": "2026-12-19T07:38:00Z",
+   "desk": "politics",
+   "score": 4.9,
+   "rank": 2.21,
+   "lang": "en",
+   "teaser": "Over the past 24 hours, on 18 December, 115 combat engagements between the Ukrainian Defence Forces and Russian invaders were recorded on the front line.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-ato/4196945-115-clashes-reported-on-front-line-with-most-russian-assaults-in-kostiantynivka-sector.html"
+   ],
+   "tokens": [
+    "115",
+    "assault",
+    "clashe",
+    "front",
+    "kostiantynivka",
+    "line",
+    "reported",
+    "russia",
+    "sector"
+   ]
+  }
+ ],
+ "feeds_ok": 45,
+ "feeds_total": 46
+}

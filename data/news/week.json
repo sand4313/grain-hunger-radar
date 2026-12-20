@@ -1,6 +1,6 @@
 {
  "from": "2026-12-14",
- "to": "2026-12-19",
+ "to": "2026-12-20",
  "top": [
   {
    "id": "s2",
@@ -19,17 +19,19 @@
     "DW",
     "Ukrinform",
     "Interfax-Ukraine",
+    "Al Jazeera",
     "Hellenic Shipping News",
     "Investing.com",
     "The Maritime Executive"
    ],
-   "n_sources": 9,
+   "n_sources": 10,
    "days": [
     "2026-12-14",
     "2026-12-18",
-    "2026-12-19"
+    "2026-12-19",
+    "2026-12-20"
    ],
-   "weight": 25.72
+   "weight": 27.72
   },
   {
    "id": "s1",
@@ -62,6 +64,33 @@
    "weight": 23.54
   },
   {
+   "id": "s31",
+   "headline": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
+   "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
+   "source": "CNBC",
+   "desk": "blacksea",
+   "ai_headline": null,
+   "what": null,
+   "why": null,
+   "time": "2026-12-18T12:30:00Z",
+   "sources": [
+    "CNBC",
+    "The National",
+    "Investing.com",
+    "OilPrice.com",
+    "Nasdaq",
+    "Hellenic Shipping News"
+   ],
+   "n_sources": 6,
+   "days": [
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "weight": 19.6
+  },
+  {
    "id": "s14",
    "headline": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
    "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
@@ -84,30 +113,27 @@
    "weight": 17.64
   },
   {
-   "id": "s31",
-   "headline": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
-   "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
-   "source": "CNBC",
+   "id": "s70",
+   "headline": "Russian forces strike port and energy infrastructure in Mykolaiv region overnight",
+   "url": "https://www.ukrinform.net/rubric-ato/4196944-russian-forces-strike-port-and-energy-infrastructure-in-mykolaiv-region-overnight.html",
+   "source": "Ukrinform",
    "desk": "blacksea",
    "ai_headline": null,
    "what": null,
    "why": null,
-   "time": "2026-12-18T12:30:00Z",
+   "time": "2026-12-19T08:15:00Z",
    "sources": [
-    "CNBC",
-    "The National",
-    "Investing.com",
-    "OilPrice.com",
-    "Nasdaq",
-    "Hellenic Shipping News"
+    "Ukrinform",
+    "Interfax-Ukraine"
    ],
-   "n_sources": 6,
+   "n_sources": 2,
    "days": [
-    "2026-12-17",
-    "2026-12-18",
-    "2026-12-19"
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-19",
+    "2026-12-20"
    ],
-   "weight": 17.6
+   "weight": 17.4
   },
   {
    "id": "s3",
@@ -134,28 +160,6 @@
     "2026-12-18"
    ],
    "weight": 17.32
-  },
-  {
-   "id": "s10",
-   "headline": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
-   "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "desk": "blacksea",
-   "ai_headline": null,
-   "what": null,
-   "why": null,
-   "time": "2026-12-18T10:55:10Z",
-   "sources": [
-    "BBC",
-    "Al Jazeera",
-    "France 24",
-    "Ukrinform"
-   ],
-   "n_sources": 4,
-   "days": [
-    "2026-12-18"
-   ],
-   "weight": 15.86
   },
   {
    "id": "s154",
@@ -218,23 +222,24 @@
    "weight": 9.5
   },
   {
-   "id": "s63",
-   "headline": "MPs ‘deeply disturbed’ UK’s has no plan for food supply disruptions",
-   "url": "https://www.theguardian.com/environment/2026/dec/16/mp-deeply-disturbed-uk-no-plan-for-food-supply-disruptions",
-   "source": "The Guardian",
+   "id": "s21",
+   "headline": "As the US slashes food aid, charities in its capital struggle to keep up",
+   "url": "https://www.aljazeera.com/news/2026/12/19/as-the-us-slashes-food-aid-charities-in-its-capital-struggle-to-keep-up?traffic_source=rss",
+   "source": "Al Jazeera",
    "desk": "food",
    "ai_headline": null,
    "what": null,
    "why": null,
-   "time": "2026-12-16T07:00:31Z",
+   "time": "2026-12-19T17:52:54Z",
    "sources": [
-    "The Guardian"
+    "Al Jazeera"
    ],
    "n_sources": 1,
    "days": [
-    "2026-12-16"
+    "2026-12-19",
+    "2026-12-20"
    ],
-   "weight": 9.18
+   "weight": 9.32
   }
  ],
  "desks": {
@@ -280,6 +285,26 @@
     "weight": 8.9
    },
    {
+    "id": "s105",
+    "headline": "Insufficient potash availability reportedly impacting on crop yields",
+    "url": "https://www.agriland.ie/farming-news/insufficient-potash-availability-reportedly-impacting-on-crop-yields/",
+    "source": "Agriland",
+    "desk": "markets",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-19T06:30:00Z",
+    "sources": [
+     "Agriland"
+    ],
+    "n_sources": 1,
+    "days": [
+     "2026-12-19",
+     "2026-12-20"
+    ],
+    "weight": 8.48
+   },
+   {
     "id": "s110",
     "headline": "UK cereal output hits lowest level in four decades",
     "url": "https://www.agriland.ie/farming-news/uk-cereal-output-hits-lowest-level-in-four-decades/",
@@ -297,28 +322,31 @@
      "2026-12-14"
     ],
     "weight": 8.12
-   },
-   {
-    "id": "s128",
-    "headline": "Argentina wheat export finds strong demand",
-    "url": "https://www.graincentral.com/markets/argentina-wheat-export-finds-strong-demand/",
-    "source": "Grain Central",
-    "desk": "markets",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-15T04:16:43Z",
-    "sources": [
-     "Grain Central"
-    ],
-    "n_sources": 1,
-    "days": [
-     "2026-12-15"
-    ],
-    "weight": 8.1
    }
   ],
   "blacksea": [
+   {
+    "id": "s10",
+    "headline": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+    "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "desk": "blacksea",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-18T10:55:10Z",
+    "sources": [
+     "BBC",
+     "Al Jazeera",
+     "France 24",
+     "Ukrinform"
+    ],
+    "n_sources": 4,
+    "days": [
+     "2026-12-18"
+    ],
+    "weight": 15.86
+   },
    {
     "id": "s19",
     "headline": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
@@ -362,28 +390,6 @@
      "2026-12-18"
     ],
     "weight": 15.65
-   },
-   {
-    "id": "s78",
-    "headline": "Russian forces strike port and energy infrastructure in Mykolaiv region overnight",
-    "url": "https://www.ukrinform.net/rubric-ato/4196944-russian-forces-strike-port-and-energy-infrastructure-in-mykolaiv-region-overnight.html",
-    "source": "Ukrinform",
-    "desk": "blacksea",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-19T08:15:00Z",
-    "sources": [
-     "Ukrinform",
-     "Interfax-Ukraine"
-    ],
-    "n_sources": 2,
-    "days": [
-     "2026-12-14",
-     "2026-12-15",
-     "2026-12-19"
-    ],
-    "weight": 15.4
    },
    {
     "id": "s4",
@@ -433,6 +439,28 @@
     "weight": 16.28
    },
    {
+    "id": "s17",
+    "headline": "Russian strike kills a child in Ukraine’s Zaporizhzhia",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/russian-strike-kills-a-child-in-ukraines-zaporizhzhia?traffic_source=rss",
+    "source": "Al Jazeera",
+    "desk": "politics",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-19T19:15:00Z",
+    "sources": [
+     "Al Jazeera",
+     "Ukrinform"
+    ],
+    "n_sources": 2,
+    "days": [
+     "2026-12-16",
+     "2026-12-19",
+     "2026-12-20"
+    ],
+    "weight": 15.72
+   },
+   {
     "id": "s97",
     "headline": "EU, UK aim to strike deal on steel tariffs by year-end",
     "url": "https://www.hellenicshippingnews.com/eu-uk-aim-to-strike-deal-on-steel-tariffs-by-year-end/",
@@ -475,32 +503,28 @@
      "2026-12-17"
     ],
     "weight": 14.21
-   },
-   {
-    "id": "s50",
-    "headline": "Zelenskyy offers to step down: What will it take to end Russia-Ukraine war?",
-    "url": "https://www.aljazeera.com/news/2026/12/16/zelenskyy-offers-to-step-down-what-will-it-take-to-end-russia-ukraine-war?traffic_source=rss",
-    "source": "Al Jazeera",
-    "desk": "politics",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-16T14:04:07Z",
-    "sources": [
-     "Al Jazeera",
-     "France 24",
-     "CNBC",
-     "Ukrinform",
-     "BBC"
-    ],
-    "n_sources": 5,
-    "days": [
-     "2026-12-16"
-    ],
-    "weight": 14.08
    }
   ],
   "food": [
+   {
+    "id": "s63",
+    "headline": "MPs ‘deeply disturbed’ UK’s has no plan for food supply disruptions",
+    "url": "https://www.theguardian.com/environment/2026/dec/16/mp-deeply-disturbed-uk-no-plan-for-food-supply-disruptions",
+    "source": "The Guardian",
+    "desk": "food",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-16T07:00:31Z",
+    "sources": [
+     "The Guardian"
+    ],
+    "n_sources": 1,
+    "days": [
+     "2026-12-16"
+    ],
+    "weight": 9.18
+   },
    {
     "id": "s179",
     "headline": "Children are dying of hunger in Sudan as war , drought and cuts to aid inflict toll",
@@ -523,6 +547,26 @@
     "weight": 8.94
    },
    {
+    "id": "s36",
+    "headline": "Nigeria faces widespread electricity outage",
+    "url": "https://www.france24.com/en/nigeria-faces-widespread-electricity-outage",
+    "source": "France 24",
+    "desk": "food",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-19T21:17:44Z",
+    "sources": [
+     "France 24"
+    ],
+    "n_sources": 1,
+    "days": [
+     "2026-12-19",
+     "2026-12-20"
+    ],
+    "weight": 8.93
+   },
+   {
     "id": "s35",
     "headline": "Food insecurity is a serious and existential threat – but our governments are failing us",
     "url": "https://www.theguardian.com/environment/2026/dec/17/food-insecurity-is-a-serious-and-existential-threat-but-our-governments-are-failing-us",
@@ -540,46 +584,8 @@
      "2026-12-18"
     ],
     "weight": 8.18
-   },
-   {
-    "id": "s30",
-    "headline": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
-    "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC",
-    "desk": "food",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-16T09:11:30Z",
-    "sources": [
-     "BBC"
-    ],
-    "n_sources": 1,
-    "days": [
-     "2026-12-16"
-    ],
-    "weight": 7.46
-   },
-   {
-    "id": "s24",
-    "headline": "As the US slashes food aid, charities in its capital struggle to keep up",
-    "url": "https://www.aljazeera.com/news/2026/12/19/as-the-us-slashes-food-aid-charities-in-its-capital-struggle-to-keep-up?traffic_source=rss",
-    "source": "Al Jazeera",
-    "desk": "food",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-19T17:52:54Z",
-    "sources": [
-     "Al Jazeera"
-    ],
-    "n_sources": 1,
-    "days": [
-     "2026-12-19"
-    ],
-    "weight": 7.32
    }
   ]
  },
- "n_days": 6
+ "n_days": 7
 }

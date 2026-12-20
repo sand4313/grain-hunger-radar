@@ -1,8 +1,26 @@
 {
- "date": "2026-12-19",
- "updated": "2026-12-19T23:17:30Z",
+ "date": "2026-12-20",
+ "updated": "2026-12-20T02:03:42Z",
  "lead": [],
  "top": [
+  {
+   "headline": "Drones hit three ships off Romania, leaving one captain missing",
+   "what": "",
+   "why": "",
+   "url": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss",
+   "sources": [
+    "Al Jazeera",
+    "Politico Europe",
+    "Ukrinform"
+   ],
+   "n_sources": 3,
+   "desk": "blacksea",
+   "time": "2026-12-19T17:25:00Z",
+   "countries": [
+    "ROU",
+    "UKR"
+   ]
+  },
   {
    "headline": "Romania Says Three Cargo Ships Struck by Drones in Black Sea",
    "what": "",
@@ -10,14 +28,11 @@
    "url": "https://www.bloomberg.com/news/articles/2026-12-18/romania-says-three-cargo-ships-struck-by-drones-in-black-sea",
    "sources": [
     "Bloomberg",
-    "BBC",
-    "Politico Europe",
-    "DW",
-    "Ukrinform"
+    "BBC"
    ],
-   "n_sources": 6,
+   "n_sources": 2,
    "desk": "blacksea",
-   "time": "2026-12-19T17:25:00Z",
+   "time": "2026-12-19T17:22:40Z",
    "countries": [
     "ROU",
     "RUS",
@@ -42,50 +57,35 @@
    ]
   },
   {
-   "headline": "Search For Missing Captain Continues After Black Sea Drone Strikes",
+   "headline": "Canada-India deal, record beef demand, & a farmer check-in",
    "what": "",
    "why": "",
-   "url": "https://gcaptain.com/search-for-missing-captain-continues-after-black-sea-drone-strikes/",
+   "url": "https://www.realagriculture.com/2026/12/canada-india-deal-record-beef-demand-a-farmer-check-in-realag-on-the-weekend-dec-19-20-26/",
    "sources": [
-    "gCaptain"
+    "RealAgriculture"
    ],
    "n_sources": 1,
-   "desk": "blacksea",
-   "time": "2026-12-19T17:05:06Z",
+   "desk": "markets",
+   "time": "2026-12-20T01:01:32Z",
    "countries": [
-    "ROU"
+    "CAN",
+    "IND"
    ]
   },
   {
-   "headline": "Christmas in Ukraine: Bombarded by Russia and hoping for a miracle",
+   "headline": "Raving in the face of war: Inside Ukraine’s wartime techno scene",
    "what": "",
    "why": "",
-   "url": "https://www.dw.com/en/christmas-in-ukraine-bombarded-by-russia-and-hoping-for-a-miracle/a-80256748?maca=en-rss-en-all-1573-rdf",
-   "sources": [
-    "DW"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-19T20:47:00Z",
-   "countries": [
-    "UKR",
-    "RUS"
-   ]
-  },
-  {
-   "headline": "Nigeria faces widespread electricity outage",
-   "what": "",
-   "why": "",
-   "url": "https://www.france24.com/en/nigeria-faces-widespread-electricity-outage",
+   "url": "https://www.france24.com/en/video/20261219-raving-in-the-face-of-war-inside-ukraine-s-wartime-techno-scene",
    "sources": [
     "France 24"
    ],
    "n_sources": 1,
-   "desk": "food",
-   "time": "2026-12-19T21:17:44Z",
+   "desk": "politics",
+   "time": "2026-12-19T22:56:56Z",
    "countries": [
-    "NGA",
-    "SDN"
+    "UKR",
+    "FRA"
    ]
   }
  ],
@@ -109,6 +109,71 @@
    }
   ],
   "blacksea": [
+   {
+    "headline": "Romania says Russia is targeting ships in Black Sea drone attacks",
+    "what": "",
+    "why": "",
+    "url": "https://www.dw.com/en/romania-says-russia-is-targeting-ships-in-black-sea-drone-attacks/a-80266664?maca=en-rss-en-all-1573-rdf",
+    "sources": [
+     "DW"
+    ],
+    "n_sources": 1,
+    "desk": "blacksea",
+    "time": "2026-12-19T16:48:00Z",
+    "countries": [
+     "ROU",
+     "RUS"
+    ]
+   },
+   {
+    "headline": "Sybiha: Attacks on ships off Romania shows Russia has no intention of ending war",
+    "what": "",
+    "why": "",
+    "url": "https://www.ukrinform.net/rubric-ato/4197007-sybiha-attacks-on-ships-off-romania-shows-russia-has-no-intention-of-ending-war.html",
+    "sources": [
+     "Ukrinform"
+    ],
+    "n_sources": 1,
+    "desk": "blacksea",
+    "time": "2026-12-19T23:28:00Z",
+    "countries": [
+     "ROU",
+     "RUS",
+     "UKR"
+    ]
+   },
+   {
+    "headline": "Search For Missing Captain Continues After Black Sea Drone Strikes",
+    "what": "",
+    "why": "",
+    "url": "https://gcaptain.com/search-for-missing-captain-continues-after-black-sea-drone-strikes/",
+    "sources": [
+     "gCaptain"
+    ],
+    "n_sources": 1,
+    "desk": "blacksea",
+    "time": "2026-12-19T17:05:06Z",
+    "countries": [
+     "ROU"
+    ]
+   },
+   {
+    "headline": "Sybiha on Russian attack on ships in Black Sea near Romania: Aggressor must be stopped through strength and unity, not weakness or appeasement",
+    "what": "",
+    "why": "",
+    "url": "https://en.interfax.com.ua/news/general/1255058.html",
+    "sources": [
+     "Interfax-Ukraine"
+    ],
+    "n_sources": 1,
+    "desk": "blacksea",
+    "time": "2026-12-19T10:38:40Z",
+    "countries": [
+     "RUS",
+     "ROU",
+     "UKR"
+    ]
+   },
    {
     "headline": "Houthis claim strikes on Saudi power stations, urge port evacuations",
     "what": "",
@@ -139,74 +204,59 @@
     "countries": [
      "USA"
     ]
-   },
-   {
-    "headline": "Russian forces strike port and energy infrastructure in Mykolaiv region overnight",
-    "what": "",
-    "why": "",
-    "url": "https://www.ukrinform.net/rubric-ato/4196944-russian-forces-strike-port-and-energy-infrastructure-in-mykolaiv-region-overnight.html",
-    "sources": [
-     "Ukrinform"
-    ],
-    "n_sources": 1,
-    "desk": "blacksea",
-    "time": "2026-12-19T08:15:00Z",
-    "countries": [
-     "UKR",
-     "RUS"
-    ]
-   },
-   {
-    "headline": "EU chief condemns 'Russian drone attacks' on commercial vessels in Romanian waters",
-    "what": "",
-    "why": "",
-    "url": "https://www.france24.com/en/europe/20261219-eu-chief-condemns-russian-drone-attacks-on-commercial-vessels-in-romanian-waters",
-    "sources": [
-     "France 24"
-    ],
-    "n_sources": 1,
-    "desk": "blacksea",
-    "time": "2026-12-19T13:42:54Z",
-    "countries": [
-     "RUS",
-     "ROU"
-    ]
-   },
-   {
-    "headline": "Russia strikes Odesa and its suburbs in morning attack",
-    "what": "",
-    "why": "",
-    "url": "https://www.ukrinform.net/rubric-ato/4196979-russia-strikes-odesa-and-its-suburbs-in-morning-attack.html",
-    "sources": [
-     "Ukrinform"
-    ],
-    "n_sources": 1,
-    "desk": "blacksea",
-    "time": "2026-12-19T09:35:00Z",
-    "countries": [
-     "UKR",
-     "RUS"
-    ]
-   },
-   {
-    "headline": "Russian drone attack on community in Mykolaiv region injures two and damages several shops",
-    "what": "",
-    "why": "",
-    "url": "https://www.ukrinform.net/rubric-ato/4197059-russian-drone-attack-on-community-in-mykolaiv-region-injures-two-and-damages-several-shops.html",
-    "sources": [
-     "Ukrinform",
-     "Interfax-Ukraine"
-    ],
-    "n_sources": 2,
-    "desk": "blacksea",
-    "time": "2026-12-19T13:29:00Z",
-    "countries": [
-     "UKR",
-     "RUS"
-    ]
    }
   ],
   "politics": [
+   {
+    "headline": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
+    "what": "",
+    "why": "",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
+    "sources": [
+     "Al Jazeera"
+    ],
+    "n_sources": 1,
+    "desk": "politics",
+    "time": "2026-12-20T00:00:26Z",
+    "countries": [
+     "IRN",
+     "USA",
+     "SYR",
+     "NPL",
+     "ISR"
+    ]
+   },
+   {
+    "headline": "Christmas in Ukraine: Bombarded by Russia and hoping for a miracle",
+    "what": "",
+    "why": "",
+    "url": "https://www.dw.com/en/christmas-in-ukraine-bombarded-by-russia-and-hoping-for-a-miracle/a-80256748?maca=en-rss-en-all-1573-rdf",
+    "sources": [
+     "DW"
+    ],
+    "n_sources": 1,
+    "desk": "politics",
+    "time": "2026-12-19T20:47:00Z",
+    "countries": [
+     "UKR",
+     "RUS"
+    ]
+   },
+   {
+    "headline": "Russian strike sets apartment building ablaze in Zaporizhzhia, injuring three",
+    "what": "",
+    "why": "",
+    "url": "https://www.ukrinform.net/rubric-ato/4197105-russian-strike-sets-apartment-building-ablaze-in-zaporizhzhia-injuring-three.html",
+    "sources": [
+     "Ukrinform"
+    ],
+    "n_sources": 1,
+    "desk": "politics",
+    "time": "2026-12-19T17:32:00Z",
+    "countries": [
+     "RUS"
+    ]
+   },
    {
     "headline": "Sudan war still world's largest humanitarian crisis",
     "what": "",
@@ -254,56 +304,25 @@
      "USA",
      "KOR"
     ]
-   },
-   {
-    "headline": "Ukrainian forces strike drone base in Russia’s Kuban region",
-    "what": "",
-    "why": "",
-    "url": "https://www.ukrinform.net/rubric-ato/4197078-ukrainian-forces-strike-drone-base-in-russias-kuban-region.html",
-    "sources": [
-     "Ukrinform"
-    ],
-    "n_sources": 1,
-    "desk": "politics",
-    "time": "2026-12-19T15:58:00Z",
-    "countries": [
-     "UKR",
-     "RUS"
-    ]
-   },
-   {
-    "headline": "US Treasury Lifts Sanctions On Six Companies And Nine Tankers",
-    "what": "",
-    "why": "",
-    "url": "https://gcaptain.com/us-treasury-lifts-sanctions-on-six-companies-and-nine-tankers/",
-    "sources": [
-     "gCaptain"
-    ],
-    "n_sources": 1,
-    "desk": "politics",
-    "time": "2026-12-19T18:55:49Z",
-    "countries": [
-     "USA",
-     "IRN"
-    ]
-   },
-   {
-    "headline": "Russian strike sets apartment building ablaze in Zaporizhzhia, injuring three",
-    "what": "",
-    "why": "",
-    "url": "https://www.ukrinform.net/rubric-ato/4197105-russian-strike-sets-apartment-building-ablaze-in-zaporizhzhia-injuring-three.html",
-    "sources": [
-     "Ukrinform"
-    ],
-    "n_sources": 1,
-    "desk": "politics",
-    "time": "2026-12-19T17:32:00Z",
-    "countries": [
-     "RUS"
-    ]
    }
   ],
   "food": [
+   {
+    "headline": "Nigeria faces widespread electricity outage",
+    "what": "",
+    "why": "",
+    "url": "https://www.france24.com/en/nigeria-faces-widespread-electricity-outage",
+    "sources": [
+     "France 24"
+    ],
+    "n_sources": 1,
+    "desk": "food",
+    "time": "2026-12-19T21:17:44Z",
+    "countries": [
+     "NGA",
+     "SDN"
+    ]
+   },
    {
     "headline": "As the US slashes food aid, charities in its capital struggle to keep up",
     "what": "",
@@ -339,7 +358,7 @@
    "headline": "Romania Says Three Cargo Ships Struck by Drones in Black Sea",
    "url": "https://www.bloomberg.com/news/articles/2026-12-18/romania-says-three-cargo-ships-struck-by-drones-in-black-sea",
    "desk": "blacksea",
-   "days": 3,
+   "days": 4,
    "sources": [
     "Bloomberg",
     "BBC",
@@ -362,6 +381,19 @@
    ]
   },
   {
+   "headline": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
+   "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
+   "desk": "blacksea",
+   "days": 4,
+   "sources": [
+    "CNBC",
+    "The National",
+    "Investing.com",
+    "OilPrice.com",
+    "Nasdaq"
+   ]
+  },
+  {
    "headline": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
    "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
    "desk": "politics",
@@ -372,16 +404,13 @@
    ]
   },
   {
-   "headline": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
-   "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
+   "headline": "Russian forces strike port and energy infrastructure in Mykolaiv region overnight",
+   "url": "https://www.ukrinform.net/rubric-ato/4196944-russian-forces-strike-port-and-energy-infrastructure-in-mykolaiv-region-overnight.html",
    "desk": "blacksea",
-   "days": 3,
+   "days": 4,
    "sources": [
-    "CNBC",
-    "The National",
-    "Investing.com",
-    "OilPrice.com",
-    "Nasdaq"
+    "Ukrinform",
+    "Interfax-Ukraine"
    ]
   },
   {
@@ -395,18 +424,6 @@
     "France 24",
     "DW",
     "Interfax-Ukraine"
-   ]
-  },
-  {
-   "headline": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
-   "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-   "desk": "blacksea",
-   "days": 1,
-   "sources": [
-    "BBC",
-    "Al Jazeera",
-    "France 24",
-    "Ukrinform"
    ]
   },
   {
@@ -439,16 +456,34 @@
    ]
   },
   {
-   "headline": "MPs ‘deeply disturbed’ UK’s has no plan for food supply disruptions",
-   "url": "https://www.theguardian.com/environment/2026/dec/16/mp-deeply-disturbed-uk-no-plan-for-food-supply-disruptions",
+   "headline": "As the US slashes food aid, charities in its capital struggle to keep up",
+   "url": "https://www.aljazeera.com/news/2026/12/19/as-the-us-slashes-food-aid-charities-in-its-capital-struggle-to-keep-up?traffic_source=rss",
    "desk": "food",
-   "days": 1,
+   "days": 2,
    "sources": [
-    "The Guardian"
+    "Al Jazeera"
    ]
   }
  ],
  "stories": [
+  {
+   "headline": "Drones hit three ships off Romania, leaving one captain missing",
+   "what": "",
+   "why": "",
+   "url": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss",
+   "sources": [
+    "Al Jazeera",
+    "Politico Europe",
+    "Ukrinform"
+   ],
+   "n_sources": 3,
+   "desk": "blacksea",
+   "time": "2026-12-19T17:25:00Z",
+   "countries": [
+    "ROU",
+    "UKR"
+   ]
+  },
   {
    "headline": "Romania Says Three Cargo Ships Struck by Drones in Black Sea",
    "what": "",
@@ -456,14 +491,11 @@
    "url": "https://www.bloomberg.com/news/articles/2026-12-18/romania-says-three-cargo-ships-struck-by-drones-in-black-sea",
    "sources": [
     "Bloomberg",
-    "BBC",
-    "Politico Europe",
-    "DW",
-    "Ukrinform"
+    "BBC"
    ],
-   "n_sources": 6,
+   "n_sources": 2,
    "desk": "blacksea",
-   "time": "2026-12-19T17:25:00Z",
+   "time": "2026-12-19T17:22:40Z",
    "countries": [
     "ROU",
     "RUS",
@@ -488,6 +520,39 @@
    ]
   },
   {
+   "headline": "Romania says Russia is targeting ships in Black Sea drone attacks",
+   "what": "",
+   "why": "",
+   "url": "https://www.dw.com/en/romania-says-russia-is-targeting-ships-in-black-sea-drone-attacks/a-80266664?maca=en-rss-en-all-1573-rdf",
+   "sources": [
+    "DW"
+   ],
+   "n_sources": 1,
+   "desk": "blacksea",
+   "time": "2026-12-19T16:48:00Z",
+   "countries": [
+    "ROU",
+    "RUS"
+   ]
+  },
+  {
+   "headline": "Sybiha: Attacks on ships off Romania shows Russia has no intention of ending war",
+   "what": "",
+   "why": "",
+   "url": "https://www.ukrinform.net/rubric-ato/4197007-sybiha-attacks-on-ships-off-romania-shows-russia-has-no-intention-of-ending-war.html",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "desk": "blacksea",
+   "time": "2026-12-19T23:28:00Z",
+   "countries": [
+    "ROU",
+    "RUS",
+    "UKR"
+   ]
+  },
+  {
    "headline": "Search For Missing Captain Continues After Black Sea Drone Strikes",
    "what": "",
    "why": "",
@@ -500,6 +565,74 @@
    "time": "2026-12-19T17:05:06Z",
    "countries": [
     "ROU"
+   ]
+  },
+  {
+   "headline": "Canada-India deal, record beef demand, & a farmer check-in",
+   "what": "",
+   "why": "",
+   "url": "https://www.realagriculture.com/2026/12/canada-india-deal-record-beef-demand-a-farmer-check-in-realag-on-the-weekend-dec-19-20-26/",
+   "sources": [
+    "RealAgriculture"
+   ],
+   "n_sources": 1,
+   "desk": "markets",
+   "time": "2026-12-20T01:01:32Z",
+   "countries": [
+    "CAN",
+    "IND"
+   ]
+  },
+  {
+   "headline": "Raving in the face of war: Inside Ukraine’s wartime techno scene",
+   "what": "",
+   "why": "",
+   "url": "https://www.france24.com/en/video/20261219-raving-in-the-face-of-war-inside-ukraine-s-wartime-techno-scene",
+   "sources": [
+    "France 24"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-19T22:56:56Z",
+   "countries": [
+    "UKR",
+    "FRA"
+   ]
+  },
+  {
+   "headline": "Sybiha on Russian attack on ships in Black Sea near Romania: Aggressor must be stopped through strength and unity, not weakness or appeasement",
+   "what": "",
+   "why": "",
+   "url": "https://en.interfax.com.ua/news/general/1255058.html",
+   "sources": [
+    "Interfax-Ukraine"
+   ],
+   "n_sources": 1,
+   "desk": "blacksea",
+   "time": "2026-12-19T10:38:40Z",
+   "countries": [
+    "RUS",
+    "ROU",
+    "UKR"
+   ]
+  },
+  {
+   "headline": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
+   "what": "",
+   "why": "",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-20T00:00:26Z",
+   "countries": [
+    "IRN",
+    "USA",
+    "SYR",
+    "NPL",
+    "ISR"
    ]
   },
   {
@@ -551,6 +684,21 @@
    ]
   },
   {
+   "headline": "Iraqi militias protest government disarmament order",
+   "what": "",
+   "why": "",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/iraqi-militias-protest-government-disarmament-order?traffic_source=rss",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-20T01:00:05Z",
+   "countries": [
+    "IRQ"
+   ]
+  },
+  {
    "headline": "US strike on alleged drug vessel in Pacific Ocean leaves three survivors",
    "what": "",
    "why": "",
@@ -563,6 +711,21 @@
    "time": "2026-12-19T22:47:05Z",
    "countries": [
     "USA"
+   ]
+  },
+  {
+   "headline": "Russian strike sets apartment building ablaze in Zaporizhzhia, injuring three",
+   "what": "",
+   "why": "",
+   "url": "https://www.ukrinform.net/rubric-ato/4197105-russian-strike-sets-apartment-building-ablaze-in-zaporizhzhia-injuring-three.html",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-19T17:32:00Z",
+   "countries": [
+    "RUS"
    ]
   },
   {
@@ -708,21 +871,6 @@
    ]
   },
   {
-   "headline": "Russian strike sets apartment building ablaze in Zaporizhzhia, injuring three",
-   "what": "",
-   "why": "",
-   "url": "https://www.ukrinform.net/rubric-ato/4197105-russian-strike-sets-apartment-building-ablaze-in-zaporizhzhia-injuring-three.html",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-19T17:32:00Z",
-   "countries": [
-    "RUS"
-   ]
-  },
-  {
    "headline": "Russia strikes Odesa and its suburbs in morning attack",
    "what": "",
    "why": "",
@@ -754,20 +902,19 @@
    ]
   },
   {
-   "headline": "Russian drone attack on community in Mykolaiv region injures two and damages several shops",
+   "headline": "Estonian intelligence sees no imminent Russian threat to NATO",
    "what": "",
    "why": "",
-   "url": "https://www.ukrinform.net/rubric-ato/4197059-russian-drone-attack-on-community-in-mykolaiv-region-injures-two-and-damages-several-shops.html",
+   "url": "https://www.ukrinform.net/rubric-ato/4197028-estonian-intelligence-sees-no-imminent-russian-threat-to-nato.html",
    "sources": [
-    "Ukrinform",
-    "Interfax-Ukraine"
+    "Ukrinform"
    ],
-   "n_sources": 2,
-   "desk": "blacksea",
-   "time": "2026-12-19T13:29:00Z",
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-20T00:20:00Z",
    "countries": [
-    "UKR",
-    "RUS"
+    "RUS",
+    "EST"
    ]
   },
   {
@@ -834,6 +981,22 @@
    ]
   },
   {
+   "headline": "One person killed, another injured in latest Russian attack on Zaporizhia",
+   "what": "",
+   "why": "",
+   "url": "https://en.interfax.com.ua/news/general/1255094.html",
+   "sources": [
+    "Ukrinform",
+    "Interfax-Ukraine"
+   ],
+   "n_sources": 2,
+   "desk": "politics",
+   "time": "2026-12-19T12:49:11Z",
+   "countries": [
+    "RUS"
+   ]
+  },
+  {
    "headline": "Russian drone strikes Angels of Salvation evacuation team’s vehicle in Donetsk region",
    "what": "",
    "why": "",
@@ -880,16 +1043,16 @@
    ]
   },
   {
-   "headline": "'You have to keep dancing': In Ukraine, raving in the face of war",
+   "headline": "Russian drone attack on community in Mykolaiv region injures two and damages several shops",
    "what": "",
    "why": "",
-   "url": "https://www.france24.com/en/europe/20261219-ukraine-raves-techno-music-coping-war",
+   "url": "https://www.ukrinform.net/rubric-ato/4197059-russian-drone-attack-on-community-in-mykolaiv-region-injures-two-and-damages-several-shops.html",
    "sources": [
-    "France 24"
+    "Ukrinform"
    ],
    "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-19T08:33:13Z",
+   "desk": "blacksea",
+   "time": "2026-12-19T13:29:00Z",
    "countries": [
     "UKR",
     "RUS"
@@ -953,22 +1116,6 @@
    "n_sources": 1,
    "desk": "politics",
    "time": "2026-12-19T06:59:00Z",
-   "countries": [
-    "RUS",
-    "UKR"
-   ]
-  },
-  {
-   "headline": "Russia accuses Ukraine of Black Sea escalation",
-   "what": "",
-   "why": "",
-   "url": "https://www.investing.com/news/commodities-news/russia-accuses-ukraine-of-black-sea-escalation-5095983",
-   "sources": [
-    "Investing.com"
-   ],
-   "n_sources": 1,
-   "desk": "blacksea",
-   "time": "2026-12-19T00:36:36Z",
    "countries": [
     "RUS",
     "UKR"
@@ -1081,36 +1228,6 @@
    "countries": [
     "RUS",
     "UKR"
-   ]
-  },
-  {
-   "headline": "World News : Ukraine strike damages vital Crimean bridge ahead of holiday ceasefires",
-   "what": "",
-   "why": "",
-   "url": "https://www.gdnonline.com:443/Details/1416277",
-   "sources": [
-    "gdnonline.com"
-   ],
-   "n_sources": 1,
-   "desk": "blacksea",
-   "time": "2026-12-19T01:00:00Z",
-   "countries": [
-    "UKR"
-   ]
-  },
-  {
-   "headline": "Russian attacks hit two Zaporizhzhia districts, injuring three",
-   "what": "",
-   "why": "",
-   "url": "https://www.ukrinform.net/rubric-ato/4196987-russian-attacks-hit-two-zaporizhzhia-districts-injuring-three.html",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-19T09:50:00Z",
-   "countries": [
-    "RUS"
    ]
   },
   {
@@ -1230,53 +1347,6 @@
    "time": "2026-12-19T06:05:00Z",
    "countries": [
     "RUS"
-   ]
-  },
-  {
-   "headline": "Iran war live: Tehran accuses US of arming dissidents, seizes weapons",
-   "what": "",
-   "why": "",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons?traffic_source=rss",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-19T00:00:00Z",
-   "countries": [
-    "IRN",
-    "USA"
-   ]
-  },
-  {
-   "headline": "Ukraine Hits Crimean Bridge Rail Line Days Before Holiday Truce",
-   "what": "",
-   "why": "",
-   "url": "https://www.hngn.com/articles/274169/20261218/ukraine-hits-crimean-bridge-rail-line-days-before-holiday-truce.htm",
-   "sources": [
-    "hngn.com"
-   ],
-   "n_sources": 1,
-   "desk": "blacksea",
-   "time": "2026-12-19T01:00:00Z",
-   "countries": [
-    "UKR"
-   ]
-  },
-  {
-   "headline": "Drones hit three ships off Romania, leaving one captain missing",
-   "what": "",
-   "why": "",
-   "url": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "desk": "blacksea",
-   "time": "2026-12-18T23:24:58Z",
-   "countries": [
-    "ROU",
-    "UKR"
    ]
   },
   {
