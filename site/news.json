@@ -1,94 +1,174 @@
 {
  "date": "2026-12-20",
- "updated": "2026-12-20T16:15:39Z",
+ "updated": "2026-12-20T20:37:51Z",
  "lead": [],
  "top": [
   {
-   "headline": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
+   "headline": "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
    "what": "",
    "why": "",
-   "url": "https://www.france24.com/en/romanian-president-blames-russia-for-drone-attacks-on-3-ships-in-black-sea",
+   "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss",
    "sources": [
-    "France 24",
-    "Ukrinform"
+    "Al Jazeera",
+    "CNBC",
+    "Hellenic Shipping News"
    ],
-   "n_sources": 2,
+   "n_sources": 3,
    "desk": "blacksea",
-   "time": "2026-12-20T10:02:02Z",
+   "time": "2026-12-20T18:00:46Z",
    "countries": [
-    "ROU",
+    "SAU"
+   ]
+  },
+  {
+   "headline": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
+   "what": "",
+   "why": "",
+   "url": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "desk": "blacksea",
+   "time": "2026-12-20T16:46:28Z",
+   "countries": [
     "RUS",
     "UKR"
    ]
   },
   {
-   "headline": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
+   "headline": "Ukrainian air defenses neutralize nearly 8,500 Russian attack drones in a week",
    "what": "",
    "why": "",
-   "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions",
+   "url": "https://www.ukrinform.net/rubric-ato/4197311-ukrainian-air-defenses-neutralize-nearly-8500-russian-attack-drones-in-a-week-general-staff.html",
    "sources": [
-    "The Guardian",
-    "France 24"
+    "Ukrinform"
    ],
-   "n_sources": 2,
-   "desk": "blacksea",
-   "time": "2026-12-20T15:28:15Z",
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-20T19:25:00Z",
    "countries": [
     "UKR",
     "RUS"
    ]
   },
   {
-   "headline": "Ukraine's energy sector hit by nearly 180 strikes in a week, with Dnipropetrovsk and Zaporizhzhia regions hardest hit",
+   "headline": "Ukrainian Holodomor survivor, 102, remembers losing family to famine",
    "what": "",
    "why": "",
-   "url": "https://www.ukrinform.net/rubric-economy/4197266-ukraines-energy-sector-hit-by-nearly-180-strikes-in-a-week-with-dnipropetrovsk-and-zaporizhzhia-regions-hardest-hit.html",
+   "url": "https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-all-1573-rdf",
+   "sources": [
+    "DW"
+   ],
+   "n_sources": 1,
+   "desk": "food",
+   "time": "2026-12-20T19:05:00Z",
+   "countries": [
+    "UKR"
+   ]
+  },
+  {
+   "headline": "Injury toll from Russian attacks on Zaporizhzhia rises by four",
+   "what": "",
+   "why": "",
+   "url": "https://www.ukrinform.net/rubric-ato/4197316-injury-toll-from-russian-attacks-on-zaporizhzhia-rises-by-four.html",
    "sources": [
     "Ukrinform"
    ],
    "n_sources": 1,
    "desk": "politics",
-   "time": "2026-12-20T15:58:00Z",
+   "time": "2026-12-20T20:06:00Z",
    "countries": [
-    "UKR"
-   ]
-  },
-  {
-   "headline": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
-   "what": "",
-   "why": "",
-   "url": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
-   "sources": [
-    "NPR"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-20T14:12:40Z",
-   "countries": [
-    "CUB",
-    "UKR"
-   ]
-  },
-  {
-   "headline": "Canada-India deal, record beef demand, & a farmer check-in",
-   "what": "",
-   "why": "",
-   "url": "https://www.realagriculture.com/2026/12/canada-india-deal-record-beef-demand-a-farmer-check-in-realag-on-the-weekend-dec-19-20-26/",
-   "sources": [
-    "RealAgriculture"
-   ],
-   "n_sources": 1,
-   "desk": "markets",
-   "time": "2026-12-20T01:01:32Z",
-   "countries": [
-    "CAN",
-    "IND"
+    "RUS"
    ]
   }
  ],
  "desks": {
-  "markets": [],
+  "markets": [
+   {
+    "headline": "Canada-India deal, record beef demand, & a farmer check-in",
+    "what": "",
+    "why": "",
+    "url": "https://www.realagriculture.com/2026/12/canada-india-deal-record-beef-demand-a-farmer-check-in-realag-on-the-weekend-dec-19-20-26/",
+    "sources": [
+     "RealAgriculture"
+    ],
+    "n_sources": 1,
+    "desk": "markets",
+    "time": "2026-12-20T01:01:32Z",
+    "countries": [
+     "CAN",
+     "IND"
+    ]
+   }
+  ],
   "blacksea": [
+   {
+    "headline": "20 Defense Forces strike railway section of Kerch Bridge, disrupt rail traffic",
+    "what": "",
+    "why": "",
+    "url": "https://www.ukrinform.net/rubric-ato/4197310-20-defense-forces-strike-railway-section-of-kerch-bridge-disrupt-rail-traffic-general-staff.html",
+    "sources": [
+     "Ukrinform"
+    ],
+    "n_sources": 1,
+    "desk": "blacksea",
+    "time": "2026-12-20T19:08:00Z",
+    "countries": [
+     "UKR"
+    ]
+   },
+   {
+    "headline": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
+    "what": "",
+    "why": "",
+    "url": "https://www.france24.com/en/romanian-president-blames-russia-for-drone-attacks-on-3-ships-in-black-sea",
+    "sources": [
+     "France 24",
+     "Ukrinform"
+    ],
+    "n_sources": 2,
+    "desk": "blacksea",
+    "time": "2026-12-20T10:02:02Z",
+    "countries": [
+     "ROU",
+     "RUS",
+     "UKR"
+    ]
+   },
+   {
+    "headline": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
+    "what": "",
+    "why": "",
+    "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions",
+    "sources": [
+     "The Guardian",
+     "France 24"
+    ],
+    "n_sources": 2,
+    "desk": "blacksea",
+    "time": "2026-12-20T15:28:15Z",
+    "countries": [
+     "UKR",
+     "RUS"
+    ]
+   },
+   {
+    "headline": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
+    "what": "",
+    "why": "",
+    "url": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-all-1573-rdf",
+    "sources": [
+     "DW"
+    ],
+    "n_sources": 1,
+    "desk": "blacksea",
+    "time": "2026-12-20T19:04:00Z",
+    "countries": [
+     "UKR",
+     "RUS"
+    ]
+   },
    {
     "headline": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
     "what": "",
@@ -120,74 +200,72 @@
      "RUS",
      "UKR"
     ]
-   },
-   {
-    "headline": "Ukraine stages new attack on Crimea bridge ahead of end-of-year ceasefires",
-    "what": "",
-    "why": "",
-    "url": "https://www.france24.com/en/europe/20261220-ukraine-stages-new-attack-on-crimea-bridge",
-    "sources": [
-     "France 24"
-    ],
-    "n_sources": 1,
-    "desk": "blacksea",
-    "time": "2026-12-20T10:45:35Z",
-    "countries": [
-     "UKR",
-     "RUS"
-    ]
-   },
-   {
-    "headline": "Russian attack on Odesa region damages children's sanatorium and shop",
-    "what": "",
-    "why": "",
-    "url": "https://www.ukrinform.net/rubric-ato/4197249-russian-attack-on-odesa-region-damages-childrens-sanatorium-and-shop.html",
-    "sources": [
-     "Ukrinform"
-    ],
-    "n_sources": 1,
-    "desk": "blacksea",
-    "time": "2026-12-20T13:59:00Z",
-    "countries": [
-     "UKR",
-     "RUS"
-    ]
-   },
-   {
-    "headline": "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
-    "what": "",
-    "why": "",
-    "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss",
-    "sources": [
-     "Al Jazeera",
-     "CNBC"
-    ],
-    "n_sources": 2,
-    "desk": "blacksea",
-    "time": "2026-12-20T13:26:34Z",
-    "countries": [
-     "SAU"
-    ]
-   },
-   {
-    "headline": "EU chief condemns 'Russian drone attacks' on commercial vessels in Romanian waters",
-    "what": "",
-    "why": "",
-    "url": "https://www.france24.com/en/europe/20261219-eu-chief-condemns-russian-drone-attacks-on-commercial-vessels-in-romanian-waters",
-    "sources": [
-     "France 24",
-     "Ukrinform"
-    ],
-    "n_sources": 2,
-    "desk": "blacksea",
-    "time": "2026-12-20T09:26:00Z",
-    "countries": [
-     "RUS",
-     "ROU"
-    ]
    }
   ],
   "politics": [
+   {
+    "headline": "Ukraine's energy sector hit by nearly 180 strikes in a week, with Dnipropetrovsk and Zaporizhzhia regions hardest hit",
+    "what": "",
+    "why": "",
+    "url": "https://www.ukrinform.net/rubric-economy/4197266-ukraines-energy-sector-hit-by-nearly-180-strikes-in-a-week-with-dnipropetrovsk-and-zaporizhzhia-regions-hardest-hit.html",
+    "sources": [
+     "Ukrinform"
+    ],
+    "n_sources": 1,
+    "desk": "politics",
+    "time": "2026-12-20T15:58:00Z",
+    "countries": [
+     "UKR"
+    ]
+   },
+   {
+    "headline": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
+    "what": "",
+    "why": "",
+    "url": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
+    "sources": [
+     "NPR"
+    ],
+    "n_sources": 1,
+    "desk": "politics",
+    "time": "2026-12-20T14:12:40Z",
+    "countries": [
+     "CUB",
+     "UKR"
+    ]
+   },
+   {
+    "headline": "Le Pen pledges to maintain arms supplies to Ukraine if elected President of France",
+    "what": "",
+    "why": "",
+    "url": "https://www.ukrinform.net/rubric-polytics/4197300-le-pen-pledges-to-maintain-arms-supplies-to-ukraine-if-elected-president-of-france.html",
+    "sources": [
+     "Ukrinform"
+    ],
+    "n_sources": 1,
+    "desk": "politics",
+    "time": "2026-12-20T17:37:00Z",
+    "countries": [
+     "UKR",
+     "FRA"
+    ]
+   },
+   {
+    "headline": "Zelensky says Russia lost more than 26,000 troops in first half of December",
+    "what": "",
+    "why": "",
+    "url": "https://www.ukrinform.net/rubric-ato/4197272-zelensky-says-russia-lost-more-than-26000-troops-in-first-half-of-december.html",
+    "sources": [
+     "Ukrinform"
+    ],
+    "n_sources": 1,
+    "desk": "politics",
+    "time": "2026-12-20T16:29:00Z",
+    "countries": [
+     "UKR",
+     "RUS"
+    ]
+   },
    {
     "headline": "Trump’s Iran dilemma: Is ‘no war, no peace’ working?",
     "what": "",
@@ -205,83 +283,18 @@
     ]
    },
    {
-    "headline": "4 dead and dozens injured following Russian strikes on Ukrainian city",
+    "headline": "Drone strikes kill dozens in Sudan displacement camp, UN says",
     "what": "",
     "why": "",
-    "url": "https://www.politico.eu/article/4-dead-dozens-injured-following-russian-strikes-ukrainian-city/",
-    "sources": [
-     "Politico Europe"
-    ],
-    "n_sources": 1,
-    "desk": "politics",
-    "time": "2026-12-20T10:21:31Z",
-    "countries": [
-     "RUS",
-     "UKR"
-    ]
-   },
-   {
-    "headline": "War in Ukraine: Russian drones have turned Kramatorsk into a kill zone",
-    "what": "",
-    "why": "",
-    "url": "https://www.france24.com/en/war-in-ukraine-russian-drones-have-turned-kramatorsk-into-a-kill-zone",
+    "url": "https://www.france24.com/en/africa/20261220-drone-strikes-kill-dozens-in-sudan-displacement-camp-un-says",
     "sources": [
      "France 24"
     ],
     "n_sources": 1,
     "desk": "politics",
-    "time": "2026-12-20T10:14:56Z",
+    "time": "2026-12-20T17:53:47Z",
     "countries": [
-     "UKR",
-     "RUS"
-    ]
-   },
-   {
-    "headline": "Iran appoints new oil minister amid war, ongoing shortages",
-    "what": "",
-    "why": "",
-    "url": "https://www.dailysabah.com/business/energy/iran-appoints-new-oil-minister-amid-war-ongoing-shortages",
-    "sources": [
-     "Daily Sabah"
-    ],
-    "n_sources": 1,
-    "desk": "politics",
-    "time": "2026-12-20T09:33:00Z",
-    "countries": [
-     "IRN",
-     "USA"
-    ]
-   },
-   {
-    "headline": "Russia launches 2,200 drones, 1,000 aerial bombs and 25 missiles in a week -- Zelensky",
-    "what": "",
-    "why": "",
-    "url": "https://www.ukrinform.net/rubric-ato/4197205-russia-launches-2200-drones-1000-aerial-bombs-and-25-missiles-in-a-week-zelensky.html",
-    "sources": [
-     "Ukrinform"
-    ],
-    "n_sources": 1,
-    "desk": "politics",
-    "time": "2026-12-20T10:10:00Z",
-    "countries": [
-     "RUS",
-     "UKR"
-    ]
-   },
-   {
-    "headline": "Russian drone debris falls into river in Kyiv’s Podilskyi district",
-    "what": "",
-    "why": "",
-    "url": "https://www.ukrinform.net/rubric-ato/4197230-russian-drone-debris-falls-into-river-in-kyivs-podilskyi-district.html",
-    "sources": [
-     "Ukrinform"
-    ],
-    "n_sources": 1,
-    "desk": "politics",
-    "time": "2026-12-20T11:44:00Z",
-    "countries": [
-     "RUS",
-     "UKR"
+     "SDN"
     ]
    }
   ],
@@ -300,21 +313,6 @@
     "countries": [
      "NGA",
      "SDN"
-    ]
-   },
-   {
-    "headline": "As the US slashes food aid, charities in its capital struggle to keep up",
-    "what": "",
-    "why": "",
-    "url": "https://www.aljazeera.com/news/2026/12/19/as-the-us-slashes-food-aid-charities-in-its-capital-struggle-to-keep-up?traffic_source=rss",
-    "sources": [
-     "Al Jazeera"
-    ],
-    "n_sources": 1,
-    "desk": "food",
-    "time": "2026-12-19T17:52:54Z",
-    "countries": [
-     "USA"
     ]
    }
   ]
@@ -425,16 +423,64 @@
    ]
   },
   {
-   "headline": "As the US slashes food aid, charities in its capital struggle to keep up",
-   "url": "https://www.aljazeera.com/news/2026/12/19/as-the-us-slashes-food-aid-charities-in-its-capital-struggle-to-keep-up?traffic_source=rss",
+   "headline": "MPs ‘deeply disturbed’ UK’s has no plan for food supply disruptions",
+   "url": "https://www.theguardian.com/environment/2026/dec/16/mp-deeply-disturbed-uk-no-plan-for-food-supply-disruptions",
    "desk": "food",
-   "days": 2,
+   "days": 1,
    "sources": [
-    "Al Jazeera"
+    "The Guardian"
    ]
   }
  ],
  "stories": [
+  {
+   "headline": "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
+   "what": "",
+   "why": "",
+   "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss",
+   "sources": [
+    "Al Jazeera",
+    "CNBC",
+    "Hellenic Shipping News"
+   ],
+   "n_sources": 3,
+   "desk": "blacksea",
+   "time": "2026-12-20T18:00:46Z",
+   "countries": [
+    "SAU"
+   ]
+  },
+  {
+   "headline": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
+   "what": "",
+   "why": "",
+   "url": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "desk": "blacksea",
+   "time": "2026-12-20T16:46:28Z",
+   "countries": [
+    "RUS",
+    "UKR"
+   ]
+  },
+  {
+   "headline": "20 Defense Forces strike railway section of Kerch Bridge, disrupt rail traffic",
+   "what": "",
+   "why": "",
+   "url": "https://www.ukrinform.net/rubric-ato/4197310-20-defense-forces-strike-railway-section-of-kerch-bridge-disrupt-rail-traffic-general-staff.html",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "desk": "blacksea",
+   "time": "2026-12-20T19:08:00Z",
+   "countries": [
+    "UKR"
+   ]
+  },
   {
    "headline": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
    "what": "",
@@ -471,6 +517,22 @@
    ]
   },
   {
+   "headline": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
+   "what": "",
+   "why": "",
+   "url": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-all-1573-rdf",
+   "sources": [
+    "DW"
+   ],
+   "n_sources": 1,
+   "desk": "blacksea",
+   "time": "2026-12-20T19:04:00Z",
+   "countries": [
+    "UKR",
+    "RUS"
+   ]
+  },
+  {
    "headline": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
    "what": "",
    "why": "",
@@ -484,6 +546,52 @@
    "countries": [
     "RUS",
     "UKR"
+   ]
+  },
+  {
+   "headline": "Ukrainian air defenses neutralize nearly 8,500 Russian attack drones in a week",
+   "what": "",
+   "why": "",
+   "url": "https://www.ukrinform.net/rubric-ato/4197311-ukrainian-air-defenses-neutralize-nearly-8500-russian-attack-drones-in-a-week-general-staff.html",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-20T19:25:00Z",
+   "countries": [
+    "UKR",
+    "RUS"
+   ]
+  },
+  {
+   "headline": "Ukrainian Holodomor survivor, 102, remembers losing family to famine",
+   "what": "",
+   "why": "",
+   "url": "https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-all-1573-rdf",
+   "sources": [
+    "DW"
+   ],
+   "n_sources": 1,
+   "desk": "food",
+   "time": "2026-12-20T19:05:00Z",
+   "countries": [
+    "UKR"
+   ]
+  },
+  {
+   "headline": "Injury toll from Russian attacks on Zaporizhzhia rises by four",
+   "what": "",
+   "why": "",
+   "url": "https://www.ukrinform.net/rubric-ato/4197316-injury-toll-from-russian-attacks-on-zaporizhzhia-rises-by-four.html",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-20T20:06:00Z",
+   "countries": [
+    "RUS"
    ]
   },
   {
@@ -566,19 +674,19 @@
    ]
   },
   {
-   "headline": "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
+   "headline": "Le Pen pledges to maintain arms supplies to Ukraine if elected President of France",
    "what": "",
    "why": "",
-   "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss",
+   "url": "https://www.ukrinform.net/rubric-polytics/4197300-le-pen-pledges-to-maintain-arms-supplies-to-ukraine-if-elected-president-of-france.html",
    "sources": [
-    "Al Jazeera",
-    "CNBC"
+    "Ukrinform"
    ],
-   "n_sources": 2,
-   "desk": "blacksea",
-   "time": "2026-12-20T13:26:34Z",
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-20T17:37:00Z",
    "countries": [
-    "SAU"
+    "UKR",
+    "FRA"
    ]
   },
   {
@@ -599,6 +707,22 @@
    ]
   },
   {
+   "headline": "Zelensky says Russia lost more than 26,000 troops in first half of December",
+   "what": "",
+   "why": "",
+   "url": "https://www.ukrinform.net/rubric-ato/4197272-zelensky-says-russia-lost-more-than-26000-troops-in-first-half-of-december.html",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-20T16:29:00Z",
+   "countries": [
+    "UKR",
+    "RUS"
+   ]
+  },
+  {
    "headline": "Trump’s Iran dilemma: Is ‘no war, no peace’ working?",
    "what": "",
    "why": "",
@@ -612,6 +736,37 @@
    "countries": [
     "USA",
     "IRN"
+   ]
+  },
+  {
+   "headline": "Drone strikes kill dozens in Sudan displacement camp, UN says",
+   "what": "",
+   "why": "",
+   "url": "https://www.france24.com/en/africa/20261220-drone-strikes-kill-dozens-in-sudan-displacement-camp-un-says",
+   "sources": [
+    "France 24"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-20T17:53:47Z",
+   "countries": [
+    "SDN"
+   ]
+  },
+  {
+   "headline": "Russian forces attack Nikopol district nearly 20 times in one day",
+   "what": "",
+   "why": "",
+   "url": "https://www.ukrinform.net/rubric-ato/4197303-russian-forces-attack-nikopol-district-nearly-20-times-in-one-day.html",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-20T17:58:00Z",
+   "countries": [
+    "RUS",
+    "UKR"
    ]
   },
   {
@@ -662,6 +817,21 @@
    ]
   },
   {
+   "headline": "No signs of Russian offensive toward Zaporizhzhia despite intensified attacks",
+   "what": "",
+   "why": "",
+   "url": "https://www.ukrinform.net/rubric-ato/4197302-no-signs-of-russian-offensive-toward-zaporizhzhia-despite-intensified-attacks-regional-governor.html",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-20T17:48:00Z",
+   "countries": [
+    "RUS"
+   ]
+  },
+  {
    "headline": "Ukraine Forces Attack Crimea Bridge for the Second Time in Days",
    "what": "",
    "why": "",
@@ -674,6 +844,21 @@
    "time": "2026-12-20T07:24:19Z",
    "countries": [
     "UKR",
+    "RUS"
+   ]
+  },
+  {
+   "headline": "Russian attacks on Zaporizhzhia kill five, injure nine in one day",
+   "what": "",
+   "why": "",
+   "url": "https://www.ukrinform.net/rubric-ato/4197295-russian-attacks-on-zaporizhzhia-kill-five-injure-nine-in-one-day.html",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-20T17:05:00Z",
+   "countries": [
     "RUS"
    ]
   },
@@ -723,6 +908,21 @@
    "countries": [
     "RUS",
     "UKR"
+   ]
+  },
+  {
+   "headline": "Two Oil Tankers Struck By Drone At Iraq’s Basra Ports",
+   "what": "",
+   "why": "",
+   "url": "https://gcaptain.com/two-oil-tankers-struck-by-drone-at-iraqs-basra-ports/",
+   "sources": [
+    "gCaptain"
+   ],
+   "n_sources": 1,
+   "desk": "blacksea",
+   "time": "2026-12-20T15:13:55Z",
+   "countries": [
+    "IRQ"
    ]
   },
   {
@@ -798,21 +998,6 @@
    "countries": [
     "RUS",
     "UKR"
-   ]
-  },
-  {
-   "headline": "Death toll from Russian drone strike on Zaporizhzhia rises to three",
-   "what": "",
-   "why": "",
-   "url": "https://www.ukrinform.net/rubric-ato/4197247-death-toll-from-russian-drone-strike-on-zaporizhzhia-rises-to-three.html",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-20T13:33:00Z",
-   "countries": [
-    "RUS"
    ]
   },
   {
@@ -956,19 +1141,18 @@
    ]
   },
   {
-   "headline": "Romania says Russia is targeting ships in Black Sea drone attacks",
+   "headline": "Why have the Houthis turned their weapons towards Saudi power plants?",
    "what": "",
    "why": "",
-   "url": "https://www.dw.com/en/romania-says-russia-is-targeting-ships-in-black-sea-drone-attacks/a-80266664?maca=en-rss-en-all-1573-rdf",
+   "url": "https://www.thenationalnews.com/business/energy/2026/12/20/why-have-the-houthis-turned-their-weapons-towards-saudi-power-plants/",
    "sources": [
-    "DW"
+    "The National"
    ],
    "n_sources": 1,
    "desk": "blacksea",
-   "time": "2026-12-19T16:48:00Z",
+   "time": "2026-12-20T16:34:27Z",
    "countries": [
-    "ROU",
-    "RUS"
+    "SAU"
    ]
   },
   {
@@ -986,21 +1170,6 @@
     "ROU",
     "RUS",
     "UKR"
-   ]
-  },
-  {
-   "headline": "Search For Missing Captain Continues After Black Sea Drone Strikes",
-   "what": "",
-   "why": "",
-   "url": "https://gcaptain.com/search-for-missing-captain-continues-after-black-sea-drone-strikes/",
-   "sources": [
-    "gCaptain"
-   ],
-   "n_sources": 1,
-   "desk": "blacksea",
-   "time": "2026-12-19T17:05:06Z",
-   "countries": [
-    "ROU"
    ]
   },
   {
@@ -1198,22 +1367,6 @@
    ]
   },
   {
-   "headline": "Houthis claim strikes on Saudi power stations, urge port evacuations",
-   "what": "",
-   "why": "",
-   "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "desk": "blacksea",
-   "time": "2026-12-19T20:02:06Z",
-   "countries": [
-    "SAU",
-    "YEM"
-   ]
-  },
-  {
    "headline": "Nigeria faces widespread electricity outage",
    "what": "",
    "why": "",
@@ -1260,36 +1413,6 @@
    ]
   },
   {
-   "headline": "Russian strike sets apartment building ablaze in Zaporizhzhia, injuring three",
-   "what": "",
-   "why": "",
-   "url": "https://www.ukrinform.net/rubric-ato/4197105-russian-strike-sets-apartment-building-ablaze-in-zaporizhzhia-injuring-three.html",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-19T17:32:00Z",
-   "countries": [
-    "RUS"
-   ]
-  },
-  {
-   "headline": "Sudan war still world's largest humanitarian crisis",
-   "what": "",
-   "why": "",
-   "url": "https://www.dw.com/en/sudan-war-still-world-s-largest-humanitarian-crisis/a-80263413?maca=en-rss-en-all-1573-rdf",
-   "sources": [
-    "DW"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-19T16:49:00Z",
-   "countries": [
-    "SDN"
-   ]
-  },
-  {
    "headline": "Rare reporting from inside Sudan's Darfur region amid civil war",
    "what": "",
    "why": "",
@@ -1302,36 +1425,6 @@
    "time": "2026-12-19T22:27:10Z",
    "countries": [
     "SDN"
-   ]
-  },
-  {
-   "headline": "As the US slashes food aid, charities in its capital struggle to keep up",
-   "what": "",
-   "why": "",
-   "url": "https://www.aljazeera.com/news/2026/12/19/as-the-us-slashes-food-aid-charities-in-its-capital-struggle-to-keep-up?traffic_source=rss",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "desk": "food",
-   "time": "2026-12-19T17:52:54Z",
-   "countries": [
-    "USA"
-   ]
-  },
-  {
-   "headline": "Russian attack on Zaporizhzhia kills one, injures four",
-   "what": "",
-   "why": "",
-   "url": "https://www.ukrinform.net/rubric-ato/4197115-russian-attack-on-zaporizhzhia-kills-one-injures-four.html",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-19T19:15:00Z",
-   "countries": [
-    "RUS"
    ]
   },
   {
@@ -1348,37 +1441,6 @@
    "countries": []
   },
   {
-   "headline": "Romanian F-16s shoot down drone over Black Sea",
-   "what": "",
-   "why": "",
-   "url": "https://www.ukrinform.net/rubric-ato/4197102-romanian-f16s-shoot-down-drone-over-black-sea.html",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "desk": "blacksea",
-   "time": "2026-12-19T17:25:00Z",
-   "countries": [
-    "ROU"
-   ]
-  },
-  {
-   "headline": "US Treasury Lifts Sanctions On Six Companies And Nine Tankers",
-   "what": "",
-   "why": "",
-   "url": "https://gcaptain.com/us-treasury-lifts-sanctions-on-six-companies-and-nine-tankers/",
-   "sources": [
-    "gCaptain"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-19T18:55:49Z",
-   "countries": [
-    "USA",
-    "IRN"
-   ]
-  },
-  {
    "headline": "Russia attacks Naftogaz facilities eight times in one week",
    "what": "",
    "why": "",
@@ -1389,21 +1451,6 @@
    "n_sources": 1,
    "desk": "politics",
    "time": "2026-12-19T22:24:00Z",
-   "countries": [
-    "RUS"
-   ]
-  },
-  {
-   "headline": "Russian attack injures one, damages infrastructure in Vinnytsia region",
-   "what": "",
-   "why": "",
-   "url": "https://www.ukrinform.net/rubric-ato/4197122-russian-attack-injures-one-damages-infrastructure-in-vinnytsia-region.html",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-19T20:17:21Z",
    "countries": [
     "RUS"
    ]
@@ -1422,68 +1469,6 @@
    "countries": [
     "RUS",
     "EST"
-   ]
-  },
-  {
-   "headline": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-   "what": "",
-   "why": "",
-   "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-   "sources": [
-    "BBC"
-   ],
-   "n_sources": 1,
-   "desk": "blacksea",
-   "time": "2026-12-19T17:22:40Z",
-   "countries": [
-    "ROU",
-    "RUS",
-    "UKR"
-   ]
-  },
-  {
-   "headline": "Russia launches more than 40 attacks on Dnipropetrovsk region on Saturday",
-   "what": "",
-   "why": "",
-   "url": "https://www.ukrinform.net/rubric-ato/4197107-russia-launches-more-than-40-attacks-on-dnipropetrovsk-region-on-saturday.html",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-19T17:56:00Z",
-   "countries": [
-    "RUS"
-   ]
-  },
-  {
-   "headline": "Russian drone strikes Angels of Salvation evacuation team’s vehicle in Donetsk region",
-   "what": "",
-   "why": "",
-   "url": "https://www.ukrinform.net/rubric-ato/4197106-russian-drone-strikes-angels-of-salvation-evacuation-teams-vehicle-in-donetsk-region.html",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-19T17:42:00Z",
-   "countries": [
-    "RUS"
-   ]
-  },
-  {
-   "headline": "Russian attack sets high-rise building ablaze in Zaporizhzhia, causing casualties",
-   "what": "",
-   "why": "",
-   "url": "https://www.ukrinform.net/rubric-ato/4197097-russian-attack-sets-highrise-building-ablaze-in-zaporizhzhia-causing-casualties.html",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-19T16:59:00Z",
-   "countries": [
-    "RUS"
    ]
   }
  ],
