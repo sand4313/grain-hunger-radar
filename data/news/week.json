@@ -19,7 +19,7 @@
     "DW",
     "Ukrinform",
     "Interfax-Ukraine",
-    "Al Jazeera",
+    "France 24",
     "Hellenic Shipping News",
     "Investing.com",
     "The Maritime Executive"
@@ -62,33 +62,6 @@
     "2026-12-17"
    ],
    "weight": 23.54
-  },
-  {
-   "id": "s31",
-   "headline": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
-   "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
-   "source": "CNBC",
-   "desk": "blacksea",
-   "ai_headline": null,
-   "what": null,
-   "why": null,
-   "time": "2026-12-18T12:30:00Z",
-   "sources": [
-    "CNBC",
-    "The National",
-    "Investing.com",
-    "OilPrice.com",
-    "Nasdaq",
-    "Hellenic Shipping News"
-   ],
-   "n_sources": 6,
-   "days": [
-    "2026-12-17",
-    "2026-12-18",
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "weight": 19.6
   },
   {
    "id": "s10",
@@ -135,6 +108,32 @@
     "2026-12-17"
    ],
    "weight": 17.64
+  },
+  {
+   "id": "s31",
+   "headline": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
+   "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
+   "source": "CNBC",
+   "desk": "blacksea",
+   "ai_headline": null,
+   "what": null,
+   "why": null,
+   "time": "2026-12-18T12:30:00Z",
+   "sources": [
+    "CNBC",
+    "The National",
+    "Investing.com",
+    "OilPrice.com",
+    "Nasdaq",
+    "Hellenic Shipping News"
+   ],
+   "n_sources": 6,
+   "days": [
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19"
+   ],
+   "weight": 17.6
   },
   {
    "id": "s3",
@@ -223,7 +222,7 @@
    "weight": 9.5
   },
   {
-   "id": "s18",
+   "id": "s13",
    "headline": "As the US slashes food aid, charities in its capital struggle to keep up",
    "url": "https://www.aljazeera.com/news/2026/12/19/as-the-us-slashes-food-aid-charities-in-its-capital-struggle-to-keep-up?traffic_source=rss",
    "source": "Al Jazeera",
@@ -545,7 +544,7 @@
     "weight": 8.94
    },
    {
-    "id": "s29",
+    "id": "s27",
     "headline": "Nigeria faces widespread electricity outage",
     "url": "https://www.france24.com/en/nigeria-faces-widespread-electricity-outage",
     "source": "France 24",
