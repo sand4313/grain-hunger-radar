@@ -32,6 +32,35 @@
    "weight": 25.72
   },
   {
+   "id": "s23",
+   "headline": "Russia’s Crimea crisis: How is Ukraine striking the Kerch Bridge again?",
+   "url": "https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again?traffic_source=rss",
+   "source": "Al Jazeera",
+   "desk": "blacksea",
+   "ai_headline": null,
+   "what": null,
+   "why": null,
+   "time": "2026-12-21T15:00:00Z",
+   "sources": [
+    "Al Jazeera",
+    "France 24",
+    "Sky News",
+    "OilPrice.com",
+    "Bloomberg",
+    "Politico Europe",
+    "hngn.com",
+    "Ukrinform"
+   ],
+   "n_sources": 8,
+   "days": [
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21"
+   ],
+   "weight": 22.66
+  },
+  {
    "id": "s1",
    "headline": "US, Vietnam Set for Trade Deal as Hanoi Aims to Avert 35% Tariff",
    "url": "https://www.bloomberg.com/news/articles/2026-12-14/us-vietnam-trade-deal-trump-washington-hanoi-aims-to-avert-tariff",
@@ -61,48 +90,21 @@
    "weight": 21.54
   },
   {
-   "id": "s31",
-   "headline": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
-   "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
-   "source": "CNBC",
+   "id": "s12",
+   "headline": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+   "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
    "desk": "blacksea",
    "ai_headline": null,
    "what": null,
    "why": null,
-   "time": "2026-12-18T12:30:00Z",
+   "time": "2026-12-21T13:49:18Z",
    "sources": [
-    "CNBC",
-    "The National",
-    "Investing.com",
-    "OilPrice.com",
-    "Nasdaq",
-    "Hellenic Shipping News"
-   ],
-   "n_sources": 6,
-   "days": [
-    "2026-12-17",
-    "2026-12-18",
-    "2026-12-19",
-    "2026-12-21"
-   ],
-   "weight": 19.6
-  },
-  {
-   "id": "s21",
-   "headline": "Russia’s Crimea crisis: How is Ukraine striking the Kerch Bridge again?",
-   "url": "https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again?traffic_source=rss",
-   "source": "Al Jazeera",
-   "desk": "blacksea",
-   "ai_headline": null,
-   "what": null,
-   "why": null,
-   "time": "2026-12-21T10:43:05Z",
-   "sources": [
-    "Al Jazeera",
-    "France 24",
-    "Bloomberg",
-    "Politico Europe",
-    "Ukrinform"
+    "BBC",
+    "The Guardian",
+    "DW",
+    "Ukrinform",
+    "Interfax-Ukraine"
    ],
    "n_sources": 5,
    "days": [
@@ -110,7 +112,7 @@
     "2026-12-20",
     "2026-12-21"
    ],
-   "weight": 18.0
+   "weight": 21.36
   },
   {
    "id": "s13",
@@ -158,6 +160,27 @@
    "weight": 15.72
   },
   {
+   "id": "s184",
+   "headline": "Brazil’s crop risks could spark winter rally in corn and soybeans",
+   "url": "https://www.farmprogress.com/marketing/brazil-s-crop-risks-could-spark-winter-rally-in-corn-and-soybeans",
+   "source": "Farm Progress",
+   "desk": "markets",
+   "ai_headline": null,
+   "what": null,
+   "why": null,
+   "time": "2026-12-16T04:48:57Z",
+   "sources": [
+    "Farm Progress",
+    "farmdoc daily"
+   ],
+   "n_sources": 2,
+   "days": [
+    "2026-12-16",
+    "2026-12-21"
+   ],
+   "weight": 11.69
+  },
+  {
    "id": "s154",
    "headline": "Rolling emerged soybeans, testing tech for canola, and drone-seeded clover",
    "url": "https://www.realagriculture.com/2026/12/rolling-emerged-soybeans-testing-tech-for-canola-and-drone-seeded-clover-realag-radio-dec-14-26/",
@@ -175,25 +198,6 @@
     "2026-12-15"
    ],
    "weight": 10.26
-  },
-  {
-   "id": "s184",
-   "headline": "Brazil’s crop risks could spark winter rally in corn and soybeans",
-   "url": "https://www.farmprogress.com/marketing/brazil-s-crop-risks-could-spark-winter-rally-in-corn-and-soybeans",
-   "source": "Farm Progress",
-   "desk": "markets",
-   "ai_headline": null,
-   "what": null,
-   "why": null,
-   "time": "2026-12-16T04:48:57Z",
-   "sources": [
-    "Farm Progress"
-   ],
-   "n_sources": 1,
-   "days": [
-    "2026-12-16"
-   ],
-   "weight": 9.69
   },
   {
    "id": "s80",
@@ -240,6 +244,25 @@
  "desks": {
   "markets": [
    {
+    "id": "s136",
+    "headline": "Consider these 4 grain pricing strategies",
+    "url": "https://www.farmprogress.com/marketing/consider-these-4-grain-pricing-strategies",
+    "source": "Farm Progress",
+    "desk": "markets",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-21T17:15:26Z",
+    "sources": [
+     "Farm Progress"
+    ],
+    "n_sources": 1,
+    "days": [
+     "2026-12-21"
+    ],
+    "weight": 9.19
+   },
+   {
     "id": "s176",
     "headline": "Where do corn and soybean markets stand?",
     "url": "https://www.farmprogress.com/marketing/where-do-corn-and-soybean-markets-stand-",
@@ -259,7 +282,7 @@
     "weight": 9.19
    },
    {
-    "id": "s6",
+    "id": "s5",
     "headline": "Rice Futures Surge to Highest Since 2008 in Fresh Inflation Risk",
     "url": "https://www.bloomberg.com/news/articles/2026-12-21/rice-futures-surge-to-highest-since-2008-in-fresh-inflation-risk",
     "source": "Bloomberg",
@@ -276,26 +299,6 @@
      "2026-12-21"
     ],
     "weight": 9.1
-   },
-   {
-    "id": "s40",
-    "headline": "Vietnam's Mekong Delta rice crop threatened by El Nino and energy crisis",
-    "url": "https://asia.nikkei.com/spotlight/big-in-asia/vietnam-s-mekong-delta-rice-crop-threatened-by-el-nino-and-energy-crisis",
-    "source": "Nikkei Asia",
-    "desk": "markets",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-21T02:25:17Z",
-    "sources": [
-     "Nikkei Asia"
-    ],
-    "n_sources": 1,
-    "days": [
-     "2026-12-18",
-     "2026-12-21"
-    ],
-    "weight": 8.54
    },
    {
     "id": "s128",
@@ -343,28 +346,30 @@
     "weight": 17.86
    },
    {
-    "id": "s12",
-    "headline": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-    "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC",
+    "id": "s31",
+    "headline": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
+    "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
+    "source": "CNBC",
     "desk": "blacksea",
     "ai_headline": null,
     "what": null,
     "why": null,
-    "time": "2026-12-20T23:58:00Z",
+    "time": "2026-12-18T12:30:00Z",
     "sources": [
-     "BBC",
-     "DW",
-     "Sky News",
-     "Interfax-Ukraine"
+     "CNBC",
+     "The National",
+     "Investing.com",
+     "OilPrice.com",
+     "Nasdaq",
+     "Hellenic Shipping News"
     ],
-    "n_sources": 4,
+    "n_sources": 6,
     "days": [
+     "2026-12-17",
      "2026-12-18",
-     "2026-12-20",
-     "2026-12-21"
+     "2026-12-19"
     ],
-    "weight": 17.18
+    "weight": 17.6
    },
    {
     "id": "s19",
@@ -459,6 +464,26 @@
     "weight": 15.32
    },
    {
+    "id": "s10",
+    "headline": "UK and EU Agree Post-Brexit EV Deal Delaying Tariffs Again",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-21/uk-and-eu-agree-post-brexit-ev-deal-delaying-tariffs-again",
+    "source": "Bloomberg",
+    "desk": "politics",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-21T15:40:07Z",
+    "sources": [
+     "Bloomberg",
+     "Politico Europe"
+    ],
+    "n_sources": 2,
+    "days": [
+     "2026-12-21"
+    ],
+    "weight": 14.78
+   },
+   {
     "id": "s97",
     "headline": "EU, UK aim to strike deal on steel tariffs by year-end",
     "url": "https://www.hellenicshippingnews.com/eu-uk-aim-to-strike-deal-on-steel-tariffs-by-year-end/",
@@ -478,29 +503,6 @@
      "2026-12-18"
     ],
     "weight": 14.4
-   },
-   {
-    "id": "s24",
-    "headline": "Russia and Ukraine begin largest prisoner exchange of the war",
-    "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC",
-    "desk": "politics",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-16T02:09:22Z",
-    "sources": [
-     "BBC",
-     "Al Jazeera",
-     "France 24",
-     "OilPrice.com"
-    ],
-    "n_sources": 4,
-    "days": [
-     "2026-12-16",
-     "2026-12-17"
-    ],
-    "weight": 14.21
    }
   ],
   "food": [
@@ -565,23 +567,24 @@
     "weight": 8.18
    },
    {
-    "id": "s37",
-    "headline": "Ukrainian Holodomor survivor, 102, remembers losing family to famine",
-    "url": "https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-all-1573-rdf",
-    "source": "DW",
+    "id": "s46",
+    "headline": "Famine projected in three areas of South Sudan as UN agencies call for urgent action",
+    "url": "https://www.fao.org/newsroom/detail/famine-projected-in-three-areas-of-south-sudan-as-un-agencies-call-for-urgent-action/en",
+    "source": "FAO",
     "desk": "food",
     "ai_headline": null,
     "what": null,
     "why": null,
-    "time": "2026-12-20T19:05:00Z",
+    "time": "2026-12-21T12:00:00Z",
     "sources": [
-     "DW"
+     "FAO",
+     "UN News"
     ],
-    "n_sources": 1,
+    "n_sources": 2,
     "days": [
-     "2026-12-20"
+     "2026-12-21"
     ],
-    "weight": 7.68
+    "weight": 7.94
    }
   ]
  },

@@ -1,89 +1,449 @@
 {
  "date": "2026-12-21",
- "updated": "2026-12-21T13:34:45Z",
+ "updated": "2026-12-21T20:21:57Z",
  "lead": [],
  "top": [
-  "s21",
-  "s73",
-  "s102",
-  "s100",
-  "s6"
+  "s23",
+  "s12",
+  "s10",
+  "s11",
+  "s136"
  ],
  "desks": {
   "markets": [
-   "s113",
-   "s115",
-   "s40",
-   "s79"
+   "s100",
+   "s5",
+   "s129",
+   "s134",
+   "s45",
+   "s72"
   ],
   "blacksea": [
-   "s85",
-   "s1",
-   "s29",
-   "s82",
-   "s90",
-   "s12"
+   "s110",
+   "s107",
+   "s66",
+   "s103",
+   "s79",
+   "s0"
   ],
   "politics": [
-   "s10",
-   "s14",
-   "s9",
-   "s94",
-   "s93",
-   "s26"
+   "s58",
+   "s119",
+   "s116",
+   "s19",
+   "s109",
+   "s113"
   ],
   "food": [
-   "s41",
-   "s35",
-   "s39"
+   "s46",
+   "s44"
   ]
  },
  "stats": {
-  "read": 2482,
-  "relevant": 135,
-  "stories": 87,
-  "outlets": 21
+  "read": 2583,
+  "relevant": 166,
+  "stories": 101,
+  "outlets": 24
  },
  "ranked": [
   {
-   "id": "s21",
+   "id": "s23",
    "headline": "Russia’s Crimea crisis: How is Ukraine striking the Kerch Bridge again?",
    "url": "https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again?traffic_source=rss",
    "source": "Al Jazeera",
    "sources": [
     "Al Jazeera",
-    "France 24"
+    "France 24",
+    "Sky News",
+    "OilPrice.com"
    ],
-   "n_sources": 2,
-   "time": "2026-12-21T10:43:05Z",
+   "n_sources": 4,
+   "time": "2026-12-21T15:00:00Z",
    "first_seen": "2026-12-20T13:05:44Z",
    "desk": "blacksea",
-   "score": 14.0,
-   "rank": 12.37,
+   "score": 16.66,
+   "rank": 13.2,
    "lang": "en",
    "teaser": "Bridge links Crimea to Russia by straddling the Kerch Strait, which divides the Sea of Azov from the Black Sea.",
    "urls": [
     "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again?traffic_source=rss",
     "https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again?traffic_source=rss",
-    "https://www.france24.com/en/ukraine-strikes-crimea-bridge-again"
+    "https://www.france24.com/en/ukraine-strikes-crimea-bridge-again",
+    "https://news.sky.com/story/fresh-strikes-on-crimea-bridge-have-cut-off-all-connections-to-russia-ukraine-says-13626347",
+    "https://oilprice.com/Geopolitics/Europe/Ukraine-Hits-Crimea-Bridge-as-Russia-Pounds-Power-Grid-Ahead-of-Holiday-Truce.html"
    ],
    "tokens": [
     "again",
+    "ahead",
+    "all",
     "attack",
     "bridge",
+    "connection",
     "crimea",
     "crisi",
+    "cut",
+    "fresh",
+    "grid",
+    "hit",
+    "holiday",
     "kerch",
     "kill",
+    "pound",
+    "power",
     "russia",
     "strike",
     "striking",
+    "truce",
     "ukraine",
     "zaporizhzhia"
    ]
   },
   {
-   "id": "s73",
+   "id": "s12",
+   "headline": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+   "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "sources": [
+    "BBC",
+    "The Guardian",
+    "DW",
+    "Ukrinform"
+   ],
+   "n_sources": 4,
+   "time": "2026-12-21T13:49:18Z",
+   "first_seen": "2026-12-20T09:41:00Z",
+   "desk": "blacksea",
+   "score": 17.36,
+   "rank": 13.07,
+   "lang": "en",
+   "teaser": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+   "urls": [
+    "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+    "https://www.theguardian.com/world/2026/dec/21/russia-suspends-rail-traffic-kerch-bridge-ukraine-strike",
+    "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-all-1573-rdf",
+    "https://www.ukrinform.net/rubric-ato/4197195-200-drones-and-missiles-target-kerch-bridge-rail-traffic-halted.html",
+    "https://www.ukrinform.net/rubric-ato/4197310-20-defense-forces-strike-railway-section-of-kerch-bridge-disrupt-rail-traffic-general-staff.html",
+    "https://www.ukrinform.net/rubric-ato/4197383-train-traffic-across-kerch-bridge-remains-suspended-after-strike.html"
+   ],
+   "tokens": [
+    "200",
+    "across",
+    "bridge",
+    "crimean",
+    "cut",
+    "defense",
+    "disrupt",
+    "drone",
+    "force",
+    "fresh",
+    "fully",
+    "halt",
+    "halted",
+    "kerch",
+    "missile",
+    "putin",
+    "rail",
+    "railway",
+    "remain",
+    "russia",
+    "section",
+    "strike",
+    "suspend",
+    "suspended",
+    "target",
+    "traffic",
+    "train",
+    "transport",
+    "ukraine"
+   ]
+  },
+  {
+   "id": "s10",
+   "headline": "UK and EU Agree Post-Brexit EV Deal Delaying Tariffs Again",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-21/uk-and-eu-agree-post-brexit-ev-deal-delaying-tariffs-again",
+   "source": "Bloomberg",
+   "sources": [
+    "Bloomberg",
+    "Politico Europe"
+   ],
+   "n_sources": 2,
+   "time": "2026-12-21T15:40:07Z",
+   "first_seen": "2026-12-21T15:37:08Z",
+   "desk": "politics",
+   "score": 14.78,
+   "rank": 12.06,
+   "lang": "en",
+   "teaser": "The UK and European Union agreed to postpone post-Brexit tariffs on electric vehicles for a second time, providing relief to the region’s under-pressure carmakers.",
+   "urls": [
+    "https://www.bloomberg.com/news/articles/2026-12-21/uk-and-eu-agree-post-brexit-ev-deal-delaying-tariffs-again",
+    "https://www.politico.eu/article/uk-eu-deal-brexit-ev-tariff/"
+   ],
+   "tokens": [
+    "again",
+    "agree",
+    "brexit",
+    "cliff",
+    "deal",
+    "delaying",
+    "dodge",
+    "edge",
+    "eu",
+    "post",
+    "strike",
+    "tariff",
+    "uk"
+   ]
+  },
+  {
+   "id": "s11",
+   "headline": "EU Set to Cut Tariffs on Venezuelan Goods as Trade Surges",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-21/eu-set-to-cut-tariffs-on-venezuelan-goods-as-trade-surges",
+   "source": "Bloomberg",
+   "sources": [
+    "Bloomberg"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-21T17:49:26Z",
+   "first_seen": "2026-12-21T17:49:26Z",
+   "desk": "politics",
+   "score": 10.1,
+   "rank": 9.05,
+   "lang": "en",
+   "teaser": "The European Union is set to lower or eliminate tariffs on a wide range of Venezuelan goods, in another step toward the South American country’s economic reintegration after years of isolation.",
+   "urls": [
+    "https://www.bloomberg.com/news/articles/2026-12-21/eu-set-to-cut-tariffs-on-venezuelan-goods-as-trade-surges"
+   ],
+   "tokens": [
+    "cut",
+    "eu",
+    "good",
+    "surge",
+    "tariff",
+    "trade",
+    "venezuelan"
+   ]
+  },
+  {
+   "id": "s110",
+   "headline": "Drone strike halts oil pumping in Basra as IRGC reports tanker blasts in the Strait of Hormuz",
+   "url": "https://www.hellenicshippingnews.com/drone-strike-halts-oil-pumping-in-basra-as-irgc-reports-tanker-blasts-in-the-strait-of-hormuz/",
+   "source": "Hellenic Shipping News",
+   "sources": [
+    "Hellenic Shipping News"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-21T18:00:53Z",
+   "first_seen": "2026-12-21T18:00:53Z",
+   "desk": "blacksea",
+   "score": 9.9,
+   "rank": 8.94,
+   "lang": "en",
+   "teaser": "A source at the Basra Oil Company says that, following an attack on an oil tanker in Iraqi territorial waters on Sunday, crude oil pumping operations had been temporarily halted. According to the source, who spoke to Al Jazeera, the halt in pumping was a precautionary measure to…",
+   "urls": [
+    "https://www.hellenicshippingnews.com/drone-strike-halts-oil-pumping-in-basra-as-irgc-reports-tanker-blasts-in-the-strait-of-hormuz/"
+   ],
+   "tokens": [
+    "basra",
+    "blast",
+    "drone",
+    "halt",
+    "hormuz",
+    "irgc",
+    "oil",
+    "pumping",
+    "strait",
+    "strike",
+    "tanker"
+   ]
+  },
+  {
+   "id": "s58",
+   "headline": "Russian attack again damages energy facility in Ternopil region",
+   "url": "https://www.ukrinform.net/rubric-ato/4197603-russian-attack-again-damages-energy-facility-in-ternopil-region.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-21T16:43:00Z",
+   "first_seen": "2026-12-20T15:58:00Z",
+   "desk": "politics",
+   "score": 9.9,
+   "rank": 8.45,
+   "lang": "en",
+   "teaser": "A fresh Russian attack on the Ternopil region has damaged an energy facility, regional authorities reported.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-economy/4197266-ukraines-energy-sector-hit-by-nearly-180-strikes-in-a-week-with-dnipropetrovsk-and-zaporizhzhia-regions-hardest-hit.html",
+    "https://www.ukrinform.net/rubric-ato/4197351-russian-strike-hits-energy-facility-in-chernihiv-region.html",
+    "https://www.ukrinform.net/rubric-ato/4197603-russian-attack-again-damages-energy-facility-in-ternopil-region.html"
+   ],
+   "tokens": [
+    "180",
+    "again",
+    "attack",
+    "chernihiv",
+    "damage",
+    "dnipropetrovsk",
+    "energy",
+    "facility",
+    "hardest",
+    "hit",
+    "nearly",
+    "region",
+    "russia",
+    "sector",
+    "strike",
+    "ternopil",
+    "ukraine",
+    "zaporizhzhia"
+   ]
+  },
+  {
+   "id": "s119",
+   "headline": "Zelenskyy approves new long-range strike operations",
+   "url": "https://en.interfax.com.ua/news/general/1255926.html",
+   "source": "Interfax-Ukraine",
+   "sources": [
+    "Interfax-Ukraine"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-21T20:05:24Z",
+   "first_seen": "2026-12-21T20:05:24Z",
+   "desk": "politics",
+   "score": 8.4,
+   "rank": 8.3,
+   "lang": "en",
+   "teaser": "On Monday, December 21, Ukrainian President Volodymyr Zelenskyy held a meeting regarding long-range strike operations and approved new missions.",
+   "urls": [
+    "https://en.interfax.com.ua/news/general/1255926.html"
+   ],
+   "tokens": [
+    "approve",
+    "long",
+    "operation",
+    "range",
+    "strike",
+    "zelenskyy"
+   ]
+  },
+  {
+   "id": "s116",
+   "headline": "Ukraine has nearly 2.34 mln veterans; number is set to rise to 5–6 mln after the war",
+   "url": "https://en.interfax.com.ua/news/general/1255916.html",
+   "source": "Interfax-Ukraine",
+   "sources": [
+    "Interfax-Ukraine"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-21T19:27:53Z",
+   "first_seen": "2026-12-21T19:27:53Z",
+   "desk": "politics",
+   "score": 8.4,
+   "rank": 8.08,
+   "lang": "en",
+   "teaser": "There are currently at least 2,337,718 veterans in Ukraine, and this figure is expected to grow to 5–6 million following the war, stated Dmytro Lubinets, the Ukrainian Parliament Commissioner for Human Rights (Ombudsman), on Monday.",
+   "urls": [
+    "https://en.interfax.com.ua/news/general/1255916.html"
+   ],
+   "tokens": [
+    "2.34",
+    "mln",
+    "nearly",
+    "number",
+    "rise",
+    "ukraine",
+    "veteran",
+    "war"
+   ]
+  },
+  {
+   "id": "s136",
+   "headline": "Consider these 4 grain pricing strategies",
+   "url": "https://www.farmprogress.com/marketing/consider-these-4-grain-pricing-strategies",
+   "source": "Farm Progress",
+   "sources": [
+    "Farm Progress"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-21T17:15:26Z",
+   "first_seen": "2026-12-21T17:15:26Z",
+   "desk": "markets",
+   "score": 9.19,
+   "rank": 8.03,
+   "lang": "en",
+   "teaser": "Ag Marketing IQ: Trade with China, the Iran conflict and the Russia-Ukraine war significantly impact corn, wheat and soybean prices. Here’s how to factor in those variables when selling your crop.",
+   "urls": [
+    "https://www.farmprogress.com/marketing/consider-these-4-grain-pricing-strategies"
+   ],
+   "tokens": [
+    "consider",
+    "grain",
+    "pricing",
+    "strategie"
+   ]
+  },
+  {
+   "id": "s107",
+   "headline": "Three More Ships Attacked as Gulf Shipping Security Crisis Deepens",
+   "url": "https://gcaptain.com/three-more-ships-attacked-as-gulf-shipping-security-crisis-deepens/",
+   "source": "gCaptain",
+   "sources": [
+    "gCaptain"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-21T16:18:40Z",
+   "first_seen": "2026-12-21T16:18:40Z",
+   "desk": "blacksea",
+   "score": 9.4,
+   "rank": 7.89,
+   "lang": "en",
+   "teaser": "Two tankers and a bulk carrier have been struck by unidentified projectiles in the Strait of Hormuz and Gulf of Oman since Sunday, according to a series of warnings issued...",
+   "urls": [
+    "https://gcaptain.com/three-more-ships-attacked-as-gulf-shipping-security-crisis-deepens/"
+   ],
+   "tokens": [
+    "attacked",
+    "crisi",
+    "deepen",
+    "gulf",
+    "security",
+    "ship",
+    "shipping",
+    "three"
+   ]
+  },
+  {
+   "id": "s19",
+   "headline": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+   "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "sources": [
+    "BBC"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-21T18:35:49Z",
+   "first_seen": "2026-12-21T18:35:49Z",
+   "desk": "politics",
+   "score": 8.46,
+   "rank": 7.84,
+   "lang": "en",
+   "teaser": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.",
+   "urls": [
+    "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss"
+   ],
+   "tokens": [
+    "city",
+    "life",
+    "russia",
+    "see",
+    "strike",
+    "tormented",
+    "ukraine",
+    "upended"
+   ]
+  },
+  {
+   "id": "s66",
    "headline": "Iran says two more tankers hit Hormuz mines; Houthis threaten Saudi Red Sea ports",
    "url": "https://www.hellenicshippingnews.com/iran-says-two-more-tankers-hit-hormuz-mines-houthis-threaten-saudi-red-sea-ports/",
    "source": "Hellenic Shipping News",
@@ -96,7 +456,7 @@
    "first_seen": "2026-12-20T22:00:46Z",
    "desk": "blacksea",
    "score": 11.02,
-   "rank": 10.34,
+   "rank": 7.71,
    "lang": "en",
    "teaser": "Iran’s Revolutionary Guards said on Saturday two more oil tankers exploded and caught fire after striking naval mines in the eastern Strait of Hormuz, as Iran-aligned Houthis told shipping companies to remove vessels from Saudi Red Sea ports. Houthi military spokesman Yahya…",
    "urls": [
@@ -121,7 +481,220 @@
    ]
   },
   {
-   "id": "s85",
+   "id": "s109",
+   "headline": "Biden halted Ukraine’s 2022 counteroffensive in Kherson region, Sikorski claims",
+   "url": "https://www.ukrinform.net/rubric-polytics/4197622-biden-halted-ukraines-2022-counteroffensive-in-kherson-region-sikorski-claims.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-21T17:34:00Z",
+   "first_seen": "2026-12-21T17:34:00Z",
+   "desk": "politics",
+   "score": 8.4,
+   "rank": 7.44,
+   "lang": "en",
+   "teaser": "Ukraine’s 2022 counteroffensive on the right bank of the Dnipro River near Kherson was halted after the White House under President Joe Biden appealed to Kyiv to stop it, Polish Foreign Minister Radosław Sikorski has said.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-polytics/4197622-biden-halted-ukraines-2022-counteroffensive-in-kherson-region-sikorski-claims.html"
+   ],
+   "tokens": [
+    "biden",
+    "claim",
+    "counteroffensive",
+    "halted",
+    "kherson",
+    "region",
+    "sikorski",
+    "ukraine"
+   ]
+  },
+  {
+   "id": "s113",
+   "headline": "Nearly two-thirds of Ukrainians favor holding elections in event of temporary truce; Zelenskyy and Zaluzhny would reach runoff",
+   "url": "https://en.interfax.com.ua/news/general/1255899.html",
+   "source": "Interfax-Ukraine",
+   "sources": [
+    "Interfax-Ukraine"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-21T18:43:53Z",
+   "first_seen": "2026-12-21T18:43:53Z",
+   "desk": "politics",
+   "score": 7.9,
+   "rank": 7.36,
+   "lang": "en",
+   "teaser": "ncumbent Ukrainian President Volodymyr Zelenskyy leads the presidential electoral rankings and would advance to a runoff if elections were held in the near future, joined by Valeriy Zaluzhnyi—the former Commander-in-Chief of the Armed Forces of Ukraine (2021–2024) and current…",
+   "urls": [
+    "https://en.interfax.com.ua/news/general/1255899.html"
+   ],
+   "tokens": [
+    "election",
+    "event",
+    "favor",
+    "holding",
+    "nearly",
+    "reach",
+    "runoff",
+    "temporary",
+    "third",
+    "truce",
+    "two",
+    "ukraine",
+    "zaluzhny",
+    "zelenskyy"
+   ]
+  },
+  {
+   "id": "s32",
+   "headline": "EU and UK agree to suspend tariffs on each other’s EV exports",
+   "url": "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit",
+   "source": "The Guardian",
+   "sources": [
+    "The Guardian"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-21T15:07:24Z",
+   "first_seen": "2026-12-21T15:07:24Z",
+   "desk": "politics",
+   "score": 9.07,
+   "rank": 7.23,
+   "lang": "en",
+   "teaser": "European car industry hails two-year delay of levies required under Brexit deal as it battles Chinese rivals The EU and the UK have agreed to suspend tariffs on each other’s electric vehicle exports in a change to Brexit trading conditions the industry said was desperately…",
+   "urls": [
+    "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit"
+   ],
+   "tokens": [
+    "agree",
+    "each",
+    "eu",
+    "export",
+    "other",
+    "suspend",
+    "tariff",
+    "uk"
+   ]
+  },
+  {
+   "id": "s33",
+   "headline": "Netanyahu says Israel must strike Iran ‘with or without the US’",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/netanyahu-says-israel-must-strike-iran-with-or-without-the?traffic_source=rss",
+   "source": "Al Jazeera",
+   "sources": [
+    "Al Jazeera",
+    "Sky News"
+   ],
+   "n_sources": 2,
+   "time": "2026-12-21T16:51:00Z",
+   "first_seen": "2026-12-21T16:08:03Z",
+   "desk": "politics",
+   "score": 8.36,
+   "rank": 7.18,
+   "lang": "en",
+   "teaser": "Former Israeli PM Benjamin Netanyahu is urging a strike on Iran ‘with or without US support’.",
+   "urls": [
+    "https://www.aljazeera.com/video/newsfeed/2026/12/21/netanyahu-says-israel-must-strike-iran-with-or-without-the?traffic_source=rss",
+    "https://news.sky.com/story/netanyahu-says-decision-to-cancel-iran-strike-has-dire-ramifications-for-israel-13626564"
+   ],
+   "tokens": [
+    "cancel",
+    "decision",
+    "dire",
+    "iran",
+    "israel",
+    "netanyahu",
+    "ramification",
+    "strike",
+    "us",
+    "without"
+   ]
+  },
+  {
+   "id": "s100",
+   "headline": "Brazil’s Soybean and Corn Outlook: What to Expect in 2027",
+   "url": "https://farmdocdaily.illinois.edu/2026/12/brazils-soybean-and-corn-outlook-what-to-expect-in-2027.html",
+   "source": "farmdoc daily",
+   "sources": [
+    "farmdoc daily"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-21T14:16:40Z",
+   "first_seen": "2026-12-21T14:16:40Z",
+   "desk": "markets",
+   "score": 8.9,
+   "rank": 6.84,
+   "lang": "en",
+   "teaser": "Brazil entered the 2026/27 growing season with much of the attention focused on how a potentially strong El Niño might affect crop yields. The forecasts could still change as the…",
+   "urls": [
+    "https://farmdocdaily.illinois.edu/2026/12/brazils-soybean-and-corn-outlook-what-to-expect-in-2027.html"
+   ],
+   "tokens": [
+    "brazil",
+    "corn",
+    "expect",
+    "outlook",
+    "soy"
+   ]
+  },
+  {
+   "id": "s103",
+   "headline": "Russian attack damages educational institution in Odesa",
+   "url": "https://www.ukrinform.net/rubric-ato/4197554-russian-attack-damages-educational-institution-in-odesa.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-21T15:15:00Z",
+   "first_seen": "2026-12-21T15:15:00Z",
+   "desk": "blacksea",
+   "score": 8.4,
+   "rank": 6.73,
+   "lang": "en",
+   "teaser": "A Russian attack on Odesa in the afternoon of December 21 damaged a building housing an educational institution.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-ato/4197554-russian-attack-damages-educational-institution-in-odesa.html"
+   ],
+   "tokens": [
+    "attack",
+    "damage",
+    "educational",
+    "institution",
+    "odesa",
+    "russia"
+   ]
+  },
+  {
+   "id": "s18",
+   "headline": "EU and UK approve plan to delay EV tariffs",
+   "url": "https://www.ft.com/content/3c932902-fe96-4f42-ae8c-053b21b58246?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "sources": [
+    "Financial Times"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-21T15:29:39Z",
+   "first_seen": "2026-12-21T15:29:39Z",
+   "desk": "politics",
+   "score": 8.21,
+   "rank": 6.65,
+   "lang": "en",
+   "teaser": "Pair opened loopholes in post-Brexit trade deal to avoid 10% levies on cars moving between the two markets",
+   "urls": [
+    "https://www.ft.com/content/3c932902-fe96-4f42-ae8c-053b21b58246?syn-25a6b1a6=1"
+   ],
+   "tokens": [
+    "approve",
+    "delay",
+    "eu",
+    "plan",
+    "tariff",
+    "uk"
+   ]
+  },
+  {
+   "id": "s79",
    "headline": "Oil holds gains as Iran tanker attacks fuel supply disruption concerns",
    "url": "https://www.hellenicshippingnews.com/oil-holds-gains-as-iran-tanker-attacks-fuel-supply-disruption-concerns/",
    "source": "Hellenic Shipping News",
@@ -134,7 +707,7 @@
    "first_seen": "2026-12-21T06:35:45Z",
    "desk": "blacksea",
    "score": 9.8,
-   "rank": 8.77,
+   "rank": 6.53,
    "lang": "en",
    "teaser": "Oil prices were little changed on Monday, holding gains after last week’s rally, as escalating attacks on tankers and energy infrastructure by Iran and Yemen’s Iran-aligned Houthi militants heightened supply disruption concerns. Brent Oil Futures for February delivery ticked up…",
    "urls": [
@@ -155,7 +728,7 @@
    ]
   },
   {
-   "id": "s102",
+   "id": "s95",
    "headline": "Former Polish minister says West should not restrict Ukraine’s strikes on Russian targets worldwide",
    "url": "https://www.ukrinform.net/rubric-polytics/4197505-former-polish-minister-says-west-should-not-restrict-ukraines-strikes-on-russian-targets-worldwide.html",
    "source": "Ukrinform",
@@ -167,7 +740,7 @@
    "first_seen": "2026-12-21T12:58:00Z",
    "desk": "politics",
    "score": 8.9,
-   "rank": 8.67,
+   "rank": 6.46,
    "lang": "en",
    "teaser": "Russia is attempting, through cyber-attacks and acts of sabotage, to heighten fear within Polish society and reduce support for Ukraine; at the same time, Western countries must not restrict Ukrainian military operations against Russian targets in various regions.",
    "urls": [
@@ -187,7 +760,96 @@
    ]
   },
   {
-   "id": "s1",
+   "id": "s115",
+   "headline": "Over 3/4 of Ukrainians confident in victory, yet 83% favor peace talks",
+   "url": "https://en.interfax.com.ua/news/general/1255903.html",
+   "source": "Interfax-Ukraine",
+   "sources": [
+    "Interfax-Ukraine"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-21T18:50:50Z",
+   "first_seen": "2026-12-21T18:50:50Z",
+   "desk": "politics",
+   "score": 6.9,
+   "rank": 6.46,
+   "lang": "en",
+   "teaser": "A majority of Ukrainians (75.5%) believe in Ukraine’s victory in the war; at the same time, 83% believe the time for peace negotiations has arrived, according to the Barometer study conducted by the firm Socis between December 5 and 13.",
+   "urls": [
+    "https://en.interfax.com.ua/news/general/1255903.html"
+   ],
+   "tokens": [
+    "confident",
+    "favor",
+    "peace",
+    "talk",
+    "ukraine",
+    "victory"
+   ]
+  },
+  {
+   "id": "s112",
+   "headline": "Russian combined attack on Zaporizhzhia injures at least 19, strikes ongoing",
+   "url": "https://www.ukrinform.net/rubric-ato/4197641-russian-combined-attack-on-zaporizhzhia-injures-at-least-19-strikes-ongoing.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-21T18:39:00Z",
+   "first_seen": "2026-12-21T18:39:00Z",
+   "desk": "politics",
+   "score": 6.9,
+   "rank": 6.41,
+   "lang": "en",
+   "teaser": "Russian forces launched a combined attack on Zaporizhzhia using missiles, drones, and aerial bombs on Monday evening, injuring at least 19 people. The assault is ongoing.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-ato/4197641-russian-combined-attack-on-zaporizhzhia-injures-at-least-19-strikes-ongoing.html"
+   ],
+   "tokens": [
+    "attack",
+    "combined",
+    "injure",
+    "least",
+    "ongoing",
+    "russia",
+    "strike",
+    "zaporizhzhia"
+   ]
+  },
+  {
+   "id": "s102",
+   "headline": "Russian crude output falls to lowest since 2003 after Ukraine strikes refineries",
+   "url": "https://www.thenationalnews.com/business/energy/2026/12/21/russian-crude-output-falls-to-lowest-since-2003-as-ukraine-strikes-refineries/",
+   "source": "The National",
+   "sources": [
+    "The National"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-21T15:10:43Z",
+   "first_seen": "2026-12-21T15:10:43Z",
+   "desk": "politics",
+   "score": 7.9,
+   "rank": 6.31,
+   "lang": "en",
+   "teaser": "Production slid to about 8.5 million bpd in November as drone attacks left about half of the country's refining capacity idle",
+   "urls": [
+    "https://www.thenationalnews.com/business/energy/2026/12/21/russian-crude-output-falls-to-lowest-since-2003-as-ukraine-strikes-refineries/"
+   ],
+   "tokens": [
+    "crude",
+    "fall",
+    "lowest",
+    "output",
+    "refinerie",
+    "russia",
+    "since",
+    "strike",
+    "ukraine"
+   ]
+  },
+  {
+   "id": "s0",
    "headline": "Attacks on Ships, Facilities Intensify in Mideast",
    "url": "https://www.bloomberg.com/news/videos/2026-12-21/attacks-on-ships-facilities-intensify-in-mideast-video",
    "source": "Bloomberg",
@@ -200,7 +862,7 @@
    "first_seen": "2026-12-20T20:36:26Z",
    "desk": "blacksea",
    "score": 9.22,
-   "rank": 8.43,
+   "rank": 6.28,
    "lang": "en",
    "teaser": "Two tankers were struck in a drone attack in Iraq’s territorial waters on Sunday. Meanwhile, the Houthis struck the Jazan port in Saudi Arabi, adding to a flurry of weekend attacks on infrastructure, including a power plant and a liquefied natural gas facility. Bloomberg's Kasia…",
    "urls": [
@@ -224,7 +886,194 @@
    ]
   },
   {
-   "id": "s29",
+   "id": "s111",
+   "headline": "IMO Chief Demands Action After 15 Ships Attacked in a Single Week",
+   "url": "https://gcaptain.com/imo-chief-demands-action-after-15-ships-attacked-in-a-single-week/",
+   "source": "gCaptain",
+   "sources": [
+    "gCaptain"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-21T18:07:13Z",
+   "first_seen": "2026-12-21T18:07:13Z",
+   "desk": "blacksea",
+   "score": 6.9,
+   "rank": 6.26,
+   "lang": "en",
+   "teaser": "International Maritime Organization (IMO) Secretary-General Arsenio Dominguez has issued a renewed call for governments to take concrete action to protect merchant shipping after 15 vessels were attacked worldwide last week,...",
+   "urls": [
+    "https://gcaptain.com/imo-chief-demands-action-after-15-ships-attacked-in-a-single-week/"
+   ],
+   "tokens": [
+    "action",
+    "attacked",
+    "chief",
+    "demand",
+    "imo",
+    "ship",
+    "single"
+   ]
+  },
+  {
+   "id": "s99",
+   "headline": "Poland detains 17-year-old Ukrainian suspected of plotting sabotage and terrorist attacks",
+   "url": "https://www.ukrinform.net/rubric-crime/4197523-poland-detains-17yearold-ukrainian-suspected-of-plotting-sabotage-and-terrorist-attacks.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-21T14:10:00Z",
+   "first_seen": "2026-12-21T14:10:00Z",
+   "desk": "politics",
+   "score": 7.9,
+   "rank": 6.04,
+   "lang": "en",
+   "teaser": "Polish law enforcement officers have detained a 17-year-old Ukrainian national suspected of conducting intelligence-gathering activities in Poland and preparing acts of sabotage and terrorism. The teenager was handed over to the Border Guard for deportation.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-crime/4197523-poland-detains-17yearold-ukrainian-suspected-of-plotting-sabotage-and-terrorist-attacks.html"
+   ],
+   "tokens": [
+    "attack",
+    "detain",
+    "old",
+    "plotting",
+    "poland",
+    "sabotage",
+    "suspected",
+    "terrorist",
+    "ukraine"
+   ]
+  },
+  {
+   "id": "s9",
+   "headline": "Refinery Attacks Push Russia’s Oil Output to 23-Year Low",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-21/refinery-attacks-force-russia-to-cut-oil-output-to-23-year-low",
+   "source": "Bloomberg",
+   "sources": [
+    "Bloomberg",
+    "gCaptain"
+   ],
+   "n_sources": 2,
+   "time": "2026-12-21T13:30:57Z",
+   "first_seen": "2026-12-21T11:11:57Z",
+   "desk": "politics",
+   "score": 8.0,
+   "rank": 5.95,
+   "lang": "en",
+   "teaser": "Russia’s crude oil output has dropped to the lowest in almost a quarter century, as it struggles to export or store barrels that it can’t process because of Ukraine’s attacks on its refineries.",
+   "urls": [
+    "https://www.bloomberg.com/news/articles/2026-12-21/refinery-attacks-force-russia-to-cut-oil-output-to-23-year-low",
+    "https://gcaptain.com/refinery-attacks-push-russias-oil-output-to-23-year-low/"
+   ],
+   "tokens": [
+    "attack",
+    "low",
+    "oil",
+    "output",
+    "push",
+    "refinery",
+    "russia"
+   ]
+  },
+  {
+   "id": "s98",
+   "headline": "Ukrainian Red Cross takes part in addressing aftermath of Russian air attacks on Zaporizhia",
+   "url": "https://en.interfax.com.ua/news/general/1255731.html",
+   "source": "Interfax-Ukraine",
+   "sources": [
+    "Interfax-Ukraine"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-21T13:45:16Z",
+   "first_seen": "2026-12-21T13:45:16Z",
+   "desk": "politics",
+   "score": 7.9,
+   "rank": 5.93,
+   "lang": "en",
+   "teaser": "Over the weekend, the Ukrainian Red Cross Society (URCS) took part in addressing the aftermath of Russian air attacks on Zaporizhia.",
+   "urls": [
+    "https://en.interfax.com.ua/news/general/1255731.html"
+   ],
+   "tokens": [
+    "addressing",
+    "aftermath",
+    "air",
+    "attack",
+    "cross",
+    "part",
+    "red",
+    "russia",
+    "ukraine",
+    "zaporizhia"
+   ]
+  },
+  {
+   "id": "s118",
+   "headline": "Part of Ternopil remains without power after Russian attack",
+   "url": "https://www.ukrinform.net/rubric-society/4197653-part-of-ternopil-remains-without-power-after-russian-attack.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-21T19:57:00Z",
+   "first_seen": "2026-12-21T19:57:00Z",
+   "desk": "politics",
+   "score": 5.9,
+   "rank": 5.79,
+   "lang": "en",
+   "teaser": "Parts of Ternopil are still without power following a Russian attack.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-society/4197653-part-of-ternopil-remains-without-power-after-russian-attack.html"
+   ],
+   "tokens": [
+    "attack",
+    "part",
+    "power",
+    "remain",
+    "russia",
+    "ternopil",
+    "without"
+   ]
+  },
+  {
+   "id": "s117",
+   "headline": "Russian drone strike in Donetsk region kills three utility workers and injures two other civilians",
+   "url": "https://www.ukrinform.net/rubric-ato/4197651-russian-drone-strike-in-donetsk-region-kills-three-utility-workers-and-injures-two-other-civilians.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-21T19:32:00Z",
+   "first_seen": "2026-12-21T19:32:00Z",
+   "desk": "politics",
+   "score": 5.9,
+   "rank": 5.69,
+   "lang": "en",
+   "teaser": "In the Donetsk region, three utility workers on their way to work were killed today, 21 December, as a result of a strike by a Russian rocket-powered drone, whilst two other civilians were injured.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-ato/4197651-russian-drone-strike-in-donetsk-region-kills-three-utility-workers-and-injures-two-other-civilians.html"
+   ],
+   "tokens": [
+    "civilian",
+    "donetsk",
+    "drone",
+    "injure",
+    "kill",
+    "other",
+    "region",
+    "russia",
+    "strike",
+    "three",
+    "two",
+    "utility",
+    "worker"
+   ]
+  },
+  {
+   "id": "s31",
    "headline": "Two more ships attacked in Hormuz as Iran remains defiant",
    "url": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant?traffic_source=rss",
    "source": "Al Jazeera",
@@ -236,7 +1085,7 @@
    "first_seen": "2026-12-21T08:37:50Z",
    "desk": "blacksea",
    "score": 9.32,
-   "rank": 7.52,
+   "rank": 5.61,
    "lang": "en",
    "teaser": "Foreign Minister Abbas Araghchi says Iran won't 'kneel before the enemy' despite US pressure.",
    "urls": [
@@ -253,7 +1102,7 @@
    ]
   },
   {
-   "id": "s82",
+   "id": "s75",
    "headline": "Filipino worker killed in Houthi attack on Saudi port of Jazan",
    "url": "https://www.thenationalnews.com/news/mena/2026/12/21/filipino-worker-killed-and-two-others-injured-in-houthi-attack-on-saudi-port-of-jazan/",
    "source": "The National",
@@ -265,7 +1114,7 @@
    "first_seen": "2026-12-21T05:22:45Z",
    "desk": "blacksea",
    "score": 8.9,
-   "rank": 7.49,
+   "rank": 5.58,
    "lang": "en",
    "teaser": "cap",
    "urls": [
@@ -291,79 +1140,103 @@
    ]
   },
   {
-   "id": "s90",
-   "headline": "Train traffic across Kerch Bridge remains suspended after strike",
-   "url": "https://www.ukrinform.net/rubric-ato/4197383-train-traffic-across-kerch-bridge-remains-suspended-after-strike.html",
-   "source": "Ukrinform",
+   "id": "s46",
+   "headline": "Famine projected in three areas of South Sudan as UN agencies call for urgent action",
+   "url": "https://www.fao.org/newsroom/detail/famine-projected-in-three-areas-of-south-sudan-as-un-agencies-call-for-urgent-action/en",
+   "source": "FAO",
    "sources": [
-    "Ukrinform"
+    "FAO",
+    "UN News"
+   ],
+   "n_sources": 2,
+   "time": "2026-12-21T12:00:00Z",
+   "first_seen": "2026-12-21T12:00:00Z",
+   "desk": "food",
+   "score": 7.94,
+   "rank": 5.53,
+   "lang": "en",
+   "teaser": "",
+   "urls": [
+    "https://www.fao.org/newsroom/detail/famine-projected-in-three-areas-of-south-sudan-as-un-agencies-call-for-urgent-action/en",
+    "https://news.un.org/feed/view/en/story/2026/12/1169040"
+   ],
+   "tokens": [
+    "action",
+    "agencie",
+    "area",
+    "call",
+    "famine",
+    "march",
+    "projected",
+    "south",
+    "sudan",
+    "three",
+    "un",
+    "urgent"
+   ]
+  },
+  {
+   "id": "s108",
+   "headline": "Deserter, who coordinated strikes on Mykolaiv region, sentenced to 15 years in prison",
+   "url": "https://en.interfax.com.ua/news/general/1255854.html",
+   "source": "Interfax-Ukraine",
+   "sources": [
+    "Interfax-Ukraine"
    ],
    "n_sources": 1,
-   "time": "2026-12-21T08:20:00Z",
-   "first_seen": "2026-12-21T08:20:00Z",
+   "time": "2026-12-21T16:55:42Z",
+   "first_seen": "2026-12-21T16:55:42Z",
    "desk": "blacksea",
-   "score": 9.4,
-   "rank": 7.49,
+   "score": 6.4,
+   "rank": 5.51,
    "lang": "en",
-   "teaser": "Train services across the Kerch Bridge remained suspended on the morning of December 21, after Ukraine’s Defense Forces struck the bridge’s railway section on December 20.",
+   "teaser": "Based on evidence gathered by the Security Service of Ukraine (SBU), a Russian agent—a mobilized soldier who deserted his unit and coordinated enemy strikes on Mykolaiv region—has been sentenced to 15 years in prison, with confiscation of his property, the SBU reports.",
    "urls": [
-    "https://www.ukrinform.net/rubric-ato/4197383-train-traffic-across-kerch-bridge-remains-suspended-after-strike.html"
+    "https://en.interfax.com.ua/news/general/1255854.html"
    ],
    "tokens": [
-    "across",
-    "bridge",
-    "kerch",
-    "remain",
-    "strike",
-    "suspended",
-    "traffic",
-    "train"
+    "coordinated",
+    "deserter",
+    "mykolaiv",
+    "prison",
+    "region",
+    "sentenced",
+    "strike"
    ]
   },
   {
-   "id": "s12",
-   "headline": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-   "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
+   "id": "s114",
+   "headline": "UN warns of Sudan war drawing in neighbouring countries as fighting intensifies",
+   "url": "https://www.thenationalnews.com/news/2026/12/21/un-warns-of-sudan-war-drawing-in-neighbouring-countries-as-fighting-intensifies/",
+   "source": "The National",
    "sources": [
-    "BBC",
-    "DW",
-    "Sky News"
+    "The National"
    ],
-   "n_sources": 3,
-   "time": "2026-12-20T23:58:00Z",
-   "first_seen": "2026-12-20T15:50:30Z",
-   "desk": "blacksea",
-   "score": 13.18,
-   "rank": 7.31,
+   "n_sources": 1,
+   "time": "2026-12-21T18:47:14Z",
+   "first_seen": "2026-12-21T18:47:14Z",
+   "desk": "politics",
+   "score": 5.9,
+   "rank": 5.51,
    "lang": "en",
-   "teaser": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+   "teaser": "",
    "urls": [
-    "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-    "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-all-1573-rdf",
-    "https://news.sky.com/story/fresh-strikes-on-crimea-bridge-have-cut-off-all-connections-to-russia-ukraine-says-13626347"
+    "https://www.thenationalnews.com/news/2026/12/21/un-warns-of-sudan-war-drawing-in-neighbouring-countries-as-fighting-intensifies/"
    ],
    "tokens": [
-    "all",
-    "bridge",
-    "connection",
-    "crimea",
-    "crimean",
-    "cut",
-    "fresh",
-    "fully",
-    "halt",
-    "putin",
-    "rail",
-    "russia",
-    "strike",
-    "traffic",
-    "transport",
-    "ukraine"
+    "countrie",
+    "drawing",
+    "fighting",
+    "intensifie",
+    "neighbouring",
+    "sudan",
+    "un",
+    "war",
+    "warn"
    ]
   },
   {
-   "id": "s5",
+   "id": "s4",
    "headline": "Two Tankers Hit Off Iraq, Houthi Strikes Target Saudi Energy Sites",
    "url": "https://www.bloomberg.com/news/videos/2026-12-21/horizons-middle-east-africa-12-21-2026-video",
    "source": "Bloomberg",
@@ -375,7 +1248,7 @@
    "first_seen": "2026-12-21T07:12:07Z",
    "desk": "blacksea",
    "score": 9.6,
-   "rank": 7.28,
+   "rank": 5.43,
    "lang": "en",
    "teaser": "Horizons Middle East & Africa is your daily spotlight on one of the world's fastest-growing regions. Live from Dubai, we bring you the latest global markets and analysis, plus news-making interviews, with a special focus on MEA. All that and more, as you head to the office in…",
    "urls": [
@@ -395,7 +1268,7 @@
    ]
   },
   {
-   "id": "s100",
+   "id": "s92",
    "headline": "Ukrainian forces strike five Russian targets in Luhansk, Donetsk and Zaporizhzhia regions over two nights",
    "url": "https://www.ukrinform.net/rubric-ato/4197467-ukrainian-forces-strike-five-russian-targets-in-luhansk-donetsk-and-zaporizhzhia-regions-over-two-nights.html",
    "source": "Ukrinform",
@@ -407,7 +1280,7 @@
    "first_seen": "2026-12-21T11:32:00Z",
    "desk": "politics",
    "score": 7.9,
-   "rank": 7.23,
+   "rank": 5.39,
    "lang": "en",
    "teaser": "On the night of 20–21 December, the Ukrainian Defence Forces carried out strikes against five military installations belonging to the Russian Federation’s armed forces in the temporarily occupied territories of the Luhansk, Donetsk and Zaporizhzhia regions.",
    "urls": [
@@ -429,7 +1302,57 @@
    ]
   },
   {
-   "id": "s99",
+   "id": "s47",
+   "headline": "New Russian attacks on Zaporizhzhia injure four, damage cars and buildings",
+   "url": "https://www.ukrinform.net/rubric-ato/4197633-new-russian-attacks-on-zaporizhzhia-injure-four-damage-cars-and-buildings.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-21T18:09:00Z",
+   "first_seen": "2026-12-20T08:58:00Z",
+   "desk": "politics",
+   "score": 5.9,
+   "rank": 5.36,
+   "lang": "en",
+   "teaser": "Russian forces have again attacked Zaporizhzhia’s Voznesenivskyi district, injuring three people and damaging civilian vehicles, local authorities reported.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-ato/4197163-russian-forces-attack-two-areas-in-dnipropetrovsk-region-damaging-homes-and-lorry-since-evening.html",
+    "https://www.ukrinform.net/rubric-ato/4197231-20yearold-man-injured-in-fresh-russian-attack-on-zaporizhzhia.html",
+    "https://www.ukrinform.net/rubric-ato/4197251-russian-attack-on-zaporizhzhia-kills-two-and-injures-three-damaging-shopping-centres-cars-and-house.html",
+    "https://www.ukrinform.net/rubric-ato/4197595-russian-attacks-on-zaporizhzhia-injure-10-damage-university-buildings.html",
+    "https://www.ukrinform.net/rubric-ato/4197633-new-russian-attacks-on-zaporizhzhia-injure-four-damage-cars-and-buildings.html"
+   ],
+   "tokens": [
+    "area",
+    "attack",
+    "building",
+    "car",
+    "centre",
+    "damage",
+    "damaging",
+    "dnipropetrovsk",
+    "evening",
+    "force",
+    "four",
+    "home",
+    "house",
+    "injure",
+    "kill",
+    "lorry",
+    "region",
+    "russia",
+    "shopping",
+    "since",
+    "three",
+    "two",
+    "university",
+    "zaporizhzhia"
+   ]
+  },
+  {
+   "id": "s91",
    "headline": "Container Ships Return to the Suez, Now Using it as Often as the Cape",
    "url": "https://www.hellenicshippingnews.com/container-ships-return-to-the-suez-now-using-it-as-often-as-the-cape/",
    "source": "Hellenic Shipping News",
@@ -441,7 +1364,7 @@
    "first_seen": "2026-12-21T11:00:59Z",
    "desk": "blacksea",
    "score": 7.9,
-   "rank": 7.07,
+   "rank": 5.27,
    "lang": "en",
    "teaser": "Since the Houthis began attacking merchant ships in the Red Sea in late 2023, most container lines have sailed around Africa’s Cape of Good Hope instead of using the Suez Canal. This change started in late September. Windward MIOC reported that container ships were increasingly…",
    "urls": [
@@ -458,7 +1381,7 @@
    ]
   },
   {
-   "id": "s6",
+   "id": "s5",
    "headline": "Rice Futures Surge to Highest Since 2008 in Fresh Inflation Risk",
    "url": "https://www.bloomberg.com/news/articles/2026-12-21/rice-futures-surge-to-highest-since-2008-in-fresh-inflation-risk",
    "source": "Bloomberg",
@@ -470,7 +1393,7 @@
    "first_seen": "2026-12-21T07:32:07Z",
    "desk": "markets",
    "score": 9.1,
-   "rank": 7.0,
+   "rank": 5.22,
    "lang": "en",
    "teaser": "US rice futures climbed to the highest in 18 years as supplies tighten across major producing nations, spurring fears the staple grain will fan food inflation.",
    "urls": [
@@ -488,7 +1411,7 @@
    ]
   },
   {
-   "id": "s7",
+   "id": "s6",
    "headline": "Saudi Port Attacked as Houthis Step Up Strikes on Key Facilities",
    "url": "https://www.bloomberg.com/news/articles/2026-12-21/saudi-port-attacked-as-houthis-step-up-strikes-on-key-facilities",
    "source": "Bloomberg",
@@ -500,7 +1423,7 @@
    "first_seen": "2026-12-21T08:47:03Z",
    "desk": "blacksea",
    "score": 8.6,
-   "rank": 6.99,
+   "rank": 5.21,
    "lang": "en",
    "teaser": "The Houthis struck the Jazan port on Saudi Arabia’s Red Sea coast, adding to a flurry of weekend attacks on infrastructure, including a power plant and a liquefied natural gas facility.",
    "urls": [
@@ -518,7 +1441,67 @@
    ]
   },
   {
-   "id": "s88",
+   "id": "s22",
+   "headline": "Sudan drone attack kills more than 40 civilians, says MSF",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/sudan-drone-attack-kills-more-than-40-civilians-says-msf?traffic_source=rss",
+   "source": "Al Jazeera",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-21T15:48:12Z",
+   "first_seen": "2026-12-20T12:33:11Z",
+   "desk": "politics",
+   "score": 6.32,
+   "rank": 5.19,
+   "lang": "en",
+   "teaser": "Sudan drone attack kills more than 40 civilians, says MSF",
+   "urls": [
+    "https://www.aljazeera.com/news/2026/12/20/drone-attack-in-sudan-kills-13-civilians-rights-group-says?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/21/sudan-drone-attack-kills-more-than-40-civilians-says-msf?traffic_source=rss"
+   ],
+   "tokens": [
+    "attack",
+    "civilian",
+    "drone",
+    "group",
+    "kill",
+    "msf",
+    "right",
+    "sudan"
+   ]
+  },
+  {
+   "id": "s105",
+   "headline": "Russian attack disrupts electricity and water supplies in Ternopil",
+   "url": "https://www.ukrinform.net/rubric-ato/4197578-russian-attack-disrupts-electricity-and-water-supplies-in-ternopil.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-21T16:00:00Z",
+   "first_seen": "2026-12-21T16:00:00Z",
+   "desk": "politics",
+   "score": 5.9,
+   "rank": 4.88,
+   "lang": "en",
+   "teaser": "The Russian attack has caused disruptions to electricity and water supplies in Ternopil. Trolleybuses are also temporarily out of service in the city.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-ato/4197578-russian-attack-disrupts-electricity-and-water-supplies-in-ternopil.html"
+   ],
+   "tokens": [
+    "attack",
+    "disrupt",
+    "electricity",
+    "russia",
+    "supplie",
+    "ternopil",
+    "water"
+   ]
+  },
+  {
+   "id": "s81",
    "headline": "Poroshenko gives Navy 5 Ai-Petri systems to protect Odesa",
    "url": "https://en.interfax.com.ua/news/general/1255404.html",
    "source": "Interfax-Ukraine",
@@ -530,7 +1513,7 @@
    "first_seen": "2026-12-21T07:32:08Z",
    "desk": "blacksea",
    "score": 8.15,
-   "rank": 6.27,
+   "rank": 4.67,
    "lang": "en",
    "teaser": "MP and European Solidarity party leader Petro Poroshenko delivered five upgraded Ai-Petri counter-drone systems to the Ukrainian Navy to protect Odesa, ports and the coastline.",
    "urls": [
@@ -547,40 +1530,66 @@
    ]
   },
   {
-   "id": "s41",
-   "headline": "Famine projected in three areas of South Sudan as UN agencies call for urgent action",
-   "url": "https://www.fao.org/newsroom/detail/famine-projected-in-three-areas-of-south-sudan-as-un-agencies-call-for-urgent-action/en",
-   "source": "FAO",
+   "id": "s101",
+   "headline": "SSU arrests ‘sleeper’ Russian agent suspected of directing attacks on Dnipro",
+   "url": "https://www.ukrinform.net/rubric-crime/4197540-ssu-arrests-sleeper-russian-agent-suspected-of-directing-attacks-on-dnipro.html",
+   "source": "Ukrinform",
    "sources": [
-    "FAO"
+    "Ukrinform"
    ],
    "n_sources": 1,
-   "time": "2026-12-21T12:00:00Z",
-   "first_seen": "2026-12-21T12:00:00Z",
-   "desk": "food",
-   "score": 6.54,
-   "rank": 6.11,
+   "time": "2026-12-21T14:52:00Z",
+   "first_seen": "2026-12-21T14:52:00Z",
+   "desk": "politics",
+   "score": 5.9,
+   "rank": 4.65,
    "lang": "en",
-   "teaser": "",
+   "teaser": "The military counterintelligence of the Security Service of Ukraine (SSU) has exposed a Russian ‘sleeper’ agent in Dnipro who had posed as an ordinary citizen for more than 10 years before being arrested in December 2026 on suspicion of directing Russian airstrikes against a…",
    "urls": [
-    "https://www.fao.org/newsroom/detail/famine-projected-in-three-areas-of-south-sudan-as-un-agencies-call-for-urgent-action/en"
+    "https://www.ukrinform.net/rubric-crime/4197540-ssu-arrests-sleeper-russian-agent-suspected-of-directing-attacks-on-dnipro.html"
    ],
    "tokens": [
-    "action",
-    "agencie",
-    "area",
-    "call",
-    "famine",
-    "projected",
-    "south",
-    "sudan",
-    "three",
-    "un",
-    "urgent"
+    "agent",
+    "arrest",
+    "attack",
+    "directing",
+    "dnipro",
+    "russia",
+    "sleeper",
+    "ssu",
+    "suspected"
    ]
   },
   {
-   "id": "s4",
+   "id": "s131",
+   "headline": "Saudi Arabia Pumps More Crude Than in January but Exports Less",
+   "url": "https://oilprice.com/Energy/Crude-Oil/Saudi-Arabia-Pumps-More-Crude-Than-in-January-but-Exports-Less.html",
+   "source": "OilPrice.com",
+   "sources": [
+    "OilPrice.com"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-21T19:30:00Z",
+   "first_seen": "2026-12-21T19:30:00Z",
+   "desk": "markets",
+   "score": 4.82,
+   "rank": 4.64,
+   "lang": "en",
+   "teaser": "Saudi Arabia pumped more crude in October than in January, before the Iran war, but exported less of it. Production rose about 26% from September to 10.56 million bpd, above January's 10.10 million bpd, according to Joint Organizations Data Initiative figures released Monday.…",
+   "urls": [
+    "https://oilprice.com/Energy/Crude-Oil/Saudi-Arabia-Pumps-More-Crude-Than-in-January-but-Exports-Less.html"
+   ],
+   "tokens": [
+    "arabia",
+    "crude",
+    "export",
+    "january",
+    "pump",
+    "saudi"
+   ]
+  },
+  {
+   "id": "s3",
    "headline": "Oil Climbs as Iran Steps Up Tanker Attacks in Mideast",
    "url": "https://www.bloomberg.com/news/videos/2026-12-21/oil-climbs-as-iran-steps-up-tanker-attacks-in-mideast-video",
    "source": "Bloomberg",
@@ -592,7 +1601,7 @@
    "first_seen": "2026-12-21T06:56:22Z",
    "desk": "blacksea",
    "score": 8.1,
-   "rank": 6.08,
+   "rank": 4.53,
    "lang": "en",
    "teaser": "Oil rose for a fourth day as Iran intensified attacks on shipping and Tehran-backed Houthi rebels targeted a Saudi Arabian port. Brent climbed toward $91 a barrel while West Texas Intermediate’s February contract was near $81. Bloomberg's Weilun Soon reports. (Source: Bloomberg)",
    "urls": [
@@ -609,7 +1618,7 @@
    ]
   },
   {
-   "id": "s113",
+   "id": "s129",
    "headline": "Goldman Sachs Sees Upside Risk for Oil After $30 Price Crash",
    "url": "https://oilprice.com/Latest-Energy-News/World-News/Goldman-Sachs-Sees-Upside-Risk-for-Oil-After-30-Price-Crash.html",
    "source": "OilPrice.com",
@@ -621,7 +1630,7 @@
    "first_seen": "2026-12-21T10:45:00Z",
    "desk": "markets",
    "score": 6.82,
-   "rank": 6.03,
+   "rank": 4.5,
    "lang": "en",
    "teaser": "Oil prices are likely skewed to the upside right now, as Brent has crashed by about $30 per barrel since October, according to Sarah Kiernan, co-head of Global Commodities Sales and Global Commodities Financing & Structured Trading at Goldman Sachs. “Brent has come down $30, and…",
    "urls": [
@@ -639,32 +1648,60 @@
    ]
   },
   {
-   "id": "s10",
-   "headline": "Refinery Attacks Push Russia’s Oil Output to 23-Year Low",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-21/refinery-attacks-force-russia-to-cut-oil-output-to-23-year-low",
-   "source": "Bloomberg",
+   "id": "s97",
+   "headline": "Humanitarian volunteer killed in Russian attacks on Zaporizhzhia",
+   "url": "https://www.ukrinform.net/rubric-ato/4197518-humanitarian-volunteer-killed-in-russian-attacks-on-zaporizhzhia.html",
+   "source": "Ukrinform",
    "sources": [
-    "Bloomberg"
+    "Ukrinform"
    ],
    "n_sources": 1,
-   "time": "2026-12-21T11:11:57Z",
-   "first_seen": "2026-12-21T11:11:57Z",
+   "time": "2026-12-21T13:45:00Z",
+   "first_seen": "2026-12-21T13:45:00Z",
    "desk": "politics",
-   "score": 6.6,
-   "rank": 5.95,
+   "score": 5.9,
+   "rank": 4.43,
    "lang": "en",
-   "teaser": "Russia’s crude oil output has dropped to the lowest in almost a quarter century, as it struggles to export or store barrels that it can’t process because of Ukraine’s attacks on its refineries.",
+   "teaser": "A 20-year-old volunteer with the Proliska humanitarian mission was killed in Russian attacks on Zaporizhzhia.",
    "urls": [
-    "https://www.bloomberg.com/news/articles/2026-12-21/refinery-attacks-force-russia-to-cut-oil-output-to-23-year-low"
+    "https://www.ukrinform.net/rubric-ato/4197518-humanitarian-volunteer-killed-in-russian-attacks-on-zaporizhzhia.html"
    ],
    "tokens": [
     "attack",
-    "low",
+    "humanitarian",
+    "killed",
+    "russia",
+    "volunteer",
+    "zaporizhzhia"
+   ]
+  },
+  {
+   "id": "s132",
+   "headline": "Venezuela’s Oil Revival Raises Questions Over Who Really Benefits",
+   "url": "https://oilprice.com/Energy/Crude-Oil/Venezuelas-Oil-Revival-Raises-Questions-Over-Who-Really-Benefits.html",
+   "source": "OilPrice.com",
+   "sources": [
+    "OilPrice.com"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-21T20:00:00Z",
+   "first_seen": "2026-12-21T20:00:00Z",
+   "desk": "markets",
+   "score": 4.47,
+   "rank": 4.4,
+   "lang": "en",
+   "teaser": "Recent production, export, and restoration data offer a way to examine whether Venezuela's recovering oil-sector activity can translate into sustained employment, stronger domestic businesses, and increased public revenues. When senior members of five US House committees and…",
+   "urls": [
+    "https://oilprice.com/Energy/Crude-Oil/Venezuelas-Oil-Revival-Raises-Questions-Over-Who-Really-Benefits.html"
+   ],
+   "tokens": [
+    "benefit",
     "oil",
-    "output",
-    "push",
-    "refinery",
-    "russia"
+    "question",
+    "raise",
+    "really",
+    "revival",
+    "venezuela"
    ]
   },
   {
@@ -680,7 +1717,7 @@
    "first_seen": "2026-12-21T05:00:04Z",
    "desk": "politics",
    "score": 8.46,
-   "rank": 5.83,
+   "rank": 4.35,
    "lang": "en",
    "teaser": "Oligarch and former owner of Chelsea FC played crucial role in rise of A7, a money-laundering enterprise that is Russia’s main foreign payments channel",
    "urls": [
@@ -698,7 +1735,7 @@
    ]
   },
   {
-   "id": "s9",
+   "id": "s8",
    "headline": "How China Can Hit Back at US Over Incoming AI Chip Restrictions",
    "url": "https://www.bloomberg.com/news/articles/2026-12-21/how-china-can-hit-back-at-us-over-incoming-ai-chip-restrictions",
    "source": "Bloomberg",
@@ -710,7 +1747,7 @@
    "first_seen": "2026-12-21T09:47:49Z",
    "desk": "politics",
    "score": 6.85,
-   "rank": 5.81,
+   "rank": 4.33,
    "lang": "en",
    "teaser": "The US Congress is close to passing legislation that would further restrict China’s access to advanced AI chips and chipmaking equipment, a move that would likely escalate tensions with Beijing just as both sides seek to extend a fragile trade truce.",
    "urls": [
@@ -726,7 +1763,7 @@
    ]
   },
   {
-   "id": "s94",
+   "id": "s86",
    "headline": "Most Ukrainians say Kyiv pushed hardest for truce",
    "url": "https://en.interfax.com.ua/news/general/1255550.html",
    "source": "Interfax-Ukraine",
@@ -738,7 +1775,7 @@
    "first_seen": "2026-12-21T09:29:57Z",
    "desk": "politics",
    "score": 6.9,
-   "rank": 5.78,
+   "rank": 4.31,
    "lang": "en",
    "teaser": "More than half of Ukrainians (52%) believe the Ukrainian side made the greatest efforts to secure a ceasefire lasting several days over Christmas and New Year, according to a survey conducted by Rating Group on December 16-17.",
    "urls": [
@@ -752,7 +1789,7 @@
    ]
   },
   {
-   "id": "s93",
+   "id": "s85",
    "headline": "Iran shuts government offices again as war-hit energy supplies come under strain",
    "url": "https://www.thenationalnews.com/news/gulf/2026/12/21/iran-shuts-government-offices-again-as-war-hit-energy-supplies-come-under-strain/",
    "source": "The National",
@@ -764,7 +1801,7 @@
    "first_seen": "2026-12-21T09:25:17Z",
    "desk": "politics",
    "score": 6.9,
-   "rank": 5.76,
+   "rank": 4.29,
    "lang": "en",
    "teaser": "probe",
    "urls": [
@@ -786,7 +1823,7 @@
    ]
   },
   {
-   "id": "s26",
+   "id": "s28",
    "headline": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
    "source": "Al Jazeera",
@@ -798,7 +1835,7 @@
    "first_seen": "2026-12-21T00:00:00Z",
    "desk": "politics",
    "score": 10.32,
-   "rank": 5.73,
+   "rank": 4.27,
    "lang": "en",
    "teaser": "Top diplomat's comments come as Iranian forces said two more tankers had hit mines and caught fire in Hormuz Strait.",
    "urls": [
@@ -815,7 +1852,7 @@
    ]
   },
   {
-   "id": "s92",
+   "id": "s84",
    "headline": "Ukrainian FM: Russia and US can only negotiate elections in their own countries",
    "url": "https://www.ukrinform.net/rubric-polytics/4197413-ukrainian-fm-russia-and-us-can-only-negotiate-elections-in-their-own-countries.html",
    "source": "Ukrinform",
@@ -827,7 +1864,7 @@
    "first_seen": "2026-12-21T09:12:00Z",
    "desk": "politics",
    "score": 6.9,
-   "rank": 5.71,
+   "rank": 4.25,
    "lang": "en",
    "teaser": "Ukraine will hold elections when security conditions allow, with a ceasefire being a key prerequisite, Foreign Minister Andrii Sybiha has said.",
    "urls": [
@@ -844,7 +1881,7 @@
    ]
   },
   {
-   "id": "s36",
+   "id": "s40",
    "headline": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
    "url": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
    "source": "CNBC",
@@ -856,7 +1893,7 @@
    "first_seen": "2026-12-21T05:04:04Z",
    "desk": "politics",
    "score": 8.18,
-   "rank": 5.66,
+   "rank": 4.22,
    "lang": "en",
    "teaser": "Speaking in an interview to Fox News, Rubio said \"no\" when asked if the U.S. was any closer to a resolution of the conflict.",
    "urls": [
@@ -876,7 +1913,7 @@
    ]
   },
   {
-   "id": "s81",
+   "id": "s74",
    "headline": "Two Vessels Struck By Projectiles In Strait Of Hormuz",
    "url": "https://gcaptain.com/two-vessels-struck-by-projectiles-in-strait-of-hormuz/",
    "source": "gCaptain",
@@ -888,7 +1925,7 @@
    "first_seen": "2026-12-21T03:03:56Z",
    "desk": "blacksea",
    "score": 8.9,
-   "rank": 5.64,
+   "rank": 4.21,
    "lang": "en",
    "teaser": "Dec 21 (Reuters) – A bulk carrier and a tanker were struck by unknown projectiles in separate incidents in the Strait of Hormuz, causing fires on board both vessels, the United Kingdom...",
    "urls": [
@@ -904,7 +1941,7 @@
    ]
   },
   {
-   "id": "s83",
+   "id": "s76",
    "headline": "Russia’s war casualty toll in Ukraine up by 1,950 over past day",
    "url": "https://www.ukrinform.net/rubric-ato/4197338-russias-war-casualty-toll-in-ukraine-up-by-1950-over-past-day.html",
    "source": "Ukrinform",
@@ -916,7 +1953,7 @@
    "first_seen": "2026-12-21T05:42:00Z",
    "desk": "politics",
    "score": 7.9,
-   "rank": 5.62,
+   "rank": 4.19,
    "lang": "en",
    "teaser": "Russian forces have suffered total combat losses of approximately 1,698,574 personnel in Ukraine since the start of the full-scale invasion on February 24, 2022, including 1,950 over the past day.",
    "urls": [
@@ -933,7 +1970,7 @@
    ]
   },
   {
-   "id": "s91",
+   "id": "s83",
    "headline": "Operation Vivaldi enters new season: Ukrainian forces liberate another 100 square kilometers, eliminate over 5,000 Russian troops",
    "url": "https://www.ukrinform.net/rubric-ato/4197385-operation-vivaldi-enters-new-season-ukrainian-forces-liberate-another-100-square-kilometers-eliminate-over-5000-russian-troops.html",
    "source": "Ukrinform",
@@ -945,7 +1982,7 @@
    "first_seen": "2026-12-21T08:27:00Z",
    "desk": "politics",
    "score": 6.9,
-   "rank": 5.53,
+   "rank": 4.12,
    "lang": "en",
    "teaser": "During the fifth additional phase of Operation Vivaldi: Reprise, units of Ukraine’s Third Army Corps liberated Ivanivka, Novoliubivka, and Bilohorivka and restored Ukrainian control over Myrne.",
    "urls": [
@@ -970,7 +2007,36 @@
    ]
   },
   {
-   "id": "s101",
+   "id": "s94",
+   "headline": "Security Council LIVE: Drones, displacement and a widening war in Sudan",
+   "url": "https://news.un.org/feed/view/en/story/2026/12/1169038",
+   "source": "UN News",
+   "sources": [
+    "UN News"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-21T12:00:00Z",
+   "first_seen": "2026-12-21T12:00:00Z",
+   "desk": "politics",
+   "score": 5.9,
+   "rank": 4.11,
+   "lang": "en",
+   "teaser": "Fighting in Sudan is spreading into Blue Nile State, drone strikes are killing civilians across the country and tensions with neighbouring Ethiopia are rising. The Security Council meets Monday as efforts to secure a ceasefire remain stalled and famine conditions persist in…",
+   "urls": [
+    "https://news.un.org/feed/view/en/story/2026/12/1169038"
+   ],
+   "tokens": [
+    "council",
+    "displacement",
+    "drone",
+    "security",
+    "sudan",
+    "war",
+    "widening"
+   ]
+  },
+  {
+   "id": "s93",
    "headline": "Russian attack destroys clinic building in Sumy region",
    "url": "https://www.ukrinform.net/rubric-ato/4197473-russian-attack-destroys-clinic-building-in-sumy-region.html",
    "source": "Ukrinform",
@@ -982,7 +2048,7 @@
    "first_seen": "2026-12-21T11:58:00Z",
    "desk": "politics",
    "score": 5.9,
-   "rank": 5.5,
+   "rank": 4.1,
    "lang": "en",
    "teaser": "In the Sumy region, a general practice family medicine clinic in the village of Rizdvo Presvjatoi Bohorodytsi, Mykolaiv rural community, Sumy district, was burnt down following an attack by an enemy ‘Shahed’ drone.",
    "urls": [
@@ -999,83 +2065,66 @@
    ]
   },
   {
-   "id": "s18",
-   "headline": "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
-   "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss",
-   "source": "Al Jazeera",
+   "id": "s106",
+   "headline": "All 23 Crew Rescued From Burning Tanker in Indian Ocean",
+   "url": "https://gcaptain.com/all-23-crew-rescued-from-burning-tanker-in-indian-ocean/",
+   "source": "gCaptain",
    "sources": [
-    "Al Jazeera",
-    "CNBC",
-    "Hellenic Shipping News"
-   ],
-   "n_sources": 3,
-   "time": "2026-12-20T18:00:46Z",
-   "first_seen": "2026-12-20T09:24:33Z",
-   "desk": "blacksea",
-   "score": 12.65,
-   "rank": 5.42,
-   "lang": "en",
-   "teaser": "Khazeen gas company attacked hours after Houthis warned they would target Saudi Red Sea ports.",
-   "urls": [
-    "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss",
-    "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
-    "https://www.hellenicshippingnews.com/saudi-gas-facility-hit-as-escalating-houthi-attacks-threaten-gulf-energy-trade/"
-   ],
-   "tokens": [
-    "attack",
-    "backed",
-    "coalition",
-    "company",
-    "drone",
-    "energy",
-    "escalating",
-    "facility",
-    "gas",
-    "gulf",
-    "hit",
-    "houthi",
-    "iran",
-    "jeddah",
-    "led",
-    "saudi",
-    "strike",
-    "threaten",
-    "trade"
-   ]
-  },
-  {
-   "id": "s24",
-   "headline": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
-   "url": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss",
-   "source": "Al Jazeera",
-   "sources": [
-    "Al Jazeera"
+    "gCaptain"
    ],
    "n_sources": 1,
-   "time": "2026-12-20T16:46:28Z",
-   "first_seen": "2026-12-20T16:46:28Z",
+   "time": "2026-12-21T16:09:41Z",
+   "first_seen": "2026-12-21T16:09:41Z",
    "desk": "blacksea",
-   "score": 13.32,
-   "rank": 5.41,
+   "score": 4.9,
+   "rank": 4.08,
    "lang": "en",
-   "teaser": "More than 170 attacks on commercial shipping have been reported in Black Sea and Sea of Azov since July.",
+   "teaser": "All 23 crew members of a South Korean-flagged oil and chemical tanker were rescued by a passing merchant ship after an engine room fire forced them to abandon their vessel...",
    "urls": [
-    "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss"
+    "https://gcaptain.com/all-23-crew-rescued-from-burning-tanker-in-indian-ocean/"
    ],
    "tokens": [
-    "attack",
-    "black",
-    "russia",
-    "sea",
-    "ship",
-    "spillover",
-    "surging",
-    "ukraine",
-    "war"
+    "all",
+    "burning",
+    "crew",
+    "india",
+    "ocean",
+    "rescued",
+    "tanker"
    ]
   },
   {
-   "id": "s96",
+   "id": "s104",
+   "headline": "Teenager killed, eight injured as Russian drone hits Zhmerynka",
+   "url": "https://www.ukrinform.net/rubric-ato/4197573-teenager-killed-eight-injured-as-russian-drone-hits-zhmerynka.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-21T15:38:00Z",
+   "first_seen": "2026-12-21T15:38:00Z",
+   "desk": "politics",
+   "score": 4.9,
+   "rank": 3.99,
+   "lang": "en",
+   "teaser": "A Russian drone strike on the center of Zhmerynka in the Vinnytsia region killed a 16-year-old boy and injured several other people, regional authorities reported.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-ato/4197573-teenager-killed-eight-injured-as-russian-drone-hits-zhmerynka.html"
+   ],
+   "tokens": [
+    "drone",
+    "eight",
+    "hit",
+    "injured",
+    "killed",
+    "russia",
+    "teenager",
+    "zhmerynka"
+   ]
+  },
+  {
+   "id": "s88",
    "headline": "Russian strikes on Zaporizhia may presage offensive",
    "url": "https://en.interfax.com.ua/news/general/1255603.html",
    "source": "Interfax-Ukraine",
@@ -1087,7 +2136,7 @@
    "first_seen": "2026-12-21T10:56:54Z",
    "desk": "politics",
    "score": 5.9,
-   "rank": 5.26,
+   "rank": 3.92,
    "lang": "en",
    "teaser": "The U.S.-based Institute for the Study of War (ISW) believes that the intensification of combined Russian strikes against civilian and energy infrastructure and bridges in Zaporizhia over the past week may be intended to prepare for an attempted offensive on the city.",
    "urls": [
@@ -1102,7 +2151,7 @@
    ]
   },
   {
-   "id": "s87",
+   "id": "s80",
    "headline": "Ukraine downs 101 of 126 drones, 10 sites hit",
    "url": "https://en.interfax.com.ua/news/general/1255387.html",
    "source": "Interfax-Ukraine",
@@ -1114,7 +2163,7 @@
    "first_seen": "2026-12-21T07:15:41Z",
    "desk": "politics",
    "score": 6.9,
-   "rank": 5.25,
+   "rank": 3.91,
    "lang": "en",
    "teaser": "Ukraine's air defenses neutralized 101 of 126 attack UAVs overnight into Monday, with hits recorded at 10 locations, the Ukrainian Air Force Command said.",
    "urls": [
@@ -1130,7 +2179,36 @@
    ]
   },
   {
-   "id": "s111",
+   "id": "s41",
+   "headline": "Iranian teen becomes symbol of defiance after pitch invasion",
+   "url": "https://www.france24.com/en/iranian-teen-becomes-symbol-of-defiance-after-pitch-invasion",
+   "source": "France 24",
+   "sources": [
+    "France 24"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-21T13:31:00Z",
+   "first_seen": "2026-12-21T13:31:00Z",
+   "desk": "politics",
+   "score": 5.18,
+   "rank": 3.85,
+   "lang": "en",
+   "teaser": "A 13-year-old Iranian girl has been hailed as a symbol of women's rights after running onto a football pitch to hug her favourite player. Arefeh Azimi stormed onto the pitch without wearing a headscarf during Friday's match between Tehran-based Esteghlal and Fajr Sepasi, from…",
+   "urls": [
+    "https://www.france24.com/en/iranian-teen-becomes-symbol-of-defiance-after-pitch-invasion"
+   ],
+   "tokens": [
+    "become",
+    "defiance",
+    "invasion",
+    "iran",
+    "pitch",
+    "symbol",
+    "teen"
+   ]
+  },
+  {
+   "id": "s127",
    "headline": "Iran War Deepens China’s Dependence on U.S. Ethane",
    "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-War-Deepens-Chinas-Dependence-on-US-Ethane.html",
    "source": "OilPrice.com",
@@ -1142,7 +2220,7 @@
    "first_seen": "2026-12-21T08:30:00Z",
    "desk": "politics",
    "score": 6.37,
-   "rank": 5.11,
+   "rank": 3.81,
    "lang": "en",
    "teaser": "The commodity trade disruption caused by the war between the United States and Israel with Iran has deepened China’s dependence on U.S. ethane to almost 100% of all imports. Over the period between January and November, China imported about 9.2 million tons of the petrochemical…",
    "urls": [
@@ -1159,7 +2237,7 @@
    ]
   },
   {
-   "id": "s8",
+   "id": "s7",
    "headline": "Russian Transport Curbs on Crimea Bridge Signal Major Damage",
    "url": "https://www.bloomberg.com/news/articles/2026-12-21/russia-says-rail-service-partially-resumes-on-crimean-bridge",
    "source": "Bloomberg",
@@ -1171,7 +2249,7 @@
    "first_seen": "2026-12-21T09:18:10Z",
    "desk": "blacksea",
    "score": 6.1,
-   "rank": 5.07,
+   "rank": 3.78,
    "lang": "en",
    "teaser": "Russia resumed limited rail services across the Crimean Bridge on Monday, suggesting the strategic link sustained substantial damage in a Ukrainian attack a day earlier.",
    "urls": [
@@ -1189,7 +2267,37 @@
    ]
   },
   {
-   "id": "s28",
+   "id": "s89",
+   "headline": "Europe braces for Russian LNG ban amid winter supply crunch",
+   "url": "https://www.hellenicshippingnews.com/europe-braces-for-russian-lng-ban-amid-winter-supply-crunch/",
+   "source": "Hellenic Shipping News",
+   "sources": [
+    "Hellenic Shipping News"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-21T11:00:25Z",
+   "first_seen": "2026-12-21T11:00:25Z",
+   "desk": "blacksea",
+   "score": 5.65,
+   "rank": 3.77,
+   "lang": "en",
+   "teaser": "The European LNG market heads into the 2026-27 winter season with uncertainties over securing supply, as it may have to compete for global spot cargoes amid limited Middle Eastern volumes after the closure of the Strait of Hormuz and as the ban on long-term Russian LNG comes…",
+   "urls": [
+    "https://www.hellenicshippingnews.com/europe-braces-for-russian-lng-ban-amid-winter-supply-crunch/"
+   ],
+   "tokens": [
+    "ban",
+    "brace",
+    "crunch",
+    "europe",
+    "lng",
+    "russia",
+    "supply",
+    "winter"
+   ]
+  },
+  {
+   "id": "s30",
    "headline": "Ship ablaze at Yemeni port after reported Saudi-led strike",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/ship-ablaze-at-yemeni-port-after-reported-saudi-led-strike?traffic_source=rss",
    "source": "Al Jazeera",
@@ -1201,7 +2309,7 @@
    "first_seen": "2026-12-21T08:24:17Z",
    "desk": "politics",
    "score": 6.32,
-   "rank": 5.05,
+   "rank": 3.76,
    "lang": "en",
    "teaser": "A ship burst into flames in Yemen after reported Saudi-led coalition strikes targeting the Houthis.",
    "urls": [
@@ -1219,7 +2327,7 @@
    ]
   },
   {
-   "id": "s78",
+   "id": "s71",
    "headline": "Latvia returns to Ukraine historical documents seized by Nazis during World War II",
    "url": "https://www.ukrinform.net/rubric-society/4197227-latvia-returns-to-ukraine-historical-documents-seized-by-nazis-during-world-war-ii.html",
    "source": "Ukrinform",
@@ -1231,7 +2339,7 @@
    "first_seen": "2026-12-21T00:29:00Z",
    "desk": "politics",
    "score": 8.9,
-   "rank": 5.05,
+   "rank": 3.76,
    "lang": "en",
    "teaser": "Historical documents taken from Ukraine by the Nazis during World War II have been returned to the country after being discovered in the collections of the National Archives of Latvia.",
    "urls": [
@@ -1251,37 +2359,7 @@
    ]
   },
   {
-   "id": "s97",
-   "headline": "Europe braces for Russian LNG ban amid winter supply crunch",
-   "url": "https://www.hellenicshippingnews.com/europe-braces-for-russian-lng-ban-amid-winter-supply-crunch/",
-   "source": "Hellenic Shipping News",
-   "sources": [
-    "Hellenic Shipping News"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-21T11:00:25Z",
-   "first_seen": "2026-12-21T11:00:25Z",
-   "desk": "blacksea",
-   "score": 5.65,
-   "rank": 5.05,
-   "lang": "en",
-   "teaser": "The European LNG market heads into the 2026-27 winter season with uncertainties over securing supply, as it may have to compete for global spot cargoes amid limited Middle Eastern volumes after the closure of the Strait of Hormuz and as the ban on long-term Russian LNG comes…",
-   "urls": [
-    "https://www.hellenicshippingnews.com/europe-braces-for-russian-lng-ban-amid-winter-supply-crunch/"
-   ],
-   "tokens": [
-    "ban",
-    "brace",
-    "crunch",
-    "europe",
-    "lng",
-    "russia",
-    "supply",
-    "winter"
-   ]
-  },
-  {
-   "id": "s50",
+   "id": "s77",
    "headline": "Air defenses down 101 drones launched by Russia against Ukraine since Sunday evening",
    "url": "https://www.ukrinform.net/rubric-ato/4197344-air-defenses-down-101-drones-launched-by-russia-against-ukraine-since-sunday-evening.html",
    "source": "Ukrinform",
@@ -1290,34 +2368,30 @@
    ],
    "n_sources": 1,
    "time": "2026-12-21T06:12:00Z",
-   "first_seen": "2026-12-20T07:58:00Z",
+   "first_seen": "2026-12-21T06:12:00Z",
    "desk": "politics",
    "score": 6.9,
-   "rank": 5.01,
+   "rank": 3.74,
    "lang": "en",
    "teaser": "Ukraine’s air defense forces neutralized 101 drones, including 88 jet-powered ones, launched by Russian forces against Ukraine since the evening of December 20.",
    "urls": [
-    "https://www.ukrinform.net/rubric-ato/4197158-air-defences-shoot-down-230-russian-drones-launched-against-ukraine-since-evening.html",
     "https://www.ukrinform.net/rubric-ato/4197344-air-defenses-down-101-drones-launched-by-russia-against-ukraine-since-sunday-evening.html"
    ],
    "tokens": [
     "101",
-    "230",
     "air",
-    "defence",
     "defense",
     "drone",
     "evening",
     "launched",
     "russia",
-    "shoot",
     "since",
     "sunday",
     "ukraine"
    ]
   },
   {
-   "id": "s115",
+   "id": "s134",
    "headline": "Fertiliser sales drop by 8% amid price surge in 2026",
    "url": "https://www.agriland.ie/farming-news/fertiliser-sales-drop-by-8-amid-price-surge-in-2026/",
    "source": "Agriland",
@@ -1329,7 +2403,7 @@
    "first_seen": "2026-12-21T08:45:00Z",
    "desk": "markets",
    "score": 6.18,
-   "rank": 5.01,
+   "rank": 3.74,
    "lang": "en",
    "teaser": "Almost 1.3 million tonnes of fertiliser were sold during the 2025/2026 fertiliser year, the latest figures from the Department of Agriculture, Food and the Marine (DAFM) show. This represents a 8.2% decrease when compared to the previous year, when over 1.4 million tonnes was…",
    "urls": [
@@ -1344,7 +2418,7 @@
    ]
   },
   {
-   "id": "s98",
+   "id": "s90",
    "headline": "Soybeans Extend Rally to 10-Week High",
    "url": "https://www.hellenicshippingnews.com/soybeans-extend-rally-to-10-week-high/",
    "source": "Hellenic Shipping News",
@@ -1356,7 +2430,7 @@
    "first_seen": "2026-12-21T11:00:39Z",
    "desk": "markets",
    "score": 5.5,
-   "rank": 4.92,
+   "rank": 3.67,
    "lang": "en",
    "teaser": "Soybean futures rose toward $13 per bushel on Monday, extending gains for a fourth consecutive session to reach a ten-week high as concerns over adverse weather in Brazil and fresh export demand supported prices. Forecasts point to dry conditions in northeastern Brazil over the…",
    "urls": [
@@ -1370,7 +2444,7 @@
    ]
   },
   {
-   "id": "s80",
+   "id": "s73",
    "headline": "Pope hopes truce between Ukraine and Russia will pave the way for full ceasefire",
    "url": "https://www.ukrinform.net/rubric-society/4197280-pope-hopes-truce-between-ukraine-and-russia-will-pave-the-way-for-full-ceasefire.html",
    "source": "Ukrinform",
@@ -1382,7 +2456,7 @@
    "first_seen": "2026-12-21T02:33:00Z",
    "desk": "politics",
    "score": 7.9,
-   "rank": 4.9,
+   "rank": 3.65,
    "lang": "en",
    "teaser": "Pope Leo XIV expressed the hope that the festive truce, agreed upon by the Ukrainian and Russian authorities, would serve as a step towards dialogue that would help achieve a just and lasting peace.",
    "urls": [
@@ -1414,7 +2488,7 @@
    "first_seen": "2026-12-21T05:00:12Z",
    "desk": "politics",
    "score": 6.96,
-   "rank": 4.8,
+   "rank": 3.58,
    "lang": "en",
    "teaser": "Much-vaunted efforts to deepen ties with US in digital sector have run into sand, says BritishAmerican Business",
    "urls": [
@@ -1446,7 +2520,7 @@
    "first_seen": "2026-12-21T05:00:13Z",
    "desk": "politics",
    "score": 6.96,
-   "rank": 4.8,
+   "rank": 3.58,
    "lang": "en",
    "teaser": "Maroš Šefčovič tells FT that Brussels wants to avoid a repeat of its €1bn-a-day deficit with China with other countries",
    "urls": [
@@ -1464,7 +2538,7 @@
    ]
   },
   {
-   "id": "s95",
+   "id": "s87",
    "headline": "Brazil’s top corn ethanol producers burned wood from the Amazon rainforest",
    "url": "https://www.investing.com/news/commodities-news/brazils-top-corn-ethanol-producers-burned-wood-from-the-amazon-rainforest-5097706",
    "source": "Investing.com",
@@ -1476,7 +2550,7 @@
    "first_seen": "2026-12-21T10:42:46Z",
    "desk": "markets",
    "score": 5.4,
-   "rank": 4.77,
+   "rank": 3.55,
    "lang": "en",
    "teaser": "",
    "urls": [
@@ -1495,7 +2569,7 @@
    ]
   },
   {
-   "id": "s89",
+   "id": "s82",
    "headline": "Drone attacks target chemical plant and missile arsenal in Russia",
    "url": "https://www.ukrinform.net/rubric-ato/4197376-drone-attacks-target-chemical-plant-and-missile-arsenal-in-russia.html",
    "source": "Ukrinform",
@@ -1507,7 +2581,7 @@
    "first_seen": "2026-12-21T08:05:00Z",
    "desk": "politics",
    "score": 5.9,
-   "rank": 4.65,
+   "rank": 3.47,
    "lang": "en",
    "teaser": "Drones targeted an industrial zone in the Russian city of Nevinnomyssk, Stavropol Krai region, where the Nevinnomyssky Azot chemical plant is located, as well as a missile arsenal near the city of Mozdok in North Ossetia overnight.",
    "urls": [
@@ -1525,7 +2599,7 @@
    ]
   },
   {
-   "id": "s103",
+   "id": "s96",
    "headline": "Baltic Dry Index climbs to 3251 up 79 points",
    "url": "https://www.hellenicshippingnews.com/baltic-dry-index-climbs-to-3251-up-79-points/",
    "source": "Hellenic Shipping News",
@@ -1537,7 +2611,7 @@
    "first_seen": "2026-12-21T13:00:43Z",
    "desk": "markets",
    "score": 4.75,
-   "rank": 4.63,
+   "rank": 3.45,
    "lang": "en",
    "teaser": "Today, Monday, December 21 2026, the Baltic Dry Index climbed 79 points, 3251 points. Baltic Dry Index is compiled by the London-based Baltic Exchange and covers prices for transported cargo such as coal, grain and iron ore. The index is based on a daily survey of agents all…",
    "urls": [
@@ -1553,7 +2627,7 @@
    ]
   },
   {
-   "id": "s116",
+   "id": "s135",
    "headline": "Brazil’s weather: Legit soybean threat or holiday hallucination?",
    "url": "https://www.farmprogress.com/markets-and-quotes/morning-market-review",
    "source": "Farm Progress",
@@ -1565,7 +2639,7 @@
    "first_seen": "2026-12-21T13:30:04Z",
    "desk": "markets",
    "score": 4.59,
-   "rank": 4.57,
+   "rank": 3.41,
    "lang": "en",
    "teaser": "Morning Market Analysis: Soybean futures rallied more than 20 cents in overnight trading amid escalating concerns over adverse weather in key Brazilian growing regions.",
    "urls": [
@@ -1582,68 +2656,7 @@
    ]
   },
   {
-   "id": "s70",
-   "headline": "20 Defense Forces strike railway section of Kerch Bridge, disrupt rail traffic",
-   "url": "https://www.ukrinform.net/rubric-ato/4197310-20-defense-forces-strike-railway-section-of-kerch-bridge-disrupt-rail-traffic-general-staff.html",
-   "source": "Ukrinform",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-20T19:08:00Z",
-   "first_seen": "2026-12-20T19:08:00Z",
-   "desk": "blacksea",
-   "score": 9.9,
-   "rank": 4.45,
-   "lang": "en",
-   "teaser": "Ukraine’s Defense Forces have struck the railway section of the bridge across the Kerch Strait, rendering it unfit for rail traffic, the General Staff of the Ukrainian Armed Forces has reported.",
-   "urls": [
-    "https://www.ukrinform.net/rubric-ato/4197310-20-defense-forces-strike-railway-section-of-kerch-bridge-disrupt-rail-traffic-general-staff.html"
-   ],
-   "tokens": [
-    "bridge",
-    "defense",
-    "disrupt",
-    "force",
-    "kerch",
-    "rail",
-    "railway",
-    "section",
-    "strike",
-    "traffic"
-   ]
-  },
-  {
-   "id": "s86",
-   "headline": "Russian strike hits energy facility in Chernihiv region",
-   "url": "https://www.ukrinform.net/rubric-ato/4197351-russian-strike-hits-energy-facility-in-chernihiv-region.html",
-   "source": "Ukrinform",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-21T06:49:00Z",
-   "first_seen": "2026-12-21T06:49:00Z",
-   "desk": "politics",
-   "score": 5.9,
-   "rank": 4.4,
-   "lang": "en",
-   "teaser": "The Russian army attacked an electricity supply facility in the Chernihiv region, leaving approximately 124,000 consumers without electricity.",
-   "urls": [
-    "https://www.ukrinform.net/rubric-ato/4197351-russian-strike-hits-energy-facility-in-chernihiv-region.html"
-   ],
-   "tokens": [
-    "chernihiv",
-    "energy",
-    "facility",
-    "hit",
-    "region",
-    "russia",
-    "strike"
-   ]
-  },
-  {
-   "id": "s3",
+   "id": "s2",
    "headline": "China Becomes Even More Dependent on US Ethane Due to Iran War",
    "url": "https://www.bloomberg.com/news/articles/2026-12-21/china-becomes-even-more-dependent-on-us-ethane-due-to-iran-war",
    "source": "Bloomberg",
@@ -1655,7 +2668,7 @@
    "first_seen": "2026-12-21T03:58:53Z",
    "desk": "politics",
    "score": 6.6,
-   "rank": 4.35,
+   "rank": 3.25,
    "lang": "en",
    "teaser": "Chinese imports of US ethane surged this year due to war-related disruptions to Middle East shipments, leaving Beijing more dependent on Washington for supplies of the petrochemical feedstock.",
    "urls": [
@@ -1674,43 +2687,36 @@
    ]
   },
   {
-   "id": "s23",
-   "headline": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
-   "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions",
-   "source": "The Guardian",
+   "id": "s130",
+   "headline": "Libyan Firm Boasts More Oil and Gas at Al-Khair Field",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Libyan-Firm-Boasts-More-Oil-and-Gas-at-Al-Khair-Field.html",
+   "source": "OilPrice.com",
    "sources": [
-    "The Guardian",
-    "France 24"
+    "OilPrice.com"
    ],
-   "n_sources": 2,
-   "time": "2026-12-20T15:28:15Z",
-   "first_seen": "2026-12-20T06:45:19Z",
-   "desk": "blacksea",
-   "score": 10.5,
-   "rank": 4.03,
+   "n_sources": 1,
+   "time": "2026-12-21T14:00:00Z",
+   "first_seen": "2026-12-21T14:00:00Z",
+   "desk": "markets",
+   "score": 4.12,
+   "rank": 3.13,
    "lang": "en",
-   "teaser": "Series of incidents in Europe signal apparent steep escalation of Moscow’s war on Ukraine beyond the frontline Ukraine launched an attack on the Kerch bridge connecting annexed Crimea to Russia for the second time in three days on Sunday, as a series of incidents elsewhere in…",
+   "teaser": "Libya’s Sirte Oil and Gas Production and Manufacturing Company has seen promising production tests at a new development well in the Al-Khair field the Sirte basin in north-central Libya, the National Oil Corporation (NOC) said as Libya looks to boost hydrocarbon output despite…",
    "urls": [
-    "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions",
-    "https://www.france24.com/en/europe/20261220-live-ukraine-launches-new-attack-on-key-bridge-to-crimea-russia-says"
+    "https://oilprice.com/Latest-Energy-News/World-News/Libyan-Firm-Boasts-More-Oil-and-Gas-at-Al-Khair-Field.html"
    ],
    "tokens": [
-    "attack",
-    "bridge",
-    "crimea",
-    "europe",
-    "fresh",
-    "kerch",
-    "key",
-    "launche",
-    "rise",
-    "russia",
-    "tension",
-    "ukraine"
+    "boast",
+    "field",
+    "firm",
+    "gas",
+    "khair",
+    "libyan",
+    "oil"
    ]
   },
   {
-   "id": "s40",
+   "id": "s45",
    "headline": "Vietnam's Mekong Delta rice crop threatened by El Nino and energy crisis",
    "url": "https://asia.nikkei.com/spotlight/big-in-asia/vietnam-s-mekong-delta-rice-crop-threatened-by-el-nino-and-energy-crisis",
    "source": "Nikkei Asia",
@@ -1722,7 +2728,7 @@
    "first_seen": "2026-12-21T02:25:17Z",
    "desk": "markets",
    "score": 6.54,
-   "rank": 4.03,
+   "rank": 3.01,
    "lang": "en",
    "teaser": "",
    "urls": [
@@ -1753,7 +2759,7 @@
    "first_seen": "2026-12-21T06:24:40Z",
    "desk": "politics",
    "score": 5.46,
-   "rank": 4.0,
+   "rank": 2.98,
    "lang": "en",
    "teaser": "Families in India's Punjab are losing their children to drug overdoses as drones ferry heroin across Pakistan's border.",
    "urls": [
@@ -1772,7 +2778,7 @@
    ]
   },
   {
-   "id": "s77",
+   "id": "s70",
    "headline": "Partisans destroy transformer supplying electricity to Russian airborne forces base in Novorossiysk",
    "url": "https://www.ukrinform.net/rubric-ato/4197165-partisans-destroy-transformer-supplying-electricity-to-russian-airborne-forces-base-in-novorossiysk.html",
    "source": "Ukrinform",
@@ -1784,7 +2790,7 @@
    "first_seen": "2026-12-20T22:23:00Z",
    "desk": "blacksea",
    "score": 7.4,
-   "rank": 3.83,
+   "rank": 2.86,
    "lang": "en",
    "teaser": "Agents of the “ATESH” partisan movement carried out a sabotage operation in Novorossiysk, in the Krasnodar Krai of the Russian Federation, putting a distribution transformer out of action.",
    "urls": [
@@ -1804,7 +2810,7 @@
    ]
   },
   {
-   "id": "s110",
+   "id": "s126",
    "headline": "Oil Prices Rise as Houthis Target Saudi Refineries Again",
    "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rise-as-Houthis-Target-Saudi-Refineries-Again.html",
    "source": "OilPrice.com",
@@ -1816,7 +2822,7 @@
    "first_seen": "2026-12-21T05:45:00Z",
    "desk": "markets",
    "score": 5.32,
-   "rank": 3.79,
+   "rank": 2.82,
    "lang": "en",
    "teaser": "Crude oil prices started the week with gains today, following reports on Friday of fresh Houthi attacks on Saudi targets including two Saudi oil refineries, two power stations, and a natural gas plant. At the time of writing, Brent crude was trading at $90.57 per barrel, and…",
    "urls": [
@@ -1834,7 +2840,7 @@
    ]
   },
   {
-   "id": "s76",
+   "id": "s69",
    "headline": "Russian Crude Exports Surge as Gulf Shipments Collapse, Reshaping Global Trade Flows",
    "url": "https://www.hellenicshippingnews.com/russian-crude-exports-surge-as-gulf-shipments-collapse-reshaping-global-trade-flows/",
    "source": "Hellenic Shipping News",
@@ -1846,7 +2852,7 @@
    "first_seen": "2026-12-20T22:00:59Z",
    "desk": "blacksea",
    "score": 7.4,
-   "rank": 3.77,
+   "rank": 2.81,
    "lang": "en",
    "teaser": "Global seaborne crude trade contracted in 2026, as war disrupted Arabian Gulf exports, while Russian shipments climbed to five-year highs, strengthening Moscow’s position among leading suppliers. In its latest weekly report, shipbroker Banchero Costa said that “seaborne crude…",
    "urls": [
@@ -1867,7 +2873,7 @@
    ]
   },
   {
-   "id": "s112",
+   "id": "s128",
    "headline": "Canada Says New Oil Pipeline Is Critical to National Security",
    "url": "https://oilprice.com/Latest-Energy-News/World-News/Canada-Says-New-Oil-Pipeline-Is-Critical-to-National-Security.html",
    "source": "OilPrice.com",
@@ -1879,7 +2885,7 @@
    "first_seen": "2026-12-21T09:30:00Z",
    "desk": "markets",
    "score": 4.47,
-   "rank": 3.75,
+   "rank": 2.79,
    "lang": "en",
    "teaser": "Canada’s new oil pipeline could boost its energy, economy, and national security as it would help increase crude oil exports to the Asian markets and diversify Canadian shipments away from the United States, Canada’s federal Minister of Energy and Natural Resources, Tim Hodgson…",
    "urls": [
@@ -1895,7 +2901,7 @@
    ]
   },
   {
-   "id": "s79",
+   "id": "s72",
    "headline": "Oil prices rise on supply worries stoked by Middle East attacks",
    "url": "https://www.investing.com/news/commodities-news/oil-prices-rise-on-supply-worries-stoked-by-middle-east-attacks-5097399",
    "source": "Investing.com",
@@ -1907,7 +2913,7 @@
    "first_seen": "2026-12-21T01:36:36Z",
    "desk": "markets",
    "score": 6.1,
-   "rank": 3.63,
+   "rank": 2.71,
    "lang": "en",
    "teaser": "",
    "urls": [
@@ -1926,7 +2932,7 @@
    ]
   },
   {
-   "id": "s84",
+   "id": "s78",
    "headline": "Russian drone debris damages homes and cars in Poltava region",
    "url": "https://www.ukrinform.net/rubric-ato/4197346-russian-drone-debris-damages-homes-and-cars-in-poltava-region.html",
    "source": "Ukrinform",
@@ -1938,7 +2944,7 @@
    "first_seen": "2026-12-21T06:33:00Z",
    "desk": "politics",
    "score": 4.9,
-   "rank": 3.61,
+   "rank": 2.69,
    "lang": "en",
    "teaser": "A Russian drone crashed in the Poltava district, damaging residential buildings and an outbuilding.",
    "urls": [
@@ -1956,68 +2962,7 @@
    ]
   },
   {
-   "id": "s71",
-   "headline": "Ukrainian air defenses neutralize nearly 8,500 Russian attack drones in a week",
-   "url": "https://www.ukrinform.net/rubric-ato/4197311-ukrainian-air-defenses-neutralize-nearly-8500-russian-attack-drones-in-a-week-general-staff.html",
-   "source": "Ukrinform",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-20T19:25:00Z",
-   "first_seen": "2026-12-20T19:25:00Z",
-   "desk": "politics",
-   "score": 7.9,
-   "rank": 3.6,
-   "lang": "en",
-   "teaser": "Ukraine’s air defense forces neutralized nearly 8,500 Russian attack drones over the past week, the General Staff of the Ukrainian Armed Forces reported.",
-   "urls": [
-    "https://www.ukrinform.net/rubric-ato/4197311-ukrainian-air-defenses-neutralize-nearly-8500-russian-attack-drones-in-a-week-general-staff.html"
-   ],
-   "tokens": [
-    "500",
-    "air",
-    "attack",
-    "defense",
-    "drone",
-    "nearly",
-    "neutralize",
-    "russia",
-    "ukraine"
-   ]
-  },
-  {
-   "id": "s35",
-   "headline": "Ukrainian Holodomor survivor, 102, remembers losing family to famine",
-   "url": "https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-all-1573-rdf",
-   "source": "DW",
-   "sources": [
-    "DW"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-20T19:05:00Z",
-   "first_seen": "2026-12-20T19:05:00Z",
-   "desk": "food",
-   "score": 7.68,
-   "rank": 3.45,
-   "lang": "en",
-   "teaser": "It's been more than 90 years since the Holodomor in Ukraine, a famine that killed almost 4 million people. Mykhailo Rudenko, 102, can still recall the hunger and death, and how his family only just survived.",
-   "urls": [
-    "https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-all-1573-rdf"
-   ],
-   "tokens": [
-    "102",
-    "family",
-    "famine",
-    "holodomor",
-    "losing",
-    "remember",
-    "survivor",
-    "ukraine"
-   ]
-  },
-  {
-   "id": "s27",
+   "id": "s29",
    "headline": "Saudi-led coalition releases video of Houthi missile interceptions",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/saudi-led-coalition-releases-video-of-houthi-missile-interceptions?traffic_source=rss",
    "source": "Al Jazeera",
@@ -2029,7 +2974,7 @@
    "first_seen": "2026-12-21T02:25:07Z",
    "desk": "politics",
    "score": 5.32,
-   "rank": 3.28,
+   "rank": 2.44,
    "lang": "en",
    "teaser": "The Saudi-led coalition released footage it says shows the interception of a missile and a drone launched by Houthis.",
    "urls": [
@@ -2047,7 +2992,7 @@
    ]
   },
   {
-   "id": "s75",
+   "id": "s68",
    "headline": "Strait of Hormuz crisis: LNG traders expect shoulder-season demand crunch",
    "url": "https://www.hellenicshippingnews.com/strait-of-hormuz-crisis-lng-traders-expect-shoulder-season-demand-crunch/",
    "source": "Hellenic Shipping News",
@@ -2059,7 +3004,7 @@
    "first_seen": "2026-12-20T22:00:58Z",
    "desk": "blacksea",
    "score": 6.4,
-   "rank": 3.26,
+   "rank": 2.43,
    "lang": "en",
    "teaser": "Gas prices fell on Monday following the latest peace deal reported between the US and Iran, which in theory should mean the re-opening of the Strait of Hormuz to oil and gas exports. But LNG markets remain nervous on the risk that the path to peace could be derailed over the…",
    "urls": [
@@ -2079,39 +3024,6 @@
    ]
   },
   {
-   "id": "s64",
-   "headline": "Ukraine's energy sector hit by nearly 180 strikes in a week, with Dnipropetrovsk and Zaporizhzhia regions hardest hit",
-   "url": "https://www.ukrinform.net/rubric-economy/4197266-ukraines-energy-sector-hit-by-nearly-180-strikes-in-a-week-with-dnipropetrovsk-and-zaporizhzhia-regions-hardest-hit.html",
-   "source": "Ukrinform",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-20T15:58:00Z",
-   "first_seen": "2026-12-20T15:58:00Z",
-   "desk": "politics",
-   "score": 7.9,
-   "rank": 3.1,
-   "lang": "en",
-   "teaser": "In Ukraine, almost 180 strikes on energy infrastructure have been recorded this week alone, with the situation being most severe in the Dnipropetrovsk and Zaporizhzhia regions.",
-   "urls": [
-    "https://www.ukrinform.net/rubric-economy/4197266-ukraines-energy-sector-hit-by-nearly-180-strikes-in-a-week-with-dnipropetrovsk-and-zaporizhzhia-regions-hardest-hit.html"
-   ],
-   "tokens": [
-    "180",
-    "dnipropetrovsk",
-    "energy",
-    "hardest",
-    "hit",
-    "nearly",
-    "region",
-    "sector",
-    "strike",
-    "ukraine",
-    "zaporizhzhia"
-   ]
-  },
-  {
    "id": "s13",
    "headline": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
    "url": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
@@ -2124,7 +3036,7 @@
    "first_seen": "2026-12-21T00:12:22Z",
    "desk": "politics",
    "score": 5.46,
-   "rank": 3.06,
+   "rank": 2.28,
    "lang": "en",
    "teaser": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
    "urls": [
@@ -2143,37 +3055,7 @@
    ]
   },
   {
-   "id": "s62",
-   "headline": "Russian attack on Odesa region damages children's sanatorium and shop",
-   "url": "https://www.ukrinform.net/rubric-ato/4197249-russian-attack-on-odesa-region-damages-childrens-sanatorium-and-shop.html",
-   "source": "Ukrinform",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-20T13:59:00Z",
-   "first_seen": "2026-12-20T13:59:00Z",
-   "desk": "blacksea",
-   "score": 8.4,
-   "rank": 3.02,
-   "lang": "en",
-   "teaser": "Russian invaders have attacked the south of the Odesa region, damaging a children’s sanatorium and a shop.",
-   "urls": [
-    "https://www.ukrinform.net/rubric-ato/4197249-russian-attack-on-odesa-region-damages-childrens-sanatorium-and-shop.html"
-   ],
-   "tokens": [
-    "attack",
-    "children",
-    "damage",
-    "odesa",
-    "region",
-    "russia",
-    "sanatorium",
-    "shop"
-   ]
-  },
-  {
-   "id": "s74",
+   "id": "s67",
    "headline": "EU ‘Loopholes’ Feed Russia’s Oil Trade",
    "url": "https://www.hellenicshippingnews.com/eu-loopholes-feed-russias-oil-trade/",
    "source": "Hellenic Shipping News",
@@ -2185,7 +3067,7 @@
    "first_seen": "2026-12-20T22:00:54Z",
    "desk": "politics",
    "score": 5.9,
-   "rank": 3.01,
+   "rank": 2.24,
    "lang": "en",
    "teaser": "Two years of EU and UK sanctions have not cut Europe out of Russia’s oil supply chain. European shipowners are still selling tankers into the shadow fleet, European gasoline is likely reaching Russia through a third country, and EU-owned tankers continue to carry Russian oil…",
    "urls": [
@@ -2201,69 +3083,7 @@
    ]
   },
   {
-   "id": "s37",
-   "headline": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
-   "url": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
-   "source": "NPR",
-   "sources": [
-    "NPR"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-20T14:12:40Z",
-   "first_seen": "2026-12-20T14:12:40Z",
-   "desk": "politics",
-   "score": 8.04,
-   "rank": 2.92,
-   "lang": "en",
-   "teaser": "Leo made the comments at the close of his weekly Sunday noon blessing, his last before he presides over the Vatican's festive Christmas celebrations at the end of the week.",
-   "urls": [
-    "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine"
-   ],
-   "tokens": [
-    "ceasefire",
-    "christma",
-    "cuba",
-    "initiative",
-    "pope",
-    "prisoner",
-    "release",
-    "ukraine",
-    "welcome"
-   ]
-  },
-  {
-   "id": "s67",
-   "headline": "Le Pen pledges to maintain arms supplies to Ukraine if elected President of France",
-   "url": "https://www.ukrinform.net/rubric-polytics/4197300-le-pen-pledges-to-maintain-arms-supplies-to-ukraine-if-elected-president-of-france.html",
-   "source": "Ukrinform",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-20T17:37:00Z",
-   "first_seen": "2026-12-20T17:37:00Z",
-   "desk": "politics",
-   "score": 6.9,
-   "rank": 2.91,
-   "lang": "en",
-   "teaser": "Marine Le Pen, the far-right National Rally's presidential candidate, has said she would continue supplying weapons to Ukraine, providing humanitarian aid, and training Ukrainian troops if elected.",
-   "urls": [
-    "https://www.ukrinform.net/rubric-polytics/4197300-le-pen-pledges-to-maintain-arms-supplies-to-ukraine-if-elected-president-of-france.html"
-   ],
-   "tokens": [
-    "arm",
-    "elected",
-    "france",
-    "maintain",
-    "pen",
-    "pledge",
-    "president",
-    "supplie",
-    "ukraine"
-   ]
-  },
-  {
-   "id": "s2",
+   "id": "s1",
    "headline": "Latest Oil Market News and Analysis for Dec. 21",
    "url": "https://www.bloomberg.com/news/articles/2026-12-20/latest-oil-market-news-and-analysis-for-dec-21",
    "source": "Bloomberg",
@@ -2275,7 +3095,7 @@
    "first_seen": "2026-12-20T23:05:12Z",
    "desk": "blacksea",
    "score": 5.35,
-   "rank": 2.86,
+   "rank": 2.13,
    "lang": "en",
    "teaser": "Oil rose as Iran intensified attacks on shipping in the Middle East and Tehran-backed Houthi rebels targeted a Saudi Arabian port.",
    "urls": [
@@ -2289,92 +3109,7 @@
    ]
   },
   {
-   "id": "s65",
-   "headline": "Zelensky says Russia lost more than 26,000 troops in first half of December",
-   "url": "https://www.ukrinform.net/rubric-ato/4197272-zelensky-says-russia-lost-more-than-26000-troops-in-first-half-of-december.html",
-   "source": "Ukrinform",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-20T16:29:00Z",
-   "first_seen": "2026-12-20T16:29:00Z",
-   "desk": "politics",
-   "score": 6.9,
-   "rank": 2.77,
-   "lang": "en",
-   "teaser": "During the first half of December, Defence Forces units on the front line recorded over 26,000 strikes against the occupiers.",
-   "urls": [
-    "https://www.ukrinform.net/rubric-ato/4197272-zelensky-says-russia-lost-more-than-26000-troops-in-first-half-of-december.html"
-   ],
-   "tokens": [
-    "000",
-    "december",
-    "half",
-    "lost",
-    "russia",
-    "troop",
-    "zelensky"
-   ]
-  },
-  {
-   "id": "s72",
-   "headline": "Injury toll from Russian attacks on Zaporizhzhia rises by four",
-   "url": "https://www.ukrinform.net/rubric-ato/4197316-injury-toll-from-russian-attacks-on-zaporizhzhia-rises-by-four.html",
-   "source": "Ukrinform",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-20T20:06:00Z",
-   "first_seen": "2026-12-20T20:06:00Z",
-   "desk": "politics",
-   "score": 5.9,
-   "rank": 2.77,
-   "lang": "en",
-   "teaser": "Four more people have been injured in Russian attacks on Zaporizhzhia, local authorities reported.",
-   "urls": [
-    "https://www.ukrinform.net/rubric-ato/4197316-injury-toll-from-russian-attacks-on-zaporizhzhia-rises-by-four.html"
-   ],
-   "tokens": [
-    "attack",
-    "four",
-    "injury",
-    "rise",
-    "russia",
-    "toll",
-    "zaporizhzhia"
-   ]
-  },
-  {
-   "id": "s25",
-   "headline": "Who is Iran’s new oil minister, Hamid Bovard?",
-   "url": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
-   "source": "Al Jazeera",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-20T20:19:08Z",
-   "first_seen": "2026-12-20T20:19:08Z",
-   "desk": "politics",
-   "score": 5.82,
-   "rank": 2.76,
-   "lang": "en",
-   "teaser": "Iran's parliament approves Hamid Bovard as oil minister amid mounting US sanctions and energy pressures.",
-   "urls": [
-    "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss"
-   ],
-   "tokens": [
-    "bovard",
-    "hamid",
-    "iran",
-    "minister",
-    "oil"
-   ]
-  },
-  {
-   "id": "s109",
+   "id": "s125",
    "headline": "Oil Exports through Hormuz Have Rebounded, At A Cost",
    "url": "https://oilprice.com/Energy/Crude-Oil/Oil-Exports-through-Hormuz-Have-Rebounded-At-A-Cost.html",
    "source": "OilPrice.com",
@@ -2386,7 +3121,7 @@
    "first_seen": "2026-12-21T00:00:00Z",
    "desk": "blacksea",
    "score": 4.87,
-   "rank": 2.7,
+   "rank": 2.02,
    "lang": "en",
    "teaser": "Middle East oil exporters have shown remarkable flexibility and inventiveness in pushing their crude cargoes out of the Strait of Hormuz ten months after the mother of all shocks hit the market. Thanks to shuttle-shipping and ship-to-ship (STS) transfers in the Gulf of Oman…",
    "urls": [
@@ -2402,65 +3137,7 @@
    ]
   },
   {
-   "id": "s22",
-   "headline": "Trump’s Iran dilemma: Is ‘no war, no peace’ working?",
-   "url": "https://www.aljazeera.com/video/the-bottom-line/2026/12/20/trumps-iran-dilemma-is-no-war-no-peace-working?traffic_source=rss",
-   "source": "Al Jazeera",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-20T15:16:10Z",
-   "first_seen": "2026-12-20T15:16:10Z",
-   "desk": "politics",
-   "score": 7.07,
-   "rank": 2.69,
-   "lang": "en",
-   "teaser": "Analyst Vali Nasr argues that Trump cannot sign a deal with Iran because it would be 'politically costly' at home.",
-   "urls": [
-    "https://www.aljazeera.com/video/the-bottom-line/2026/12/20/trumps-iran-dilemma-is-no-war-no-peace-working?traffic_source=rss"
-   ],
-   "tokens": [
-    "dilemma",
-    "iran",
-    "peace",
-    "trump",
-    "war",
-    "working"
-   ]
-  },
-  {
-   "id": "s34",
-   "headline": "Drone strikes kill dozens in Sudan displacement camp, UN says",
-   "url": "https://www.france24.com/en/africa/20261220-drone-strikes-kill-dozens-in-sudan-displacement-camp-un-says",
-   "source": "France 24",
-   "sources": [
-    "France 24"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-20T17:53:47Z",
-   "first_seen": "2026-12-20T17:53:47Z",
-   "desk": "politics",
-   "score": 6.18,
-   "rank": 2.63,
-   "lang": "en",
-   "teaser": "Drone strikes on a displacement camp near the Sudanese city of Nyala reportedly killed dozens of people, including several children, the United Nations said on Sunday. Nyala, the capital of Sudan's South Darfur state, is controlled by the paramilitary Rapid Support Forces (RSF)…",
-   "urls": [
-    "https://www.france24.com/en/africa/20261220-drone-strikes-kill-dozens-in-sudan-displacement-camp-un-says"
-   ],
-   "tokens": [
-    "camp",
-    "displacement",
-    "dozen",
-    "drone",
-    "kill",
-    "strike",
-    "sudan",
-    "un"
-   ]
-  },
-  {
-   "id": "s108",
+   "id": "s124",
    "headline": "How the Hormuz Crisis Is Redrawing India’s Energy Map",
    "url": "https://oilprice.com/Energy/Energy-General/How-the-Hormuz-Crisis-Is-Redrawing-Indias-Energy-Map.html",
    "source": "OilPrice.com",
@@ -2472,7 +3149,7 @@
    "first_seen": "2026-12-20T22:00:00Z",
    "desk": "blacksea",
    "score": 5.12,
-   "rank": 2.61,
+   "rank": 1.94,
    "lang": "en",
    "teaser": "India, known for its strong refining industry, has long depended on imports from the Middle East for most of its liquefied natural gas (LNG). However, the war in Iran and the broader Middle East conflict have led India to rapidly diversify its energy imports over the last year.…",
    "urls": [
@@ -2488,111 +3165,7 @@
    ]
   },
   {
-   "id": "s69",
-   "headline": "Russian forces attack Nikopol district nearly 20 times in one day",
-   "url": "https://www.ukrinform.net/rubric-ato/4197303-russian-forces-attack-nikopol-district-nearly-20-times-in-one-day.html",
-   "source": "Ukrinform",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-20T17:58:00Z",
-   "first_seen": "2026-12-20T17:58:00Z",
-   "desk": "politics",
-   "score": 5.9,
-   "rank": 2.52,
-   "lang": "en",
-   "teaser": "Russian forces launched nearly 20 attacks on Nikopol district in Ukraine’s Dnipropetrovsk region on Sunday, December 20, using FPV drones and artillery, local authorities reported.",
-   "urls": [
-    "https://www.ukrinform.net/rubric-ato/4197303-russian-forces-attack-nikopol-district-nearly-20-times-in-one-day.html"
-   ],
-   "tokens": [
-    "attack",
-    "district",
-    "force",
-    "nearly",
-    "nikopol",
-    "one",
-    "russia",
-    "time"
-   ]
-  },
-  {
-   "id": "s68",
-   "headline": "No signs of Russian offensive toward Zaporizhzhia despite intensified attacks",
-   "url": "https://www.ukrinform.net/rubric-ato/4197302-no-signs-of-russian-offensive-toward-zaporizhzhia-despite-intensified-attacks-regional-governor.html",
-   "source": "Ukrinform",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-20T17:48:00Z",
-   "first_seen": "2026-12-20T17:48:00Z",
-   "desk": "politics",
-   "score": 5.9,
-   "rank": 2.5,
-   "lang": "en",
-   "teaser": "Despite intensified Russian attacks on Zaporizhzhia this week, there are currently no indications that Russian forces are preparing an offensive toward the regional capital.",
-   "urls": [
-    "https://www.ukrinform.net/rubric-ato/4197302-no-signs-of-russian-offensive-toward-zaporizhzhia-despite-intensified-attacks-regional-governor.html"
-   ],
-   "tokens": [
-    "attack",
-    "despite",
-    "intensified",
-    "offensive",
-    "russia",
-    "sign",
-    "toward",
-    "zaporizhzhia"
-   ]
-  },
-  {
-   "id": "s47",
-   "headline": "Russian attacks on Zaporizhzhia kill five, injure nine in one day",
-   "url": "https://www.ukrinform.net/rubric-ato/4197295-russian-attacks-on-zaporizhzhia-kill-five-injure-nine-in-one-day.html",
-   "source": "Ukrinform",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-20T17:05:00Z",
-   "first_seen": "2026-12-20T06:05:00Z",
-   "desk": "politics",
-   "score": 5.9,
-   "rank": 2.43,
-   "lang": "en",
-   "teaser": "Russian strikes on Zaporizhzhia on December 20 killed five people and injured at least nine others, local authorities reported.",
-   "urls": [
-    "https://www.ukrinform.net/rubric-ato/4197135-russian-attacks-on-zaporizhzhia-kill-three-and-injure-21.html",
-    "https://www.ukrinform.net/rubric-ato/4197231-20yearold-man-injured-in-fresh-russian-attack-on-zaporizhzhia.html",
-    "https://www.ukrinform.net/rubric-ato/4197251-russian-attack-on-zaporizhzhia-kills-two-and-injures-three-damaging-shopping-centres-cars-and-house.html",
-    "https://www.ukrinform.net/rubric-ato/4197283-russian-shelling-kills-five-and-injures-nine-in-zaporizhzhia-in-one-day.html",
-    "https://www.ukrinform.net/rubric-ato/4197295-russian-attacks-on-zaporizhzhia-kill-five-injure-nine-in-one-day.html"
-   ],
-   "tokens": [
-    "attack",
-    "car",
-    "centre",
-    "damage",
-    "damaging",
-    "five",
-    "home",
-    "house",
-    "injure",
-    "kill",
-    "nine",
-    "one",
-    "russia",
-    "shelling",
-    "shopping",
-    "three",
-    "two",
-    "zaporizhzhia"
-   ]
-  },
-  {
-   "id": "s39",
+   "id": "s44",
    "headline": "Hunger and child malnutrition worsening in Haiti, aid worker warns",
    "url": "https://www.npr.org/2026/12/20/nx-s1-6040029/hunger-and-child-malnutrition-worsening-in-haiti-aid-worker-warns",
    "source": "NPR",
@@ -2604,7 +3177,7 @@
    "first_seen": "2026-12-20T22:28:46Z",
    "desk": "food",
    "score": 4.54,
-   "rank": 2.36,
+   "rank": 1.76,
    "lang": "en",
    "teaser": "NPR's Felix Contreras speaks with Allie Pasieka, deputy director of programs in Haiti for the International Rescue Committee, who details the difficulty of delivering aid amid rampant gang violence.",
    "urls": [
@@ -2619,125 +3192,6 @@
     "warn",
     "worker",
     "worsening"
-   ]
-  },
-  {
-   "id": "s63",
-   "headline": "Two Oil Tankers Struck By Drone At Iraq’s Basra Ports",
-   "url": "https://gcaptain.com/two-oil-tankers-struck-by-drone-at-iraqs-basra-ports/",
-   "source": "gCaptain",
-   "sources": [
-    "gCaptain"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-20T15:13:55Z",
-   "first_seen": "2026-12-20T15:13:55Z",
-   "desk": "blacksea",
-   "score": 5.9,
-   "rank": 2.24,
-   "lang": "en",
-   "teaser": "Dec 20 (Reuters) – Two oil tankers were struck by a drone in the ship-to-ship loading area at Iraq’s Basra ports, security and port sources said on Sunday. An unidentified drone hit the SHT2, a Marshall Islands-flagged...",
-   "urls": [
-    "https://gcaptain.com/two-oil-tankers-struck-by-drone-at-iraqs-basra-ports/"
-   ],
-   "tokens": [
-    "basra",
-    "drone",
-    "iraq",
-    "oil",
-    "port",
-    "struck",
-    "tanker",
-    "two"
-   ]
-  },
-  {
-   "id": "s107",
-   "headline": "Pakistan’s Solar Boom Is Shielding It From the Hormuz Crisis",
-   "url": "https://oilprice.com/Alternative-Energy/Solar-Energy/Pakistans-Solar-Boom-Is-Shielding-It-From-the-Hormuz-Crisis.html",
-   "source": "OilPrice.com",
-   "sources": [
-    "OilPrice.com"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-20T16:00:00Z",
-   "first_seen": "2026-12-20T16:00:00Z",
-   "desk": "blacksea",
-   "score": 5.12,
-   "rank": 2.01,
-   "lang": "en",
-   "teaser": "Pakistan is pursuing a national energy security strategy through greater diversification to reduce its heavy reliance on fuel imports and bolster national security. After almost a year of energy trade restrictions following the U.S.-Israeli attack on Iran in February and…",
-   "urls": [
-    "https://oilprice.com/Alternative-Energy/Solar-Energy/Pakistans-Solar-Boom-Is-Shielding-It-From-the-Hormuz-Crisis.html"
-   ],
-   "tokens": [
-    "boom",
-    "crisi",
-    "hormuz",
-    "pakistan",
-    "shielding",
-    "solar"
-   ]
-  },
-  {
-   "id": "s38",
-   "headline": "'Time running out' as China bends Taiwan Strait status quo: think tank",
-   "url": "https://asia.nikkei.com/politics/international-relations/taiwan-tensions/time-running-out-as-china-bends-taiwan-strait-status-quo-think-tank",
-   "source": "Nikkei Asia",
-   "sources": [
-    "Nikkei Asia"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-20T16:15:39Z",
-   "first_seen": "2026-12-20T16:15:39Z",
-   "desk": "blacksea",
-   "score": 4.54,
-   "rank": 1.8,
-   "lang": "en",
-   "teaser": "",
-   "urls": [
-    "https://asia.nikkei.com/politics/international-relations/taiwan-tensions/time-running-out-as-china-bends-taiwan-strait-status-quo-think-tank"
-   ],
-   "tokens": [
-    "bend",
-    "china",
-    "quo",
-    "running",
-    "statu",
-    "strait",
-    "taiwan",
-    "tank",
-    "think",
-    "time"
-   ]
-  },
-  {
-   "id": "s66",
-   "headline": "Why have the Houthis turned their weapons towards Saudi power plants?",
-   "url": "https://www.thenationalnews.com/business/energy/2026/12/20/why-have-the-houthis-turned-their-weapons-towards-saudi-power-plants/",
-   "source": "The National",
-   "sources": [
-    "The National"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-20T16:34:27Z",
-   "first_seen": "2026-12-20T16:34:27Z",
-   "desk": "blacksea",
-   "score": 4.4,
-   "rank": 1.77,
-   "lang": "en",
-   "teaser": "",
-   "urls": [
-    "https://www.thenationalnews.com/business/energy/2026/12/20/why-have-the-houthis-turned-their-weapons-towards-saudi-power-plants/"
-   ],
-   "tokens": [
-    "houthi",
-    "plant",
-    "power",
-    "saudi",
-    "toward",
-    "turned",
-    "weapon"
    ]
   }
  ],
