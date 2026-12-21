@@ -7,7 +7,7 @@ A transparent heuristic, not a forecast model. Each part is scaled 0-100:
   imports - grain import dependence (wheat + corn + rice)        (100% of use -> 100)
 Missing parts are skipped and the weights re-normalised, but a thin score is capped:
   - "Severe" (70+) needs three parts, or an IPC analysis showing 30%+ in crisis
-  - a score built on one non-hunger part stays below "Elevated"
+  - one non-hunger part alone is not enough to score: the country shows "No data"
 Every score carries a confidence label (High / Medium / Low) based on what it rests on.
 
 The tender signal is separate and backtested: see classify() and radar/backtest.py.
@@ -83,9 +83,12 @@ def risk(c):
     share = (c.get("ipc") or {}).get("share_phase3plus") or 0
     if len(comp) < 3 and share < 0.30:
         score = min(score, 69)
-    if len(comp) == 1 and "hunger" not in comp:
-        score = min(score, 44)
     parts = {k: round(v) for k, v in comp.items()}
+    if len(comp) == 1 and "hunger" not in comp:
+        # one non-hunger part (a currency alone, say) says too little about food risk to score
+        parts["coverage"] = "1/4"
+        parts["confidence"] = "Low"
+        return None, parts
     parts["coverage"] = f"{len(comp)}/4"
     parts["confidence"] = confidence(comp)
     return round(score), parts

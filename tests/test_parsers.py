@@ -68,7 +68,7 @@ def test_thin_scores_are_capped():
     s, parts = score.risk(supply_only)
     assert s == 69 and score.band(s) == "Elevated" and parts["confidence"] == "Low"
     fx_only = {"fx_change_30d": 0.2}
-    assert score.risk(fx_only)[0] == 44
+    assert score.risk(fx_only)[0] is None  # one non-hunger part is not enough to score
     deep_crisis = {"ipc": {"share_phase3plus": 0.5}}                   # IPC alone can be Severe
     assert score.risk(deep_crisis)[0] == 100
     mild = {"ipc": {"share_phase3plus": 0.2}, "fx_change_30d": 0.2}

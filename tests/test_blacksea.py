@@ -206,3 +206,11 @@ def test_no_signal_group_flagged():
     rows += [{"portid": "port3", "date": (END - timedelta(days=i)).isoformat(), "portcalls": 5 if i > 300 else 0} for i in range(400)]
     g = {x["key"]: x for x in pw.build(pw.black_sea_ports(PORTS_DB), rows, [], [])["groups"]}
     assert g["ua_sea"]["no_signal"] and not g["ru"]["no_signal"] and g["ru"]["fading"]
+
+
+def test_port_with_other_ships_but_no_grain_ships_is_missing_data():
+    # the Danube case: tugs and tankers are tracked, grain ships never are, so zero grain calls means no signal
+    rows = [{"portid": "port1", "date": (END - timedelta(days=i)).isoformat(), "portcalls": 1, "portcalls_dry_bulk": 0}
+            for i in range(400)]
+    g = {x["key"]: x for x in pw.build(pw.black_sea_ports(PORTS_DB), rows, [], [])["groups"]}
+    assert g["ua_sea"]["no_signal"]

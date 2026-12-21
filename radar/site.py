@@ -290,10 +290,12 @@ def now_strip(snap, ed, depth=0):
         cls = STATUS_CLASS.get(bs.get("level"), "limited")
         parts.append(f'<a href="{p}blacksea.html"><span class="lab">Black Sea</span><span class="pill s-{cls}">{e(bs.get("status", ""))}</span></a>')
         ua = bs.get("ukraine") or {}
-        lm = ua.get("last_month") or {}
         if ua.get("ratio") is not None:
-            when = f'in {lm["month"][:3]}' if ua.get("ratio_basis") == "last month" and lm.get("month") else f'to {_short(ua.get("date"))}'
-            parts.append(f'<a href="{p}blacksea.html"><span class="lab">Ukraine shipped {when}</span><b>{round(ua["ratio"] * 100)}% of last year</b></a>')
+            if ua.get("ratio_basis") == "week" and ua.get("pace_days"):
+                lab, val = f"Ukraine's pace, last {ua['pace_days'] // 7} weeks", f"{round(ua['ratio'] * 100)}% of last year's"
+            else:
+                lab, val = f"Ukraine shipped, to {_short(ua.get('date'))}", f"{round(ua['ratio'] * 100)}% of last year"
+            parts.append(f'<a href="{p}blacksea.html"><span class="lab">{e(lab)}</span><b>{e(val)}</b></a>')
     for cid, label in (("hormuz", "Hormuz"), ("suez_red_sea", "Red Sea")):
         c = cor.get(cid)
         if c:
@@ -506,9 +508,10 @@ def _chain(snap):
                       f"${wheat[-1]['value']:.0f} a tonne, {'up' if ch > 0 else 'down'} {abs(ch) * 100:.0f}% on the month", ch > 0.03))
     fao = snap.get("fao_index") or []
     if len(fao) >= 2 and fao[-1].get("cereals"):
-        ch = fao[-1]["cereals"] / fao[-2]["cereals"] - 1
+        pts = round(fao[-1]["cereals"] - fao[-2]["cereals"], 1)
         steps.append(("Mills buy, and bread and flour prices follow months later", _month(fao[-1]["month"]),
-                      f"UN cereal price index {fao[-1]['cereals']:.1f}, {'up' if ch > 0 else 'down'} {abs(ch) * 100:.1f}% on the month", ch > 0.02))
+                      f"UN cereal price index {fao[-1]['cereals']:.1f}, {'up' if pts > 0 else 'down'} {abs(pts):.1f} points on the month",
+                      pts / fao[-2]["cereals"] > 0.02))
     items = "".join(f'<li><div class="n"><b class="{"hot" if hot else ""}">{i}</b><i></i></div><div class="t"><p class="st">{e(st)}</p>'
                     f'<p class="nw{" hot" if hot else ""}"><b>{e(when)}:</b> {e(now[:1].upper() + now[1:])}</p></div></li>'
                     for i, (st, when, now, hot) in enumerate(steps, 1))
@@ -969,8 +972,8 @@ def build_prices(snap, ed):
             vals = [x.get(k) for x in fao[-12:]]
             if vals[-1] is None or vals[-2] is None:
                 continue
-            ch = vals[-1] / vals[-2] - 1
-            rows.append(f'<li><span class="nm">{name}<small>{vals[-1]:.1f}, {_pct(ch, 1)} in {_month(fao[-1]["month"])}</small></span>'
+            pts = round(vals[-1] - vals[-2], 1)
+            rows.append(f'<li><span class="nm">{name}<small>{vals[-1]:.1f}, {"up" if pts > 0 else "down"} {abs(pts):.1f} points in {_month(fao[-1]["month"])}</small></span>'
                         f'<span style="flex:0 0 120px">{_spark(vals, w=120, h=34, label=name)}</span></li>')
         cards.append('<section class="panel"><h2 style="font-size:19px;font-weight:800">UN food price index</h2>'
                      '<p class="muted" style="margin:2px 0 8px;font-size:13.5px">FAO, 2014 to 2016 = 100. Last 12 months.</p>'
@@ -999,7 +1002,7 @@ def build_countries(snap, ed):
                      f'<a class="nm" href="c/{e(c["iso3"])}.html">{e(c["name"])}</a>{pill}<span class="sc">{c.get("risk") if c.get("risk") is not None else "—"}</span></li>')
     body = f"""
 <h1>Countries</h1>
-<p class="lede">{len(cs)} countries that buy grain abroad, scored every morning for food risk out of 100. Open one for its grain, currency, hunger data and news.</p>
+<p class="lede">{len(cs)} countries, scored every morning for food risk out of 100. Most buy grain abroad; the big sellers are listed for comparison. Open one for its grain, currency, hunger data and news.</p>
 <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:20px">
   <label class="search" style="flex:1 1 260px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="q" type="search" placeholder="Find a country" aria-label="Find a country"></label>
   <div class="seg" role="group" aria-label="Order"><button type="button" data-s="az" aria-pressed="true">A to Z</button><button type="button" data-s="risk" aria-pressed="false">Highest risk</button></div>

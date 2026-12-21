@@ -21,7 +21,16 @@ def build(snap, out=ROOT, history=None):
     shutil.copy(TPL / "style.css", site / "style.css")
 
     from radar import site as reader
-    traders = (TPL / "dashboard.html").read_text().replace("__DATA__", _embed(snap))
+    view = snap
+    try:  # the trader page's Black Sea headlines come from the news desk, which runs every 3 hours
+        ed, _ = reader.load_news()
+        bsn = [s for s in reader.ordered_stories(ed, reader._desk_names()) if reader.is_black_sea(s)][:8]
+        if bsn and snap.get("black_sea"):
+            view = {**snap, "black_sea": {**snap["black_sea"], "news": [
+                {"title": s["head"], "url": s["url"], "source": s["src"], "date": s["time"][:10]} for s in bsn]}}
+    except Exception as err:
+        print(f"trader headlines from the news desk not used: {err}")
+    traders = (TPL / "dashboard.html").read_text().replace("__DATA__", _embed(view))
     traders = traders.replace("<title>", "<title>For traders: ", 1)
     (site / "traders.html").write_text(reader.retrofit(traders, "traders"))
     (site / "data.json").write_text(json.dumps(snap, indent=2, default=str))

@@ -1,4 +1,4 @@
-"""NOAA Oceanic Nino Index (ONI). El Nino when anomaly >= +0.5, strong when >= +1.5."""
+"""NOAA Oceanic Nino Index (ONI). El Nino when anomaly >= +0.5, strong when >= +1.5, very strong when >= +2.0."""
 URL = "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt"
 
 
@@ -20,6 +20,6 @@ def fetch(sess):
     rows = parse(r.text)
     last = rows[-1]
     a = last["anom"]
-    phase = ("Strong El Nino" if a >= 1.5 else "El Nino" if a >= 0.5
+    phase = ("Very strong El Nino" if a >= 2.0 else "Strong El Nino" if a >= 1.5 else "El Nino" if a >= 0.5
              else "La Nina" if a <= -0.5 else "Neutral")
     return {"latest": last, "phase": phase, "recent": rows[-12:]}
