@@ -62,31 +62,6 @@
    "weight": 21.54
   },
   {
-   "id": "s10",
-   "headline": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
-   "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "desk": "blacksea",
-   "ai_headline": null,
-   "what": null,
-   "why": null,
-   "time": "2026-12-18T10:55:10Z",
-   "sources": [
-    "BBC",
-    "Al Jazeera",
-    "France 24",
-    "Ukrinform",
-    "Bloomberg"
-   ],
-   "n_sources": 5,
-   "days": [
-    "2026-12-18",
-    "2026-12-20",
-    "2026-12-21"
-   ],
-   "weight": 19.86
-  },
-  {
    "id": "s31",
    "headline": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
    "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
@@ -114,27 +89,29 @@
    "weight": 19.6
   },
   {
-   "id": "s20",
-   "headline": "Russian strike kills a child in Ukraine’s Zaporizhzhia",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/russian-strike-kills-a-child-in-ukraines-zaporizhzhia?traffic_source=rss",
-   "source": "Al Jazeera",
-   "desk": "politics",
+   "id": "s4",
+   "headline": "Russia Says Ukraine Attacks Crimean Bridge Before Ceasefire",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-18/ukraine-hits-russian-bridge-to-occupied-crimea-before-ceasefire",
+   "source": "Bloomberg",
+   "desk": "blacksea",
    "ai_headline": null,
    "what": null,
    "why": null,
-   "time": "2026-12-19T19:15:00Z",
+   "time": "2026-12-18T08:50:33Z",
    "sources": [
-    "Al Jazeera",
-    "Ukrinform"
+    "Bloomberg",
+    "Politico Europe",
+    "gdnonline.com",
+    "Al Jazeera"
    ],
-   "n_sources": 2,
+   "n_sources": 4,
    "days": [
-    "2026-12-16",
+    "2026-12-18",
     "2026-12-19",
     "2026-12-20",
     "2026-12-21"
    ],
-   "weight": 17.72
+   "weight": 18.78
   },
   {
    "id": "s13",
@@ -158,6 +135,28 @@
     "2026-12-16"
    ],
    "weight": 16.28
+  },
+  {
+   "id": "s20",
+   "headline": "Russian strike kills a child in Ukraine’s Zaporizhzhia",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/russian-strike-kills-a-child-in-ukraines-zaporizhzhia?traffic_source=rss",
+   "source": "Al Jazeera",
+   "desk": "politics",
+   "ai_headline": null,
+   "what": null,
+   "why": null,
+   "time": "2026-12-19T19:15:00Z",
+   "sources": [
+    "Al Jazeera",
+    "Ukrinform"
+   ],
+   "n_sources": 2,
+   "days": [
+    "2026-12-16",
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "weight": 15.72
   },
   {
    "id": "s154",
@@ -198,7 +197,7 @@
    "weight": 9.69
   },
   {
-   "id": "s30",
+   "id": "s36",
    "headline": "Ukrainian Holodomor survivor, 102, remembers losing family to famine",
    "url": "https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
@@ -262,7 +261,26 @@
     "weight": 9.19
    },
    {
-    "id": "s35",
+    "id": "s5",
+    "headline": "Rice Futures Surge to Highest Since 2008 in Fresh Inflation Risk",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-21/rice-futures-surge-to-highest-since-2008-in-fresh-inflation-risk",
+    "source": "Bloomberg",
+    "desk": "markets",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-21T07:32:07Z",
+    "sources": [
+     "Bloomberg"
+    ],
+    "n_sources": 1,
+    "days": [
+     "2026-12-21"
+    ],
+    "weight": 9.1
+   },
+   {
+    "id": "s42",
     "headline": "Vietnam's Mekong Delta rice crop threatened by El Nino and energy crisis",
     "url": "https://asia.nikkei.com/spotlight/big-in-asia/vietnam-s-mekong-delta-rice-crop-threatened-by-el-nino-and-energy-crisis",
     "source": "Nikkei Asia",
@@ -299,76 +317,32 @@
      "2026-12-15"
     ],
     "weight": 8.1
-   },
-   {
-    "id": "s95",
-    "headline": "Canada-India deal, record beef demand, & a farmer check-in",
-    "url": "https://www.realagriculture.com/2026/12/canada-india-deal-record-beef-demand-a-farmer-check-in-realag-on-the-weekend-dec-19-20-26/",
-    "source": "RealAgriculture",
-    "desk": "markets",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-20T01:01:32Z",
-    "sources": [
-     "RealAgriculture"
-    ],
-    "n_sources": 1,
-    "days": [
-     "2026-12-20"
-    ],
-    "weight": 7.76
    }
   ],
   "blacksea": [
    {
-    "id": "s4",
-    "headline": "Russia Says Ukraine Attacks Crimean Bridge Before Ceasefire",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-18/ukraine-hits-russian-bridge-to-occupied-crimea-before-ceasefire",
-    "source": "Bloomberg",
-    "desk": "blacksea",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-18T08:50:33Z",
-    "sources": [
-     "Bloomberg",
-     "Politico Europe",
-     "gdnonline.com",
-     "Al Jazeera"
-    ],
-    "n_sources": 4,
-    "days": [
-     "2026-12-18",
-     "2026-12-19",
-     "2026-12-20",
-     "2026-12-21"
-    ],
-    "weight": 18.78
-   },
-   {
-    "id": "s5",
-    "headline": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-    "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+    "id": "s10",
+    "headline": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+    "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
     "source": "BBC",
     "desk": "blacksea",
     "ai_headline": null,
     "what": null,
     "why": null,
-    "time": "2026-12-20T23:58:00Z",
+    "time": "2026-12-18T10:55:10Z",
     "sources": [
      "BBC",
-     "DW",
-     "Sky News",
-     "Interfax-Ukraine"
+     "Al Jazeera",
+     "France 24",
+     "Ukrinform",
+     "Bloomberg"
     ],
-    "n_sources": 4,
+    "n_sources": 5,
     "days": [
      "2026-12-18",
-     "2026-12-20",
-     "2026-12-21"
+     "2026-12-20"
     ],
-    "weight": 17.18
+    "weight": 17.86
    },
    {
     "id": "s19",
@@ -413,6 +387,26 @@
      "2026-12-18"
     ],
     "weight": 15.65
+   },
+   {
+    "id": "s23",
+    "headline": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
+    "url": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss",
+    "source": "Al Jazeera",
+    "desk": "blacksea",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-20T16:46:28Z",
+    "sources": [
+     "Al Jazeera"
+    ],
+    "n_sources": 1,
+    "days": [
+     "2026-12-20",
+     "2026-12-21"
+    ],
+    "weight": 15.32
    }
   ],
   "politics": [
