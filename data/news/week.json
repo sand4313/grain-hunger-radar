@@ -27,10 +27,9 @@
    "days": [
     "2026-12-18",
     "2026-12-19",
-    "2026-12-20",
-    "2026-12-21"
+    "2026-12-20"
    ],
-   "weight": 27.72
+   "weight": 25.72
   },
   {
    "id": "s1",
@@ -89,29 +88,29 @@
    "weight": 19.6
   },
   {
-   "id": "s4",
-   "headline": "Russia Says Ukraine Attacks Crimean Bridge Before Ceasefire",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-18/ukraine-hits-russian-bridge-to-occupied-crimea-before-ceasefire",
-   "source": "Bloomberg",
+   "id": "s21",
+   "headline": "Russia’s Crimea crisis: How is Ukraine striking the Kerch Bridge again?",
+   "url": "https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again?traffic_source=rss",
+   "source": "Al Jazeera",
    "desk": "blacksea",
    "ai_headline": null,
    "what": null,
    "why": null,
-   "time": "2026-12-18T08:50:33Z",
+   "time": "2026-12-21T10:43:05Z",
    "sources": [
+    "Al Jazeera",
+    "France 24",
     "Bloomberg",
     "Politico Europe",
-    "gdnonline.com",
-    "Al Jazeera"
+    "Ukrinform"
    ],
-   "n_sources": 4,
+   "n_sources": 5,
    "days": [
     "2026-12-18",
-    "2026-12-19",
     "2026-12-20",
     "2026-12-21"
    ],
-   "weight": 18.78
+   "weight": 18.0
   },
   {
    "id": "s13",
@@ -197,26 +196,6 @@
    "weight": 9.69
   },
   {
-   "id": "s36",
-   "headline": "Ukrainian Holodomor survivor, 102, remembers losing family to famine",
-   "url": "https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-all-1573-rdf",
-   "source": "DW",
-   "desk": "food",
-   "ai_headline": null,
-   "what": null,
-   "why": null,
-   "time": "2026-12-20T19:05:00Z",
-   "sources": [
-    "DW"
-   ],
-   "n_sources": 1,
-   "days": [
-    "2026-12-20",
-    "2026-12-21"
-   ],
-   "weight": 9.68
-  },
-  {
    "id": "s80",
    "headline": "Oil Prices Hover Near Four-month Lows On Surplus Concerns",
    "url": "https://www.nasdaq.com/articles/oil-prices-hover-near-four-month-lows-surplus-concerns",
@@ -237,6 +216,25 @@
     "2026-12-16"
    ],
    "weight": 9.5
+  },
+  {
+   "id": "s63",
+   "headline": "MPs ‘deeply disturbed’ UK’s has no plan for food supply disruptions",
+   "url": "https://www.theguardian.com/environment/2026/dec/16/mp-deeply-disturbed-uk-no-plan-for-food-supply-disruptions",
+   "source": "The Guardian",
+   "desk": "food",
+   "ai_headline": null,
+   "what": null,
+   "why": null,
+   "time": "2026-12-16T07:00:31Z",
+   "sources": [
+    "The Guardian"
+   ],
+   "n_sources": 1,
+   "days": [
+    "2026-12-16"
+   ],
+   "weight": 9.18
   }
  ],
  "desks": {
@@ -261,7 +259,7 @@
     "weight": 9.19
    },
    {
-    "id": "s5",
+    "id": "s6",
     "headline": "Rice Futures Surge to Highest Since 2008 in Fresh Inflation Risk",
     "url": "https://www.bloomberg.com/news/articles/2026-12-21/rice-futures-surge-to-highest-since-2008-in-fresh-inflation-risk",
     "source": "Bloomberg",
@@ -280,7 +278,7 @@
     "weight": 9.1
    },
    {
-    "id": "s42",
+    "id": "s40",
     "headline": "Vietnam's Mekong Delta rice crop threatened by El Nino and energy crisis",
     "url": "https://asia.nikkei.com/spotlight/big-in-asia/vietnam-s-mekong-delta-rice-crop-threatened-by-el-nino-and-energy-crisis",
     "source": "Nikkei Asia",
@@ -345,6 +343,30 @@
     "weight": 17.86
    },
    {
+    "id": "s12",
+    "headline": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+    "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "desk": "blacksea",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-20T23:58:00Z",
+    "sources": [
+     "BBC",
+     "DW",
+     "Sky News",
+     "Interfax-Ukraine"
+    ],
+    "n_sources": 4,
+    "days": [
+     "2026-12-18",
+     "2026-12-20",
+     "2026-12-21"
+    ],
+    "weight": 17.18
+   },
+   {
     "id": "s19",
     "headline": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
     "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
@@ -387,26 +409,6 @@
      "2026-12-18"
     ],
     "weight": 15.65
-   },
-   {
-    "id": "s23",
-    "headline": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
-    "url": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss",
-    "source": "Al Jazeera",
-    "desk": "blacksea",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-20T16:46:28Z",
-    "sources": [
-     "Al Jazeera"
-    ],
-    "n_sources": 1,
-    "days": [
-     "2026-12-20",
-     "2026-12-21"
-    ],
-    "weight": 15.32
    }
   ],
   "politics": [
@@ -503,25 +505,6 @@
   ],
   "food": [
    {
-    "id": "s63",
-    "headline": "MPs ‘deeply disturbed’ UK’s has no plan for food supply disruptions",
-    "url": "https://www.theguardian.com/environment/2026/dec/16/mp-deeply-disturbed-uk-no-plan-for-food-supply-disruptions",
-    "source": "The Guardian",
-    "desk": "food",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-16T07:00:31Z",
-    "sources": [
-     "The Guardian"
-    ],
-    "n_sources": 1,
-    "days": [
-     "2026-12-16"
-    ],
-    "weight": 9.18
-   },
-   {
     "id": "s179",
     "headline": "Children are dying of hunger in Sudan as war , drought and cuts to aid inflict toll",
     "url": "https://kdhnews.com/news/world/children-are-dying-of-hunger-in-sudan-as-war-drought-and-cuts-to-aid-inflict/article_6efe3dfe-f99b-5fd8-b903-7ab74a5d4d3d.html",
@@ -580,6 +563,25 @@
      "2026-12-18"
     ],
     "weight": 8.18
+   },
+   {
+    "id": "s37",
+    "headline": "Ukrainian Holodomor survivor, 102, remembers losing family to famine",
+    "url": "https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-all-1573-rdf",
+    "source": "DW",
+    "desk": "food",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-20T19:05:00Z",
+    "sources": [
+     "DW"
+    ],
+    "n_sources": 1,
+    "days": [
+     "2026-12-20"
+    ],
+    "weight": 7.68
    }
   ]
  },
