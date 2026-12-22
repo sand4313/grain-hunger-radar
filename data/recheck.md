@@ -1,3 +1,17 @@
 ## Due for a re-check
 
-Nothing: every note is up to date.
+- Route **Danube ports (Izmail, Reni, Kiliia)**: last verified 2026-12-14. Note: "Working at about 0.7 Mt a month, under repeated attack, with long queues at Sulina"
+- Route **Romania, Constanța by river and rail**: last verified 2026-12-14. Note: "Open and not attacked, but its sea approaches are, and volumes are down on normal"
+- Route **Rail via Hungary**: last verified 2026-12-14. Note: "Open for transit and growing; the largest rail route"
+- Route **Rail via Poland**: last verified 2026-12-14. Note: "Transit flows but imports are banned and border queues are long"
+- Route **Rail via Slovakia**: last verified 2026-12-14. Note: "Transit flows, imports restricted, volumes easing in December"
+- Route **Rail via Moldova to Giurgiulești**: last verified 2026-12-14. Note: "Open, cheaper and underused"
+- Route **Rail via Belarus to Baltic ports**: last verified 2026-12-14. Note: "Closed; Minsk offers transit only with Moscow's consent, and Kyiv is not negotiating"
+- Route **Mykolaiv and Olvia ports**: last verified 2026-12-14. Note: "Closed to navigation since 2022"
+- Route **Russian Black Sea ports (Novorossiysk, Tuapse, Taman)**: last verified 2026-12-14. Note: "Grain exports virtually halted by Ukrainian strikes on ports and ships"
+- Route **Azov ports via the Kerch Strait**: last verified 2026-12-14. Note: "Navigation suspended since July; traffic has collapsed"
+- Route **Russian Baltic ports and Latvian transit**: last verified 2026-12-14. Note: "Record volumes, but capacity is small, queues are long and ice is coming"
+- Route **Turkish Straits (Bosphorus and Dardanelles)**: last verified 2026-12-14. Note: "Open; traffic is low because Black Sea grain exports have collapsed"
+- Route **Suez Canal and the Red Sea**: last verified 2026-12-14. Note: "Open and busiest since 2023; Houthi threat has shifted to Saudi Red Sea ports"
+- Route **Strait of Hormuz**: last verified 2026-12-14. Note: "Effectively closed to normal commercial traffic since 28 February 2026"
+- Route **Strait of Gibraltar**: last verified 2026-12-14. Note: "Open"
