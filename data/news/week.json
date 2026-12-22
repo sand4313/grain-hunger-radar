@@ -176,7 +176,7 @@
    "weight": 13.69
   },
   {
-   "id": "s141",
+   "id": "s151",
    "headline": "Consider these 4 grain pricing strategies",
    "url": "https://www.farmprogress.com/marketing/consider-these-4-grain-pricing-strategies",
    "source": "Farm Progress",
@@ -196,28 +196,7 @@
    "weight": 11.19
   },
   {
-   "id": "s47",
-   "headline": "Famine projected in three areas of South Sudan as UN agencies call for urgent action",
-   "url": "https://www.fao.org/newsroom/detail/famine-projected-in-three-areas-of-south-sudan-as-un-agencies-call-for-urgent-action/en",
-   "source": "FAO",
-   "desk": "food",
-   "ai_headline": null,
-   "what": null,
-   "why": null,
-   "time": "2026-12-21T12:00:00Z",
-   "sources": [
-    "FAO",
-    "UN News"
-   ],
-   "n_sources": 2,
-   "days": [
-    "2026-12-21",
-    "2026-12-22"
-   ],
-   "weight": 9.94
-  },
-  {
-   "id": "s42",
+   "id": "s45",
    "headline": "UN food agency scales up efforts to prevent famine in South Sudan",
    "url": "https://www.dw.com/en/un-food-agency-scales-up-efforts-to-prevent-famine-in-south-sudan/a-80273094?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
@@ -232,6 +211,25 @@
    "n_sources": 1,
    "days": [
     "2026-12-22"
+   ],
+   "weight": 9.18
+  },
+  {
+   "id": "s63",
+   "headline": "MPs ‘deeply disturbed’ UK’s has no plan for food supply disruptions",
+   "url": "https://www.theguardian.com/environment/2026/dec/16/mp-deeply-disturbed-uk-no-plan-for-food-supply-disruptions",
+   "source": "The Guardian",
+   "desk": "food",
+   "ai_headline": null,
+   "what": null,
+   "why": null,
+   "time": "2026-12-16T07:00:31Z",
+   "sources": [
+    "The Guardian"
+   ],
+   "n_sources": 1,
+   "days": [
+    "2026-12-16"
    ],
    "weight": 9.18
   }
@@ -504,25 +502,6 @@
   ],
   "food": [
    {
-    "id": "s63",
-    "headline": "MPs ‘deeply disturbed’ UK’s has no plan for food supply disruptions",
-    "url": "https://www.theguardian.com/environment/2026/dec/16/mp-deeply-disturbed-uk-no-plan-for-food-supply-disruptions",
-    "source": "The Guardian",
-    "desk": "food",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-16T07:00:31Z",
-    "sources": [
-     "The Guardian"
-    ],
-    "n_sources": 1,
-    "days": [
-     "2026-12-16"
-    ],
-    "weight": 9.18
-   },
-   {
     "id": "s179",
     "headline": "Children are dying of hunger in Sudan as war , drought and cuts to aid inflict toll",
     "url": "https://kdhnews.com/news/world/children-are-dying-of-hunger-in-sudan-as-war-drought-and-cuts-to-aid-inflict/article_6efe3dfe-f99b-5fd8-b903-7ab74a5d4d3d.html",
@@ -581,6 +560,26 @@
      "2026-12-18"
     ],
     "weight": 8.18
+   },
+   {
+    "id": "s46",
+    "headline": "Famine projected in three areas of South Sudan as UN agencies call for urgent action",
+    "url": "https://www.fao.org/newsroom/detail/famine-projected-in-three-areas-of-south-sudan-as-un-agencies-call-for-urgent-action/en",
+    "source": "FAO",
+    "desk": "food",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-21T12:00:00Z",
+    "sources": [
+     "FAO",
+     "UN News"
+    ],
+    "n_sources": 2,
+    "days": [
+     "2026-12-21"
+    ],
+    "weight": 7.94
    }
   ]
  },
