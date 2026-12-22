@@ -47,15 +47,17 @@
     "France 24",
     "Sky News",
     "OilPrice.com",
+    "Bloomberg",
+    "Politico Europe",
     "hngn.com",
     "Ukrinform"
    ],
-   "n_sources": 6,
+   "n_sources": 8,
    "days": [
+    "2026-12-18",
     "2026-12-19",
     "2026-12-20",
-    "2026-12-21",
-    "2026-12-22"
+    "2026-12-21"
    ],
    "weight": 22.66
   },
@@ -111,25 +113,27 @@
    "weight": 18.96
   },
   {
-   "id": "s9",
-   "headline": "UK and EU Agree Post-Brexit EV Deal Delaying Tariffs Again",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-21/uk-and-eu-agree-post-brexit-ev-deal-delaying-tariffs-again",
-   "source": "Bloomberg",
+   "id": "s82",
+   "headline": "Ukrainian forces strike Russian depots and drone base in Luhansk and Donetsk regions",
+   "url": "https://www.ukrinform.net/rubric-ato/4197927-ukrainian-forces-strike-russian-depots-and-drone-base-in-luhansk-and-donetsk-regions.html",
+   "source": "Ukrinform",
    "desk": "politics",
    "ai_headline": null,
    "what": null,
    "why": null,
-   "time": "2026-12-21T15:40:07Z",
+   "time": "2026-12-22T14:07:00Z",
    "sources": [
-    "Bloomberg",
-    "Politico Europe"
+    "Ukrinform"
    ],
-   "n_sources": 2,
+   "n_sources": 1,
    "days": [
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
     "2026-12-21",
     "2026-12-22"
    ],
-   "weight": 16.78
+   "weight": 15.9
   },
   {
    "id": "s14",
@@ -193,25 +197,6 @@
    "weight": 9.19
   },
   {
-   "id": "s53",
-   "headline": "UN food agency scales up efforts to prevent famine in South Sudan",
-   "url": "https://www.dw.com/en/un-food-agency-scales-up-efforts-to-prevent-famine-in-south-sudan/a-80273094?maca=en-rss-en-all-1573-rdf",
-   "source": "DW",
-   "desk": "food",
-   "ai_headline": null,
-   "what": null,
-   "why": null,
-   "time": "2026-12-21T20:46:00Z",
-   "sources": [
-    "DW"
-   ],
-   "n_sources": 1,
-   "days": [
-    "2026-12-22"
-   ],
-   "weight": 9.18
-  },
-  {
    "id": "s63",
    "headline": "MPs ‘deeply disturbed’ UK’s has no plan for food supply disruptions",
    "url": "https://www.theguardian.com/environment/2026/dec/16/mp-deeply-disturbed-uk-no-plan-for-food-supply-disruptions",
@@ -229,28 +214,67 @@
     "2026-12-16"
    ],
    "weight": 9.18
+  },
+  {
+   "id": "s5",
+   "headline": "Rice Futures Surge to Highest Since 2008 in Fresh Inflation Risk",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-21/rice-futures-surge-to-highest-since-2008-in-fresh-inflation-risk",
+   "source": "Bloomberg",
+   "desk": "markets",
+   "ai_headline": null,
+   "what": null,
+   "why": null,
+   "time": "2026-12-21T07:32:07Z",
+   "sources": [
+    "Bloomberg"
+   ],
+   "n_sources": 1,
+   "days": [
+    "2026-12-21"
+   ],
+   "weight": 9.1
   }
  ],
  "desks": {
   "markets": [
    {
-    "id": "s5",
-    "headline": "Rice Futures Surge to Highest Since 2008 in Fresh Inflation Risk",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-21/rice-futures-surge-to-highest-since-2008-in-fresh-inflation-risk",
+    "id": "s189",
+    "headline": "USDA Exports: China buys soybeans",
+    "url": "https://www.farmprogress.com/marketing/flash-sales",
+    "source": "Farm Progress",
+    "desk": "markets",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-22T15:12:06Z",
+    "sources": [
+     "Farm Progress"
+    ],
+    "n_sources": 1,
+    "days": [
+     "2026-12-16",
+     "2026-12-22"
+    ],
+    "weight": 8.04
+   },
+   {
+    "id": "s17",
+    "headline": "Conflicts in Iran, Ukraine Will Continue to Weigh on Oil Prices, Blanch Says",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-22/bofa-s-blanch-expects-oil-price-volatility-to-continue-video",
     "source": "Bloomberg",
     "desk": "markets",
     "ai_headline": null,
     "what": null,
     "why": null,
-    "time": "2026-12-21T07:32:07Z",
+    "time": "2026-12-22T14:56:46Z",
     "sources": [
      "Bloomberg"
     ],
     "n_sources": 1,
     "days": [
-     "2026-12-21"
+     "2026-12-22"
     ],
-    "weight": 9.1
+    "weight": 7.8
    },
    {
     "id": "s95",
@@ -289,25 +313,6 @@
      "2026-12-18"
     ],
     "weight": 7.4
-   },
-   {
-    "id": "s159",
-    "headline": "Feds put funding toward Manitoba hog manure biogas, Alberta straw SAF, and Saskatchewan canola residue projects",
-    "url": "https://www.realagriculture.com/2026/12/feds-put-funding-toward-manitoba-hog-manure-biogas-alberta-straw-saf-and-saskatchewan-canola-residue-projects/",
-    "source": "RealAgriculture",
-    "desk": "markets",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-16T15:09:07Z",
-    "sources": [
-     "RealAgriculture"
-    ],
-    "n_sources": 1,
-    "days": [
-     "2026-12-16"
-    ],
-    "weight": 7.26
    }
   ],
   "blacksea": [
@@ -408,6 +413,26 @@
   ],
   "politics": [
    {
+    "id": "s10",
+    "headline": "UK and EU Agree Post-Brexit EV Deal Delaying Tariffs Again",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-21/uk-and-eu-agree-post-brexit-ev-deal-delaying-tariffs-again",
+    "source": "Bloomberg",
+    "desk": "politics",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-21T15:40:07Z",
+    "sources": [
+     "Bloomberg",
+     "Politico Europe"
+    ],
+    "n_sources": 2,
+    "days": [
+     "2026-12-21"
+    ],
+    "weight": 14.78
+   },
+   {
     "id": "s97",
     "headline": "EU, UK aim to strike deal on steel tariffs by year-end",
     "url": "https://www.hellenicshippingnews.com/eu-uk-aim-to-strike-deal-on-steel-tariffs-by-year-end/",
@@ -472,29 +497,6 @@
      "2026-12-17"
     ],
     "weight": 14.21
-   },
-   {
-    "id": "s50",
-    "headline": "Zelenskyy offers to step down: What will it take to end Russia-Ukraine war?",
-    "url": "https://www.aljazeera.com/news/2026/12/16/zelenskyy-offers-to-step-down-what-will-it-take-to-end-russia-ukraine-war?traffic_source=rss",
-    "source": "Al Jazeera",
-    "desk": "politics",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-16T14:04:07Z",
-    "sources": [
-     "Al Jazeera",
-     "France 24",
-     "CNBC",
-     "Ukrinform",
-     "BBC"
-    ],
-    "n_sources": 5,
-    "days": [
-     "2026-12-16"
-    ],
-    "weight": 14.08
    }
   ],
   "food": [
