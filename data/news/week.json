@@ -1,6 +1,6 @@
 {
- "from": "2026-12-15",
- "to": "2026-12-21",
+ "from": "2026-12-16",
+ "to": "2026-12-22",
  "top": [
   {
    "id": "s2",
@@ -20,74 +20,17 @@
     "Ukrinform",
     "Interfax-Ukraine",
     "France 24",
-    "Investing.com",
-    "The Maritime Executive"
+    "The Maritime Executive",
+    "Investing.com"
    ],
    "n_sources": 9,
-   "days": [
-    "2026-12-18",
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "weight": 25.72
-  },
-  {
-   "id": "s23",
-   "headline": "Russia’s Crimea crisis: How is Ukraine striking the Kerch Bridge again?",
-   "url": "https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again?traffic_source=rss",
-   "source": "Al Jazeera",
-   "desk": "blacksea",
-   "ai_headline": null,
-   "what": null,
-   "why": null,
-   "time": "2026-12-21T15:00:00Z",
-   "sources": [
-    "Al Jazeera",
-    "France 24",
-    "Sky News",
-    "OilPrice.com",
-    "Bloomberg",
-    "Politico Europe",
-    "hngn.com",
-    "Ukrinform"
-   ],
-   "n_sources": 8,
    "days": [
     "2026-12-18",
     "2026-12-19",
     "2026-12-20",
-    "2026-12-21"
+    "2026-12-22"
    ],
-   "weight": 22.66
-  },
-  {
-   "id": "s1",
-   "headline": "US, Vietnam Set for Trade Deal as Hanoi Aims to Avert 35% Tariff",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-14/us-vietnam-trade-deal-trump-washington-hanoi-aims-to-avert-tariff",
-   "source": "Bloomberg",
-   "desk": "politics",
-   "ai_headline": null,
-   "what": null,
-   "why": null,
-   "time": "2026-12-15T13:24:04Z",
-   "sources": [
-    "Bloomberg",
-    "BBC",
-    "DW",
-    "Nikkei Asia",
-    "Daily Sabah",
-    "Al Jazeera",
-    "Politico Europe",
-    "The National",
-    "Feedstuffs"
-   ],
-   "n_sources": 9,
-   "days": [
-    "2026-12-15",
-    "2026-12-16",
-    "2026-12-17"
-   ],
-   "weight": 21.54
+   "weight": 27.72
   },
   {
    "id": "s12",
@@ -110,54 +53,105 @@
    "days": [
     "2026-12-18",
     "2026-12-20",
-    "2026-12-21"
+    "2026-12-21",
+    "2026-12-22"
    ],
-   "weight": 21.36
+   "weight": 23.36
   },
   {
-   "id": "s13",
-   "headline": "Trump’s G20 Takeaways: China, Trade and Ukraine",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-16/trump-s-g20-takeaways-china-trade-and-ukraine-video",
-   "source": "Bloomberg",
-   "desk": "politics",
+   "id": "s23",
+   "headline": "Russia’s Crimea crisis: How is Ukraine striking the Kerch Bridge again?",
+   "url": "https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again?traffic_source=rss",
+   "source": "Al Jazeera",
+   "desk": "blacksea",
    "ai_headline": null,
    "what": null,
    "why": null,
-   "time": "2026-12-16T05:05:00Z",
+   "time": "2026-12-21T15:00:00Z",
    "sources": [
-    "Bloomberg",
     "Al Jazeera",
-    "CNBC",
-    "Politico Europe"
+    "France 24",
+    "Sky News",
+    "OilPrice.com",
+    "hngn.com",
+    "Ukrinform"
    ],
-   "n_sources": 4,
+   "n_sources": 6,
    "days": [
-    "2026-12-15",
-    "2026-12-16"
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22"
    ],
-   "weight": 16.28
+   "weight": 22.66
   },
   {
-   "id": "s20",
-   "headline": "Russian strike kills a child in Ukraine’s Zaporizhzhia",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/russian-strike-kills-a-child-in-ukraines-zaporizhzhia?traffic_source=rss",
+   "id": "s47",
+   "headline": "Modi in Brussels: What’s on the agenda as EU, India set to sign trade deal?",
+   "url": "https://www.aljazeera.com/economy/2026/12/16/modi-in-brussels-whats-on-the-agenda-as-eu-india-set-to-sign-trade-deal?traffic_source=rss",
    "source": "Al Jazeera",
    "desk": "politics",
    "ai_headline": null,
    "what": null,
    "why": null,
-   "time": "2026-12-19T19:15:00Z",
+   "time": "2026-12-16T16:12:00Z",
    "sources": [
     "Al Jazeera",
-    "Ukrinform"
+    "Politico Europe",
+    "DW",
+    "Nikkei Asia",
+    "The National",
+    "Feedstuffs",
+    "Bloomberg"
+   ],
+   "n_sources": 7,
+   "days": [
+    "2026-12-16",
+    "2026-12-17"
+   ],
+   "weight": 18.96
+  },
+  {
+   "id": "s10",
+   "headline": "UK and EU Agree Post-Brexit EV Deal Delaying Tariffs Again",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-21/uk-and-eu-agree-post-brexit-ev-deal-delaying-tariffs-again",
+   "source": "Bloomberg",
+   "desk": "politics",
+   "ai_headline": null,
+   "what": null,
+   "why": null,
+   "time": "2026-12-21T15:40:07Z",
+   "sources": [
+    "Bloomberg",
+    "Politico Europe"
+   ],
+   "n_sources": 2,
+   "days": [
+    "2026-12-21",
+    "2026-12-22"
+   ],
+   "weight": 16.78
+  },
+  {
+   "id": "s14",
+   "headline": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
+   "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "desk": "politics",
+   "ai_headline": null,
+   "what": null,
+   "why": null,
+   "time": "2026-12-17T05:13:55Z",
+   "sources": [
+    "BBC",
+    "France 24"
    ],
    "n_sources": 2,
    "days": [
     "2026-12-16",
-    "2026-12-19",
-    "2026-12-20"
+    "2026-12-17"
    ],
-   "weight": 15.72
+   "weight": 15.64
   },
   {
    "id": "s184",
@@ -176,111 +170,74 @@
    "n_sources": 2,
    "days": [
     "2026-12-16",
-    "2026-12-21"
+    "2026-12-21",
+    "2026-12-22"
    ],
-   "weight": 11.69
+   "weight": 13.69
   },
   {
-   "id": "s154",
-   "headline": "Rolling emerged soybeans, testing tech for canola, and drone-seeded clover",
-   "url": "https://www.realagriculture.com/2026/12/rolling-emerged-soybeans-testing-tech-for-canola-and-drone-seeded-clover-realag-radio-dec-14-26/",
-   "source": "RealAgriculture",
+   "id": "s141",
+   "headline": "Consider these 4 grain pricing strategies",
+   "url": "https://www.farmprogress.com/marketing/consider-these-4-grain-pricing-strategies",
+   "source": "Farm Progress",
    "desk": "markets",
    "ai_headline": null,
    "what": null,
    "why": null,
-   "time": "2026-12-14T22:48:11Z",
+   "time": "2026-12-21T17:15:26Z",
    "sources": [
-    "RealAgriculture"
+    "Farm Progress"
    ],
    "n_sources": 1,
    "days": [
-    "2026-12-15"
+    "2026-12-21",
+    "2026-12-22"
    ],
-   "weight": 10.26
+   "weight": 11.19
   },
   {
-   "id": "s80",
-   "headline": "Oil Prices Hover Near Four-month Lows On Surplus Concerns",
-   "url": "https://www.nasdaq.com/articles/oil-prices-hover-near-four-month-lows-surplus-concerns",
-   "source": "Nasdaq",
-   "desk": "markets",
-   "ai_headline": null,
-   "what": null,
-   "why": null,
-   "time": "2026-12-15T09:34:25Z",
-   "sources": [
-    "The National",
-    "Nasdaq",
-    "OilPrice.com"
-   ],
-   "n_sources": 3,
-   "days": [
-    "2026-12-15",
-    "2026-12-16"
-   ],
-   "weight": 9.5
-  },
-  {
-   "id": "s63",
-   "headline": "MPs ‘deeply disturbed’ UK’s has no plan for food supply disruptions",
-   "url": "https://www.theguardian.com/environment/2026/dec/16/mp-deeply-disturbed-uk-no-plan-for-food-supply-disruptions",
-   "source": "The Guardian",
+   "id": "s47",
+   "headline": "Famine projected in three areas of South Sudan as UN agencies call for urgent action",
+   "url": "https://www.fao.org/newsroom/detail/famine-projected-in-three-areas-of-south-sudan-as-un-agencies-call-for-urgent-action/en",
+   "source": "FAO",
    "desk": "food",
    "ai_headline": null,
    "what": null,
    "why": null,
-   "time": "2026-12-16T07:00:31Z",
+   "time": "2026-12-21T12:00:00Z",
    "sources": [
-    "The Guardian"
+    "FAO",
+    "UN News"
+   ],
+   "n_sources": 2,
+   "days": [
+    "2026-12-21",
+    "2026-12-22"
+   ],
+   "weight": 9.94
+  },
+  {
+   "id": "s42",
+   "headline": "UN food agency scales up efforts to prevent famine in South Sudan",
+   "url": "https://www.dw.com/en/un-food-agency-scales-up-efforts-to-prevent-famine-in-south-sudan/a-80273094?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "desk": "food",
+   "ai_headline": null,
+   "what": null,
+   "why": null,
+   "time": "2026-12-21T20:46:00Z",
+   "sources": [
+    "DW"
    ],
    "n_sources": 1,
    "days": [
-    "2026-12-16"
+    "2026-12-22"
    ],
    "weight": 9.18
   }
  ],
  "desks": {
   "markets": [
-   {
-    "id": "s136",
-    "headline": "Consider these 4 grain pricing strategies",
-    "url": "https://www.farmprogress.com/marketing/consider-these-4-grain-pricing-strategies",
-    "source": "Farm Progress",
-    "desk": "markets",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-21T17:15:26Z",
-    "sources": [
-     "Farm Progress"
-    ],
-    "n_sources": 1,
-    "days": [
-     "2026-12-21"
-    ],
-    "weight": 9.19
-   },
-   {
-    "id": "s176",
-    "headline": "Where do corn and soybean markets stand?",
-    "url": "https://www.farmprogress.com/marketing/where-do-corn-and-soybean-markets-stand-",
-    "source": "Farm Progress",
-    "desk": "markets",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-15T08:00:00Z",
-    "sources": [
-     "Farm Progress"
-    ],
-    "n_sources": 1,
-    "days": [
-     "2026-12-15"
-    ],
-    "weight": 9.19
-   },
    {
     "id": "s5",
     "headline": "Rice Futures Surge to Highest Since 2008 in Fresh Inflation Risk",
@@ -301,23 +258,61 @@
     "weight": 9.1
    },
    {
-    "id": "s128",
-    "headline": "Argentina wheat export finds strong demand",
-    "url": "https://www.graincentral.com/markets/argentina-wheat-export-finds-strong-demand/",
-    "source": "Grain Central",
+    "id": "s95",
+    "headline": "Canada-India deal, record beef demand, & a farmer check-in",
+    "url": "https://www.realagriculture.com/2026/12/canada-india-deal-record-beef-demand-a-farmer-check-in-realag-on-the-weekend-dec-19-20-26/",
+    "source": "RealAgriculture",
     "desk": "markets",
     "ai_headline": null,
     "what": null,
     "why": null,
-    "time": "2026-12-15T04:16:43Z",
+    "time": "2026-12-20T01:01:32Z",
     "sources": [
-     "Grain Central"
+     "RealAgriculture"
     ],
     "n_sources": 1,
     "days": [
-     "2026-12-15"
+     "2026-12-20"
     ],
-    "weight": 8.1
+    "weight": 7.76
+   },
+   {
+    "id": "s103",
+    "headline": "On January 29, 2027, Lviv will host inaugural Grain Storage Forum—Ukraine’s largest forum on storage, processing, logistics, and trading of agricultural products",
+    "url": "https://en.interfax.com.ua/news/press-release/1254730.html",
+    "source": "Interfax-Ukraine",
+    "desk": "markets",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-18T13:48:13Z",
+    "sources": [
+     "Interfax-Ukraine"
+    ],
+    "n_sources": 1,
+    "days": [
+     "2026-12-18"
+    ],
+    "weight": 7.4
+   },
+   {
+    "id": "s159",
+    "headline": "Feds put funding toward Manitoba hog manure biogas, Alberta straw SAF, and Saskatchewan canola residue projects",
+    "url": "https://www.realagriculture.com/2026/12/feds-put-funding-toward-manitoba-hog-manure-biogas-alberta-straw-saf-and-saskatchewan-canola-residue-projects/",
+    "source": "RealAgriculture",
+    "desk": "markets",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-16T15:09:07Z",
+    "sources": [
+     "RealAgriculture"
+    ],
+    "n_sources": 1,
+    "days": [
+     "2026-12-16"
+    ],
+    "weight": 7.26
    }
   ],
   "blacksea": [
@@ -418,72 +413,6 @@
   ],
   "politics": [
    {
-    "id": "s14",
-    "headline": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
-    "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC",
-    "desk": "politics",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-17T05:13:55Z",
-    "sources": [
-     "BBC",
-     "France 24"
-    ],
-    "n_sources": 2,
-    "days": [
-     "2026-12-16",
-     "2026-12-17"
-    ],
-    "weight": 15.64
-   },
-   {
-    "id": "s3",
-    "headline": "Russia Agrees to Another Holiday Ceasefire on Catholic Christmas",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-14/russia-agrees-to-another-holiday-ceasefire-on-catholic-christmas",
-    "source": "Bloomberg",
-    "desk": "politics",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-15T07:16:20Z",
-    "sources": [
-     "Bloomberg",
-     "BBC",
-     "France 24",
-     "DW",
-     "Interfax-Ukraine",
-     "Ukrinform"
-    ],
-    "n_sources": 6,
-    "days": [
-     "2026-12-15",
-     "2026-12-18"
-    ],
-    "weight": 15.32
-   },
-   {
-    "id": "s10",
-    "headline": "UK and EU Agree Post-Brexit EV Deal Delaying Tariffs Again",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-21/uk-and-eu-agree-post-brexit-ev-deal-delaying-tariffs-again",
-    "source": "Bloomberg",
-    "desk": "politics",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-21T15:40:07Z",
-    "sources": [
-     "Bloomberg",
-     "Politico Europe"
-    ],
-    "n_sources": 2,
-    "days": [
-     "2026-12-21"
-    ],
-    "weight": 14.78
-   },
-   {
     "id": "s97",
     "headline": "EU, UK aim to strike deal on steel tariffs by year-end",
     "url": "https://www.hellenicshippingnews.com/eu-uk-aim-to-strike-deal-on-steel-tariffs-by-year-end/",
@@ -503,9 +432,96 @@
      "2026-12-18"
     ],
     "weight": 14.4
+   },
+   {
+    "id": "s13",
+    "headline": "Trump’s G20 Takeaways: China, Trade and Ukraine",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-16/trump-s-g20-takeaways-china-trade-and-ukraine-video",
+    "source": "Bloomberg",
+    "desk": "politics",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-16T05:05:00Z",
+    "sources": [
+     "Bloomberg",
+     "Al Jazeera",
+     "CNBC",
+     "Politico Europe"
+    ],
+    "n_sources": 4,
+    "days": [
+     "2026-12-16"
+    ],
+    "weight": 14.28
+   },
+   {
+    "id": "s24",
+    "headline": "Russia and Ukraine begin largest prisoner exchange of the war",
+    "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "desk": "politics",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-16T02:09:22Z",
+    "sources": [
+     "BBC",
+     "Al Jazeera",
+     "France 24",
+     "OilPrice.com"
+    ],
+    "n_sources": 4,
+    "days": [
+     "2026-12-16",
+     "2026-12-17"
+    ],
+    "weight": 14.21
+   },
+   {
+    "id": "s50",
+    "headline": "Zelenskyy offers to step down: What will it take to end Russia-Ukraine war?",
+    "url": "https://www.aljazeera.com/news/2026/12/16/zelenskyy-offers-to-step-down-what-will-it-take-to-end-russia-ukraine-war?traffic_source=rss",
+    "source": "Al Jazeera",
+    "desk": "politics",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-16T14:04:07Z",
+    "sources": [
+     "Al Jazeera",
+     "France 24",
+     "CNBC",
+     "Ukrinform",
+     "BBC"
+    ],
+    "n_sources": 5,
+    "days": [
+     "2026-12-16"
+    ],
+    "weight": 14.08
    }
   ],
   "food": [
+   {
+    "id": "s63",
+    "headline": "MPs ‘deeply disturbed’ UK’s has no plan for food supply disruptions",
+    "url": "https://www.theguardian.com/environment/2026/dec/16/mp-deeply-disturbed-uk-no-plan-for-food-supply-disruptions",
+    "source": "The Guardian",
+    "desk": "food",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-16T07:00:31Z",
+    "sources": [
+     "The Guardian"
+    ],
+    "n_sources": 1,
+    "days": [
+     "2026-12-16"
+    ],
+    "weight": 9.18
+   },
    {
     "id": "s179",
     "headline": "Children are dying of hunger in Sudan as war , drought and cuts to aid inflict toll",
@@ -565,26 +581,6 @@
      "2026-12-18"
     ],
     "weight": 8.18
-   },
-   {
-    "id": "s46",
-    "headline": "Famine projected in three areas of South Sudan as UN agencies call for urgent action",
-    "url": "https://www.fao.org/newsroom/detail/famine-projected-in-three-areas-of-south-sudan-as-un-agencies-call-for-urgent-action/en",
-    "source": "FAO",
-    "desk": "food",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-21T12:00:00Z",
-    "sources": [
-     "FAO",
-     "UN News"
-    ],
-    "n_sources": 2,
-    "days": [
-     "2026-12-21"
-    ],
-    "weight": 7.94
    }
   ]
  },
