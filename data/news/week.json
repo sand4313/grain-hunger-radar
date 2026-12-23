@@ -1,6 +1,6 @@
 {
- "from": "2026-12-16",
- "to": "2026-12-22",
+ "from": "2026-12-17",
+ "to": "2026-12-23",
  "top": [
   {
    "id": "s2",
@@ -47,19 +47,20 @@
     "France 24",
     "Sky News",
     "OilPrice.com",
-    "Bloomberg",
-    "Politico Europe",
+    "BBC",
+    "DW",
     "hngn.com",
     "Ukrinform"
    ],
    "n_sources": 8,
    "days": [
-    "2026-12-18",
     "2026-12-19",
     "2026-12-20",
-    "2026-12-21"
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23"
    ],
-   "weight": 22.66
+   "weight": 24.66
   },
   {
    "id": "s12",
@@ -87,33 +88,31 @@
    "weight": 21.36
   },
   {
-   "id": "s47",
-   "headline": "Modi in Brussels: What’s on the agenda as EU, India set to sign trade deal?",
-   "url": "https://www.aljazeera.com/economy/2026/12/16/modi-in-brussels-whats-on-the-agenda-as-eu-india-set-to-sign-trade-deal?traffic_source=rss",
-   "source": "Al Jazeera",
+   "id": "s21",
+   "headline": "What we know about Ukraine's new ballistic missile",
+   "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
    "desk": "politics",
    "ai_headline": null,
    "what": null,
    "why": null,
-   "time": "2026-12-16T16:12:00Z",
+   "time": "2026-12-22T20:04:03Z",
    "sources": [
-    "Al Jazeera",
+    "BBC",
     "Politico Europe",
     "DW",
-    "Nikkei Asia",
-    "The National",
-    "Feedstuffs",
-    "Bloomberg"
+    "Interfax-Ukraine",
+    "Ukrinform"
    ],
-   "n_sources": 7,
+   "n_sources": 5,
    "days": [
-    "2026-12-16",
-    "2026-12-17"
+    "2026-12-22",
+    "2026-12-23"
    ],
-   "weight": 18.96
+   "weight": 17.12
   },
   {
-   "id": "s82",
+   "id": "s124",
    "headline": "Ukrainian forces strike Russian depots and drone base in Luhansk and Donetsk regions",
    "url": "https://www.ukrinform.net/rubric-ato/4197927-ukrainian-forces-strike-russian-depots-and-drone-base-in-luhansk-and-donetsk-regions.html",
    "source": "Ukrinform",
@@ -127,55 +126,75 @@
    ],
    "n_sources": 1,
    "days": [
-    "2026-12-17",
     "2026-12-18",
     "2026-12-19",
     "2026-12-21",
-    "2026-12-22"
+    "2026-12-22",
+    "2026-12-23"
    ],
    "weight": 15.9
   },
   {
-   "id": "s14",
-   "headline": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
-   "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
+   "id": "s2",
+   "headline": "India, EU Sign Landmark Trade Agreement",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-17/india-eu-sign-landmark-trade-agreement-video",
+   "source": "Bloomberg",
    "desk": "politics",
    "ai_headline": null,
    "what": null,
    "why": null,
-   "time": "2026-12-17T05:13:55Z",
+   "time": "2026-12-17T20:26:51Z",
    "sources": [
-    "BBC",
-    "France 24"
+    "Bloomberg",
+    "Al Jazeera",
+    "Politico Europe",
+    "DW"
    ],
-   "n_sources": 2,
+   "n_sources": 4,
    "days": [
-    "2026-12-16",
     "2026-12-17"
    ],
-   "weight": 15.64
+   "weight": 15.78
   },
   {
-   "id": "s184",
-   "headline": "Brazil’s crop risks could spark winter rally in corn and soybeans",
-   "url": "https://www.farmprogress.com/marketing/brazil-s-crop-risks-could-spark-winter-rally-in-corn-and-soybeans",
-   "source": "Farm Progress",
+   "id": "s9",
+   "headline": "Conflicts in Iran, Ukraine Will Continue to Weigh on Oil Prices, Blanch Says",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-22/bofa-s-blanch-expects-oil-price-volatility-to-continue-video",
+   "source": "Bloomberg",
    "desk": "markets",
    "ai_headline": null,
    "what": null,
    "why": null,
-   "time": "2026-12-16T04:48:57Z",
+   "time": "2026-12-22T14:56:46Z",
    "sources": [
-    "Farm Progress",
-    "farmdoc daily"
+    "Bloomberg"
    ],
-   "n_sources": 2,
+   "n_sources": 1,
    "days": [
-    "2026-12-16",
-    "2026-12-21"
+    "2026-12-22",
+    "2026-12-23"
    ],
-   "weight": 11.69
+   "weight": 9.8
+  },
+  {
+   "id": "s55",
+   "headline": "As famine looms, the people of the world's youngest nation are losing hope",
+   "url": "https://www.npr.org/2026/12/22/g-s1-159952/famine-healthcare-south-sudan",
+   "source": "NPR",
+   "desk": "food",
+   "ai_headline": null,
+   "what": null,
+   "why": null,
+   "time": "2026-12-22T14:43:21Z",
+   "sources": [
+    "NPR"
+   ],
+   "n_sources": 1,
+   "days": [
+    "2026-12-22",
+    "2026-12-23"
+   ],
+   "weight": 9.29
   },
   {
    "id": "s136",
@@ -195,25 +214,6 @@
     "2026-12-21"
    ],
    "weight": 9.19
-  },
-  {
-   "id": "s63",
-   "headline": "MPs ‘deeply disturbed’ UK’s has no plan for food supply disruptions",
-   "url": "https://www.theguardian.com/environment/2026/dec/16/mp-deeply-disturbed-uk-no-plan-for-food-supply-disruptions",
-   "source": "The Guardian",
-   "desk": "food",
-   "ai_headline": null,
-   "what": null,
-   "why": null,
-   "time": "2026-12-16T07:00:31Z",
-   "sources": [
-    "The Guardian"
-   ],
-   "n_sources": 1,
-   "days": [
-    "2026-12-16"
-   ],
-   "weight": 9.18
   },
   {
    "id": "s5",
@@ -238,7 +238,65 @@
  "desks": {
   "markets": [
    {
-    "id": "s189",
+    "id": "s100",
+    "headline": "Brazil’s Soybean and Corn Outlook: What to Expect in 2027",
+    "url": "https://farmdocdaily.illinois.edu/2026/12/brazils-soybean-and-corn-outlook-what-to-expect-in-2027.html",
+    "source": "farmdoc daily",
+    "desk": "markets",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-21T14:16:40Z",
+    "sources": [
+     "farmdoc daily"
+    ],
+    "n_sources": 1,
+    "days": [
+     "2026-12-21"
+    ],
+    "weight": 8.9
+   },
+   {
+    "id": "s165",
+    "headline": "Norway’s Oil Production Plunges Nearly 9% as Europe Heads Into Peak Winter",
+    "url": "https://oilprice.com/Energy/Crude-Oil/Norways-Oil-Production-Plunges-Nearly-9-as-Europe-Heads-Into-Peak-Winter.html",
+    "source": "OilPrice.com",
+    "desk": "markets",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-22T16:00:00Z",
+    "sources": [
+     "OilPrice.com"
+    ],
+    "n_sources": 1,
+    "days": [
+     "2026-12-22",
+     "2026-12-23"
+    ],
+    "weight": 8.62
+   },
+   {
+    "id": "s134",
+    "headline": "European wheat slips as Black Sea export outlook improves",
+    "url": "https://www.investing.com/news/commodities-news/european-wheat-slips-as-black-sea-export-outlook-improves-93CH-5100835",
+    "source": "Investing.com",
+    "desk": "markets",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-22T18:58:49Z",
+    "sources": [
+     "Investing.com"
+    ],
+    "n_sources": 1,
+    "days": [
+     "2026-12-23"
+    ],
+    "weight": 8.1
+   },
+   {
+    "id": "s179",
     "headline": "USDA Exports: China buys soybeans",
     "url": "https://www.farmprogress.com/marketing/flash-sales",
     "source": "Farm Progress",
@@ -252,67 +310,10 @@
     ],
     "n_sources": 1,
     "days": [
-     "2026-12-16",
-     "2026-12-22"
+     "2026-12-22",
+     "2026-12-23"
     ],
     "weight": 8.04
-   },
-   {
-    "id": "s17",
-    "headline": "Conflicts in Iran, Ukraine Will Continue to Weigh on Oil Prices, Blanch Says",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-22/bofa-s-blanch-expects-oil-price-volatility-to-continue-video",
-    "source": "Bloomberg",
-    "desk": "markets",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-22T14:56:46Z",
-    "sources": [
-     "Bloomberg"
-    ],
-    "n_sources": 1,
-    "days": [
-     "2026-12-22"
-    ],
-    "weight": 7.8
-   },
-   {
-    "id": "s95",
-    "headline": "Canada-India deal, record beef demand, & a farmer check-in",
-    "url": "https://www.realagriculture.com/2026/12/canada-india-deal-record-beef-demand-a-farmer-check-in-realag-on-the-weekend-dec-19-20-26/",
-    "source": "RealAgriculture",
-    "desk": "markets",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-20T01:01:32Z",
-    "sources": [
-     "RealAgriculture"
-    ],
-    "n_sources": 1,
-    "days": [
-     "2026-12-20"
-    ],
-    "weight": 7.76
-   },
-   {
-    "id": "s103",
-    "headline": "On January 29, 2027, Lviv will host inaugural Grain Storage Forum—Ukraine’s largest forum on storage, processing, logistics, and trading of agricultural products",
-    "url": "https://en.interfax.com.ua/news/press-release/1254730.html",
-    "source": "Interfax-Ukraine",
-    "desk": "markets",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-18T13:48:13Z",
-    "sources": [
-     "Interfax-Ukraine"
-    ],
-    "n_sources": 1,
-    "days": [
-     "2026-12-18"
-    ],
-    "weight": 7.4
    }
   ],
   "blacksea": [
@@ -433,94 +434,72 @@
     "weight": 14.78
    },
    {
-    "id": "s97",
-    "headline": "EU, UK aim to strike deal on steel tariffs by year-end",
-    "url": "https://www.hellenicshippingnews.com/eu-uk-aim-to-strike-deal-on-steel-tariffs-by-year-end/",
-    "source": "Hellenic Shipping News",
+    "id": "s33",
+    "headline": "EU formalises 22nd sanctions package against Russia as Zelenskyy visits Brussels",
+    "url": "https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates",
+    "source": "The Guardian",
     "desk": "politics",
     "ai_headline": null,
     "what": null,
     "why": null,
-    "time": "2026-12-18T11:00:27Z",
+    "time": "2026-12-17T11:31:47Z",
     "sources": [
-     "Hellenic Shipping News",
-     "Financial Times"
+     "The Guardian",
+     "Interfax-Ukraine",
+     "Hellenic Shipping News"
     ],
-    "n_sources": 2,
+    "n_sources": 3,
     "days": [
-     "2026-12-16",
-     "2026-12-18"
+     "2026-12-17",
+     "2026-12-23"
     ],
-    "weight": 14.4
+    "weight": 14.22
    },
    {
-    "id": "s13",
-    "headline": "Trump’s G20 Takeaways: China, Trade and Ukraine",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-16/trump-s-g20-takeaways-china-trade-and-ukraine-video",
+    "id": "s12",
+    "headline": "US Chip Export Curbs Sour Market Mood",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-22/balance-of-power-12-22-2026-video",
     "source": "Bloomberg",
     "desk": "politics",
     "ai_headline": null,
     "what": null,
     "why": null,
-    "time": "2026-12-16T05:05:00Z",
+    "time": "2026-12-22T21:08:51Z",
     "sources": [
      "Bloomberg",
-     "Al Jazeera",
+     "Financial Times",
      "CNBC",
      "Politico Europe"
     ],
     "n_sources": 4,
     "days": [
-     "2026-12-16"
+     "2026-12-22",
+     "2026-12-23"
     ],
-    "weight": 14.28
+    "weight": 13.67
    },
    {
-    "id": "s24",
-    "headline": "Russia and Ukraine begin largest prisoner exchange of the war",
-    "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+    "id": "s14",
+    "headline": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
+    "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
     "source": "BBC",
     "desk": "politics",
     "ai_headline": null,
     "what": null,
     "why": null,
-    "time": "2026-12-16T02:09:22Z",
+    "time": "2026-12-17T05:13:55Z",
     "sources": [
      "BBC",
-     "Al Jazeera",
-     "France 24",
-     "OilPrice.com"
+     "France 24"
     ],
-    "n_sources": 4,
+    "n_sources": 2,
     "days": [
-     "2026-12-16",
      "2026-12-17"
     ],
-    "weight": 14.21
+    "weight": 13.64
    }
   ],
   "food": [
-   {
-    "id": "s179",
-    "headline": "Children are dying of hunger in Sudan as war , drought and cuts to aid inflict toll",
-    "url": "https://kdhnews.com/news/world/children-are-dying-of-hunger-in-sudan-as-war-drought-and-cuts-to-aid-inflict/article_6efe3dfe-f99b-5fd8-b903-7ab74a5d4d3d.html",
-    "source": "kdhnews.com",
-    "desk": "food",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-16T07:30:00Z",
-    "sources": [
-     "winnipegfreepress.com",
-     "goskagit.com",
-     "kdhnews.com"
-    ],
-    "n_sources": 3,
-    "days": [
-     "2026-12-16"
-    ],
-    "weight": 8.94
-   },
    {
     "id": "s29",
     "headline": "Nigeria faces widespread electricity outage",
@@ -579,6 +558,25 @@
      "2026-12-21"
     ],
     "weight": 7.94
+   },
+   {
+    "id": "s136",
+    "headline": "Limited kharif procurement raises concerns over food price buffer",
+    "url": "https://economictimes.indiatimes.com/news/economy/agriculture/limited-kharif-procurement-raises-concerns-over-food-price-buffer/articleshow/136961625.cms",
+    "source": "The Economic Times",
+    "desk": "food",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-22T19:05:17Z",
+    "sources": [
+     "The Economic Times"
+    ],
+    "n_sources": 1,
+    "days": [
+     "2026-12-23"
+    ],
+    "weight": 7.9
    }
   ]
  },
