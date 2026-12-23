@@ -33,31 +33,33 @@
    "weight": 27.72
   },
   {
-   "id": "s25",
-   "headline": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-   "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "desk": "politics",
+   "id": "s14",
+   "headline": "Trump Says No Immediate Iran Strike Plan as Tanker Attacks Push Oil Higher",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-23/horizons-middle-east-africa-12-23-2026-video",
+   "source": "Bloomberg",
+   "desk": "blacksea",
    "ai_headline": null,
    "what": null,
    "why": null,
-   "time": "2026-12-23T09:44:20Z",
+   "time": "2026-12-23T14:22:17Z",
    "sources": [
-    "BBC",
-    "Al Jazeera",
+    "Bloomberg",
+    "The Guardian",
     "DW",
     "France 24",
-    "CNBC",
-    "Interfax-Ukraine",
-    "hngn.com"
+    "Hellenic Shipping News",
+    "Investing.com",
+    "OilPrice.com",
+    "Al Jazeera",
+    "The National"
    ],
-   "n_sources": 7,
+   "n_sources": 9,
    "days": [
-    "2026-12-19",
+    "2026-12-17",
     "2026-12-22",
     "2026-12-23"
    ],
-   "weight": 22.72
+   "weight": 22.7
   },
   {
    "id": "s12",
@@ -85,35 +87,32 @@
    "weight": 21.36
   },
   {
-   "id": "s16",
-   "headline": "Trump Says No Immediate Iran Strike Plan as Tanker Attacks Push Oil Higher",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-23/horizons-middle-east-africa-12-23-2026-video",
-   "source": "Bloomberg",
-   "desk": "blacksea",
+   "id": "s22",
+   "headline": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+   "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "desk": "politics",
    "ai_headline": null,
    "what": null,
    "why": null,
-   "time": "2026-12-23T11:00:31Z",
+   "time": "2026-12-23T09:44:20Z",
    "sources": [
-    "Bloomberg",
+    "BBC",
+    "Al Jazeera",
     "DW",
     "France 24",
-    "Hellenic Shipping News",
-    "Investing.com",
-    "OilPrice.com",
-    "Al Jazeera",
-    "The National"
+    "CNBC",
+    "Interfax-Ukraine"
    ],
-   "n_sources": 8,
+   "n_sources": 6,
    "days": [
-    "2026-12-17",
     "2026-12-22",
     "2026-12-23"
    ],
-   "weight": 20.88
+   "weight": 20.72
   },
   {
-   "id": "s6",
+   "id": "s4",
    "headline": "US-China trade truce and chips",
    "url": "https://www.bloomberg.com/news/newsletters/2026-12-23/us-china-trade-truce-and-chips",
    "source": "Bloomberg",
@@ -121,22 +120,23 @@
    "ai_headline": null,
    "what": null,
    "why": null,
-   "time": "2026-12-23T12:09:00Z",
+   "time": "2026-12-23T17:50:20Z",
    "sources": [
     "Bloomberg",
     "DW",
-    "Nikkei Asia"
+    "Nikkei Asia",
+    "Feedstuffs"
    ],
-   "n_sources": 3,
+   "n_sources": 4,
    "days": [
     "2026-12-21",
     "2026-12-22",
     "2026-12-23"
    ],
-   "weight": 17.32
+   "weight": 18.16
   },
   {
-   "id": "s27",
+   "id": "s24",
    "headline": "What we know about Ukraine's new ballistic missile",
    "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
@@ -240,25 +240,6 @@
  "desks": {
   "markets": [
    {
-    "id": "s100",
-    "headline": "European wheat slips as Black Sea export outlook improves",
-    "url": "https://www.investing.com/news/commodities-news/european-wheat-slips-as-black-sea-export-outlook-improves-93CH-5100835",
-    "source": "Investing.com",
-    "desk": "markets",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-22T18:58:49Z",
-    "sources": [
-     "Investing.com"
-    ],
-    "n_sources": 1,
-    "days": [
-     "2026-12-23"
-    ],
-    "weight": 8.1
-   },
-   {
     "id": "s17",
     "headline": "Conflicts in Iran, Ukraine Will Continue to Weigh on Oil Prices, Blanch Says",
     "url": "https://www.bloomberg.com/news/videos/2026-12-22/bofa-s-blanch-expects-oil-price-volatility-to-continue-video",
@@ -297,6 +278,25 @@
     "weight": 7.76
    },
    {
+    "id": "s169",
+    "headline": "Bennett: Demand key to ’27 bull story in corn, soybeans",
+    "url": "https://www.farmprogress.com/markets-and-quotes/morning-market-review",
+    "source": "Farm Progress",
+    "desk": "markets",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-23T13:29:51Z",
+    "sources": [
+     "Farm Progress"
+    ],
+    "n_sources": 1,
+    "days": [
+     "2026-12-23"
+    ],
+    "weight": 7.59
+   },
+   {
     "id": "s103",
     "headline": "On January 29, 2027, Lviv will host inaugural Grain Storage Forum—Ukraine’s largest forum on storage, processing, logistics, and trading of agricultural products",
     "url": "https://en.interfax.com.ua/news/press-release/1254730.html",
@@ -332,14 +332,16 @@
      "France 24",
      "Sky News",
      "OilPrice.com",
+     "hngn.com",
      "Ukrinform"
     ],
-    "n_sources": 5,
+    "n_sources": 6,
     "days": [
+     "2026-12-19",
      "2026-12-20",
      "2026-12-21"
     ],
-    "weight": 18.66
+    "weight": 20.66
    },
    {
     "id": "s10",
@@ -415,7 +417,7 @@
   ],
   "politics": [
    {
-    "id": "s98",
+    "id": "s93",
     "headline": "Russian night attack on Dnipropetrovsk region kills one and injures another",
     "url": "https://www.ukrinform.net/rubric-ato/4198094-russian-night-attack-on-dnipropetrovsk-region-kills-one-and-injures-another.html",
     "source": "Ukrinform",
@@ -545,25 +547,6 @@
     "weight": 7.94
    },
    {
-    "id": "s102",
-    "headline": "Limited kharif procurement raises concerns over food price buffer",
-    "url": "https://economictimes.indiatimes.com/news/economy/agriculture/limited-kharif-procurement-raises-concerns-over-food-price-buffer/articleshow/136961625.cms",
-    "source": "The Economic Times",
-    "desk": "food",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-22T19:05:17Z",
-    "sources": [
-     "The Economic Times"
-    ],
-    "n_sources": 1,
-    "days": [
-     "2026-12-23"
-    ],
-    "weight": 7.9
-   },
-   {
     "id": "s37",
     "headline": "Ukrainian Holodomor survivor, 102, remembers losing family to famine",
     "url": "https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-all-1573-rdf",
@@ -581,6 +564,25 @@
      "2026-12-20"
     ],
     "weight": 7.68
+   },
+   {
+    "id": "s24",
+    "headline": "As the US slashes food aid, charities in its capital struggle to keep up",
+    "url": "https://www.aljazeera.com/news/2026/12/19/as-the-us-slashes-food-aid-charities-in-its-capital-struggle-to-keep-up?traffic_source=rss",
+    "source": "Al Jazeera",
+    "desk": "food",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-19T17:52:54Z",
+    "sources": [
+     "Al Jazeera"
+    ],
+    "n_sources": 1,
+    "days": [
+     "2026-12-19"
+    ],
+    "weight": 7.32
    }
   ]
  },
