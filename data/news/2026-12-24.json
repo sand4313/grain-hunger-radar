@@ -1,314 +1,307 @@
 {
  "date": "2026-12-24",
- "updated": "2026-12-24T09:03:51Z",
+ "updated": "2026-12-24T12:49:21Z",
  "lead": [],
  "top": [
-  "s5",
-  "s57",
-  "s122",
-  "s39",
-  "s16"
+  "s11",
+  "s24",
+  "s158",
+  "s128",
+  "s113"
  ],
  "desks": {
   "markets": [
+   "s16",
+   "s15",
    "s156",
    "s154",
    "s137"
   ],
   "blacksea": [
-   "s6",
-   "s21",
-   "s105",
-   "s101",
-   "s89"
+   "s39",
+   "s23",
+   "s96",
+   "s92"
   ],
   "politics": [
-   "s31",
-   "s13",
-   "s7",
-   "s24",
-   "s23",
-   "s133"
+   "s12",
+   "s10",
+   "s32",
+   "s25",
+   "s27",
+   "s53"
   ],
-  "food": [
-   "s10"
-  ]
+  "food": []
  },
  "stats": {
-  "read": 2953,
-  "relevant": 209,
-  "stories": 120,
-  "outlets": 29
+  "read": 2909,
+  "relevant": 231,
+  "stories": 114,
+  "outlets": 31
  },
  "ranked": [
   {
-   "id": "s5",
-   "headline": "Trump Says No Immediate Iran Strike Plan as Tanker Attacks Push Oil Higher",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-23/horizons-middle-east-africa-12-23-2026-video",
+   "id": "s11",
+   "headline": "Russia and Ukraine Begin Rare Holiday Truce as Peace Remains Elusive",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-23/russia-and-ukraine-begin-rare-holiday-truce-as-peace-remains-elusive",
    "source": "Bloomberg",
    "sources": [
     "Bloomberg",
-    "The Guardian",
-    "DW",
+    "Financial Times",
     "France 24",
-    "Investing.com",
-    "Hellenic Shipping News",
-    "OilPrice.com"
+    "CNBC",
+    "DW",
+    "NPR",
+    "Interfax-Ukraine"
    ],
    "n_sources": 7,
-   "time": "2026-12-24T07:42:17Z",
-   "first_seen": "2026-12-22T22:22:00Z",
+   "time": "2026-12-24T11:40:08Z",
+   "first_seen": "2026-12-23T00:52:58Z",
    "desk": "politics",
-   "score": 18.2,
-   "rank": 17.16,
+   "score": 20.04,
+   "rank": 19.06,
    "lang": "en",
-   "teaser": "Horizons Middle East & Africa is your daily spotlight on one of the world's fastest-growing regions. Live from Dubai, we bring you the latest global markets and analysis, plus news-making interviews, with a special focus on MEA. All that and more, as you head to the office in…",
+   "teaser": "Russia and Ukraine began a two-day holiday ceasefire with a focus on whether even a short pause in fighting is going to hold after President Donald Trump tried and failed to broker an end to the war.",
    "urls": [
-    "https://www.bloomberg.com/news/videos/2026-12-23/horizons-middle-east-africa-12-23-2026-video",
-    "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
-    "https://www.dw.com/en/no-immediate-plan-for-iran-strikes-trump-says-after-eisenkot-talks/a-80282555?maca=en-rss-en-all-1573-rdf",
-    "https://www.france24.com/en/middle-east/20261223-trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeting-eisenkot",
-    "https://www.investing.com/news/commodities-news/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan-5101838",
-    "https://www.hellenicshippingnews.com/oil-snaps-five-day-rally-as-trump-says-no-immediate-plan-to-attack-iran/",
-    "https://www.investing.com/news/commodities-news/oil-prices-drop-as-supply-fears-recede-after-trump-rules-out-immediate-iran-action-5103601",
-    "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Fall-as-Trump-Signals-No-Immediate-Strikes-on-Iran.html"
+    "https://www.bloomberg.com/news/articles/2026-12-23/russia-and-ukraine-begin-rare-holiday-truce-as-peace-remains-elusive",
+    "https://www.ft.com/content/354a790d-58e5-4005-a0dc-b43c4704367c?syn-25a6b1a6=1",
+    "https://www.france24.com/en/europe/20261223-live-russian-ballistic-missiles-strike-kyiv-and-zaporizhzhia-ahead-of-holiday-ceasefires",
+    "https://www.france24.com/en/ukraine-waves-of-russian-missiles-launches-hours-before-holiday-ceasefire",
+    "https://www.cnbc.com/2026/12/23/imf-ukraine-debt-ceasfire-russia.html",
+    "https://www.dw.com/en/ukraine-christmas-holiday-ceasefire-goes-into-effect/live-80289926?maca=en-rss-en-all-1573-rdf",
+    "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
+    "https://en.interfax.com.ua/news/general/1257244.html",
+    "https://en.interfax.com.ua/news/general/1257264.html"
    ],
    "tokens": [
-    "action",
+    "ahead",
     "attack",
-    "comment",
-    "eisenkot",
-    "fall",
-    "five",
-    "higher",
-    "immediate",
-    "iran",
-    "meeting",
-    "oil",
-    "plan",
-    "price",
-    "push",
-    "rally",
-    "ruling",
-    "signal",
-    "snap",
+    "ballistic",
+    "begin",
+    "ceasefire",
+    "chao",
+    "christma",
+    "debt",
+    "discusse",
+    "effect",
+    "elusive",
+    "face",
+    "goe",
+    "holiday",
+    "hour",
+    "imf",
+    "launche",
+    "major",
+    "missile",
+    "peace",
+    "pope",
+    "rare",
+    "remain",
+    "russia",
+    "six",
     "strike",
-    "talk",
-    "tanker",
-    "trump"
+    "temporary",
+    "travel",
+    "truce",
+    "type",
+    "ukraine",
+    "unsustainable",
+    "using",
+    "variou",
+    "warn",
+    "wave",
+    "zaporizhzhia",
+    "zelenskyy"
    ]
   },
   {
-   "id": "s57",
-   "headline": "US and China extend trade truce by six months, freezing tariffs until July",
-   "url": "https://www.france24.com/en/americas/20261224-us-and-china-extend-trade-truce-by-six-months-freezing-tariffs-until-july",
-   "source": "France 24",
+   "id": "s24",
+   "headline": "Russian strikes pummel Ukraine ahead of Trump’s Christmas truce",
+   "url": "https://www.ft.com/content/e9095e5c-0624-4aa4-88cc-e4b207265b6f?syn-25a6b1a6=1",
+   "source": "Financial Times",
    "sources": [
+    "Financial Times",
     "France 24",
-    "NPR",
     "Nikkei Asia"
    ],
    "n_sources": 3,
-   "time": "2026-12-24T09:03:52Z",
-   "first_seen": "2026-12-24T00:54:09Z",
+   "time": "2026-12-24T12:49:21Z",
+   "first_seen": "2026-12-23T09:22:55Z",
    "desk": "politics",
-   "score": 14.26,
-   "rank": 14.26,
+   "score": 16.18,
+   "rank": 16.18,
    "lang": "en",
-   "teaser": "The United States and China have agreed to extend their trade truce by six months, keeping tariffs at current levels until July 10 and averting a fresh escalation between the world's two largest economies, US President Donald Trump said Wednesday.",
+   "teaser": "Local authorities said at least 16 people killed shortly before start of two-day ceasefire on Christmas Eve",
    "urls": [
-    "https://www.france24.com/en/americas/20261224-us-and-china-extend-trade-truce-by-six-months-freezing-tariffs-until-july",
-    "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
-    "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-and-china-extend-trade-truce-by-6-months-to-july-10"
+    "https://www.ft.com/content/e9095e5c-0624-4aa4-88cc-e4b207265b6f?syn-25a6b1a6=1",
+    "https://www.france24.com/en/russia-strikes-ukraine-ahead-of-truce",
+    "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-chip-crackdown-tests-china-trade-truce-ahead-of-jan.-10-deadline"
    ],
    "tokens": [
-    "agree",
+    "ahead",
     "china",
-    "extend",
-    "freezing",
-    "july",
-    "six",
-    "tariff",
+    "chip",
+    "christma",
+    "crackdown",
+    "deadline",
+    "jan",
+    "pummel",
+    "russia",
+    "strike",
+    "test",
     "trade",
     "truce",
-    "u.s",
-    "until",
+    "trump",
+    "ukraine",
     "us"
    ]
   },
   {
-   "id": "s31",
+   "id": "s12",
+   "headline": "EM Stocks, Currencies Gain as US-China Trade Truce Extended",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-24/em-stocks-currencies-gain-as-us-china-trade-truce-extended",
+   "source": "Bloomberg",
+   "sources": [
+    "Bloomberg",
+    "BBC",
+    "The Guardian",
+    "DW",
+    "Nikkei Asia"
+   ],
+   "n_sources": 5,
+   "time": "2026-12-24T10:41:57Z",
+   "first_seen": "2026-12-23T21:48:56Z",
+   "desk": "politics",
+   "score": 17.6,
+   "rank": 16.05,
+   "lang": "en",
+   "teaser": "Emerging-market stocks and currencies advanced as the US and China agreed to extend their trade truce by six months, easing concerns over global trade and lifting investor appetite for riskier assets.",
+   "urls": [
+    "https://www.bloomberg.com/news/videos/2026-12-23/why-the-us-china-trade-truce-was-extended-by-six-months-video",
+    "https://www.bloomberg.com/news/videos/2026-12-24/the-china-show-12-24-2026-video",
+    "https://www.bloomberg.com/news/videos/2026-12-24/daybreak-europe-12-24-2026-video",
+    "https://www.bloomberg.com/news/articles/2026-12-24/em-stocks-currencies-gain-as-us-china-trade-truce-extended",
+    "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+    "https://www.theguardian.com/us-news/2026/dec/24/first-thing-us-china-trade-truce-extended-ai-chip-tension-nvidia",
+    "https://www.dw.com/en/us-china-extend-trade-truce-by-six-months-amid-ai-chip-tensions/a-80290366?maca=en-rss-en-all-1573-rdf",
+    "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-china-trade-truce-extended-6-months-to-july-10-bessent-says"
+   ],
+   "tokens": [
+    "bessent",
+    "china",
+    "chip",
+    "currencie",
+    "extend",
+    "extended",
+    "gain",
+    "july",
+    "law",
+    "six",
+    "stock",
+    "tension",
+    "trade",
+    "truce",
+    "us"
+   ]
+  },
+  {
+   "id": "s10",
+   "headline": "US & China Agree to Extend Trade Truce, US Diesel Falls Below $5 a Gallon",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-24/the-opening-trade-12-24-2026-video",
+   "source": "Bloomberg",
+   "sources": [
+    "Bloomberg",
+    "Financial Times",
+    "The Guardian",
+    "Daily Sabah"
+   ],
+   "n_sources": 4,
+   "time": "2026-12-24T11:55:23Z",
+   "first_seen": "2026-12-23T21:00:31Z",
+   "desk": "politics",
+   "score": 15.14,
+   "rank": 14.56,
+   "lang": "en",
+   "teaser": "The US and China agreed to extend their trade truce by six more months, giving the two sides additional time to negotiate thorny disagreements over tariffs even as the ongoing Nvidia scandal and a Congressional move to impose new export controls threaten to inflame tensions…",
+   "urls": [
+    "https://www.bloomberg.com/news/articles/2026-12-23/us-china-to-extend-trade-truce-by-six-months-bessent-says",
+    "https://www.bloomberg.com/news/videos/2026-12-24/the-opening-trade-12-24-2026-video",
+    "https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5?syn-25a6b1a6=1",
+    "https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce",
+    "https://www.dailysabah.com/business/economy/us-china-agree-to-extend-trade-truce-as-chip-curbs-threaten-ties"
+   ],
+   "tokens": [
+    "agree",
+    "another",
+    "below",
+    "china",
+    "chip",
+    "curb",
+    "diesel",
+    "extend",
+    "extension",
+    "fall",
+    "gallon",
+    "six",
+    "threaten",
+    "tie",
+    "trade",
+    "truce",
+    "us"
+   ]
+  },
+  {
+   "id": "s32",
    "headline": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
    "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss",
    "source": "Al Jazeera",
    "sources": [
     "Al Jazeera",
+    "DW",
     "France 24",
-    "Sky News",
-    "The National"
+    "Ukrinform"
    ],
    "n_sources": 4,
-   "time": "2026-12-24T08:38:15Z",
-   "first_seen": "2026-12-23T09:22:23Z",
+   "time": "2026-12-24T11:03:44Z",
+   "first_seen": "2026-12-23T06:21:00Z",
    "desk": "politics",
-   "score": 13.94,
-   "rank": 13.68,
+   "score": 15.58,
+   "rank": 14.44,
    "lang": "en",
    "teaser": "Trump calls the 48-hour truce a step towards peace and urges both sides to 'fully honour their commitments'.",
    "urls": [
     "https://www.aljazeera.com/video/newsfeed/2026/12/23/deadly-russian-strikes-hit-ukraine-ahead-of-christmas-ceasefire?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire?traffic_source=rss",
     "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss",
+    "https://www.dw.com/en/ukraine-russia-strikes-kyiv-ahead-of-christmas-ceasefire/a-80282545?maca=en-rss-en-all-1573-rdf",
     "https://www.france24.com/en/europe/20261223-fragile-christmas-truce-begins-in-ukraine-after-deadly-russian-strikes",
-    "https://news.sky.com/story/two-day-ukraine-russia-ceasefire-begins-as-both-sides-warn-they-will-respond-to-violations-13627170",
-    "https://www.thenationalnews.com/news/europe/2026/12/24/russia-and-ukraine-begin-ceasefire-as-starlink-admits-limiting-drone-speeds/"
+    "https://www.france24.com/en/video/20261224-ukraine-christmas-ceasefire-begins-after-deadly-russian-attacks",
+    "https://www.ukrinform.net/rubric-society/4198377-zelensky-briefs-pope-leo-xiv-on-russian-attacks-ahead-of-christmas.html"
    ],
    "tokens": [
-    "admit",
     "ahead",
+    "attack",
     "begin",
-    "both",
+    "brief",
     "ceasefire",
     "christma",
+    "condemn",
     "deadly",
-    "drone",
     "fragile",
     "hit",
-    "limiting",
-    "respond",
+    "leo",
+    "pope",
     "russia",
-    "side",
-    "speed",
-    "starlink",
     "strike",
     "truce",
-    "two",
     "ukraine",
-    "violation",
-    "warn"
+    "xiv",
+    "zelensky",
+    "zelenskyy"
    ]
   },
   {
-   "id": "s13",
-   "headline": "US Says China Trade Truce Extended for Six Months",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-24/the-china-show-12-24-2026-video",
-   "source": "Bloomberg",
-   "sources": [
-    "Bloomberg",
-    "BBC",
-    "Nikkei Asia",
-    "Farm Progress"
-   ],
-   "n_sources": 4,
-   "time": "2026-12-24T05:36:00Z",
-   "first_seen": "2026-12-23T21:48:56Z",
-   "desk": "politics",
-   "score": 14.94,
-   "rank": 12.86,
-   "lang": "en",
-   "teaser": "\"Bloomberg: The China Show is your definitive source for news and analysis on the world's second-biggest economy. From politics and policy to tech and trends, Stephen Engle and David Ingles give global investors unique insight, delivering in-depth discussions with the newsmakers…",
-   "urls": [
-    "https://www.bloomberg.com/news/videos/2026-12-23/why-the-us-china-trade-truce-was-extended-by-six-months-video",
-    "https://www.bloomberg.com/news/videos/2026-12-24/the-china-show-12-24-2026-video",
-    "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-    "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-china-trade-truce-extended-6-months-to-july-10-bessent-says",
-    "https://www.farmprogress.com/farm-policy/u-s-china-to-extend-trade-truce-by-six-months-bessent-says"
-   ],
-   "tokens": [
-    "bessent",
-    "china",
-    "extend",
-    "extended",
-    "july",
-    "six",
-    "trade",
-    "truce",
-    "u.s",
-    "us"
-   ]
-  },
-  {
-   "id": "s7",
-   "headline": "US and China Play Truce or Dare With Chips and Rare Earths",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-24/insight-with-haslinda-amin-12-24-2026-video",
-   "source": "Bloomberg",
-   "sources": [
-    "Bloomberg",
-    "The Guardian",
-    "OilPrice.com"
-   ],
-   "n_sources": 3,
-   "time": "2026-12-24T07:10:58Z",
-   "first_seen": "2026-12-23T10:23:24Z",
-   "desk": "politics",
-   "score": 13.54,
-   "rank": 12.48,
-   "lang": "en",
-   "teaser": "Insight with Haslinda Amin, a daily news program featuring in-depth, high-profile interviews and analysis to give viewers the complete picture on the stories that matter. The show features prominent leaders spanning the worlds of business, finance, politics and culture. (Source…",
-   "urls": [
-    "https://www.bloomberg.com/news/videos/2026-12-23/the-pulse-12-23-2026-video",
-    "https://www.bloomberg.com/news/videos/2026-12-24/insight-with-haslinda-amin-12-24-2026-video",
-    "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
-    "https://oilprice.com/Latest-Energy-News/World-News/China-Weighs-Rare-Earth-Export-Ban-to-Counter-US-Chip-Bill.html",
-    "https://oilprice.com/Energy/Energy-General/China-Eyes-Rare-Earth-Export-Ban-as-US-Chip-War-Escalates.html"
-   ],
-   "tokens": [
-    "ban",
-    "bill",
-    "china",
-    "chip",
-    "considering",
-    "counter",
-    "curb",
-    "dare",
-    "earth",
-    "escalate",
-    "export",
-    "eye",
-    "mull",
-    "play",
-    "rare",
-    "reportedly",
-    "truce",
-    "u.s",
-    "us",
-    "war",
-    "weigh"
-   ]
-  },
-  {
-   "id": "s24",
-   "headline": "China’s export curbs on mini jet engines punish Ukraine’s war effort",
-   "url": "https://www.ft.com/content/54a70def-fd70-4950-bea6-4cfa0bd42def?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "sources": [
-    "Financial Times"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-24T05:00:09Z",
-   "first_seen": "2026-12-24T05:00:09Z",
-   "desk": "politics",
-   "score": 12.21,
-   "rank": 10.24,
-   "lang": "en",
-   "teaser": "Kyiv officials and defence manufacturers say Chinese trade regime is harder on Ukraine than on Russian companies",
-   "urls": [
-    "https://www.ft.com/content/54a70def-fd70-4950-bea6-4cfa0bd42def?syn-25a6b1a6=1"
-   ],
-   "tokens": [
-    "china",
-    "curb",
-    "effort",
-    "engine",
-    "export",
-    "jet",
-    "mini",
-    "punish",
-    "ukraine",
-    "war"
-   ]
-  },
-  {
-   "id": "s23",
+   "id": "s25",
    "headline": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
    "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
@@ -316,21 +309,23 @@
     "BBC",
     "The Guardian",
     "Al Jazeera",
-    "CNBC"
+    "CNBC",
+    "France 24"
    ],
-   "n_sources": 4,
-   "time": "2026-12-24T02:10:17Z",
+   "n_sources": 5,
+   "time": "2026-12-24T11:08:00Z",
    "first_seen": "2026-12-23T17:56:32Z",
    "desk": "politics",
-   "score": 12.78,
-   "rank": 9.48,
+   "score": 14.46,
+   "rank": 13.44,
    "lang": "en",
    "teaser": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
    "urls": [
     "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
     "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
     "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss",
-    "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html"
+    "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
+    "https://www.france24.com/en/video/20261224-spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use"
    ],
    "tokens": [
     "drone",
@@ -350,7 +345,370 @@
    ]
   },
   {
+   "id": "s27",
+   "headline": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+   "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "sources": [
+    "BBC",
+    "The Guardian",
+    "France 24"
+   ],
+   "n_sources": 3,
+   "time": "2026-12-24T12:27:57Z",
+   "first_seen": "2026-12-24T08:44:03Z",
+   "desk": "politics",
+   "score": 13.46,
+   "rank": 13.25,
+   "lang": "en",
+   "teaser": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
+   "urls": [
+    "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+    "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
+    "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
+    "https://www.france24.com/en/video/20261224-christmas-truce-takes-effect-in-war-weary-ukraine"
+   ],
+   "tokens": [
+    "between",
+    "bombardment",
+    "call",
+    "ceasefire",
+    "christma",
+    "effect",
+    "extended",
+    "force",
+    "heavy",
+    "russia",
+    "truce",
+    "two",
+    "ukraine",
+    "war",
+    "weary",
+    "zelenskyy"
+   ]
+  },
+  {
+   "id": "s53",
+   "headline": "US and China extend trade truce by six months, freezing tariffs until July",
+   "url": "https://www.france24.com/en/americas/20261224-us-and-china-extend-trade-truce-by-six-months-freezing-tariffs-until-july",
+   "source": "France 24",
+   "sources": [
+    "France 24",
+    "NPR",
+    "Nikkei Asia",
+    "inquisitr.com"
+   ],
+   "n_sources": 4,
+   "time": "2026-12-24T09:03:52Z",
+   "first_seen": "2026-12-24T00:54:09Z",
+   "desk": "politics",
+   "score": 15.24,
+   "rank": 12.95,
+   "lang": "en",
+   "teaser": "The United States and China have agreed to extend their trade truce by six months, keeping tariffs at current levels until July 10 and averting a fresh escalation between the world's two largest economies, US President Donald Trump said Wednesday.",
+   "urls": [
+    "https://www.france24.com/en/americas/20261224-us-and-china-extend-trade-truce-by-six-months-freezing-tariffs-until-july",
+    "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
+    "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-and-china-extend-trade-truce-by-6-months-to-july-10",
+    "https://www.inquisitr.com/trump-extends-china-trade-truce/"
+   ],
+   "tokens": [
+    "agree",
+    "china",
+    "extend",
+    "freezing",
+    "holding",
+    "july",
+    "six",
+    "tariff",
+    "trade",
+    "truce",
+    "trump",
+    "u.s",
+    "until",
+    "us"
+   ]
+  },
+  {
+   "id": "s28",
+   "headline": "Ukraine and European allies call for 48-hour truce to extend into January",
+   "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "sources": [
+    "BBC",
+    "France 24",
+    "DW"
+   ],
+   "n_sources": 3,
+   "time": "2026-12-24T12:14:10Z",
+   "first_seen": "2026-12-24T06:56:59Z",
+   "desk": "politics",
+   "score": 12.32,
+   "rank": 12.01,
+   "lang": "en",
+   "teaser": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
+   "urls": [
+    "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+    "https://www.france24.com/en/europe/20261224-live-ukrainian-drone-strikes-kill-two-people-in-russia-overnight-say-governors",
+    "https://www.dw.com/en/ukraine-war-kyiv-and-european-allies-call-for-extending-two-day-truce/live-80289926?maca=en-rss-en-all-1573-rdf"
+   ],
+   "tokens": [
+    "allie",
+    "call",
+    "continuou",
+    "eu",
+    "extend",
+    "extending",
+    "hour",
+    "january",
+    "leader",
+    "truce",
+    "two",
+    "ukraine",
+    "until",
+    "war"
+   ]
+  },
+  {
+   "id": "s4",
+   "headline": "Trump Says No Immediate Iran Strike Plan as Tanker Attacks Push Oil Higher",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-23/horizons-middle-east-africa-12-23-2026-video",
+   "source": "Bloomberg",
+   "sources": [
+    "Bloomberg",
+    "The Guardian",
+    "Investing.com",
+    "Hellenic Shipping News",
+    "OilPrice.com"
+   ],
+   "n_sources": 5,
+   "time": "2026-12-24T07:42:17Z",
+   "first_seen": "2026-12-23T05:38:00Z",
+   "desk": "politics",
+   "score": 14.84,
+   "rank": 11.89,
+   "lang": "en",
+   "teaser": "Horizons Middle East & Africa is your daily spotlight on one of the world's fastest-growing regions. Live from Dubai, we bring you the latest global markets and analysis, plus news-making interviews, with a special focus on MEA. All that and more, as you head to the office in…",
+   "urls": [
+    "https://www.bloomberg.com/news/videos/2026-12-23/horizons-middle-east-africa-12-23-2026-video",
+    "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
+    "https://www.investing.com/news/commodities-news/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan-5101838",
+    "https://www.hellenicshippingnews.com/oil-snaps-five-day-rally-as-trump-says-no-immediate-plan-to-attack-iran/",
+    "https://www.investing.com/news/commodities-news/oil-prices-drop-as-supply-fears-recede-after-trump-rules-out-immediate-iran-action-5103601",
+    "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Fall-as-Trump-Signals-No-Immediate-Strikes-on-Iran.html"
+   ],
+   "tokens": [
+    "action",
+    "attack",
+    "comment",
+    "fall",
+    "five",
+    "higher",
+    "immediate",
+    "iran",
+    "oil",
+    "plan",
+    "price",
+    "push",
+    "rally",
+    "ruling",
+    "signal",
+    "snap",
+    "strike",
+    "tanker",
+    "trump"
+   ]
+  },
+  {
+   "id": "s102",
+   "headline": "Le Pen condemns Russian drone strike on ICRC office in Kyiv",
+   "url": "https://en.interfax.com.ua/news/general/1257548.html",
+   "source": "Interfax-Ukraine",
+   "sources": [
+    "Interfax-Ukraine"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-24T12:49:00Z",
+   "first_seen": "2026-12-23T19:04:21Z",
+   "desk": "politics",
+   "score": 10.9,
+   "rank": 10.9,
+   "lang": "en",
+   "teaser": "French far-right presidential candidate Marine Le Pen has condemned the Russian drone strike on the International Committee of the Red Cross (ICRC) headquarters in Kyiv on December 23, she said on social media platform X on Thursday.",
+   "urls": [
+    "https://en.interfax.com.ua/news/general/1257277.html",
+    "https://en.interfax.com.ua/news/general/1257548.html"
+   ],
+   "tokens": [
+    "attack",
+    "call",
+    "central",
+    "condemn",
+    "delegation",
+    "drone",
+    "icrc",
+    "office",
+    "organization",
+    "pen",
+    "premise",
+    "president",
+    "russia",
+    "strike",
+    "sybiha",
+    "ukraine"
+   ]
+  },
+  {
+   "id": "s18",
+   "headline": "US-China trade truce",
+   "url": "https://www.bloomberg.com/news/newsletters/2026-12-24/us-china-trade-truce",
+   "source": "Bloomberg",
+   "sources": [
+    "Bloomberg"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-24T10:45:01Z",
+   "first_seen": "2026-12-24T10:45:01Z",
+   "desk": "politics",
+   "score": 10.1,
+   "rank": 9.23,
+   "lang": "en",
+   "teaser": "For cargo owners, the uncertainty continues and supply chain stability remains a challenge",
+   "urls": [
+    "https://www.bloomberg.com/news/newsletters/2026-12-24/us-china-trade-truce"
+   ],
+   "tokens": [
+    "china",
+    "trade",
+    "truce",
+    "us"
+   ]
+  },
+  {
+   "id": "s26",
+   "headline": "China’s export curbs on mini jet engines punish Ukraine’s war effort",
+   "url": "https://www.ft.com/content/54a70def-fd70-4950-bea6-4cfa0bd42def?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "sources": [
+    "Financial Times"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-24T05:00:09Z",
+   "first_seen": "2026-12-24T05:00:09Z",
+   "desk": "politics",
+   "score": 12.21,
+   "rank": 8.7,
+   "lang": "en",
+   "teaser": "Kyiv officials and defence manufacturers say Chinese trade regime is harder on Ukraine than on Russian companies",
+   "urls": [
+    "https://www.ft.com/content/54a70def-fd70-4950-bea6-4cfa0bd42def?syn-25a6b1a6=1"
+   ],
+   "tokens": [
+    "china",
+    "curb",
+    "effort",
+    "engine",
+    "export",
+    "jet",
+    "mini",
+    "punish",
+    "ukraine",
+    "war"
+   ]
+  },
+  {
+   "id": "s1",
+   "headline": "Afghanistan Says Pakistan Strike Kills 12 as Tensions Climb",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-23/afghanistan-says-pakistan-airstrike-kills-12-as-tensions-climb",
+   "source": "Bloomberg",
+   "sources": [
+    "Bloomberg",
+    "DW"
+   ],
+   "n_sources": 2,
+   "time": "2026-12-24T10:38:00Z",
+   "first_seen": "2026-12-23T05:55:23Z",
+   "desk": "politics",
+   "score": 9.28,
+   "rank": 8.44,
+   "lang": "en",
+   "teaser": "Afghanistan said Pakistani airstrike killed 12 civilians and injured many more on Wednesday, marking the second such attack in weeks and raising tensions between the neighbors.",
+   "urls": [
+    "https://www.bloomberg.com/news/articles/2026-12-23/afghanistan-says-pakistan-airstrike-kills-12-as-tensions-climb",
+    "https://www.dw.com/en/afghanistan-claims-retaliatory-strikes-on-pakistan/a-80290910?maca=en-rss-en-all-1573-rdf"
+   ],
+   "tokens": [
+    "afghanistan",
+    "claim",
+    "climb",
+    "kill",
+    "pakistan",
+    "retaliatory",
+    "strike",
+    "tension"
+   ]
+  },
+  {
+   "id": "s29",
+   "headline": "Ukrainians relieved as 48-hour Christmas ceasefire begins",
+   "url": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "sources": [
+    "BBC"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-24T12:22:55Z",
+   "first_seen": "2026-12-24T12:22:55Z",
+   "desk": "politics",
+   "score": 8.46,
+   "rank": 8.3,
+   "lang": "en",
+   "teaser": "Authorities say a two-day Christmas ceasefire between Russia and Ukraine appears to be holding.",
+   "urls": [
+    "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss"
+   ],
+   "tokens": [
+    "begin",
+    "ceasefire",
+    "christma",
+    "hour",
+    "relieved",
+    "ukraine"
+   ]
+  },
+  {
    "id": "s133",
+   "headline": "Zelensky thanks European leaders for support after Russian shelling and their stance on ceasefire",
+   "url": "https://www.ukrinform.net/rubric-polytics/4198562-zelensky-thanks-european-leaders-for-support-after-russian-shelling-and-their-stance-on-ceasefire.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-24T12:27:00Z",
+   "first_seen": "2026-12-24T12:27:00Z",
+   "desk": "politics",
+   "score": 8.4,
+   "rank": 8.27,
+   "lang": "en",
+   "teaser": "President Volodymyr Zelensky thanked the European leaders who had supported Ukraine following the large-scale Russian shelling. He added that there is a chance to end this war, but a positive response from Russia is needed.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-polytics/4198562-zelensky-thanks-european-leaders-for-support-after-russian-shelling-and-their-stance-on-ceasefire.html"
+   ],
+   "tokens": [
+    "ceasefire",
+    "eu",
+    "leader",
+    "russia",
+    "shelling",
+    "stance",
+    "support",
+    "thank",
+    "zelensky"
+   ]
+  },
+  {
+   "id": "s125",
    "headline": "Zelensky thanks Trump for Christmas ceasefire, says Ukraine would prefer not to return to war",
    "url": "https://www.ukrinform.net/rubric-polytics/4198487-zelensky-thanks-trump-for-christmas-ceasefire-says-ukraine-would-prefer-not-to-return-to-war.html",
    "source": "Ukrinform",
@@ -362,7 +720,7 @@
    "first_seen": "2026-12-24T09:00:00Z",
    "desk": "politics",
    "score": 9.4,
-   "rank": 9.37,
+   "rank": 7.97,
    "lang": "en",
    "teaser": "President of Ukraine Volodymyr Zelensky said the Christmas ceasefire matters to many people and saves lives. He stressed that Ukraine would prefer not to return to war after these ceasefires.",
    "urls": [
@@ -381,7 +739,67 @@
    ]
   },
   {
-   "id": "s3",
+   "id": "s130",
+   "headline": "Zelenskyy discusses POW and child returns, strikes on churches with Bartholomew",
+   "url": "https://en.interfax.com.ua/news/general/1257524.html",
+   "source": "Interfax-Ukraine",
+   "sources": [
+    "Interfax-Ukraine"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-24T11:21:03Z",
+   "first_seen": "2026-12-24T11:21:03Z",
+   "desk": "politics",
+   "score": 8.4,
+   "rank": 7.88,
+   "lang": "en",
+   "teaser": "Ukrainian President Volodymyr Zelenskyy spoke by phone with Ecumenical Patriarch Bartholomew on Thursday, Dec 24, discussing the return of Ukrainians held captive in Russia, the repatriation of children and Russian strikes on Ukrainian churches.",
+   "urls": [
+    "https://en.interfax.com.ua/news/general/1257524.html"
+   ],
+   "tokens": [
+    "bartholomew",
+    "child",
+    "churche",
+    "discusse",
+    "pow",
+    "return",
+    "strike",
+    "zelenskyy"
+   ]
+  },
+  {
+   "id": "s158",
+   "headline": "El Niño cuts Brazil's corn forecast, threatens soy crop",
+   "url": "https://www.farmprogress.com/tv-and-radio/el-ni-o-cuts-brazil-s-corn-forecast-threatens-soy-crop",
+   "source": "Farm Progress",
+   "sources": [
+    "Farm Progress"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-24T12:44:38Z",
+   "first_seen": "2026-12-24T12:44:38Z",
+   "desk": "markets",
+   "score": 7.84,
+   "rank": 7.81,
+   "lang": "en",
+   "teaser": "Farm Progress America: El Niño is hitting Brazil's crops, with corn trimmed, soybean forecasts under pressure and Argentina poised to gain.",
+   "urls": [
+    "https://www.farmprogress.com/tv-and-radio/el-ni-o-cuts-brazil-s-corn-forecast-threatens-soy-crop"
+   ],
+   "tokens": [
+    "brazil",
+    "corn",
+    "crop",
+    "cut",
+    "forecast",
+    "niño",
+    "soy",
+    "threaten"
+   ]
+  },
+  {
+   "id": "s2",
    "headline": "Russia Launches Massive Drone Attack on Kyiv",
    "url": "https://www.bloomberg.com/news/videos/2026-12-23/russia-launches-massive-drone-attack-on-kyiv-video",
    "source": "Bloomberg",
@@ -396,7 +814,7 @@
    "first_seen": "2026-12-23T05:59:59Z",
    "desk": "politics",
    "score": 15.3,
-   "rank": 9.05,
+   "rank": 7.69,
    "lang": "en",
    "teaser": "Russia launched a massive drone and missile attack on Ukraine’s capital of Kyiv just before a holiday truce arranged by President Donald Trump was to start. Mara Rudman, former US deputy national security advisor, says Russia keeps targeting civilians to weaken Ukrainian…",
    "urls": [
@@ -436,73 +854,242 @@
    ]
   },
   {
-   "id": "s11",
-   "headline": "US and China Agree to Extend Trade Truce by Another Six Months",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-23/us-china-to-extend-trade-truce-by-six-months-bessent-says",
+   "id": "s52",
+   "headline": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+   "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+   "source": "CNBC",
+   "sources": [
+    "CNBC",
+    "OilPrice.com",
+    "Farm Progress"
+   ],
+   "n_sources": 3,
+   "time": "2026-12-23T22:23:17Z",
+   "first_seen": "2026-12-23T15:30:00Z",
+   "desk": "politics",
+   "score": 14.14,
+   "rank": 7.57,
+   "lang": "en",
+   "teaser": "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.",
+   "urls": [
+    "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+    "https://oilprice.com/Latest-Energy-News/World-News/China-Weighs-Rare-Earth-Export-Ban-to-Counter-US-Chip-Bill.html",
+    "https://oilprice.com/Energy/Energy-General/China-Eyes-Rare-Earth-Export-Ban-as-US-Chip-War-Escalates.html",
+    "https://www.farmprogress.com/farm-policy/u-s-china-to-extend-trade-truce-by-six-months-bessent-says"
+   ],
+   "tokens": [
+    "ban",
+    "bessent",
+    "bill",
+    "china",
+    "chip",
+    "counter",
+    "earth",
+    "escalate",
+    "export",
+    "extend",
+    "eye",
+    "rare",
+    "six",
+    "trade",
+    "truce",
+    "trump",
+    "u.s",
+    "war",
+    "weigh"
+   ]
+  },
+  {
+   "id": "s46",
+   "headline": "Russia-Ukraine ceasefire begins. History suggests these deals rarely hold",
+   "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-ceasefire-begins-history-suggests-these-deals-rarely-hold?traffic_source=rss",
+   "source": "Al Jazeera",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-24T10:34:32Z",
+   "first_seen": "2026-12-24T10:34:32Z",
+   "desk": "politics",
+   "score": 8.32,
+   "rank": 7.55,
+   "lang": "en",
+   "teaser": "The 48-hour Christmas pause began hours after Russian attacks killed at least 20 people across Ukraine.",
+   "urls": [
+    "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-ceasefire-begins-history-suggests-these-deals-rarely-hold?traffic_source=rss"
+   ],
+   "tokens": [
+    "begin",
+    "ceasefire",
+    "deal",
+    "history",
+    "hold",
+    "rarely",
+    "russia",
+    "suggest",
+    "ukraine"
+   ]
+  },
+  {
+   "id": "s60",
+   "headline": "Tower for trade deal: Vietnam takes advantage of Trump's private business",
+   "url": "https://asia.nikkei.com/opinion/tower-for-trade-deal-vietnam-takes-advantage-of-trump-s-private-business",
+   "source": "Nikkei Asia",
+   "sources": [
+    "Nikkei Asia"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-24T12:49:21Z",
+   "first_seen": "2026-12-24T12:49:21Z",
+   "desk": "politics",
+   "score": 7.54,
+   "rank": 7.54,
+   "lang": "en",
+   "teaser": "",
+   "urls": [
+    "https://asia.nikkei.com/opinion/tower-for-trade-deal-vietnam-takes-advantage-of-trump-s-private-business"
+   ],
+   "tokens": [
+    "advantage",
+    "business",
+    "deal",
+    "private",
+    "tower",
+    "trade",
+    "trump",
+    "vietnam"
+   ]
+  },
+  {
+   "id": "s6",
+   "headline": "US and China Play Truce or Dare With Chips and Rare Earths",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-24/insight-with-haslinda-amin-12-24-2026-video",
    "source": "Bloomberg",
    "sources": [
     "Bloomberg",
-    "Financial Times",
     "The Guardian"
    ],
-   "n_sources": 3,
-   "time": "2026-12-23T23:07:50Z",
-   "first_seen": "2026-12-23T21:00:31Z",
+   "n_sources": 2,
+   "time": "2026-12-24T07:10:58Z",
+   "first_seen": "2026-12-23T10:23:24Z",
    "desk": "politics",
-   "score": 13.88,
-   "rank": 9.03,
+   "score": 9.42,
+   "rank": 7.38,
    "lang": "en",
-   "teaser": "The US and China agreed to extend their trade truce by six more months, giving the two sides additional time to negotiate thorny disagreements over tariffs even as the ongoing Nvidia Corp. scandal and a Congressional move to impose new export controls threaten to inflame…",
+   "teaser": "Insight with Haslinda Amin, a daily news program featuring in-depth, high-profile interviews and analysis to give viewers the complete picture on the stories that matter. The show features prominent leaders spanning the worlds of business, finance, politics and culture. (Source…",
    "urls": [
-    "https://www.bloomberg.com/news/articles/2026-12-23/us-china-to-extend-trade-truce-by-six-months-bessent-says",
-    "https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5?syn-25a6b1a6=1",
-    "https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce"
+    "https://www.bloomberg.com/news/videos/2026-12-23/the-pulse-12-23-2026-video",
+    "https://www.bloomberg.com/news/videos/2026-12-24/insight-with-haslinda-amin-12-24-2026-video",
+    "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips"
    ],
    "tokens": [
-    "agree",
-    "another",
+    "ban",
+    "bill",
     "china",
-    "extend",
-    "extension",
-    "six",
-    "trade",
+    "chip",
+    "considering",
+    "curb",
+    "dare",
+    "earth",
+    "export",
+    "mull",
+    "play",
+    "rare",
+    "reportedly",
     "truce",
     "us"
    ]
   },
   {
-   "id": "s25",
-   "headline": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
-   "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
+   "id": "s55",
+   "headline": "Ukraine: Foster families offer children a new home amid war",
+   "url": "https://www.france24.com/en/video/20261224-ukraine-foster-families-offer-children-a-new-home",
+   "source": "France 24",
    "sources": [
-    "BBC"
+    "France 24"
    ],
    "n_sources": 1,
-   "time": "2026-12-24T08:44:03Z",
-   "first_seen": "2026-12-24T08:44:03Z",
+   "time": "2026-12-24T10:01:22Z",
+   "first_seen": "2026-12-24T10:01:22Z",
    "desk": "politics",
-   "score": 8.46,
-   "rank": 8.34,
+   "score": 8.18,
+   "rank": 7.25,
    "lang": "en",
-   "teaser": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
+   "teaser": "The war in Ukraine has left many children without parents or unable to live with their families. As Russia continues to hold thousands of Ukrainian children it unlawfully deported, the country is seeking to move away from institutional care and expand small, family-type homes.…",
    "urls": [
-    "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss"
+    "https://www.france24.com/en/video/20261224-ukraine-foster-families-offer-children-a-new-home"
    ],
    "tokens": [
-    "between",
-    "bombardment",
-    "ceasefire",
-    "christma",
-    "force",
-    "heavy",
-    "russia",
-    "two",
-    "ukraine"
+    "children",
+    "familie",
+    "foster",
+    "home",
+    "offer",
+    "ukraine",
+    "war"
+   ]
+  },
+  {
+   "id": "s19",
+   "headline": "Trump Ramps Up Pressure on Cuba With First Sanctions on Private Business",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-24/trump-ramps-up-pressure-on-cuba-with-first-sanctions-on-private-business",
+   "source": "Bloomberg",
+   "sources": [
+    "Bloomberg"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-24T11:00:00Z",
+   "first_seen": "2026-12-24T11:00:00Z",
+   "desk": "politics",
+   "score": 7.6,
+   "rank": 7.02,
+   "lang": "en",
+   "teaser": "The US sanctioned a privately owned Cuban company for the first time, sowing fears among members of the island’s nascent entrepreneurial class that they’re being dragged into Washington’s maximum-pressure campaign.",
+   "urls": [
+    "https://www.bloomberg.com/news/articles/2026-12-24/trump-ramps-up-pressure-on-cuba-with-first-sanctions-on-private-business"
+   ],
+   "tokens": [
+    "business",
+    "cuba",
+    "pressure",
+    "private",
+    "ramp",
+    "sanction",
+    "trump"
    ]
   },
   {
    "id": "s126",
+   "headline": "Erdogan says Russia’s war against Ukraine triggered series of international crises",
+   "url": "https://www.ukrinform.net/rubric-polytics/4198526-erdogan-says-russias-war-against-ukraine-triggered-series-of-international-crises.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-24T10:01:00Z",
+   "first_seen": "2026-12-24T10:01:00Z",
+   "desk": "politics",
+   "score": 7.9,
+   "rank": 7.0,
+   "lang": "en",
+   "teaser": "Russia’s war against Ukraine marked the beginning of a series of international crises, against the backdrop of which Turkey managed to avoid being drawn into armed conflicts.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-polytics/4198526-erdogan-says-russias-war-against-ukraine-triggered-series-of-international-crises.html"
+   ],
+   "tokens": [
+    "crise",
+    "erdogan",
+    "international",
+    "russia",
+    "serie",
+    "triggered",
+    "ukraine",
+    "war"
+   ]
+  },
+  {
+   "id": "s117",
    "headline": "US and China extend trade truce for further six months",
    "url": "https://www.thenationalnews.com/business/economy/2026/12/24/us-and-china-extend-trade-truce-for-further-six-months/",
    "source": "The National",
@@ -514,7 +1101,7 @@
    "first_seen": "2026-12-24T05:47:20Z",
    "desk": "politics",
    "score": 9.4,
-   "rank": 8.16,
+   "rank": 6.93,
    "lang": "en",
    "teaser": "",
    "urls": [
@@ -531,7 +1118,7 @@
    ]
   },
   {
-   "id": "s131",
+   "id": "s122",
    "headline": "Trump hopes temporary Ukraine-Russia ceasefire will pave way for lasting peace",
    "url": "https://www.ukrinform.net/rubric-polytics/4198455-trump-hopes-temporary-ukrainerussia-ceasefire-will-pave-way-for-lasting-peace.html",
    "source": "Ukrinform",
@@ -543,7 +1130,7 @@
    "first_seen": "2026-12-24T08:00:00Z",
    "desk": "politics",
    "score": 8.4,
-   "rank": 8.02,
+   "rank": 6.82,
    "lang": "en",
    "teaser": "U.S. President Donald Trump has expressed hope that a temporary ceasefire between Russia and Ukraine will mark the beginning of lasting peace.",
    "urls": [
@@ -563,6 +1150,42 @@
    ]
   },
   {
+   "id": "s132",
+   "headline": "Military recorded the downing of a jet-powered \"Geran-5\" Shahed using a Ukrainian \"LITAVR\" drone with a terminal guidance system, - F-Drones",
+   "url": "https://en.interfax.com.ua/news/press-release/1257571.html",
+   "source": "Interfax-Ukraine",
+   "sources": [
+    "Interfax-Ukraine"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-24T12:19:14Z",
+   "first_seen": "2026-12-24T12:19:14Z",
+   "desk": "politics",
+   "score": 6.9,
+   "rank": 6.75,
+   "lang": "en",
+   "teaser": "The 115th Separate Mechanized Brigade demonstrated the operation of a terminal guidance system and the engagement of a Russian jet-powered \"Geran-5\" drone by a Ukrainian \"LITAVR\" interceptor, developed by F-Drones.",
+   "urls": [
+    "https://en.interfax.com.ua/news/press-release/1257571.html"
+   ],
+   "tokens": [
+    "downing",
+    "drone",
+    "geran",
+    "guidance",
+    "jet",
+    "litavr",
+    "military",
+    "powered",
+    "recorded",
+    "shahed",
+    "system",
+    "terminal",
+    "ukraine",
+    "using"
+   ]
+  },
+  {
    "id": "s17",
    "headline": "The Impact of the Ukraine War on European Defense",
    "url": "https://www.bloomberg.com/news/videos/2026-12-24/the-impact-of-the-ukraine-war-on-european-defense-video",
@@ -575,7 +1198,7 @@
    "first_seen": "2026-12-24T07:03:43Z",
    "desk": "politics",
    "score": 8.6,
-   "rank": 7.89,
+   "rank": 6.7,
    "lang": "en",
    "teaser": "Russia and Ukraine began a two-day holiday ceasefire with a focus on whether even a short pause in fighting is going to hold. It follows several rounds of US-mediated talks between Ukraine and Russia that have increasingly involved Kyiv’s European allies. Bloomberg…",
    "urls": [
@@ -590,33 +1213,63 @@
    ]
   },
   {
-   "id": "s58",
-   "headline": "US, China extend trade truce by six months amid AI chip tensions",
-   "url": "https://www.dw.com/en/us-china-extend-trade-truce-by-six-months-amid-ai-chip-tensions/a-80290366?maca=en-rss-en-all-1573-rdf",
-   "source": "DW",
+   "id": "s124",
+   "headline": "Russia and Ukraine begin ceasefire as Starlink admits limiting drone speeds",
+   "url": "https://www.thenationalnews.com/news/europe/2026/12/24/russia-and-ukraine-begin-ceasefire-as-starlink-admits-limiting-drone-speeds/",
+   "source": "The National",
    "sources": [
-    "DW"
+    "The National"
    ],
    "n_sources": 1,
-   "time": "2026-12-24T03:37:00Z",
-   "first_seen": "2026-12-24T03:37:00Z",
+   "time": "2026-12-24T08:38:15Z",
+   "first_seen": "2026-12-24T08:38:15Z",
    "desk": "politics",
-   "score": 9.68,
-   "rank": 7.65,
+   "score": 7.9,
+   "rank": 6.59,
    "lang": "en",
-   "teaser": "Trump has welcomed the extension of a fragile US-China trade truce. But with Washington seeking to restrict Beijing's access to advanced AI chips, the reprieve hangs by a thin thread.",
+   "teaser": "",
    "urls": [
-    "https://www.dw.com/en/us-china-extend-trade-truce-by-six-months-amid-ai-chip-tensions/a-80290366?maca=en-rss-en-all-1573-rdf"
+    "https://www.thenationalnews.com/news/europe/2026/12/24/russia-and-ukraine-begin-ceasefire-as-starlink-admits-limiting-drone-speeds/"
    ],
    "tokens": [
-    "china",
-    "chip",
-    "extend",
-    "six",
-    "tension",
-    "trade",
-    "truce",
-    "us"
+    "admit",
+    "begin",
+    "ceasefire",
+    "drone",
+    "limiting",
+    "russia",
+    "speed",
+    "starlink",
+    "ukraine"
+   ]
+  },
+  {
+   "id": "s47",
+   "headline": "Turkiye begins transfer of Russian S-400 missile systems",
+   "url": "https://www.aljazeera.com/news/2026/12/24/turkiye-begins-transfer-of-russian-s-400-missile-systems?traffic_source=rss",
+   "source": "Al Jazeera",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-24T11:43:44Z",
+   "first_seen": "2026-12-24T11:43:44Z",
+   "desk": "politics",
+   "score": 6.82,
+   "rank": 6.5,
+   "lang": "en",
+   "teaser": "Ankara says the process of lifting US sanctions can take place once the transfer is completed.",
+   "urls": [
+    "https://www.aljazeera.com/news/2026/12/24/turkiye-begins-transfer-of-russian-s-400-missile-systems?traffic_source=rss"
+   ],
+   "tokens": [
+    "400",
+    "begin",
+    "missile",
+    "russia",
+    "system",
+    "transfer",
+    "turkiye"
    ]
   },
   {
@@ -632,7 +1285,7 @@
    "first_seen": "2026-12-24T08:25:13Z",
    "desk": "politics",
    "score": 7.82,
-   "rank": 7.6,
+   "rank": 6.46,
    "lang": "en",
    "teaser": "President Zelenskyy lauds Ukraine's FP-7 missile success as a pivotal advancement in the nation's defence capabilities.",
    "urls": [
@@ -647,7 +1300,7 @@
    ]
   },
   {
-   "id": "s63",
+   "id": "s59",
    "headline": "India scores 3 trade deals with US, EU and Canada, but what's in store now?",
    "url": "https://asia.nikkei.com/economy/trade/india-scores-3-trade-deals-with-us-eu-and-canada-but-what-s-in-store-now",
    "source": "Nikkei Asia",
@@ -659,7 +1312,7 @@
    "first_seen": "2026-12-24T09:03:52Z",
    "desk": "politics",
    "score": 7.54,
-   "rank": 7.54,
+   "rank": 6.41,
    "lang": "en",
    "teaser": "",
    "urls": [
@@ -677,7 +1330,37 @@
    ]
   },
   {
-   "id": "s122",
+   "id": "s128",
+   "headline": "Iran steps up attacks on shipping in and around Gulf as year draws to close",
+   "url": "https://www.thenationalnews.com/news/gulf/2026/12/24/iran-steps-up-attacks-on-shipping-in-and-around-gulf-as-year-draws-to-close/",
+   "source": "The National",
+   "sources": [
+    "The National"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-24T10:18:49Z",
+   "first_seen": "2026-12-24T10:18:49Z",
+   "desk": "blacksea",
+   "score": 6.9,
+   "rank": 6.19,
+   "lang": "en",
+   "teaser": "",
+   "urls": [
+    "https://www.thenationalnews.com/news/gulf/2026/12/24/iran-steps-up-attacks-on-shipping-in-and-around-gulf-as-year-draws-to-close/"
+   ],
+   "tokens": [
+    "around",
+    "attack",
+    "close",
+    "draw",
+    "gulf",
+    "iran",
+    "shipping",
+    "step"
+   ]
+  },
+  {
+   "id": "s113",
    "headline": "Two Seafarers Injured in Houthi Strike on Jizan",
    "url": "https://maritime-executive.com/article/two-seafarers-injured-in-houthi-strike-on-jizan",
    "source": "The Maritime Executive",
@@ -689,7 +1372,7 @@
    "first_seen": "2026-12-24T04:09:12Z",
    "desk": "blacksea",
    "score": 8.9,
-   "rank": 7.19,
+   "rank": 6.11,
    "lang": "en",
    "teaser": "Two Filipino seafarers were injured in the Houthi attack on the port of Jizan, Saudi Arabia, according to the Philippines' Department of Migrant Worke...",
    "urls": [
@@ -705,7 +1388,7 @@
    ]
   },
   {
-   "id": "s129",
+   "id": "s120",
    "headline": "Russia’s war casualty toll in Ukraine up by 1,448 over past day",
    "url": "https://www.ukrinform.net/rubric-ato/4198438-russias-war-casualty-toll-in-ukraine-up-by-1448-over-past-day.html",
    "source": "Ukrinform",
@@ -717,7 +1400,7 @@
    "first_seen": "2026-12-24T06:33:00Z",
    "desk": "politics",
    "score": 7.9,
-   "rank": 7.08,
+   "rank": 6.02,
    "lang": "en",
    "teaser": "Russia's total battlefield losses since the start of its full-scale invasion of Ukraine have reached approximately 1,703,459 personnel, including 1,448 over the past 24 hours.",
    "urls": [
@@ -734,33 +1417,34 @@
    ]
   },
   {
-   "id": "s60",
-   "headline": "Live: EU, European leaders back Ukraine's call for continuous truce until January 8",
-   "url": "https://www.france24.com/en/europe/20261224-live-ukrainian-drone-strikes-kill-two-people-in-russia-overnight-say-governors",
-   "source": "France 24",
+   "id": "s16",
+   "headline": "Corn Edges Higher on Strong US Export Sales and Ethanol Output",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-24/corn-edges-higher-on-strong-us-export-sales-and-ethanol-output",
+   "source": "Bloomberg",
    "sources": [
-    "France 24"
+    "Bloomberg"
    ],
    "n_sources": 1,
-   "time": "2026-12-24T06:56:59Z",
-   "first_seen": "2026-12-24T06:56:59Z",
-   "desk": "politics",
-   "score": 7.68,
-   "rank": 7.01,
+   "time": "2026-12-24T05:28:41Z",
+   "first_seen": "2026-12-24T05:28:41Z",
+   "desk": "markets",
+   "score": 8.05,
+   "rank": 5.86,
    "lang": "en",
-   "teaser": "Five European powers and the EU said Thursday that a Christmas truce in Ukraine offered a \"unique opportunity\" to reach \"permanent peace\" and called for it to be extended for a full two weeks. The statement followed a call for peace from Ukrainian President Volodymyr Zelensky…",
+   "teaser": "Corn futures edged higher in Chicago as stronger-than-expected US exports and elevated ethanol production signaled robust demand for the grain.",
    "urls": [
-    "https://www.france24.com/en/europe/20261224-live-ukrainian-drone-strikes-kill-two-people-in-russia-overnight-say-governors"
+    "https://www.bloomberg.com/news/articles/2026-12-24/corn-edges-higher-on-strong-us-export-sales-and-ethanol-output"
    ],
    "tokens": [
-    "call",
-    "continuou",
-    "eu",
-    "january",
-    "leader",
-    "truce",
-    "ukraine",
-    "until"
+    "corn",
+    "edge",
+    "ethanol",
+    "export",
+    "higher",
+    "output",
+    "sale",
+    "strong",
+    "us"
    ]
   },
   {
@@ -776,7 +1460,7 @@
    "first_seen": "2026-12-24T00:30:20Z",
    "desk": "politics",
    "score": 9.82,
-   "rank": 6.78,
+   "rank": 5.76,
    "lang": "en",
    "teaser": "Washington and Beijing agree to extend pause in US-China trade war to July 10, 2027.",
    "urls": [
@@ -788,6 +1472,36 @@
     "trade",
     "truce",
     "us"
+   ]
+  },
+  {
+   "id": "s131",
+   "headline": "War-torn Sudan launches polio vaccine drive in 12 states",
+   "url": "https://news.un.org/feed/view/en/story/2026/12/1169070",
+   "source": "UN News",
+   "sources": [
+    "UN News"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-24T12:00:00Z",
+   "first_seen": "2026-12-24T12:00:00Z",
+   "desk": "politics",
+   "score": 5.9,
+   "rank": 5.69,
+   "lang": "en",
+   "teaser": "Despite the ongoing war, Sudan’s health ministry wrapped up on Thursday the launch of a second round of a polio vaccination campaign across 12 states to reach around 6.6 million children under age five, with support from the World Health Organization (WHO), the UN Children’s…",
+   "urls": [
+    "https://news.un.org/feed/view/en/story/2026/12/1169070"
+   ],
+   "tokens": [
+    "drive",
+    "launche",
+    "polio",
+    "state",
+    "sudan",
+    "torn",
+    "vaccine",
+    "war"
    ]
   },
   {
@@ -803,7 +1517,7 @@
    "first_seen": "2026-12-24T06:46:27Z",
    "desk": "politics",
    "score": 7.32,
-   "rank": 6.63,
+   "rank": 5.63,
    "lang": "en",
    "teaser": "Even on days when the fighting stops, we cannot escape the memories of war or the fear of what comes next.",
    "urls": [
@@ -819,7 +1533,7 @@
    ]
   },
   {
-   "id": "s19",
+   "id": "s21",
    "headline": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
    "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
@@ -832,7 +1546,7 @@
    "first_seen": "2026-12-23T07:21:26Z",
    "desk": "politics",
    "score": 11.28,
-   "rank": 6.61,
+   "rank": 5.61,
    "lang": "en",
    "teaser": "In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges.",
    "urls": [
@@ -852,67 +1566,7 @@
    ]
   },
   {
-   "id": "s120",
-   "headline": "Zelensky briefs Pope Leo XIV on Russian attacks ahead of Christmas",
-   "url": "https://www.ukrinform.net/rubric-society/4198377-zelensky-briefs-pope-leo-xiv-on-russian-attacks-ahead-of-christmas.html",
-   "source": "Ukrinform",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-24T03:25:00Z",
-   "first_seen": "2026-12-24T03:25:00Z",
-   "desk": "politics",
-   "score": 8.4,
-   "rank": 6.58,
-   "lang": "en",
-   "teaser": "President Volodymyr Zelensky has briefed Pope Leo XIV by phone on the impact of Russia’s attacks on Ukraine in the run-up to Christmas.",
-   "urls": [
-    "https://www.ukrinform.net/rubric-society/4198377-zelensky-briefs-pope-leo-xiv-on-russian-attacks-ahead-of-christmas.html"
-   ],
-   "tokens": [
-    "ahead",
-    "attack",
-    "brief",
-    "christma",
-    "leo",
-    "pope",
-    "russia",
-    "xiv",
-    "zelensky"
-   ]
-  },
-  {
-   "id": "s38",
-   "headline": "Zelenskyy condemns Russian strikes ahead of Christmas ceasefire",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire?traffic_source=rss",
-   "source": "Al Jazeera",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-23T23:23:27Z",
-   "first_seen": "2026-12-23T23:23:27Z",
-   "desk": "politics",
-   "score": 9.82,
-   "rank": 6.46,
-   "lang": "en",
-   "teaser": "Ukrainian President Volodymyr Zelenskyy condemned Russian missile and drone strikes ahead of the agreed upon ceasefire.",
-   "urls": [
-    "https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire?traffic_source=rss"
-   ],
-   "tokens": [
-    "ahead",
-    "ceasefire",
-    "christma",
-    "condemn",
-    "russia",
-    "strike",
-    "zelenskyy"
-   ]
-  },
-  {
-   "id": "s123",
+   "id": "s114",
    "headline": "Ukraine’s Defense Forces pledge to observe Christmas and New Year ceasefire",
    "url": "https://www.ukrinform.net/rubric-ato/4198397-ukraines-defense-forces-pledge-to-observe-christmas-and-new-year-ceasefire.html",
    "source": "Ukrinform",
@@ -924,7 +1578,7 @@
    "first_seen": "2026-12-24T04:26:00Z",
    "desk": "politics",
    "score": 7.9,
-   "rank": 6.46,
+   "rank": 5.49,
    "lang": "en",
    "teaser": "Ukraine’s Defense Forces will adhere to the ceasefire during three designated periods over the Christmas and New Year holidays, the first of which is set to begin at 11:01 p.m. on December 23.",
    "urls": [
@@ -941,7 +1595,7 @@
    ]
   },
   {
-   "id": "s130",
+   "id": "s121",
    "headline": "Air defenses down 40 of 52 Russian drones launched against Ukraine on Wednesday evening",
    "url": "https://www.ukrinform.net/rubric-ato/4198449-air-defenses-down-40-of-52-russian-drones-launched-against-ukraine-on-wednesday-evening.html",
    "source": "Ukrinform",
@@ -953,7 +1607,7 @@
    "first_seen": "2026-12-24T07:17:00Z",
    "desk": "politics",
    "score": 6.9,
-   "rank": 6.39,
+   "rank": 5.43,
    "lang": "en",
    "teaser": "Ukraine’s air defense forces neutralized 40 of the 52 drones launched by Russian forces in an attack on Ukraine in the evening of December 23.",
    "urls": [
@@ -971,39 +1625,6 @@
    ]
   },
   {
-   "id": "s56",
-   "headline": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
-   "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
-   "source": "CNBC",
-   "sources": [
-    "CNBC"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-23T22:12:49Z",
-   "first_seen": "2026-12-23T22:12:49Z",
-   "desk": "politics",
-   "score": 10.18,
-   "rank": 6.36,
-   "lang": "en",
-   "teaser": "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.",
-   "urls": [
-    "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
-   ],
-   "tokens": [
-    "bill",
-    "china",
-    "chip",
-    "export",
-    "extend",
-    "six",
-    "trade",
-    "truce",
-    "trump",
-    "u.s",
-    "weigh"
-   ]
-  },
-  {
    "id": "s39",
    "headline": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz",
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss",
@@ -1016,7 +1637,7 @@
    "first_seen": "2026-12-24T00:00:00Z",
    "desk": "blacksea",
    "score": 9.32,
-   "rank": 6.29,
+   "rank": 5.35,
    "lang": "en",
    "teaser": "Saudi-led coalition downs four Houthi drones launched at Riyadh as Iran says four oil tankers hit sea mines in Hormuz.",
    "urls": [
@@ -1047,7 +1668,7 @@
    "first_seen": "2026-12-24T08:46:50Z",
    "desk": "politics",
    "score": 6.32,
-   "rank": 6.24,
+   "rank": 5.3,
    "lang": "en",
    "teaser": "At least 12 people have been killed in a suicide attack during a funeral ceremony near Peshawar, Pakistan.",
    "urls": [
@@ -1063,53 +1684,36 @@
    ]
   },
   {
-   "id": "s6",
-   "headline": "European Gas Fluctuates",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-23/european-gas-fluctuates-video",
-   "source": "Bloomberg",
+   "id": "s127",
+   "headline": "Latest advice on travel to UAE as US updates guidance over regional war",
+   "url": "https://www.thenationalnews.com/news/uae/2026/12/24/latest-advice-on-travel-to-uae-as-us-updates-guidance-over-regional-war/",
+   "source": "The National",
    "sources": [
-    "Bloomberg",
-    "gCaptain",
-    "OilPrice.com"
+    "The National"
    ],
-   "n_sources": 3,
-   "time": "2026-12-23T12:00:00Z",
-   "first_seen": "2026-12-23T07:51:04Z",
-   "desk": "blacksea",
-   "score": 15.12,
-   "rank": 6.07,
+   "n_sources": 1,
+   "time": "2026-12-24T10:17:09Z",
+   "first_seen": "2026-12-24T10:17:09Z",
+   "desk": "politics",
+   "score": 5.9,
+   "rank": 5.29,
    "lang": "en",
-   "teaser": "European natural gas fluctuated after US President Donald Trump said there’s no immediate plan to attack Iran. Meanwhile, concerns around disruptions to gas supplies continue as two liquefied natural gas tankers were attacked near the Strait of Hormuz on Tuesday. Bloomberg's Tom…",
+   "teaser": "",
    "urls": [
-    "https://www.bloomberg.com/news/articles/2026-12-23/european-gas-fluctuates-as-us-rules-out-immediate-strike-on-iran",
-    "https://www.bloomberg.com/news/videos/2026-12-23/european-gas-fluctuates-video",
-    "https://gcaptain.com/two-lng-tanker-attacks-near-hormuz-jolt-european-gas-market/",
-    "https://oilprice.com/Energy/Energy-General/European-Gas-Prices-Jump-as-Two-LNG-Tankers-Are-Hit-Near-Hormuz.html"
+    "https://www.thenationalnews.com/news/uae/2026/12/24/latest-advice-on-travel-to-uae-as-us-updates-guidance-over-regional-war/"
    ],
    "tokens": [
-    "attack",
-    "eu",
-    "fluctuate",
-    "gas",
-    "hit",
-    "hormuz",
-    "immediate",
-    "iran",
-    "jolt",
-    "jump",
-    "lng",
-    "market",
-    "near",
-    "price",
-    "rule",
-    "strike",
-    "tanker",
-    "two",
-    "us"
+    "advice",
+    "guidance",
+    "regional",
+    "travel",
+    "uae",
+    "us",
+    "war"
    ]
   },
   {
-   "id": "s15",
+   "id": "s14",
    "headline": "North Korea’s Arms Pipeline to Russia Dries Up as War in Ukraine Shifts",
    "url": "https://www.bloomberg.com/news/articles/2026-12-24/kim-s-arms-pipeline-to-putin-dries-up-as-ukraine-war-shifts",
    "source": "Bloomberg",
@@ -1121,7 +1725,7 @@
    "first_seen": "2026-12-24T01:00:00Z",
    "desk": "politics",
    "score": 8.6,
-   "rank": 6.06,
+   "rank": 5.15,
    "lang": "en",
    "teaser": "Kim Jong Un’s arms shipments to Russia, which included millions of artillery shells for Vladimir Putin’s war in Ukraine, have all but ground to a halt, with satellite imagery showing a near-complete stop in visits by Russian cargo ships to North Korea.",
    "urls": [
@@ -1140,7 +1744,7 @@
    ]
   },
   {
-   "id": "s125",
+   "id": "s116",
    "headline": "Saudi Defence Minister visits China as Houthi attacks intensify",
    "url": "https://www.thenationalnews.com/news/mena/2026/12/24/saudi-defence-minister-visits-china-as-houthi-attacks-intensify/",
    "source": "The National",
@@ -1152,7 +1756,7 @@
    "first_seen": "2026-12-24T05:38:37Z",
    "desk": "politics",
    "score": 6.9,
-   "rank": 5.95,
+   "rank": 5.06,
    "lang": "en",
    "teaser": "",
    "urls": [
@@ -1170,44 +1774,7 @@
    ]
   },
   {
-   "id": "s50",
-   "headline": "Ukraine: Waves of Russian missiles launches hours before holiday ceasefire",
-   "url": "https://www.france24.com/en/ukraine-waves-of-russian-missiles-launches-hours-before-holiday-ceasefire",
-   "source": "France 24",
-   "sources": [
-    "France 24",
-    "Interfax-Ukraine"
-   ],
-   "n_sources": 2,
-   "time": "2026-12-23T18:27:06Z",
-   "first_seen": "2026-12-23T09:39:50Z",
-   "desk": "politics",
-   "score": 11.08,
-   "rank": 5.88,
-   "lang": "en",
-   "teaser": "Tensions are mounting in Ukraine ahead of the first of three negotiated Christmas truces, due to take effect on Wednesday evening. Russian strikes have hit both Kyiv and the southern city of Zaporizhzhia over the past 24 hours, killing and injuring several civilians. Ukraine…",
-   "urls": [
-    "https://www.france24.com/en/ukraine-waves-of-russian-missiles-launches-hours-before-holiday-ceasefire",
-    "https://en.interfax.com.ua/news/general/1257244.html"
-   ],
-   "tokens": [
-    "attack",
-    "ceasefire",
-    "holiday",
-    "hour",
-    "launche",
-    "missile",
-    "russia",
-    "six",
-    "type",
-    "ukraine",
-    "using",
-    "variou",
-    "wave"
-   ]
-  },
-  {
-   "id": "s124",
+   "id": "s115",
    "headline": "Ukraine urges SpaceX and U.S. Air Force to explain Starlink restrictions on interceptor drones",
    "url": "https://www.ukrinform.net/rubric-polytics/4198425-ukraine-urges-spacex-and-us-air-force-to-explain-starlink-restrictions-on-interceptor-drones.html",
    "source": "Ukrinform",
@@ -1219,7 +1786,7 @@
    "first_seen": "2026-12-24T05:18:00Z",
    "desk": "politics",
    "score": 6.9,
-   "rank": 5.86,
+   "rank": 4.98,
    "lang": "en",
    "teaser": "Ukraine has repeatedly approached U.S. company SpaceX and the U.S. Air Force with proposals to discuss the speed restrictions imposed on interceptor drones.",
    "urls": [
@@ -1240,7 +1807,7 @@
    ]
   },
   {
-   "id": "s36",
+   "id": "s37",
    "headline": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
    "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports?traffic_source=rss",
    "source": "Al Jazeera",
@@ -1252,7 +1819,7 @@
    "first_seen": "2026-12-23T19:50:40Z",
    "desk": "politics",
    "score": 10.32,
-   "rank": 5.82,
+   "rank": 4.95,
    "lang": "en",
    "teaser": "A security official tells Al Jazeera Iraq is unable to export oil as drone attacks escalate near the port of Basra.",
    "urls": [
@@ -1273,7 +1840,7 @@
    ]
   },
   {
-   "id": "s16",
+   "id": "s15",
    "headline": "Thai Rice Farmers Face Planting Cuts Despite Surging Prices",
    "url": "https://www.bloomberg.com/news/articles/2026-12-24/thai-rice-farmers-face-planting-cuts-despite-surging-prices",
    "source": "Bloomberg",
@@ -1285,7 +1852,7 @@
    "first_seen": "2026-12-24T04:37:48Z",
    "desk": "markets",
    "score": 6.8,
-   "rank": 5.61,
+   "rank": 4.77,
    "lang": "en",
    "teaser": "Rice prices are surging, but one of the strongest El Niño events on record is threatening to shrink harvests in Thailand, potentially squeezing farmers’ incomes and keeping food bills high for millions of households globally.",
    "urls": [
@@ -1304,7 +1871,7 @@
    ]
   },
   {
-   "id": "s62",
+   "id": "s58",
    "headline": "Southeast Asians lured into Russia's Ukraine war by fake job offers",
    "url": "https://asia.nikkei.com/politics/ukraine-war/southeast-asians-lured-into-russia-s-ukraine-war-by-fake-job-offers",
    "source": "Nikkei Asia",
@@ -1316,7 +1883,7 @@
    "first_seen": "2026-12-24T00:34:02Z",
    "desk": "politics",
    "score": 8.04,
-   "rank": 5.56,
+   "rank": 4.73,
    "lang": "en",
    "teaser": "",
    "urls": [
@@ -1348,7 +1915,7 @@
    "first_seen": "2026-12-23T20:37:55Z",
    "desk": "markets",
    "score": 9.53,
-   "rank": 5.56,
+   "rank": 4.73,
    "lang": "en",
    "teaser": "Afternoon Market Recap: Corn, soybean and winter wheat prices all stayed firm in Wednesday’s session.",
    "urls": [
@@ -1366,7 +1933,7 @@
    ]
   },
   {
-   "id": "s14",
+   "id": "s13",
    "headline": "Asian Stocks Gain on Tech Rebound, Trade Truce: Markets Wrap",
    "url": "https://www.bloomberg.com/news/articles/2026-12-23/stock-market-today-dow-s-p-live-updates",
    "source": "Bloomberg",
@@ -1378,7 +1945,7 @@
    "first_seen": "2026-12-23T22:23:07Z",
    "desk": "politics",
    "score": 8.6,
-   "rank": 5.41,
+   "rank": 4.6,
    "lang": "en",
    "teaser": "Asian stocks opened higher as a rally in US tech shares and a six-month extension of the US-China trade truce outweighed concerns over tighter chip export curbs.",
    "urls": [
@@ -1397,42 +1964,7 @@
    ]
   },
   {
-   "id": "s112",
-   "headline": "Russia strikes ICRC delegation premises in central Kyiv; Sybiha calls on organization’s president to condemn the attack",
-   "url": "https://en.interfax.com.ua/news/general/1257277.html",
-   "source": "Interfax-Ukraine",
-   "sources": [
-    "Interfax-Ukraine"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-23T19:04:21Z",
-   "first_seen": "2026-12-23T19:04:21Z",
-   "desk": "politics",
-   "score": 9.9,
-   "rank": 5.4,
-   "lang": "en",
-   "teaser": "Russian forces have struck the premises of the International Committee of the Red Cross Society (ICRC) delegation in Ukraine, located in the center of Kyiv, leaving one of the organization’s buildings significantly damaged, Ukrainian Foreign Minister Andriy Sybiha reported.",
-   "urls": [
-    "https://en.interfax.com.ua/news/general/1257277.html"
-   ],
-   "tokens": [
-    "attack",
-    "call",
-    "central",
-    "condemn",
-    "delegation",
-    "icrc",
-    "organization",
-    "premise",
-    "president",
-    "russia",
-    "strike",
-    "sybiha",
-    "ukraine"
-   ]
-  },
-  {
-   "id": "s148",
+   "id": "s147",
    "headline": "Hapur Sankalp Rally : PM Modi highlights farmer welfare , fertiliser subsidy , trade deals ; targets Congress",
    "url": "http://www.bangladeshsun.com/news/279521247/hapur-sankalp-rally-pm-modi-highlights-farmer-welfare-fertiliser-subsidy-trade-deals-targets-congress-sp-over-supply-rumours",
    "source": "bangladeshsun.com",
@@ -1446,7 +1978,7 @@
    "first_seen": "2026-12-23T21:15:00Z",
    "desk": "politics",
    "score": 8.94,
-   "rank": 5.36,
+   "rank": 4.55,
    "lang": "en",
    "teaser": "",
    "urls": [
@@ -1471,7 +2003,7 @@
    ]
   },
   {
-   "id": "s69",
+   "id": "s106",
    "headline": "War update: 123 Clashes along front line, Ukrainian forces repel 16 attacks on Pokrovsk axis",
    "url": "https://www.ukrinform.net/rubric-ato/4198402-war-update-123-clashes-along-front-line-ukrainian-forces-repel-16-attacks-on-pokrovsk-axis.html",
    "source": "Ukrinform",
@@ -1480,14 +2012,13 @@
    ],
    "n_sources": 1,
    "time": "2026-12-23T21:18:23Z",
-   "first_seen": "2026-12-22T22:03:00Z",
+   "first_seen": "2026-12-23T21:18:23Z",
    "desk": "politics",
    "score": 8.9,
-   "rank": 5.35,
+   "rank": 4.54,
    "lang": "en",
    "teaser": "A total of 123 combat engagements between Ukraine’s Defense Forces and Russian troops were recorded along the front line on December 23, with the heaviest fighting continuing on the Pokrovsk axis.",
    "urls": [
-    "https://www.ukrinform.net/rubric-ato/4198042-war-update-88-clashes-along-front-line-35-russian-troops-killed-in-pokrovsk-sector.html",
     "https://www.ukrinform.net/rubric-ato/4198402-war-update-123-clashes-along-front-line-ukrainian-forces-repel-16-attacks-on-pokrovsk-axis.html"
    ],
    "tokens": [
@@ -1498,15 +2029,42 @@
     "clashe",
     "force",
     "front",
-    "killed",
     "line",
     "pokrovsk",
     "repel",
-    "russia",
-    "sector",
-    "troop",
     "ukraine",
     "war"
+   ]
+  },
+  {
+   "id": "s129",
+   "headline": "Russian forces launch drone towards Zaporizhzhia during Christmas truce",
+   "url": "https://www.ukrinform.net/rubric-ato/4198551-russian-forces-launch-drone-towards-zaporizhzhia-during-christmas-truce.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-24T10:57:00Z",
+   "first_seen": "2026-12-24T10:57:00Z",
+   "desk": "politics",
+   "score": 4.9,
+   "rank": 4.52,
+   "lang": "en",
+   "teaser": "During the Christmas truce, Russian troops directed a drone towards Zaporizhzhia.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-ato/4198551-russian-forces-launch-drone-towards-zaporizhzhia-during-christmas-truce.html"
+   ],
+   "tokens": [
+    "christma",
+    "drone",
+    "during",
+    "force",
+    "launch",
+    "russia",
+    "toward",
+    "truce",
+    "zaporizhzhia"
    ]
   },
   {
@@ -1522,7 +2080,7 @@
    "first_seen": "2026-12-24T07:46:27Z",
    "desk": "politics",
    "score": 5.57,
-   "rank": 5.27,
+   "rank": 4.48,
    "lang": "en",
    "teaser": "India's trade deals with the US, EU and Canada open new markets but industrial bottlenecks and reliance on China remain.",
    "urls": [
@@ -1537,7 +2095,7 @@
    ]
   },
   {
-   "id": "s132",
+   "id": "s123",
    "headline": "Sybiha calls for increased pressure on Belarus over Russian missiles flying through its airspace",
    "url": "https://www.ukrinform.net/rubric-polytics/4198470-sybiha-calls-for-increased-pressure-on-belarus-over-russian-missiles-flying-through-its-airspace.html",
    "source": "Ukrinform",
@@ -1549,7 +2107,7 @@
    "first_seen": "2026-12-24T08:20:00Z",
    "desk": "politics",
    "score": 5.4,
-   "rank": 5.23,
+   "rank": 4.45,
    "lang": "en",
    "teaser": "Ukraine’s Foreign Minister Andrii Sybiha has called on international partners to increase pressure on Minsk after confirming that Russian missiles flew through Belarusian airspace during a massive attack on Ukraine.",
    "urls": [
@@ -1569,7 +2127,39 @@
    ]
   },
   {
-   "id": "s127",
+   "id": "s57",
+   "headline": "Two-day Ukraine-Russia ceasefire begins - as both sides warn they will 'respond' to violations",
+   "url": "https://news.sky.com/story/two-day-ukraine-russia-ceasefire-begins-as-both-sides-warn-they-will-respond-to-violations-13627170",
+   "source": "Sky News",
+   "sources": [
+    "Sky News"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-23T22:56:00Z",
+   "first_seen": "2026-12-23T22:56:00Z",
+   "desk": "politics",
+   "score": 8.04,
+   "rank": 4.4,
+   "lang": "en",
+   "teaser": "A two-day ceasefire between Russia and Ukraine has begun, with both sides warning they would \"respond\" if the other side violated the terms.",
+   "urls": [
+    "https://news.sky.com/story/two-day-ukraine-russia-ceasefire-begins-as-both-sides-warn-they-will-respond-to-violations-13627170"
+   ],
+   "tokens": [
+    "begin",
+    "both",
+    "ceasefire",
+    "respond",
+    "russia",
+    "side",
+    "two",
+    "ukraine",
+    "violation",
+    "warn"
+   ]
+  },
+  {
+   "id": "s118",
    "headline": "Iran using war as pretext to intensify crackdown, UN fact-finding mission says",
    "url": "https://www.thenationalnews.com/news/gulf/2026/12/24/iran-using-war-as-pretext-to-intensify-crackdown-un-fact-finding-mission-says/",
    "source": "The National",
@@ -1581,7 +2171,7 @@
    "first_seen": "2026-12-24T05:58:22Z",
    "desk": "politics",
    "score": 5.9,
-   "rank": 5.16,
+   "rank": 4.39,
    "lang": "en",
    "teaser": "",
    "urls": [
@@ -1601,7 +2191,7 @@
    ]
   },
   {
-   "id": "s59",
+   "id": "s54",
    "headline": "Pakistani air strikes kill several in Afghanistan as cross-border fighting escalates",
    "url": "https://www.france24.com/en/asia-pacific/20261224-pakistani-airstrikes-kill-several-in-afghanistan-as-cross-border-fighting-escalates",
    "source": "France 24",
@@ -1613,7 +2203,7 @@
    "first_seen": "2026-12-24T04:19:44Z",
    "desk": "politics",
    "score": 6.18,
-   "rank": 5.03,
+   "rank": 4.28,
    "lang": "en",
    "teaser": "Pakistani air strikes killed at least eight civilians in eastern Afghanistan on Wednesday, according to the United Nations, prompting Afghan forces to claim retaliatory strikes against a Pakistani intelligence facility. The attacks mark the latest escalation in a conflict that…",
    "urls": [
@@ -1633,7 +2223,7 @@
    ]
   },
   {
-   "id": "s118",
+   "id": "s109",
    "headline": "France condemns Russian strikes on Ukraine, says they reveal Moscow’s lack of willingness to negotiate in good faith",
    "url": "https://www.ukrinform.net/rubric-polytics/4198355-france-condemns-russian-strikes-on-ukraine-says-they-reveal-moscows-lack-of-willingness-to-negotiate-in-good-faith.html",
    "source": "Ukrinform",
@@ -1645,7 +2235,7 @@
    "first_seen": "2026-12-23T22:33:00Z",
    "desk": "politics",
    "score": 7.9,
-   "rank": 5.01,
+   "rank": 4.26,
    "lang": "en",
    "teaser": "France has condemned Russia’s massive attacks on Ukraine overnight on December 23, saying they are further evidence that Moscow has no intention of engaging in good-faith negotiations to end its war of aggression.",
    "urls": [
@@ -1666,7 +2256,7 @@
    ]
   },
   {
-   "id": "s21",
+   "id": "s23",
    "headline": "Deadly Russian strike on Kyiv damages residential buildings and a school",
    "url": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
@@ -1679,7 +2269,7 @@
    "first_seen": "2026-12-23T06:35:00Z",
    "desk": "blacksea",
    "score": 11.36,
-   "rank": 5.0,
+   "rank": 4.25,
    "lang": "en",
    "teaser": "The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential buildings and a nearby kindergarten.",
    "urls": [
@@ -1702,35 +2292,7 @@
    ]
   },
   {
-   "id": "s55",
-   "headline": "Ukraine: Christmas holiday ceasefire goes into effect",
-   "url": "https://www.dw.com/en/ukraine-christmas-holiday-ceasefire-goes-into-effect/live-80289926?maca=en-rss-en-all-1573-rdf",
-   "source": "DW",
-   "sources": [
-    "DW"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-23T21:24:00Z",
-   "first_seen": "2026-12-23T21:24:00Z",
-   "desk": "politics",
-   "score": 8.18,
-   "rank": 4.94,
-   "lang": "en",
-   "teaser": "A much-awaited Christmas ceasefire has gone into effect in Ukraine. The hours leading up to the break were anything but peaceful, however, with Russia pummeling the capital, Kyiv.",
-   "urls": [
-    "https://www.dw.com/en/ukraine-christmas-holiday-ceasefire-goes-into-effect/live-80289926?maca=en-rss-en-all-1573-rdf"
-   ],
-   "tokens": [
-    "ceasefire",
-    "christma",
-    "effect",
-    "goe",
-    "holiday",
-    "ukraine"
-   ]
-  },
-  {
-   "id": "s37",
+   "id": "s38",
    "headline": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss",
    "source": "Al Jazeera",
@@ -1742,7 +2304,7 @@
    "first_seen": "2026-12-23T20:45:07Z",
    "desk": "politics",
    "score": 8.32,
-   "rank": 4.88,
+   "rank": 4.15,
    "lang": "en",
    "teaser": "Russia launched a series of ballistic missiles into Ukraine ahead of the 48-hour Christmas ceasefire",
    "urls": [
@@ -1759,38 +2321,7 @@
    ]
   },
   {
-   "id": "s12",
-   "headline": "Russia and Ukraine Begin Rare Holiday Truce as Peace Remains Elusive",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-23/russia-and-ukraine-begin-rare-holiday-truce-as-peace-remains-elusive",
-   "source": "Bloomberg",
-   "sources": [
-    "Bloomberg"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-23T21:03:28Z",
-   "first_seen": "2026-12-23T21:03:28Z",
-   "desk": "politics",
-   "score": 8.1,
-   "rank": 4.81,
-   "lang": "en",
-   "teaser": "Russia and Ukraine began a two-day holiday ceasefire with a focus on whether even a short pause in fighting is going to hold after President Donald Trump tried and failed to broker an end to the war.",
-   "urls": [
-    "https://www.bloomberg.com/news/articles/2026-12-23/russia-and-ukraine-begin-rare-holiday-truce-as-peace-remains-elusive"
-   ],
-   "tokens": [
-    "begin",
-    "elusive",
-    "holiday",
-    "peace",
-    "rare",
-    "remain",
-    "russia",
-    "truce",
-    "ukraine"
-   ]
-  },
-  {
-   "id": "s114",
+   "id": "s104",
    "headline": "Ukraine ready for ceasefire, will respond in kind to any Russian violations",
    "url": "https://www.ukrinform.net/rubric-polytics/4198393-ukraine-ready-for-ceasefire-will-respond-in-kind-to-any-russian-violations-zelensky.html",
    "source": "Ukrinform",
@@ -1802,7 +2333,7 @@
    "first_seen": "2026-12-23T20:12:17Z",
    "desk": "politics",
    "score": 8.4,
-   "rank": 4.81,
+   "rank": 4.09,
    "lang": "en",
    "teaser": "Ukraine is prepared to take all necessary steps to ensure a ceasefire, but will respond in kind if Russia violates it”, President Volodymyr Zelensky has said.",
    "urls": [
@@ -1820,7 +2351,7 @@
    ]
   },
   {
-   "id": "s116",
+   "id": "s107",
    "headline": "Photograph of Ukrainian boy injured in Russian attack on Vinnytsia named UNICEF’s Photo of Year in Germany",
    "url": "https://www.ukrinform.net/rubric-society/4198087-photograph-of-ukrainian-boy-injured-in-russian-attack-on-vinnytsia-named-unicefs-photo-of-year-in-germany.html",
    "source": "Ukrinform",
@@ -1832,7 +2363,7 @@
    "first_seen": "2026-12-23T21:29:00Z",
    "desk": "politics",
    "score": 7.9,
-   "rank": 4.78,
+   "rank": 4.06,
    "lang": "en",
    "teaser": "The German Committee for the United Nations Children’s Fund (UNICEF) has named a portrait of ten-year-old Ukrainian Roman Oleksiv as the best photograph of 2026. Roman survived a Russian missile strike on Vinnytsia and underwent 36 operations due to severe burns.",
    "urls": [
@@ -1853,7 +2384,7 @@
    ]
   },
   {
-   "id": "s105",
+   "id": "s96",
    "headline": "Four oil tankers ablaze in Strait of Hormuz for illegal crude oil transfer: IRGC",
    "url": "https://www.hellenicshippingnews.com/four-oil-tankers-ablaze-in-strait-of-hormuz-for-illegal-crude-oil-transfer-irgc/",
    "source": "Hellenic Shipping News",
@@ -1866,7 +2397,7 @@
    "first_seen": "2026-12-23T10:00:00Z",
    "desk": "blacksea",
    "score": 9.02,
-   "rank": 4.7,
+   "rank": 3.99,
    "lang": "en",
    "teaser": "The IRGC Navy’s Public Relations Office says two of the tankers caught fire while conducting an unauthorized ship-to-ship (STS) transfer of crude oil east of the strategic waterway. Smoke rises from a violating tanker in the Strait of Hormuz on December 22, 2026, with commercial…",
    "urls": [
@@ -1902,7 +2433,7 @@
    "first_seen": "2026-12-23T17:50:20Z",
    "desk": "politics",
    "score": 8.84,
-   "rank": 4.57,
+   "rank": 3.88,
    "lang": "en",
    "teaser": "Continued talks are vital for ending tariff and non-tariff barriers on U.S. beef and pork and reinstating suspended beef plants.",
    "urls": [
@@ -1921,35 +2452,7 @@
    ]
   },
   {
-   "id": "s110",
-   "headline": "Zelenskyy discusses ceasefire for Christmas and New Year holidays with Pope",
-   "url": "https://en.interfax.com.ua/news/general/1257264.html",
-   "source": "Interfax-Ukraine",
-   "sources": [
-    "Interfax-Ukraine"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-23T18:41:26Z",
-   "first_seen": "2026-12-23T18:41:26Z",
-   "desk": "politics",
-   "score": 8.4,
-   "rank": 4.51,
-   "lang": "en",
-   "teaser": "President of Ukraine Volodymyr Zelenskyy has held a telephone conversation with the Pope, during which they discussed a ceasefire for the Christmas and New Year holidays, as well as agreements on the exchange of prisoners.",
-   "urls": [
-    "https://en.interfax.com.ua/news/general/1257264.html"
-   ],
-   "tokens": [
-    "ceasefire",
-    "christma",
-    "discusse",
-    "holiday",
-    "pope",
-    "zelenskyy"
-   ]
-  },
-  {
-   "id": "s113",
+   "id": "s103",
    "headline": "Russia strikes Red Cross facilities in Kyiv and Zaporizhzhia",
    "url": "https://www.ukrinform.net/rubric-ato/4198387-russia-strikes-red-cross-facilities-in-kyiv-and-zaporizhzhia.html",
    "source": "Ukrinform",
@@ -1961,7 +2464,7 @@
    "first_seen": "2026-12-23T19:43:00Z",
    "desk": "politics",
    "score": 7.9,
-   "rank": 4.43,
+   "rank": 3.77,
    "lang": "en",
    "teaser": "Russian forces struck the International Committee of the Red Cross (ICRC) office on Khreshchatyk Street in central Kyiv on Wednesday, December 23, while staff members were inside during working hours.",
    "urls": [
@@ -1990,7 +2493,7 @@
    "first_seen": "2026-12-24T04:36:40Z",
    "desk": "politics",
    "score": 5.32,
-   "rank": 4.39,
+   "rank": 3.73,
    "lang": "en",
    "teaser": "Houthis claim attacks on 3 energy sites in Saudi Arabia after strikes hit Sanaa, al-Jawf, Taiz, Saada, Ibb, Dhale, Lahj.",
    "urls": [
@@ -2009,7 +2512,7 @@
    ]
   },
   {
-   "id": "s87",
+   "id": "s77",
    "headline": "Russian drone attacks on Dnipro and surrounding region kill one and injure several, including child",
    "url": "https://www.ukrinform.net/rubric-ato/4198301-russian-drone-attacks-on-dnipro-and-surrounding-region-kill-one-and-injure-several-including-a-child.html",
    "source": "Ukrinform",
@@ -2022,7 +2525,7 @@
    "first_seen": "2026-12-23T09:33:00Z",
    "desk": "politics",
    "score": 9.3,
-   "rank": 4.36,
+   "rank": 3.7,
    "lang": "en",
    "teaser": "In Dnipro, cars caught fire following an attack by a Russian drone, and one person was injured.",
    "urls": [
@@ -2056,7 +2559,7 @@
    ]
   },
   {
-   "id": "s104",
+   "id": "s95",
    "headline": "Zelenskyy: Only ballistic missiles intercepted due to shortage of interceptors",
    "url": "https://en.interfax.com.ua/news/general/1257232.html",
    "source": "Interfax-Ukraine",
@@ -2068,7 +2571,7 @@
    "first_seen": "2026-12-23T17:25:57Z",
    "desk": "politics",
    "score": 8.4,
-   "rank": 4.27,
+   "rank": 3.63,
    "lang": "en",
    "teaser": "Ukrainian President Volodymyr Zelenskyy stated that only a few ballistic missiles were intercepted during a massive Russian attack due to a shortage of interceptors.",
    "urls": [
@@ -2097,7 +2600,7 @@
    "first_seen": "2026-12-24T08:00:00Z",
    "desk": "markets",
    "score": 4.34,
-   "rank": 4.14,
+   "rank": 3.52,
    "lang": "en",
    "teaser": "Soybean Corner: Follow this advice for a successful second-year soybean crop.",
    "urls": [
@@ -2111,7 +2614,7 @@
    ]
   },
   {
-   "id": "s115",
+   "id": "s105",
    "headline": "Sanctions now cover a fifth of global crude tanker capacity",
    "url": "https://splash247.com/sanctions-now-cover-a-fifth-of-global-crude-tanker-capacity/",
    "source": "Splash247",
@@ -2123,7 +2626,7 @@
    "first_seen": "2026-12-23T20:54:21Z",
    "desk": "politics",
    "score": 6.9,
-   "rank": 4.07,
+   "rank": 3.46,
    "lang": "en",
    "teaser": "A fifth of the world’s crude tanker capacity is now subject to sanctions, according to fresh figures from Clarksons Research, highlighting the extent to which geopolitical tensions have fragmented one of shipping’s biggest markets. The shipbroking group’s latest assessment…",
    "urls": [
@@ -2140,77 +2643,7 @@
    ]
   },
   {
-   "id": "s9",
-   "headline": "US-China trade truce and chips",
-   "url": "https://www.bloomberg.com/news/newsletters/2026-12-23/us-china-trade-truce-and-chips",
-   "source": "Bloomberg",
-   "sources": [
-    "Bloomberg"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-23T12:00:01Z",
-   "first_seen": "2026-12-23T12:00:01Z",
-   "desk": "politics",
-   "score": 10.1,
-   "rank": 4.06,
-   "lang": "en",
-   "teaser": "US lawmakers want to crack down on China’s access to advanced chips. Beijing has vowed to retaliate.",
-   "urls": [
-    "https://www.bloomberg.com/news/newsletters/2026-12-23/us-china-trade-truce-and-chips"
-   ],
-   "tokens": [
-    "china",
-    "chip",
-    "trade",
-    "truce",
-    "us"
-   ]
-  },
-  {
-   "id": "s79",
-   "headline": "Ukraine strikes two bridges used by Russia to supply troops in southern Ukraine and Kupiansk sector",
-   "url": "https://www.ukrinform.net/rubric-ato/4198205-ukraine-strikes-two-bridges-used-by-russia-to-supply-troops-in-southern-ukraine-and-kupiansk-sector.html",
-   "source": "Ukrinform",
-   "sources": [
-    "Interfax-Ukraine",
-    "Ukrinform"
-   ],
-   "n_sources": 2,
-   "time": "2026-12-23T11:21:00Z",
-   "first_seen": "2026-12-23T07:24:26Z",
-   "desk": "politics",
-   "score": 10.3,
-   "rank": 4.02,
-   "lang": "en",
-   "teaser": "Ukraine’s Defense Forces struck two road bridges overnight on December 23 that Russian forces use to move personnel, military equipment, ammunition, and fuel. One bridge is located in temporarily occupied Zaporizhzhia region, and the other in Russia’s Belgorod region.",
-   "urls": [
-    "https://en.interfax.com.ua/news/general/1256723.html",
-    "https://www.ukrinform.net/rubric-ato/4198099-kyiv-under-ballistic-missile-attack-as-russians-target-northern-bridge-mayor-says.html",
-    "https://www.ukrinform.net/rubric-ato/4198205-ukraine-strikes-two-bridges-used-by-russia-to-supply-troops-in-southern-ukraine-and-kupiansk-sector.html"
-   ],
-   "tokens": [
-    "attack",
-    "ballistic",
-    "bridge",
-    "kupiansk",
-    "mayor",
-    "missile",
-    "northern",
-    "russia",
-    "sector",
-    "southern",
-    "strike",
-    "supply",
-    "target",
-    "troop",
-    "two",
-    "ukraine",
-    "under",
-    "used"
-   ]
-  },
-  {
-   "id": "s99",
+   "id": "s90",
    "headline": "Zelensky informs Stubb of Russian attacks on Christmas Eve",
    "url": "https://www.ukrinform.net/rubric-polytics/4198306-zelensky-informs-stubb-of-russian-attacks-on-christmas-eve.html",
    "source": "Ukrinform",
@@ -2222,7 +2655,7 @@
    "first_seen": "2026-12-23T15:58:00Z",
    "desk": "politics",
    "score": 8.4,
-   "rank": 4.0,
+   "rank": 3.4,
    "lang": "en",
    "teaser": "During a conversation with the President of Finland, Alexander Stubb, President Volodymyr Zelensky spoke about Russia’s latest attacks and Ukraine’s need for protection.",
    "urls": [
@@ -2239,108 +2672,7 @@
    ]
   },
   {
-   "id": "s8",
-   "headline": "Putin’s War in Ukraine Shows No Sign of Ending Despite Holiday Ceasefires",
-   "url": "https://www.bloomberg.com/news/newsletters/2026-12-23/putin-s-war-in-ukraine-shows-no-sign-of-ending-despite-holiday-ceasefires",
-   "source": "Bloomberg",
-   "sources": [
-    "Bloomberg"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-23T10:59:01Z",
-   "first_seen": "2026-12-23T10:59:01Z",
-   "desk": "politics",
-   "score": 10.35,
-   "rank": 3.98,
-   "lang": "en",
-   "teaser": "Although Trump brokered brief ceasefires, a peace deal continues to elude him.",
-   "urls": [
-    "https://www.bloomberg.com/news/newsletters/2026-12-23/putin-s-war-in-ukraine-shows-no-sign-of-ending-despite-holiday-ceasefires"
-   ],
-   "tokens": [
-    "ceasefire",
-    "despite",
-    "ending",
-    "holiday",
-    "putin",
-    "show",
-    "sign",
-    "ukraine",
-    "war"
-   ]
-  },
-  {
-   "id": "s91",
-   "headline": "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks",
-   "url": "https://news.un.org/feed/view/en/story/2026/12/1169066",
-   "source": "UN News",
-   "sources": [
-    "UN News"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-23T12:00:00Z",
-   "first_seen": "2026-12-23T12:00:00Z",
-   "desk": "politics",
-   "score": 9.9,
-   "rank": 3.97,
-   "lang": "en",
-   "teaser": "At least 20 civilians were reportedly killed and more than 70 injured across Ukraine over the past day, as large-scale attacks hit the cities of Kyiv and Zaporizhzhia and hostilities continued in front-line areas, the UN aid coordination office (OCHA) said on Wednesday.",
-   "urls": [
-    "https://news.un.org/feed/view/en/story/2026/12/1169066"
-   ],
-   "tokens": [
-    "afghanistan",
-    "airstrike",
-    "appeal",
-    "attack",
-    "bank",
-    "brief",
-    "civilian",
-    "deadly",
-    "haiti",
-    "killed",
-    "record",
-    "settler",
-    "ukraine",
-    "west",
-    "world"
-   ]
-  },
-  {
-   "id": "s52",
-   "headline": "Trump reportedly warns AI chip export curbs risk ‘large-scale trade war’",
-   "url": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html",
-   "source": "CNBC",
-   "sources": [
-    "CNBC"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-23T11:06:44Z",
-   "first_seen": "2026-12-23T11:06:44Z",
-   "desk": "politics",
-   "score": 10.18,
-   "rank": 3.93,
-   "lang": "en",
-   "teaser": "U.S. President Donald Trump has reportedly warned new legislation restricting the export of advanced AI chips to China could cause a \"large-scale trade war.\"",
-   "urls": [
-    "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html"
-   ],
-   "tokens": [
-    "chip",
-    "curb",
-    "export",
-    "large",
-    "reportedly",
-    "risk",
-    "scale",
-    "trade",
-    "trump",
-    "war",
-    "warn"
-   ]
-  },
-  {
-   "id": "s102",
+   "id": "s93",
    "headline": "Russian drone crashes into international organisation’s building in central Kyiv",
    "url": "https://www.ukrinform.net/rubric-ato/4198330-russian-drone-crashes-into-international-organisations-building-in-central-kyiv.html",
    "source": "Ukrinform",
@@ -2352,7 +2684,7 @@
    "first_seen": "2026-12-23T16:58:00Z",
    "desk": "politics",
    "score": 7.9,
-   "rank": 3.93,
+   "rank": 3.34,
    "lang": "en",
    "teaser": "A non-residential building has been damaged in the Shevchenkivskyi district of Kyiv as a result of a Russian attack.",
    "urls": [
@@ -2382,7 +2714,7 @@
    "first_seen": "2026-12-24T06:00:00Z",
    "desk": "markets",
    "score": 4.48,
-   "rank": 3.92,
+   "rank": 3.33,
    "lang": "en",
    "teaser": "John Crowley farms in partnership with his family, milking up to 200 cows alongside growing 7-8ac of potatoes annually, which they grow, store, pack, and deliver to local shops. Having previously owned two Amazone fertiliser spreaders, John decided to make the move to…",
    "urls": [
@@ -2397,7 +2729,7 @@
    ]
   },
   {
-   "id": "s128",
+   "id": "s119",
    "headline": "Oil extends losses as traders weigh Middle East risks against resilient supply",
    "url": "https://www.investing.com/news/commodities-news/oil-holds-losses-as-traders-weigh-middle-east-risks-against-resilient-supply-5103605",
    "source": "Investing.com",
@@ -2409,7 +2741,7 @@
    "first_seen": "2026-12-24T06:14:50Z",
    "desk": "markets",
    "score": 4.4,
-   "rank": 3.89,
+   "rank": 3.31,
    "lang": "en",
    "teaser": "",
    "urls": [
@@ -2429,7 +2761,7 @@
    ]
   },
   {
-   "id": "s121",
+   "id": "s111",
    "headline": "Middle East latest: Saudi-led coalition reports interception of drones over Riyadh",
    "url": "https://www.thenationalnews.com/news/mena/2026/12/24/live-riyadh-drones-and-houthis-missile/",
    "source": "The National",
@@ -2441,7 +2773,7 @@
    "first_seen": "2026-12-24T03:42:22Z",
    "desk": "politics",
    "score": 4.9,
-   "rank": 3.88,
+   "rank": 3.3,
    "lang": "en",
    "teaser": "",
    "urls": [
@@ -2459,7 +2791,37 @@
    ]
   },
   {
-   "id": "s94",
+   "id": "s112",
+   "headline": "Middle East latest: Multiple casualties as tanker struck by projectile off Oman",
+   "url": "https://www.thenationalnews.com/news/mena/2026/12/24/live-iran-war-oman-tanker/",
+   "source": "The National",
+   "sources": [
+    "The National"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-24T03:42:22Z",
+   "first_seen": "2026-12-24T03:42:22Z",
+   "desk": "blacksea",
+   "score": 4.9,
+   "rank": 3.3,
+   "lang": "en",
+   "teaser": "",
+   "urls": [
+    "https://www.thenationalnews.com/news/mena/2026/12/24/live-iran-war-oman-tanker/"
+   ],
+   "tokens": [
+    "casualtie",
+    "east",
+    "middle",
+    "multiple",
+    "oman",
+    "projectile",
+    "struck",
+    "tanker"
+   ]
+  },
+  {
+   "id": "s85",
    "headline": "Russian mass attack on Kyiv kills eight and injures more than 35",
    "url": "https://www.ukrinform.net/rubric-ato/4198329-russian-mass-attack-on-kyiv-kills-eight-and-injures-more-than-35.html",
    "source": "Ukrinform",
@@ -2471,7 +2833,7 @@
    "first_seen": "2026-12-23T13:33:00Z",
    "desk": "politics",
    "score": 7.9,
-   "rank": 3.85,
+   "rank": 3.27,
    "lang": "en",
    "teaser": "Eight people were killed and more than 35 others injured in Kyiv as a result of Russian attacks that began on the evening of 22 December.",
    "urls": [
@@ -2493,37 +2855,7 @@
    ]
   },
   {
-   "id": "s22",
-   "headline": "Russian strikes pummel Ukraine ahead of Trump’s Christmas truce",
-   "url": "https://www.ft.com/content/e9095e5c-0624-4aa4-88cc-e4b207265b6f?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "sources": [
-    "Financial Times"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-23T14:37:33Z",
-   "first_seen": "2026-12-23T14:37:33Z",
-   "desk": "politics",
-   "score": 8.46,
-   "rank": 3.81,
-   "lang": "en",
-   "teaser": "Local authorities said at least 16 people killed shortly before start of two-day ceasefire on Christmas Eve",
-   "urls": [
-    "https://www.ft.com/content/e9095e5c-0624-4aa4-88cc-e4b207265b6f?syn-25a6b1a6=1"
-   ],
-   "tokens": [
-    "ahead",
-    "christma",
-    "pummel",
-    "russia",
-    "strike",
-    "truce",
-    "trump",
-    "ukraine"
-   ]
-  },
-  {
-   "id": "s34",
+   "id": "s35",
    "headline": "Ukrainians shelter in Kyiv’s metro station before Christmas ceasefire",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/ukrainians-shelter-in-kyivs-metro-station-before-christmas-ceasefire?traffic_source=rss",
    "source": "Al Jazeera",
@@ -2535,7 +2867,7 @@
    "first_seen": "2026-12-23T15:03:08Z",
    "desk": "politics",
    "score": 8.32,
-   "rank": 3.81,
+   "rank": 3.24,
    "lang": "en",
    "teaser": "Footage shows Ukrainians taking shelter in a Kyiv metro station during an air raid alert on Wednesday",
    "urls": [
@@ -2551,7 +2883,7 @@
    ]
   },
   {
-   "id": "s111",
+   "id": "s101",
    "headline": "Kallas on recent Russian attacks: Kremlin’s cruelty on full display; it’s essential to accelerate work on Special Tribunal",
    "url": "https://en.interfax.com.ua/news/general/1257266.html",
    "source": "Interfax-Ukraine",
@@ -2563,7 +2895,7 @@
    "first_seen": "2026-12-23T18:45:04Z",
    "desk": "politics",
    "score": 6.9,
-   "rank": 3.71,
+   "rank": 3.15,
    "lang": "en",
    "teaser": "Kaja Kallas, the European Union High Representative for Foreign Affairs and Security Policy, has stated that Russia’s recent attacks on Ukraine ahead of the Christmas holidays are a manifestation of \"the full extent of the Kremlin’s cruelty,\" and she is urging an acceleration of…",
    "urls": [
@@ -2586,7 +2918,7 @@
    ]
   },
   {
-   "id": "s35",
+   "id": "s36",
    "headline": "Iran’s strategy for a wider war and building economic resilience",
    "url": "https://www.aljazeera.com/opinions/2026/12/23/irans-strategy-for-a-wider-war-and-building-economic-resilience?traffic_source=rss",
    "source": "Al Jazeera",
@@ -2598,7 +2930,7 @@
    "first_seen": "2026-12-23T15:43:05Z",
    "desk": "politics",
    "score": 7.82,
-   "rank": 3.69,
+   "rank": 3.13,
    "lang": "en",
    "teaser": "Tehran is expanding the scope of military deterrence while restructuring the economy to withstand the US sanctions.",
    "urls": [
@@ -2615,7 +2947,7 @@
    ]
   },
   {
-   "id": "s97",
+   "id": "s88",
    "headline": "Injuries from Russian attack on Kyiv region rise to three",
    "url": "https://www.ukrinform.net/rubric-ato/4198268-injuries-from-russian-attack-on-kyiv-region-rise-to-three.html",
    "source": "Ukrinform",
@@ -2627,7 +2959,7 @@
    "first_seen": "2026-12-23T14:57:00Z",
    "desk": "politics",
    "score": 7.9,
-   "rank": 3.6,
+   "rank": 3.06,
    "lang": "en",
    "teaser": "Three people were injured in the Vyshhorod district of the Kyiv region as a result of a Russian attack.",
    "urls": [
@@ -2644,7 +2976,36 @@
    ]
   },
   {
-   "id": "s119",
+   "id": "s148",
+   "headline": "First Hoosier farmer elected as United Soybean Board chair",
+   "url": "https://www.agrinews-pubs.com:443/business/2026/12/23/first-hoosier-farmer-elected-as-united-soybean-board-chair/",
+   "source": "agrinews-pubs.com",
+   "sources": [
+    "agrinews-pubs.com"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-24T01:15:00Z",
+   "first_seen": "2026-12-24T01:15:00Z",
+   "desk": "markets",
+   "score": 4.98,
+   "rank": 3.02,
+   "lang": "en",
+   "teaser": "",
+   "urls": [
+    "https://www.agrinews-pubs.com:443/business/2026/12/23/first-hoosier-farmer-elected-as-united-soybean-board-chair/"
+   ],
+   "tokens": [
+    "board",
+    "chair",
+    "elected",
+    "farmer",
+    "hoosier",
+    "soy",
+    "united"
+   ]
+  },
+  {
+   "id": "s110",
    "headline": "Maternova casts doubt on Christmas truce, saying Russia is almost impossible to trust",
    "url": "https://www.ukrinform.net/rubric-polytics/4198309-maternova-casts-doubt-on-christmas-truce-saying-russia-is-almost-impossible-to-trust.html",
    "source": "Ukrinform",
@@ -2656,7 +3017,7 @@
    "first_seen": "2026-12-24T01:30:00Z",
    "desk": "politics",
    "score": 4.9,
-   "rank": 3.53,
+   "rank": 3.0,
    "lang": "en",
    "teaser": "The European Union’s Ambassador to Ukraine, Katarina Maternová, is sceptical about the prospects of a Christmas truce, as Russia continues to attack Ukrainian cities and kill civilians, despite statements about its willingness to agree to a ceasefire.",
    "urls": [
@@ -2676,7 +3037,7 @@
    ]
   },
   {
-   "id": "s117",
+   "id": "s108",
    "headline": "MEG VLCCs slide to pre-Petroline attack levels as USG MRs hit fresh peaks",
    "url": "https://www.hellenicshippingnews.com/meg-vlccs-slide-to-pre-petroline-attack-levels-as-usg-mrs-hit-fresh-peaks/",
    "source": "Hellenic Shipping News",
@@ -2688,7 +3049,7 @@
    "first_seen": "2026-12-23T22:00:55Z",
    "desk": "blacksea",
    "score": 5.65,
-   "rank": 3.5,
+   "rank": 2.97,
    "lang": "en",
    "teaser": "Dirty tanker rates were largely lower this week as an oversupplied MEG shuttle market drove VLCC TD3C down $8.44/bbl to $20.00/bbl, while weak Asian demand weighed on TD22. Suezmax TD20 fell on soft European demand. Aframax rates are stabilising, with TD25 and TD19 seeing modest…",
    "urls": [
@@ -2710,7 +3071,7 @@
    ]
   },
   {
-   "id": "s95",
+   "id": "s86",
    "headline": "Ukrainian forces strike eight Russian military targets overnight, including two command posts",
    "url": "https://www.ukrinform.net/rubric-ato/4198262-ukrainian-forces-strike-eight-russian-military-targets-overnight-including-two-command-posts.html",
    "source": "Ukrinform",
@@ -2722,7 +3083,7 @@
    "first_seen": "2026-12-23T13:59:00Z",
    "desk": "politics",
    "score": 7.9,
-   "rank": 3.46,
+   "rank": 2.94,
    "lang": "en",
    "teaser": "On the night of 23 December, the Ukrainian Defence Forces struck eight military targets belonging to the Russian army, including two command posts.",
    "urls": [
@@ -2744,7 +3105,7 @@
    ]
   },
   {
-   "id": "s96",
+   "id": "s87",
    "headline": "Russian attacks on Zaporizhzhia injure 13, including three children",
    "url": "https://www.ukrinform.net/rubric-ato/4198396-russian-attacks-on-zaporizhzhia-injure-13-including-three-children.html",
    "source": "Ukrinform",
@@ -2756,7 +3117,7 @@
    "first_seen": "2026-12-23T14:33:00Z",
    "desk": "politics",
    "score": 5.9,
-   "rank": 3.44,
+   "rank": 2.92,
    "lang": "en",
    "teaser": "Thirteen people, including three children, were injured in Russian drone attacks on Zaporizhzhia on the evening of December 23.",
    "urls": [
@@ -2777,7 +3138,7 @@
    ]
   },
   {
-   "id": "s101",
+   "id": "s92",
    "headline": "Tanker Attacks Mount Off Iraq as Gulf Shipping Faces Sustained Onslaught",
    "url": "https://gcaptain.com/tanker-attacks-mount-off-iraq-as-gulf-shipping-faces-sustained-onslaught/",
    "source": "gCaptain",
@@ -2789,7 +3150,7 @@
    "first_seen": "2026-12-23T16:45:43Z",
    "desk": "blacksea",
    "score": 6.9,
-   "rank": 3.41,
+   "rank": 2.89,
    "lang": "en",
    "teaser": "Attacks on commercial shipping in the Persian Gulf continued Wednesday, with fresh strikes on oil tankers off southern Iraq and confirmation of another attack on an LNG carrier, extending a...",
    "urls": [
@@ -2808,39 +3169,6 @@
    ]
   },
   {
-   "id": "s90",
-   "headline": "School and kindergarten buildings damaged in Kyiv during Russian attacks, debris on territory of dormitories",
-   "url": "https://en.interfax.com.ua/news/general/1256946.html",
-   "source": "Interfax-Ukraine",
-   "sources": [
-    "Interfax-Ukraine"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-23T11:56:19Z",
-   "first_seen": "2026-12-23T11:56:19Z",
-   "desk": "politics",
-   "score": 8.4,
-   "rank": 3.36,
-   "lang": "en",
-   "teaser": "Minister of Education and Science of Ukraine Andriy Butenko said that school and kindergarten buildings were damaged during Russian attacks on Kyiv on December 22-23, and that debris from drones also fell on the territory of student dormitories.",
-   "urls": [
-    "https://en.interfax.com.ua/news/general/1256946.html"
-   ],
-   "tokens": [
-    "attack",
-    "building",
-    "damaged",
-    "debri",
-    "dormitorie",
-    "during",
-    "kindergarten",
-    "russia",
-    "school",
-    "territory",
-    "ukraine"
-   ]
-  },
-  {
    "id": "s138",
    "headline": "Longer days, scarecrows, sulphur in manure, and Search Scout | Wheat Pete's Word, Dec 23, 2026",
    "url": "https://www.realagriculture.com/2026/12/longer-days-scarecrows-sulphur-in-manure-and-search-scout-wheat-petes-word-dec-23-2026/",
@@ -2853,7 +3181,7 @@
    "first_seen": "2026-12-23T22:28:10Z",
    "desk": "markets",
    "score": 5.26,
-   "rank": 3.32,
+   "rank": 2.82,
    "lang": "en",
    "teaser": "It’s the final episode of Wheat Pete’s Word for 2026, and Peter “Wheat Pete” Johnson is celebrating the fact that the days are finally getting longer now that we’re past the winter solstice. He also takes a moment to thank listeners—including one dedicated fan who clocked nearly…",
    "urls": [
@@ -2885,7 +3213,7 @@
    "first_seen": "2026-12-23T13:29:51Z",
    "desk": "markets",
    "score": 7.59,
-   "rank": 3.25,
+   "rank": 2.76,
    "lang": "en",
    "teaser": "Morning Market Analysis: Soybean futures rebounded overnight to reclaim part of Tuesday’s steep sell-off, as an outlook for extreme heat in Brazil remained a concern.",
    "urls": [
@@ -2902,7 +3230,7 @@
    ]
   },
   {
-   "id": "s103",
+   "id": "s94",
    "headline": "Ceasefire to begin at 11:01 p.m. – Arakhamia publishes updated schedule following further talks with Russia",
    "url": "https://www.ukrinform.net/rubric-ato/4198351-ceasefire-to-begin-at-1101-pm-arakhamia-publishes-updated-schedule-following-further-talks-with-russia.html",
    "source": "Ukrinform",
@@ -2914,7 +3242,7 @@
    "first_seen": "2026-12-23T17:12:00Z",
    "desk": "politics",
    "score": 6.4,
-   "rank": 3.22,
+   "rank": 2.74,
    "lang": "en",
    "teaser": "David Arakhamia, leader of the Servant of the People parliamentary faction and a member of Ukraine’s negotiating team, has published an updated ceasefire schedule following additional consultations with the Russian side.",
    "urls": [
@@ -2947,7 +3275,7 @@
    "first_seen": "2026-12-23T15:32:57Z",
    "desk": "markets",
    "score": 6.76,
-   "rank": 3.17,
+   "rank": 2.69,
    "lang": "en",
    "teaser": "Both Canadian National Railway (CN) and Canadian Pacific Kansas City (CPKC) exceeded their maximum grain revenue entitlements on grain movement in Western Canada in the the 2025–2026 crop year, triggering more than $6.8 million in combined payments destined for the Western…",
    "urls": [
@@ -2969,7 +3297,7 @@
    ]
   },
   {
-   "id": "s145",
+   "id": "s144",
    "headline": "Russia’s Oil Revenue Heads for Six-Year Low Despite Price Surge",
    "url": "https://oilprice.com/Latest-Energy-News/World-News/Russias-Oil-Revenue-Heads-for-Six-Year-Low-Despite-Price-Surge.html",
    "source": "OilPrice.com",
@@ -2981,7 +3309,7 @@
    "first_seen": "2026-12-23T19:00:00Z",
    "desk": "markets",
    "score": 5.82,
-   "rank": 3.16,
+   "rank": 2.69,
    "lang": "en",
    "teaser": "Russia is on track to collect its lowest annual oil and gas revenue since 2020, despite a 50% surge in Brent crude prices this year. Even a sharp recovery in tax receipts during the final months of 2026 has failed to make up for falling production and a record bill for domestic…",
    "urls": [
@@ -3000,43 +3328,7 @@
    ]
   },
   {
-   "id": "s85",
-   "headline": "Russia fires 30 ballistic missiles, 140+ drones",
-   "url": "https://en.interfax.com.ua/news/general/1256817.html",
-   "source": "Interfax-Ukraine",
-   "sources": [
-    "Ukrinform",
-    "Interfax-Ukraine"
-   ],
-   "n_sources": 2,
-   "time": "2026-12-23T09:23:08Z",
-   "first_seen": "2026-12-23T09:21:00Z",
-   "desk": "politics",
-   "score": 8.8,
-   "rank": 3.15,
-   "lang": "en",
-   "teaser": "Ukrainian President Volodymyr Zelensyy reported that Russian occupation forces had used nearly 30 ballistic missiles in the overnight attack and emphasized the importance of support from partners.",
-   "urls": [
-    "https://www.ukrinform.net/rubric-ato/4198139-russia-has-launched-nearly-30-missiles-and-more-than-140-drones-at-ukrainian-cities-since-yesterday-zelensky.html",
-    "https://en.interfax.com.ua/news/general/1256817.html"
-   ],
-   "tokens": [
-    "140",
-    "ballistic",
-    "citie",
-    "drone",
-    "fire",
-    "launched",
-    "missile",
-    "nearly",
-    "russia",
-    "since",
-    "ukraine",
-    "yesterday"
-   ]
-  },
-  {
-   "id": "s107",
+   "id": "s98",
    "headline": "Russian strikes damage 1835 architectural landmark in Chuhuiv",
    "url": "https://www.ukrinform.net/rubric-ato/4198370-russian-strikes-damage-1835-architectural-landmark-in-chuhuiv.html",
    "source": "Ukrinform",
@@ -3048,7 +3340,7 @@
    "first_seen": "2026-12-23T18:36:00Z",
    "desk": "politics",
    "score": 5.9,
-   "rank": 3.15,
+   "rank": 2.68,
    "lang": "en",
    "teaser": "Russian strikes on Chuhuiv on December 22 damaged the city’s historic Trading Rows building, an architectural landmark dating back to 1835.",
    "urls": [
@@ -3065,7 +3357,7 @@
    ]
   },
   {
-   "id": "s106",
+   "id": "s97",
    "headline": "Russia launches nearly 30 attacks on Dnipro and surrounding area in a day, killing two and injuring nine",
    "url": "https://www.ukrinform.net/rubric-ato/4198362-russia-launches-nearly-30-attacks-on-dnipro-and-surrounding-area-in-a-day-killing-two-and-injuring-nine.html",
    "source": "Ukrinform",
@@ -3077,7 +3369,7 @@
    "first_seen": "2026-12-23T18:01:40Z",
    "desk": "politics",
    "score": 5.9,
-   "rank": 3.08,
+   "rank": 2.61,
    "lang": "en",
    "teaser": "Russian drones have attacked four districts of the Dnipropetrovsk region nearly 30 times over the course of the day, killing two people and injuring nine others, including a one-year-old child.",
    "urls": [
@@ -3098,93 +3390,7 @@
    ]
   },
   {
-   "id": "s84",
-   "headline": "Russian attack cuts power in Kyiv, 6 regions",
-   "url": "https://en.interfax.com.ua/news/general/1256804.html",
-   "source": "Interfax-Ukraine",
-   "sources": [
-    "Interfax-Ukraine"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-23T09:12:25Z",
-   "first_seen": "2026-12-23T09:12:25Z",
-   "desk": "politics",
-   "score": 8.4,
-   "rank": 2.99,
-   "lang": "en",
-   "teaser": "Some consumers in Kyiv and Dnipropetrovsk, Zaporizhia, Donetsk, Odesa, Sumy and Kharkiv regions remain without electricity as of Wednesday morning following a targeted Russian attack on Ukraine's energy infrastructure, Ukrainian First Deputy Energy Minister Artem Nekrasov said.",
-   "urls": [
-    "https://en.interfax.com.ua/news/general/1256804.html"
-   ],
-   "tokens": [
-    "attack",
-    "cut",
-    "power",
-    "region",
-    "russia",
-    "ukraine"
-   ]
-  },
-  {
-   "id": "s51",
-   "headline": "Ukrainian debt ‘unsustainable,’ IMF warns, ahead of holiday ceasefire with Russia",
-   "url": "https://www.cnbc.com/2026/12/23/imf-ukraine-debt-ceasfire-russia.html",
-   "source": "CNBC",
-   "sources": [
-    "CNBC"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-23T09:44:20Z",
-   "first_seen": "2026-12-23T09:44:20Z",
-   "desk": "politics",
-   "score": 8.18,
-   "rank": 2.98,
-   "lang": "en",
-   "teaser": "The IMF approved $1.6 billion for Ukraine and warned that its debt remains unsustainable without further restructuring as Russian attacks strain the economy.",
-   "urls": [
-    "https://www.cnbc.com/2026/12/23/imf-ukraine-debt-ceasfire-russia.html"
-   ],
-   "tokens": [
-    "ahead",
-    "ceasefire",
-    "debt",
-    "holiday",
-    "imf",
-    "russia",
-    "ukraine",
-    "unsustainable",
-    "warn"
-   ]
-  },
-  {
-   "id": "s49",
-   "headline": "Russia strikes Ukraine ahead of truce",
-   "url": "https://www.france24.com/en/russia-strikes-ukraine-ahead-of-truce",
-   "source": "France 24",
-   "sources": [
-    "France 24"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-23T09:22:55Z",
-   "first_seen": "2026-12-23T09:22:55Z",
-   "desk": "politics",
-   "score": 8.18,
-   "rank": 2.93,
-   "lang": "en",
-   "teaser": "Tensions are mounting in Ukraine ahead of the first of three negotiated Christmas truces, due to take effect on Wednesday evening. Russian strikes have hit both Kyiv and the southern city of Zaporizhzhia over the past 24 hours, killing and injuring several civilians. Ukraine…",
-   "urls": [
-    "https://www.france24.com/en/russia-strikes-ukraine-ahead-of-truce"
-   ],
-   "tokens": [
-    "ahead",
-    "russia",
-    "strike",
-    "truce",
-    "ukraine"
-   ]
-  },
-  {
-   "id": "s142",
+   "id": "s141",
    "headline": "Iran's Oil Blockade Could Reignite the War, DBS Warns",
    "url": "https://oilprice.com/Latest-Energy-News/World-News/Irans-Oil-Blockade-Could-Reignite-the-War-DBS-Warns.html",
    "source": "OilPrice.com",
@@ -3196,7 +3402,7 @@
    "first_seen": "2026-12-23T14:00:00Z",
    "desk": "politics",
    "score": 6.62,
-   "rank": 2.9,
+   "rank": 2.46,
    "lang": "en",
    "teaser": "The current stalemate of “no peace, no war” in the Middle East could escalate if Iran’s oil exports continue to be severely restricted due to the U.S. blockade, according to DBS. Iran has been sneaking oil through unofficial channels not needing the Strait of Hormuz, bypassing…",
    "urls": [
@@ -3213,35 +3419,7 @@
    ]
   },
   {
-   "id": "s32",
-   "headline": "Are the US and Israel shifting strategy in the war on Iran?",
-   "url": "https://www.aljazeera.com/news/2026/12/23/are-the-us-and-israel-shifting-strategy-in-war-on-iran?traffic_source=rss",
-   "source": "Al Jazeera",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-23T10:07:28Z",
-   "first_seen": "2026-12-23T10:07:28Z",
-   "desk": "politics",
-   "score": 7.82,
-   "rank": 2.89,
-   "lang": "en",
-   "teaser": "Analysts say sanctions, assassinations and sabotage could become central to efforts to weaken Iran.",
-   "urls": [
-    "https://www.aljazeera.com/news/2026/12/23/are-the-us-and-israel-shifting-strategy-in-war-on-iran?traffic_source=rss"
-   ],
-   "tokens": [
-    "iran",
-    "israel",
-    "shifting",
-    "strategy",
-    "us",
-    "war"
-   ]
-  },
-  {
-   "id": "s98",
+   "id": "s89",
    "headline": "Woman killed, one-year-old child and man wounded in Russian drone attack on vehicle in Dnipropetrovsk region",
    "url": "https://en.interfax.com.ua/news/general/1257167.html",
    "source": "Interfax-Ukraine",
@@ -3253,7 +3431,7 @@
    "first_seen": "2026-12-23T15:47:17Z",
    "desk": "politics",
    "score": 5.9,
-   "rank": 2.79,
+   "rank": 2.37,
    "lang": "en",
    "teaser": "A 22-year-old woman was killed, and her one-year-old son and a 47-year-old man were wounded, when a Russian drone struck a civilian vehicle in Synelnykove district of Dnipropetrovsk region, Oleksandr Hanzha, head of the Regional Military Administration (RMA), reported on his…",
    "urls": [
@@ -3288,7 +3466,7 @@
    "first_seen": "2026-12-23T15:27:01Z",
    "desk": "markets",
    "score": 5.76,
-   "rank": 2.69,
+   "rank": 2.28,
    "lang": "en",
    "teaser": "Over the past 40 years, corn yields have almost doubled — and so has the amount of crop residue growers have to manage. University of Guelph field crops researcher Dr. David Hooker notes that for every bushel of corn produced, growers can expect about 50 to 60 pounds of residue.…",
    "urls": [
@@ -3302,40 +3480,37 @@
    ]
   },
   {
-   "id": "s89",
-   "headline": "Chinese State Ships Now Spend Six Times Longer on Luzon Strait Subsea Cables",
-   "url": "https://www.hellenicshippingnews.com/chinese-state-ships-now-spend-six-times-longer-on-luzon-strait-subsea-cables/",
-   "source": "Hellenic Shipping News",
+   "id": "s99",
+   "headline": "Mideast LNG Export Recovery Hinges on Aging and Vulnerable Fleet",
+   "url": "https://gcaptain.com/mideast-lng-export-recovery-hinges-on-aging-and-vulnerable-fleet/",
+   "source": "gCaptain",
    "sources": [
-    "Hellenic Shipping News"
+    "gCaptain"
    ],
    "n_sources": 1,
-   "time": "2026-12-23T11:00:57Z",
-   "first_seen": "2026-12-23T11:00:57Z",
+   "time": "2026-12-23T18:36:43Z",
+   "first_seen": "2026-12-23T18:36:43Z",
    "desk": "blacksea",
-   "score": 6.9,
-   "rank": 2.65,
+   "score": 4.9,
+   "rank": 2.23,
    "lang": "en",
-   "teaser": "The Luzon Strait, between Taiwan and the northern Philippines, is where the subsea cables linking the South China Sea, Taiwan and the Pacific crowd together. Windward data shows Chinese state ships spending far more time on those cables than they did two years ago. Three ships…",
+   "teaser": "An increase in attacks on liquefied natural gas tankers in the Middle East is complicating efforts to restore exports from the region, with only a limited pool of aging carriers available to keep shipments flowing.",
    "urls": [
-    "https://www.hellenicshippingnews.com/chinese-state-ships-now-spend-six-times-longer-on-luzon-strait-subsea-cables/"
+    "https://gcaptain.com/mideast-lng-export-recovery-hinges-on-aging-and-vulnerable-fleet/"
    ],
    "tokens": [
-    "cable",
-    "china",
-    "longer",
-    "luzon",
-    "ship",
-    "six",
-    "spend",
-    "state",
-    "strait",
-    "subsea",
-    "time"
+    "aging",
+    "export",
+    "fleet",
+    "hinge",
+    "lng",
+    "mideast",
+    "recovery",
+    "vulnerable"
    ]
   },
   {
-   "id": "s109",
+   "id": "s100",
    "headline": "Five Russian military commanders convicted in absentia for shelling nuclear facility in Kharkiv",
    "url": "https://en.interfax.com.ua/news/general/1257263.html",
    "source": "Interfax-Ukraine",
@@ -3347,7 +3522,7 @@
    "first_seen": "2026-12-23T18:39:50Z",
    "desk": "politics",
    "score": 4.9,
-   "rank": 2.63,
+   "rank": 2.23,
    "lang": "en",
    "teaser": "Five high-ranking and senior commanders of the Russian Armed Forces have been convicted in absentia for a series of missile, aerial, and artillery strikes against the Neutron Source subcritical nuclear facility and a storage site for nuclear materials located at the National…",
    "urls": [
@@ -3367,37 +3542,7 @@
    ]
   },
   {
-   "id": "s108",
-   "headline": "Mideast LNG Export Recovery Hinges on Aging and Vulnerable Fleet",
-   "url": "https://gcaptain.com/mideast-lng-export-recovery-hinges-on-aging-and-vulnerable-fleet/",
-   "source": "gCaptain",
-   "sources": [
-    "gCaptain"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-23T18:36:43Z",
-   "first_seen": "2026-12-23T18:36:43Z",
-   "desk": "blacksea",
-   "score": 4.9,
-   "rank": 2.62,
-   "lang": "en",
-   "teaser": "An increase in attacks on liquefied natural gas tankers in the Middle East is complicating efforts to restore exports from the region, with only a limited pool of aging carriers available to keep shipments flowing.",
-   "urls": [
-    "https://gcaptain.com/mideast-lng-export-recovery-hinges-on-aging-and-vulnerable-fleet/"
-   ],
-   "tokens": [
-    "aging",
-    "export",
-    "fleet",
-    "hinge",
-    "lng",
-    "mideast",
-    "recovery",
-    "vulnerable"
-   ]
-  },
-  {
-   "id": "s146",
+   "id": "s145",
    "headline": "LNG Glut Pushed Back as Qatar’s Export Disruptions Drag Into 2027",
    "url": "https://oilprice.com/Energy/Natural-Gas/LNG-Glut-Pushed-Back-as-Qatars-Export-Disruptions-Drag-Into-2027.html",
    "source": "OilPrice.com",
@@ -3409,7 +3554,7 @@
    "first_seen": "2026-12-23T21:00:00Z",
    "desk": "blacksea",
    "score": 4.37,
-   "rank": 2.59,
+   "rank": 2.2,
    "lang": "en",
    "teaser": "The Middle East conflict has shifted expectations of an imminent global LNG oversupply as exports via the Strait of Hormuz remain heavily constrained and threats to shipping intensify with attacks on LNG tankers. What analysts expected to be the beginning of the glut in 2026…",
    "urls": [
@@ -3426,7 +3571,7 @@
    ]
   },
   {
-   "id": "s143",
+   "id": "s142",
    "headline": "Suspected Russian Drone Attack Puts Serbia’s Ties With Moscow at Risk",
    "url": "https://oilprice.com/Geopolitics/Europe/Suspected-Russian-Drone-Attack-Puts-Serbias-Ties-With-Moscow-at-Risk.html",
    "source": "OilPrice.com",
@@ -3438,7 +3583,7 @@
    "first_seen": "2026-12-23T15:00:00Z",
    "desk": "politics",
    "score": 5.62,
-   "rank": 2.57,
+   "rank": 2.18,
    "lang": "en",
    "teaser": "Russia is suspected of having used a drone to attack a Serbian ammunition factory close to the capital, Belgrade. The ensuing explosion killed at least 20 people and injured more than 1,700. A New York Times report cites Western intelligence officials who had previously linked…",
    "urls": [
@@ -3456,35 +3601,7 @@
    ]
   },
   {
-   "id": "s33",
-   "headline": "Children killed in Pakistani attack on Afghanistan, says Taliban",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/children-killed-in-pakistani-attack-on-afghanistan-says-taliban?traffic_source=rss",
-   "source": "Al Jazeera",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-23T10:27:45Z",
-   "first_seen": "2026-12-23T10:27:45Z",
-   "desk": "politics",
-   "score": 6.82,
-   "rank": 2.56,
-   "lang": "en",
-   "teaser": "A Pakistani attack in Afghanistan has killed 12 people, mostly women and children, according to the Taliban government.",
-   "urls": [
-    "https://www.aljazeera.com/video/newsfeed/2026/12/23/children-killed-in-pakistani-attack-on-afghanistan-says-taliban?traffic_source=rss"
-   ],
-   "tokens": [
-    "afghanistan",
-    "attack",
-    "children",
-    "killed",
-    "pakistani",
-    "taliban"
-   ]
-  },
-  {
-   "id": "s93",
+   "id": "s84",
    "headline": "URCS community center in Zaporizhia damaged in Russian attack",
    "url": "https://en.interfax.com.ua/news/general/1257017.html",
    "source": "Interfax-Ukraine",
@@ -3496,7 +3613,7 @@
    "first_seen": "2026-12-23T13:25:39Z",
    "desk": "politics",
    "score": 5.9,
-   "rank": 2.52,
+   "rank": 2.14,
    "lang": "en",
    "teaser": "The Community Center of the Ukrainian Red Cross Society (URCS) has been damaged in a Russian attack on Zaporizhia.",
    "urls": [
@@ -3525,7 +3642,7 @@
    "first_seen": "2026-12-23T13:31:56Z",
    "desk": "markets",
    "score": 5.76,
-   "rank": 2.47,
+   "rank": 2.1,
    "lang": "en",
    "teaser": "The insect pest landscape across Western Canada has shifted over the past decade, but perhaps equally significant is the change in how canola growers approach pest management. In this episode of RealAgriculture’s Canola School, Jennifer Otani with Agriculture and Agri-Food…",
    "urls": [
@@ -3541,130 +3658,7 @@
    ]
   },
   {
-   "id": "s147",
-   "headline": "Should tillage farmers consider alternatives to oilseed rape crops?",
-   "url": "https://www.agriland.ie/farming-news/should-tillage-farmers-consider-alternatives-to-oilseed-rape-crops/",
-   "source": "Agriland",
-   "sources": [
-    "Agriland"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-23T12:37:39Z",
-   "first_seen": "2026-12-23T12:37:39Z",
-   "desk": "markets",
-   "score": 5.73,
-   "rank": 2.36,
-   "lang": "en",
-   "teaser": "A farming representative has raised a number of potential concerns surrounding the cultivation of oilseed rape. Patrick Kent, chair of the Irish Cattle and Sheep Farmers’ Association (ICSA) Tillage Committee, highlighted some of the possible impacts associated with the crop…",
-   "urls": [
-    "https://www.agriland.ie/farming-news/should-tillage-farmers-consider-alternatives-to-oilseed-rape-crops/"
-   ],
-   "tokens": [
-    "alternative",
-    "consider",
-    "crop",
-    "farmer",
-    "oilseed",
-    "rape",
-    "tillage"
-   ]
-  },
-  {
-   "id": "s10",
-   "headline": "Brazil Inflation Tops 5% on Food Even as Rates Weigh on Growth",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-23/brazil-inflation-breaches-5-despite-hefty-borrowing-costs",
-   "source": "Bloomberg",
-   "sources": [
-    "Bloomberg"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-23T12:11:22Z",
-   "first_seen": "2026-12-23T12:11:22Z",
-   "desk": "food",
-   "score": 5.6,
-   "rank": 2.27,
-   "lang": "en",
-   "teaser": "Brazil’s inflation jumped in early December on rising food prices despite steep interest rates and a cooling economy.",
-   "urls": [
-    "https://www.bloomberg.com/news/articles/2026-12-23/brazil-inflation-breaches-5-despite-hefty-borrowing-costs"
-   ],
-   "tokens": [
-    "brazil",
-    "even",
-    "food",
-    "growth",
-    "inflation",
-    "rate",
-    "top",
-    "weigh"
-   ]
-  },
-  {
-   "id": "s20",
-   "headline": "Oil prices to fall in 2027 as Middle East exports return, Wall Street banks forecast",
-   "url": "https://www.ft.com/content/a7d09468-8f83-47f5-993c-4f0d947a2294?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "sources": [
-    "Financial Times"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-23T12:00:07Z",
-   "first_seen": "2026-12-23T12:00:07Z",
-   "desk": "markets",
-   "score": 5.66,
-   "rank": 2.27,
-   "lang": "en",
-   "teaser": "Analysts expect greater supplies of crude but a continuing shortage of refining capacity",
-   "urls": [
-    "https://www.ft.com/content/a7d09468-8f83-47f5-993c-4f0d947a2294?syn-25a6b1a6=1"
-   ],
-   "tokens": [
-    "bank",
-    "east",
-    "export",
-    "fall",
-    "forecast",
-    "middle",
-    "oil",
-    "price",
-    "return",
-    "street",
-    "wall"
-   ]
-  },
-  {
-   "id": "s88",
-   "headline": "Saudi Arabia steps up European defence diplomacy amid escalating Houthi attacks",
-   "url": "https://www.thenationalnews.com/news/gulf/2026/12/23/saudi-arabia-steps-up-european-defence-diplomacy-amid-escalating-houthi-attacks/",
-   "source": "The National",
-   "sources": [
-    "The National"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-23T10:42:20Z",
-   "first_seen": "2026-12-23T10:42:20Z",
-   "desk": "politics",
-   "score": 5.9,
-   "rank": 2.24,
-   "lang": "en",
-   "teaser": "",
-   "urls": [
-    "https://www.thenationalnews.com/news/gulf/2026/12/23/saudi-arabia-steps-up-european-defence-diplomacy-amid-escalating-houthi-attacks/"
-   ],
-   "tokens": [
-    "arabia",
-    "attack",
-    "defence",
-    "diplomacy",
-    "escalating",
-    "eu",
-    "houthi",
-    "saudi",
-    "step"
-   ]
-  },
-  {
-   "id": "s144",
+   "id": "s143",
    "headline": "U.S. Oil Rig Count Continues to Creep Up",
    "url": "https://oilprice.com/Energy/Energy-General/US-Oil-Rig-Count-Continues-to-Creep-Up.html",
    "source": "OilPrice.com",
@@ -3676,7 +3670,7 @@
    "first_seen": "2026-12-23T18:53:10Z",
    "desk": "markets",
    "score": 4.12,
-   "rank": 2.23,
+   "rank": 1.89,
    "lang": "en",
    "teaser": "The total number of active drilling rigs for oil and gas in the United States rose in the latest reporting period, according to new data that Baker Hughes published Friday. The total rig count in the US is now 614, up 69 from this same time last year. The number of active oil…",
    "urls": [
@@ -3692,7 +3686,7 @@
    ]
   },
   {
-   "id": "s100",
+   "id": "s91",
    "headline": "US crude and fuel stockpiles rise in latest weekly EIA data",
    "url": "https://www.investing.com/news/commodities-news/us-crude-and-fuel-stockpiles-rise-in-latest-weekly-eia-data-93CH-5102604",
    "source": "Investing.com",
@@ -3704,7 +3698,7 @@
    "first_seen": "2026-12-23T16:06:22Z",
    "desk": "markets",
    "score": 4.4,
-   "rank": 2.11,
+   "rank": 1.79,
    "lang": "en",
    "teaser": "",
    "urls": [
@@ -3722,64 +3716,7 @@
    ]
   },
   {
-   "id": "s54",
-   "headline": "US President: \"No immediate plan\" for more stikres on Iran",
-   "url": "https://www.france24.com/en/us-president-no-immediate-plan-for-more-stikres-on-iran",
-   "source": "France 24",
-   "sources": [
-    "France 24"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-23T12:11:20Z",
-   "first_seen": "2026-12-23T12:11:20Z",
-   "desk": "politics",
-   "score": 5.18,
-   "rank": 2.1,
-   "lang": "en",
-   "teaser": "Israel's new Prime Minister Gadi Eisenkot met with Donald Trump on Tuesday for his first bilateral summit, seeking to reset relations amid a historic decline in US public support for Israel. The two leaders discussed the US war on Iran, with Trump saying no immediate further…",
-   "urls": [
-    "https://www.france24.com/en/us-president-no-immediate-plan-for-more-stikres-on-iran"
-   ],
-   "tokens": [
-    "immediate",
-    "iran",
-    "plan",
-    "president",
-    "stikre",
-    "us"
-   ]
-  },
-  {
-   "id": "s53",
-   "headline": "Can US and China maintain their brittle truce in 2027?",
-   "url": "https://www.dw.com/en/can-us-and-china-maintain-their-brittle-truce-in-2027/a-80284283?maca=en-rss-en-all-1573-rdf",
-   "source": "DW",
-   "sources": [
-    "DW"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-23T12:09:00Z",
-   "first_seen": "2026-12-23T12:09:00Z",
-   "desk": "politics",
-   "score": 5.18,
-   "rank": 2.09,
-   "lang": "en",
-   "teaser": "US Democrats are set to push for more Taiwan support and curbs on chip exports as they take control of the Congress. While Donald Trump's political capital might be waning, Xi Jinping is once again consolidating power.",
-   "urls": [
-    "https://www.dw.com/en/can-us-and-china-maintain-their-brittle-truce-in-2027/a-80284283?maca=en-rss-en-all-1573-rdf",
-    "https://www.dw.com/en/can-the-us-and-china-preserve-their-brittle-truce-in-2027/a-80284283?maca=en-rss-en-all-1573-rdf"
-   ],
-   "tokens": [
-    "brittle",
-    "china",
-    "maintain",
-    "preserve",
-    "truce",
-    "us"
-   ]
-  },
-  {
-   "id": "s141",
+   "id": "s140",
    "headline": "Goldman: Middle East Oil Exports Hold Up Despite Hormuz Slowdown",
    "url": "https://oilprice.com/Latest-Energy-News/World-News/Goldman-Middle-East-Oil-Exports-Hold-Up-Despite-Hormuz-Slowdown.html",
    "source": "OilPrice.com",
@@ -3791,7 +3728,7 @@
    "first_seen": "2026-12-23T13:00:00Z",
    "desk": "blacksea",
    "score": 4.87,
-   "rank": 2.04,
+   "rank": 1.74,
    "lang": "en",
    "teaser": "Oil exports from the Gulf countries were about 22 million barrels per day (bpd) in the middle of December despite a drop in tanker traffic through the Strait of Hormuz, according to Goldman Sachs. The mid-December estimate of oil exports from the entire Middle East region is…",
    "urls": [
@@ -3810,7 +3747,7 @@
    ]
   },
   {
-   "id": "s92",
+   "id": "s83",
    "headline": "Baltic Dry Index falls to 3259 down 18 points",
    "url": "https://www.hellenicshippingnews.com/baltic-dry-index-falls-to-3259-down-18-points/",
    "source": "Hellenic Shipping News",
@@ -3822,7 +3759,7 @@
    "first_seen": "2026-12-23T13:00:01Z",
    "desk": "markets",
    "score": 4.75,
-   "rank": 1.99,
+   "rank": 1.69,
    "lang": "en",
    "teaser": "Today, Wednesday, December 23 2026, the Baltic Dry Index decreased by 18 points, reaching 3259 points. Baltic Dry Index is compiled by the London-based Baltic Exchange and covers prices for transported cargo such as coal, grain and iron ore. The index is based on a daily survey…",
    "urls": [
@@ -3835,69 +3772,6 @@
     "fall",
     "index",
     "point"
-   ]
-  },
-  {
-   "id": "s86",
-   "headline": "Iraq tests anti-drone system as it races to rebuild defences after US withdrawal",
-   "url": "https://www.thenationalnews.com/news/mena/2026/12/23/iraq-tests-anti-drone-system-as-it-races-to-rebuild-defences-after-us-withdrawal/",
-   "source": "The National",
-   "sources": [
-    "The National"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-23T09:27:37Z",
-   "first_seen": "2026-12-23T09:27:37Z",
-   "desk": "politics",
-   "score": 4.9,
-   "rank": 1.76,
-   "lang": "en",
-   "teaser": "",
-   "urls": [
-    "https://www.thenationalnews.com/news/mena/2026/12/23/iraq-tests-anti-drone-system-as-it-races-to-rebuild-defences-after-us-withdrawal/"
-   ],
-   "tokens": [
-    "anti",
-    "defence",
-    "drone",
-    "iraq",
-    "race",
-    "rebuild",
-    "system",
-    "test",
-    "us",
-    "withdrawal"
-   ]
-  },
-  {
-   "id": "s134",
-   "headline": "Türkiye, Saudi Arabia explore joint production of fighter jets, drones",
-   "url": "https://www.dailysabah.com/business/defense/turkiye-saudi-arabia-explore-joint-production-of-fighter-jets-drones",
-   "source": "Daily Sabah",
-   "sources": [
-    "Daily Sabah"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-23T09:55:55Z",
-   "first_seen": "2026-12-23T09:55:55Z",
-   "desk": "politics",
-   "score": 4.76,
-   "rank": 1.75,
-   "lang": "en",
-   "teaser": "Türkiye and Saudi Arabia are working toward jointly producing warplanes and other military equipment, Ankara's defense industry agency said after a Saudi delegation visited the man...",
-   "urls": [
-    "https://www.dailysabah.com/business/defense/turkiye-saudi-arabia-explore-joint-production-of-fighter-jets-drones"
-   ],
-   "tokens": [
-    "arabia",
-    "drone",
-    "explore",
-    "fighter",
-    "jet",
-    "joint",
-    "production",
-    "saudi",
-    "turkey"
    ]
   }
  ],

@@ -33,32 +33,34 @@
    "weight": 27.72
   },
   {
-   "id": "s22",
-   "headline": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-   "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
+   "id": "s11",
+   "headline": "Russia and Ukraine Begin Rare Holiday Truce as Peace Remains Elusive",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-23/russia-and-ukraine-begin-rare-holiday-truce-as-peace-remains-elusive",
+   "source": "Bloomberg",
    "desk": "politics",
    "ai_headline": null,
    "what": null,
    "why": null,
-   "time": "2026-12-23T09:44:20Z",
+   "time": "2026-12-24T11:40:08Z",
    "sources": [
-    "BBC",
-    "Al Jazeera",
-    "DW",
+    "Bloomberg",
+    "Financial Times",
     "France 24",
     "CNBC",
+    "DW",
+    "NPR",
     "Interfax-Ukraine",
-    "Sky News",
-    "The National"
+    "BBC",
+    "Al Jazeera",
+    "Ukrinform"
    ],
-   "n_sources": 8,
+   "n_sources": 10,
    "days": [
     "2026-12-22",
     "2026-12-23",
     "2026-12-24"
    ],
-   "weight": 22.72
+   "weight": 24.04
   },
   {
    "id": "s14",
@@ -118,32 +120,33 @@
    "weight": 22.66
   },
   {
-   "id": "s4",
-   "headline": "US-China trade truce and chips",
-   "url": "https://www.bloomberg.com/news/newsletters/2026-12-23/us-china-trade-truce-and-chips",
-   "source": "Bloomberg",
+   "id": "s24",
+   "headline": "Russian strikes pummel Ukraine ahead of Trump’s Christmas truce",
+   "url": "https://www.ft.com/content/e9095e5c-0624-4aa4-88cc-e4b207265b6f?syn-25a6b1a6=1",
+   "source": "Financial Times",
    "desk": "politics",
    "ai_headline": null,
    "what": null,
    "why": null,
-   "time": "2026-12-23T17:50:20Z",
+   "time": "2026-12-24T12:49:21Z",
    "sources": [
+    "Financial Times",
+    "France 24",
+    "Nikkei Asia",
     "Bloomberg",
     "DW",
-    "Nikkei Asia",
     "Feedstuffs"
    ],
-   "n_sources": 4,
+   "n_sources": 6,
    "days": [
-    "2026-12-21",
     "2026-12-22",
     "2026-12-23",
     "2026-12-24"
    ],
-   "weight": 20.16
+   "weight": 20.18
   },
   {
-   "id": "s3",
+   "id": "s2",
    "headline": "Russia Launches Massive Drone Attack on Kyiv",
    "url": "https://www.bloomberg.com/news/videos/2026-12-23/russia-launches-massive-drone-attack-on-kyiv-video",
    "source": "Bloomberg",
@@ -169,6 +172,27 @@
     "2026-12-24"
    ],
    "weight": 19.3
+  },
+  {
+   "id": "s100",
+   "headline": "Brazil’s Soybean and Corn Outlook: What to Expect in 2027",
+   "url": "https://farmdocdaily.illinois.edu/2026/12/brazils-soybean-and-corn-outlook-what-to-expect-in-2027.html",
+   "source": "farmdoc daily",
+   "desk": "markets",
+   "ai_headline": null,
+   "what": null,
+   "why": null,
+   "time": "2026-12-21T14:16:40Z",
+   "sources": [
+    "farmdoc daily",
+    "Farm Progress"
+   ],
+   "n_sources": 2,
+   "days": [
+    "2026-12-21",
+    "2026-12-24"
+   ],
+   "weight": 10.9
   },
   {
    "id": "s156",
@@ -210,25 +234,6 @@
    "weight": 9.19
   },
   {
-   "id": "s5",
-   "headline": "Rice Futures Surge to Highest Since 2008 in Fresh Inflation Risk",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-21/rice-futures-surge-to-highest-since-2008-in-fresh-inflation-risk",
-   "source": "Bloomberg",
-   "desk": "markets",
-   "ai_headline": null,
-   "what": null,
-   "why": null,
-   "time": "2026-12-21T07:32:07Z",
-   "sources": [
-    "Bloomberg"
-   ],
-   "n_sources": 1,
-   "days": [
-    "2026-12-21"
-   ],
-   "weight": 9.1
-  },
-  {
    "id": "s29",
    "headline": "Nigeria faces widespread electricity outage",
    "url": "https://www.france24.com/en/nigeria-faces-widespread-electricity-outage",
@@ -252,23 +257,42 @@
  "desks": {
   "markets": [
    {
-    "id": "s100",
-    "headline": "Brazil’s Soybean and Corn Outlook: What to Expect in 2027",
-    "url": "https://farmdocdaily.illinois.edu/2026/12/brazils-soybean-and-corn-outlook-what-to-expect-in-2027.html",
-    "source": "farmdoc daily",
+    "id": "s5",
+    "headline": "Rice Futures Surge to Highest Since 2008 in Fresh Inflation Risk",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-21/rice-futures-surge-to-highest-since-2008-in-fresh-inflation-risk",
+    "source": "Bloomberg",
     "desk": "markets",
     "ai_headline": null,
     "what": null,
     "why": null,
-    "time": "2026-12-21T14:16:40Z",
+    "time": "2026-12-21T07:32:07Z",
     "sources": [
-     "farmdoc daily"
+     "Bloomberg"
     ],
     "n_sources": 1,
     "days": [
      "2026-12-21"
     ],
-    "weight": 8.9
+    "weight": 9.1
+   },
+   {
+    "id": "s16",
+    "headline": "Corn Edges Higher on Strong US Export Sales and Ethanol Output",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-24/corn-edges-higher-on-strong-us-export-sales-and-ethanol-output",
+    "source": "Bloomberg",
+    "desk": "markets",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-24T05:28:41Z",
+    "sources": [
+     "Bloomberg"
+    ],
+    "n_sources": 1,
+    "days": [
+     "2026-12-24"
+    ],
+    "weight": 8.05
    },
    {
     "id": "s17",
@@ -307,25 +331,6 @@
      "2026-12-20"
     ],
     "weight": 7.76
-   },
-   {
-    "id": "s169",
-    "headline": "Bennett: Demand key to ’27 bull story in corn, soybeans",
-    "url": "https://www.farmprogress.com/markets-and-quotes/morning-market-review",
-    "source": "Farm Progress",
-    "desk": "markets",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-23T13:29:51Z",
-    "sources": [
-     "Farm Progress"
-    ],
-    "n_sources": 1,
-    "days": [
-     "2026-12-23"
-    ],
-    "weight": 7.59
    }
   ],
   "blacksea": [
@@ -379,28 +384,6 @@
     "weight": 17.86
    },
    {
-    "id": "s6",
-    "headline": "European Gas Fluctuates",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-23/european-gas-fluctuates-video",
-    "source": "Bloomberg",
-    "desk": "blacksea",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-23T12:00:00Z",
-    "sources": [
-     "Bloomberg",
-     "gCaptain",
-     "OilPrice.com"
-    ],
-    "n_sources": 3,
-    "days": [
-     "2026-12-23",
-     "2026-12-24"
-    ],
-    "weight": 17.12
-   },
-   {
     "id": "s31",
     "headline": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
     "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
@@ -422,9 +405,55 @@
      "2026-12-19"
     ],
     "weight": 15.6
+   },
+   {
+    "id": "s15",
+    "headline": "European Gas Fluctuates",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-23/european-gas-fluctuates-video",
+    "source": "Bloomberg",
+    "desk": "blacksea",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-23T12:00:00Z",
+    "sources": [
+     "Bloomberg",
+     "gCaptain",
+     "OilPrice.com"
+    ],
+    "n_sources": 3,
+    "days": [
+     "2026-12-23"
+    ],
+    "weight": 15.12
    }
   ],
   "politics": [
+   {
+    "id": "s12",
+    "headline": "EM Stocks, Currencies Gain as US-China Trade Truce Extended",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-24/em-stocks-currencies-gain-as-us-china-trade-truce-extended",
+    "source": "Bloomberg",
+    "desk": "politics",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-24T10:41:57Z",
+    "sources": [
+     "Bloomberg",
+     "BBC",
+     "The Guardian",
+     "DW",
+     "Nikkei Asia",
+     "Al Jazeera",
+     "The National"
+    ],
+    "n_sources": 7,
+    "days": [
+     "2026-12-24"
+    ],
+    "weight": 17.6
+   },
    {
     "id": "s10",
     "headline": "UK and EU Agree Post-Brexit EV Deal Delaying Tariffs Again",
@@ -448,71 +477,52 @@
     "weight": 16.78
    },
    {
-    "id": "s93",
-    "headline": "Russian night attack on Dnipropetrovsk region kills one and injures another",
-    "url": "https://www.ukrinform.net/rubric-ato/4198094-russian-night-attack-on-dnipropetrovsk-region-kills-one-and-injures-another.html",
-    "source": "Ukrinform",
+    "id": "s25",
+    "headline": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+    "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
     "desk": "politics",
     "ai_headline": null,
     "what": null,
     "why": null,
-    "time": "2026-12-23T07:58:00Z",
+    "time": "2026-12-24T11:08:00Z",
     "sources": [
-     "Ukrinform"
-    ],
-    "n_sources": 1,
-    "days": [
-     "2026-12-20",
-     "2026-12-21",
-     "2026-12-22",
-     "2026-12-23"
-    ],
-    "weight": 15.9
-   },
-   {
-    "id": "s7",
-    "headline": "US and China Play Truce or Dare With Chips and Rare Earths",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-24/insight-with-haslinda-amin-12-24-2026-video",
-    "source": "Bloomberg",
-    "desk": "politics",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-24T07:10:58Z",
-    "sources": [
-     "Bloomberg",
+     "BBC",
      "The Guardian",
-     "OilPrice.com"
+     "Al Jazeera",
+     "CNBC",
+     "France 24"
     ],
-    "n_sources": 3,
+    "n_sources": 5,
     "days": [
      "2026-12-23",
      "2026-12-24"
     ],
-    "weight": 15.54
+    "weight": 16.46
    },
    {
-    "id": "s87",
-    "headline": "Russian drone attacks on Dnipro and surrounding region kill one and injure several, including child",
-    "url": "https://www.ukrinform.net/rubric-ato/4198301-russian-drone-attacks-on-dnipro-and-surrounding-region-kill-one-and-injure-several-including-a-child.html",
-    "source": "Ukrinform",
+    "id": "s52",
+    "headline": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+    "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+    "source": "CNBC",
     "desk": "politics",
     "ai_headline": null,
     "what": null,
     "why": null,
-    "time": "2026-12-23T15:34:00Z",
+    "time": "2026-12-23T22:23:17Z",
     "sources": [
-     "Ukrinform",
-     "Interfax-Ukraine"
+     "CNBC",
+     "OilPrice.com",
+     "Farm Progress",
+     "Bloomberg",
+     "The Guardian"
     ],
-    "n_sources": 2,
+    "n_sources": 5,
     "days": [
-     "2026-12-19",
-     "2026-12-22",
      "2026-12-23",
      "2026-12-24"
     ],
-    "weight": 15.3
+    "weight": 16.14
    }
   ],
   "food": [
