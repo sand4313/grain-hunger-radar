@@ -1,46 +1,60 @@
 {
  "date": "2026-12-24",
- "updated": "2026-12-24T00:34:02Z",
+ "updated": "2026-12-24T09:03:51Z",
  "lead": [],
  "top": [
   {
-   "headline": "Why the US-China Trade Truce Was Extended by Six Months",
+   "headline": "Trump Says No Immediate Iran Strike Plan as Tanker Attacks Push Oil Higher",
    "what": "",
    "why": "",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-23/why-the-us-china-trade-truce-was-extended-by-six-months-video",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-23/horizons-middle-east-africa-12-23-2026-video",
    "sources": [
     "Bloomberg",
-    "Financial Times",
-    "BBC",
     "The Guardian",
-    "CNBC"
+    "DW",
+    "France 24",
+    "Investing.com"
    ],
    "n_sources": 7,
    "desk": "politics",
-   "time": "2026-12-24T00:34:02Z",
+   "time": "2026-12-24T07:42:17Z",
+   "countries": [
+    "USA",
+    "IRN"
+   ]
+  },
+  {
+   "headline": "US and China extend trade truce by six months, freezing tariffs until July",
+   "what": "",
+   "why": "",
+   "url": "https://www.france24.com/en/americas/20261224-us-and-china-extend-trade-truce-by-six-months-freezing-tariffs-until-july",
+   "sources": [
+    "France 24",
+    "NPR",
+    "Nikkei Asia"
+   ],
+   "n_sources": 3,
+   "desk": "politics",
+   "time": "2026-12-24T09:03:52Z",
    "countries": [
     "USA",
     "CHN"
    ]
   },
   {
-   "headline": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+   "headline": "Two Seafarers Injured in Houthi Strike on Jizan",
    "what": "",
    "why": "",
-   "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+   "url": "https://maritime-executive.com/article/two-seafarers-injured-in-houthi-strike-on-jizan",
    "sources": [
-    "BBC",
-    "Al Jazeera",
-    "DW",
-    "France 24",
-    "CNBC"
+    "The Maritime Executive"
    ],
-   "n_sources": 6,
-   "desk": "politics",
-   "time": "2026-12-23T23:38:15Z",
+   "n_sources": 1,
+   "desk": "blacksea",
+   "time": "2026-12-24T04:09:12Z",
    "countries": [
-    "RUS",
-    "UKR"
+    "PHL",
+    "SAU"
    ]
   },
   {
@@ -60,40 +74,37 @@
    ]
   },
   {
-   "headline": "European Gas Fluctuates",
+   "headline": "Thai Rice Farmers Face Planting Cuts Despite Surging Prices",
    "what": "",
    "why": "",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-23/european-gas-fluctuates-video",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-24/thai-rice-farmers-face-planting-cuts-despite-surging-prices",
    "sources": [
-    "Bloomberg",
-    "gCaptain",
-    "OilPrice.com"
+    "Bloomberg"
    ],
-   "n_sources": 3,
-   "desk": "blacksea",
-   "time": "2026-12-23T12:00:00Z",
-   "countries": [
-    "USA",
-    "IRN"
-   ]
-  },
-  {
-   "headline": "‘Santa Claus rally’ gives grains a midweek boost",
-   "what": "",
-   "why": "",
-   "url": "https://www.feedstuffs.com/grain-market-news/afternoon-market-recap",
-   "sources": [
-    "Feedstuffs",
-    "Farm Progress"
-   ],
-   "n_sources": 2,
+   "n_sources": 1,
    "desk": "markets",
-   "time": "2026-12-23T20:37:55Z",
-   "countries": []
+   "time": "2026-12-24T04:37:48Z",
+   "countries": [
+    "THA"
+   ]
   }
  ],
  "desks": {
   "markets": [
+   {
+    "headline": "‘Santa Claus rally’ gives grains a midweek boost",
+    "what": "",
+    "why": "",
+    "url": "https://www.feedstuffs.com/grain-market-news/afternoon-market-recap",
+    "sources": [
+     "Feedstuffs",
+     "Farm Progress"
+    ],
+    "n_sources": 2,
+    "desk": "markets",
+    "time": "2026-12-23T20:37:55Z",
+    "countries": []
+   },
    {
     "headline": "Bennett: Demand key to ’27 bull story in corn, soybeans",
     "what": "",
@@ -123,22 +134,27 @@
     "countries": [
      "CAN"
     ]
-   },
-   {
-    "headline": "Longer days, scarecrows, sulphur in manure, and Search Scout | Wheat Pete's Word, Dec 23, 2026",
-    "what": "",
-    "why": "",
-    "url": "https://www.realagriculture.com/2026/12/longer-days-scarecrows-sulphur-in-manure-and-search-scout-wheat-petes-word-dec-23-2026/",
-    "sources": [
-     "RealAgriculture"
-    ],
-    "n_sources": 1,
-    "desk": "markets",
-    "time": "2026-12-23T22:28:10Z",
-    "countries": []
    }
   ],
   "blacksea": [
+   {
+    "headline": "European Gas Fluctuates",
+    "what": "",
+    "why": "",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-23/european-gas-fluctuates-video",
+    "sources": [
+     "Bloomberg",
+     "gCaptain",
+     "OilPrice.com"
+    ],
+    "n_sources": 3,
+    "desk": "blacksea",
+    "time": "2026-12-23T12:00:00Z",
+    "countries": [
+     "USA",
+     "IRN"
+    ]
+   },
    {
     "headline": "Deadly Russian strike on Kyiv damages residential buildings and a school",
     "what": "",
@@ -205,37 +221,19 @@
   ],
   "politics": [
    {
-    "headline": "Three Iranians killed in drone strike in Iraq",
+    "headline": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
     "what": "",
     "why": "",
-    "url": "https://www.ft.com/content/29854c6c-72c0-421f-a583-62d4f7ea1e6f?syn-25a6b1a6=1",
+    "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss",
     "sources": [
-     "Financial Times",
-     "The Guardian",
-     "Al Jazeera"
+     "Al Jazeera",
+     "France 24",
+     "Sky News",
+     "The National"
     ],
-    "n_sources": 3,
+    "n_sources": 4,
     "desk": "politics",
-    "time": "2026-12-23T19:50:40Z",
-    "countries": [
-     "IRQ",
-     "IRN",
-     "USA"
-    ]
-   },
-   {
-    "headline": "Russia Launches Massive Drone Attack on Kyiv",
-    "what": "",
-    "why": "",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-23/russia-launches-massive-drone-attack-on-kyiv-video",
-    "sources": [
-     "Bloomberg",
-     "The National",
-     "Interfax-Ukraine"
-    ],
-    "n_sources": 3,
-    "desk": "politics",
-    "time": "2026-12-23T20:56:43Z",
+    "time": "2026-12-24T08:38:15Z",
     "countries": [
      "RUS",
      "UKR",
@@ -243,50 +241,29 @@
     ]
    },
    {
-    "headline": "What we know about Ukraine's new ballistic missile",
+    "headline": "US Says China Trade Truce Extended for Six Months",
     "what": "",
     "why": "",
-    "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
-    "sources": [
-     "BBC",
-     "Politico Europe",
-     "DW",
-     "Ukrinform",
-     "Interfax-Ukraine"
-    ],
-    "n_sources": 5,
-    "desk": "politics",
-    "time": "2026-12-23T17:25:57Z",
-    "countries": [
-     "UKR",
-     "RUS"
-    ]
-   },
-   {
-    "headline": "Trump Says No Immediate Iran Strike Plan as Tanker Attacks Push Oil Higher",
-    "what": "",
-    "why": "",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-23/horizons-middle-east-africa-12-23-2026-video",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-24/the-china-show-12-24-2026-video",
     "sources": [
      "Bloomberg",
-     "The Guardian",
-     "DW",
-     "France 24",
-     "Investing.com"
+     "BBC",
+     "Nikkei Asia",
+     "Farm Progress"
     ],
-    "n_sources": 7,
+    "n_sources": 4,
     "desk": "politics",
-    "time": "2026-12-23T14:22:17Z",
+    "time": "2026-12-24T05:36:00Z",
     "countries": [
      "USA",
-     "IRN"
+     "CHN"
     ]
    },
    {
-    "headline": "China Said to Mull Rare Earth Curbs Over US Chip Bill",
+    "headline": "US and China Play Truce or Dare With Chips and Rare Earths",
     "what": "",
     "why": "",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-23/the-pulse-12-23-2026-video",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-24/insight-with-haslinda-amin-12-24-2026-video",
     "sources": [
      "Bloomberg",
      "The Guardian",
@@ -294,10 +271,27 @@
     ],
     "n_sources": 3,
     "desk": "politics",
-    "time": "2026-12-23T20:00:00Z",
+    "time": "2026-12-24T07:10:58Z",
+    "countries": [
+     "USA",
+     "CHN"
+    ]
+   },
+   {
+    "headline": "China’s export curbs on mini jet engines punish Ukraine’s war effort",
+    "what": "",
+    "why": "",
+    "url": "https://www.ft.com/content/54a70def-fd70-4950-bea6-4cfa0bd42def?syn-25a6b1a6=1",
+    "sources": [
+     "Financial Times"
+    ],
+    "n_sources": 1,
+    "desk": "politics",
+    "time": "2026-12-24T05:00:09Z",
     "countries": [
      "CHN",
-     "USA"
+     "UKR",
+     "RUS"
     ]
    },
    {
@@ -308,13 +302,30 @@
     "sources": [
      "BBC",
      "The Guardian",
+     "Al Jazeera",
      "CNBC"
     ],
-    "n_sources": 3,
+    "n_sources": 4,
     "desk": "politics",
-    "time": "2026-12-23T23:54:02Z",
+    "time": "2026-12-24T02:10:17Z",
     "countries": [
      "UKR"
+    ]
+   },
+   {
+    "headline": "Zelensky thanks Trump for Christmas ceasefire, says Ukraine would prefer not to return to war",
+    "what": "",
+    "why": "",
+    "url": "https://www.ukrinform.net/rubric-polytics/4198487-zelensky-thanks-trump-for-christmas-ceasefire-says-ukraine-would-prefer-not-to-return-to-war.html",
+    "sources": [
+     "Ukrinform"
+    ],
+    "n_sources": 1,
+    "desk": "politics",
+    "time": "2026-12-24T09:00:00Z",
+    "countries": [
+     "UKR",
+     "USA"
     ]
    }
   ],
@@ -332,21 +343,6 @@
     "time": "2026-12-23T12:11:22Z",
     "countries": [
      "BRA"
-    ]
-   },
-   {
-    "headline": "African swine fever inches closer to U.S., vets urge caution",
-    "what": "",
-    "why": "",
-    "url": "https://www.farmprogress.com/hog-and-pork-news/african-swine-fever-inches-closer-to-u-s-vets-urge-caution",
-    "sources": [
-     "Farm Progress"
-    ],
-    "n_sources": 1,
-    "desk": "food",
-    "time": "2026-12-23T07:40:00Z",
-    "countries": [
-     "USA"
     ]
    }
   ]
@@ -369,26 +365,13 @@
    "headline": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
    "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
    "desk": "politics",
-   "days": 4,
+   "days": 3,
    "sources": [
     "BBC",
     "Al Jazeera",
     "DW",
     "France 24",
     "CNBC"
-   ]
-  },
-  {
-   "headline": "Three Iranians killed in drone strike in Iraq",
-   "url": "https://www.ft.com/content/29854c6c-72c0-421f-a583-62d4f7ea1e6f?syn-25a6b1a6=1",
-   "desk": "politics",
-   "days": 5,
-   "sources": [
-    "Financial Times",
-    "The Guardian",
-    "Al Jazeera",
-    "Hellenic Shipping News",
-    "BBC"
    ]
   },
   {
@@ -405,38 +388,41 @@
    ]
   },
   {
-   "headline": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-   "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+   "headline": "Russia’s Crimea crisis: How is Ukraine striking the Kerch Bridge again?",
+   "url": "https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again?traffic_source=rss",
    "desk": "blacksea",
-   "days": 3,
+   "days": 4,
    "sources": [
-    "BBC",
-    "The Guardian",
-    "DW",
-    "Ukrinform",
-    "Interfax-Ukraine"
+    "Al Jazeera",
+    "France 24",
+    "Sky News",
+    "OilPrice.com",
+    "Bloomberg"
    ]
   },
   {
-   "headline": "Why the US-China Trade Truce Was Extended by Six Months",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-23/why-the-us-china-trade-truce-was-extended-by-six-months-video",
+   "headline": "US-China trade truce and chips",
+   "url": "https://www.bloomberg.com/news/newsletters/2026-12-23/us-china-trade-truce-and-chips",
    "desk": "politics",
-   "days": 1,
+   "days": 4,
    "sources": [
     "Bloomberg",
-    "Financial Times",
-    "BBC",
-    "The Guardian",
-    "CNBC"
+    "DW",
+    "Nikkei Asia",
+    "Feedstuffs"
    ]
   },
   {
-   "headline": "Bennett: Demand key to ’27 bull story in corn, soybeans",
-   "url": "https://www.farmprogress.com/markets-and-quotes/morning-market-review",
-   "desk": "markets",
-   "days": 2,
+   "headline": "Russia Launches Massive Drone Attack on Kyiv",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-23/russia-launches-massive-drone-attack-on-kyiv-video",
+   "desk": "politics",
+   "days": 3,
    "sources": [
-    "Farm Progress"
+    "Bloomberg",
+    "The National",
+    "Ukrinform",
+    "Interfax-Ukraine",
+    "BBC"
    ]
   },
   {
@@ -459,6 +445,15 @@
    ]
   },
   {
+   "headline": "Rice Futures Surge to Highest Since 2008 in Fresh Inflation Risk",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-21/rice-futures-surge-to-highest-since-2008-in-fresh-inflation-risk",
+   "desk": "markets",
+   "days": 1,
+   "sources": [
+    "Bloomberg"
+   ]
+  },
+  {
    "headline": "Nigeria faces widespread electricity outage",
    "url": "https://www.france24.com/en/nigeria-faces-widespread-electricity-outage",
    "desk": "food",
@@ -469,104 +464,6 @@
   }
  ],
  "stories": [
-  {
-   "headline": "Why the US-China Trade Truce Was Extended by Six Months",
-   "what": "",
-   "why": "",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-23/why-the-us-china-trade-truce-was-extended-by-six-months-video",
-   "sources": [
-    "Bloomberg",
-    "Financial Times",
-    "BBC",
-    "The Guardian",
-    "CNBC"
-   ],
-   "n_sources": 7,
-   "desk": "politics",
-   "time": "2026-12-24T00:34:02Z",
-   "countries": [
-    "USA",
-    "CHN"
-   ]
-  },
-  {
-   "headline": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-   "what": "",
-   "why": "",
-   "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-   "sources": [
-    "BBC",
-    "Al Jazeera",
-    "DW",
-    "France 24",
-    "CNBC"
-   ],
-   "n_sources": 6,
-   "desk": "politics",
-   "time": "2026-12-23T23:38:15Z",
-   "countries": [
-    "RUS",
-    "UKR"
-   ]
-  },
-  {
-   "headline": "Three Iranians killed in drone strike in Iraq",
-   "what": "",
-   "why": "",
-   "url": "https://www.ft.com/content/29854c6c-72c0-421f-a583-62d4f7ea1e6f?syn-25a6b1a6=1",
-   "sources": [
-    "Financial Times",
-    "The Guardian",
-    "Al Jazeera"
-   ],
-   "n_sources": 3,
-   "desk": "politics",
-   "time": "2026-12-23T19:50:40Z",
-   "countries": [
-    "IRQ",
-    "IRN",
-    "USA"
-   ]
-  },
-  {
-   "headline": "Russia Launches Massive Drone Attack on Kyiv",
-   "what": "",
-   "why": "",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-23/russia-launches-massive-drone-attack-on-kyiv-video",
-   "sources": [
-    "Bloomberg",
-    "The National",
-    "Interfax-Ukraine"
-   ],
-   "n_sources": 3,
-   "desk": "politics",
-   "time": "2026-12-23T20:56:43Z",
-   "countries": [
-    "RUS",
-    "UKR",
-    "USA"
-   ]
-  },
-  {
-   "headline": "What we know about Ukraine's new ballistic missile",
-   "what": "",
-   "why": "",
-   "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
-   "sources": [
-    "BBC",
-    "Politico Europe",
-    "DW",
-    "Ukrinform",
-    "Interfax-Ukraine"
-   ],
-   "n_sources": 5,
-   "desk": "politics",
-   "time": "2026-12-23T17:25:57Z",
-   "countries": [
-    "UKR",
-    "RUS"
-   ]
-  },
   {
    "headline": "Trump Says No Immediate Iran Strike Plan as Tanker Attacks Push Oil Higher",
    "what": "",
@@ -581,17 +478,74 @@
    ],
    "n_sources": 7,
    "desk": "politics",
-   "time": "2026-12-23T14:22:17Z",
+   "time": "2026-12-24T07:42:17Z",
    "countries": [
     "USA",
     "IRN"
    ]
   },
   {
-   "headline": "China Said to Mull Rare Earth Curbs Over US Chip Bill",
+   "headline": "US and China extend trade truce by six months, freezing tariffs until July",
    "what": "",
    "why": "",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-23/the-pulse-12-23-2026-video",
+   "url": "https://www.france24.com/en/americas/20261224-us-and-china-extend-trade-truce-by-six-months-freezing-tariffs-until-july",
+   "sources": [
+    "France 24",
+    "NPR",
+    "Nikkei Asia"
+   ],
+   "n_sources": 3,
+   "desk": "politics",
+   "time": "2026-12-24T09:03:52Z",
+   "countries": [
+    "USA",
+    "CHN"
+   ]
+  },
+  {
+   "headline": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
+   "what": "",
+   "why": "",
+   "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss",
+   "sources": [
+    "Al Jazeera",
+    "France 24",
+    "Sky News",
+    "The National"
+   ],
+   "n_sources": 4,
+   "desk": "politics",
+   "time": "2026-12-24T08:38:15Z",
+   "countries": [
+    "RUS",
+    "UKR",
+    "USA"
+   ]
+  },
+  {
+   "headline": "US Says China Trade Truce Extended for Six Months",
+   "what": "",
+   "why": "",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-24/the-china-show-12-24-2026-video",
+   "sources": [
+    "Bloomberg",
+    "BBC",
+    "Nikkei Asia",
+    "Farm Progress"
+   ],
+   "n_sources": 4,
+   "desk": "politics",
+   "time": "2026-12-24T05:36:00Z",
+   "countries": [
+    "USA",
+    "CHN"
+   ]
+  },
+  {
+   "headline": "US and China Play Truce or Dare With Chips and Rare Earths",
+   "what": "",
+   "why": "",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-24/insight-with-haslinda-amin-12-24-2026-video",
    "sources": [
     "Bloomberg",
     "The Guardian",
@@ -599,10 +553,27 @@
    ],
    "n_sources": 3,
    "desk": "politics",
-   "time": "2026-12-23T20:00:00Z",
+   "time": "2026-12-24T07:10:58Z",
+   "countries": [
+    "USA",
+    "CHN"
+   ]
+  },
+  {
+   "headline": "China’s export curbs on mini jet engines punish Ukraine’s war effort",
+   "what": "",
+   "why": "",
+   "url": "https://www.ft.com/content/54a70def-fd70-4950-bea6-4cfa0bd42def?syn-25a6b1a6=1",
+   "sources": [
+    "Financial Times"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-24T05:00:09Z",
    "countries": [
     "CHN",
-    "USA"
+    "UKR",
+    "RUS"
    ]
   },
   {
@@ -613,11 +584,258 @@
    "sources": [
     "BBC",
     "The Guardian",
+    "Al Jazeera",
     "CNBC"
+   ],
+   "n_sources": 4,
+   "desk": "politics",
+   "time": "2026-12-24T02:10:17Z",
+   "countries": [
+    "UKR"
+   ]
+  },
+  {
+   "headline": "Zelensky thanks Trump for Christmas ceasefire, says Ukraine would prefer not to return to war",
+   "what": "",
+   "why": "",
+   "url": "https://www.ukrinform.net/rubric-polytics/4198487-zelensky-thanks-trump-for-christmas-ceasefire-says-ukraine-would-prefer-not-to-return-to-war.html",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-24T09:00:00Z",
+   "countries": [
+    "UKR",
+    "USA"
+   ]
+  },
+  {
+   "headline": "Russia Launches Massive Drone Attack on Kyiv",
+   "what": "",
+   "why": "",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-23/russia-launches-massive-drone-attack-on-kyiv-video",
+   "sources": [
+    "Bloomberg",
+    "The National",
+    "Ukrinform",
+    "Interfax-Ukraine"
+   ],
+   "n_sources": 4,
+   "desk": "politics",
+   "time": "2026-12-23T20:56:43Z",
+   "countries": [
+    "RUS",
+    "UKR",
+    "USA"
+   ]
+  },
+  {
+   "headline": "US and China Agree to Extend Trade Truce by Another Six Months",
+   "what": "",
+   "why": "",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-23/us-china-to-extend-trade-truce-by-six-months-bessent-says",
+   "sources": [
+    "Bloomberg",
+    "Financial Times",
+    "The Guardian"
    ],
    "n_sources": 3,
    "desk": "politics",
-   "time": "2026-12-23T23:54:02Z",
+   "time": "2026-12-23T23:07:50Z",
+   "countries": [
+    "USA",
+    "CHN"
+   ]
+  },
+  {
+   "headline": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+   "what": "",
+   "why": "",
+   "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    "BBC"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-24T08:44:03Z",
+   "countries": [
+    "UKR",
+    "RUS"
+   ]
+  },
+  {
+   "headline": "US and China extend trade truce for further six months",
+   "what": "",
+   "why": "",
+   "url": "https://www.thenationalnews.com/business/economy/2026/12/24/us-and-china-extend-trade-truce-for-further-six-months/",
+   "sources": [
+    "The National"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-24T05:47:20Z",
+   "countries": [
+    "USA",
+    "CHN"
+   ]
+  },
+  {
+   "headline": "Trump hopes temporary Ukraine-Russia ceasefire will pave way for lasting peace",
+   "what": "",
+   "why": "",
+   "url": "https://www.ukrinform.net/rubric-polytics/4198455-trump-hopes-temporary-ukrainerussia-ceasefire-will-pave-way-for-lasting-peace.html",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-24T08:00:00Z",
+   "countries": [
+    "USA",
+    "UKR",
+    "RUS"
+   ]
+  },
+  {
+   "headline": "The Impact of the Ukraine War on European Defense",
+   "what": "",
+   "why": "",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-24/the-impact-of-the-ukraine-war-on-european-defense-video",
+   "sources": [
+    "Bloomberg"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-24T07:03:43Z",
+   "countries": [
+    "UKR",
+    "RUS",
+    "USA"
+   ]
+  },
+  {
+   "headline": "US, China extend trade truce by six months amid AI chip tensions",
+   "what": "",
+   "why": "",
+   "url": "https://www.dw.com/en/us-china-extend-trade-truce-by-six-months-amid-ai-chip-tensions/a-80290366?maca=en-rss-en-all-1573-rdf",
+   "sources": [
+    "DW"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-24T03:37:00Z",
+   "countries": [
+    "USA",
+    "CHN"
+   ]
+  },
+  {
+   "headline": "What’s an FP-7, Ukraine’s first indigenously produced ballistic missile?",
+   "what": "",
+   "why": "",
+   "url": "https://www.aljazeera.com/news/2026/12/24/whats-an-fp-7-ukraines-first-indigenously-produced-ballistic-missile?traffic_source=rss",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-24T08:25:13Z",
+   "countries": [
+    "UKR"
+   ]
+  },
+  {
+   "headline": "India scores 3 trade deals with US, EU and Canada, but what's in store now?",
+   "what": "",
+   "why": "",
+   "url": "https://asia.nikkei.com/economy/trade/india-scores-3-trade-deals-with-us-eu-and-canada-but-what-s-in-store-now",
+   "sources": [
+    "Nikkei Asia"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-24T09:03:52Z",
+   "countries": [
+    "IND",
+    "USA",
+    "CAN"
+   ]
+  },
+  {
+   "headline": "Two Seafarers Injured in Houthi Strike on Jizan",
+   "what": "",
+   "why": "",
+   "url": "https://maritime-executive.com/article/two-seafarers-injured-in-houthi-strike-on-jizan",
+   "sources": [
+    "The Maritime Executive"
+   ],
+   "n_sources": 1,
+   "desk": "blacksea",
+   "time": "2026-12-24T04:09:12Z",
+   "countries": [
+    "PHL",
+    "SAU"
+   ]
+  },
+  {
+   "headline": "Russia’s war casualty toll in Ukraine up by 1,448 over past day",
+   "what": "",
+   "why": "",
+   "url": "https://www.ukrinform.net/rubric-ato/4198438-russias-war-casualty-toll-in-ukraine-up-by-1448-over-past-day.html",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-24T06:33:00Z",
+   "countries": [
+    "RUS",
+    "UKR"
+   ]
+  },
+  {
+   "headline": "Live: EU, European leaders back Ukraine's call for continuous truce until January 8",
+   "what": "",
+   "why": "",
+   "url": "https://www.france24.com/en/europe/20261224-live-ukrainian-drone-strikes-kill-two-people-in-russia-overnight-say-governors",
+   "sources": [
+    "France 24"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-24T06:56:59Z",
+   "countries": [
+    "UKR"
+   ]
+  },
+  {
+   "headline": "US and China extend trade truce by 6 months",
+   "what": "",
+   "why": "",
+   "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-24T00:30:20Z",
+   "countries": [
+    "USA",
+    "CHN"
+   ]
+  },
+  {
+   "headline": "Why I find little comfort in the Christmas truce in Ukraine",
+   "what": "",
+   "why": "",
+   "url": "https://www.aljazeera.com/opinions/2026/12/24/why-i-find-little-comfort-in-the-christmas-truce-in-ukraine?traffic_source=rss",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-24T06:46:27Z",
    "countries": [
     "UKR"
    ]
@@ -640,6 +858,85 @@
    ]
   },
   {
+   "headline": "Zelensky briefs Pope Leo XIV on Russian attacks ahead of Christmas",
+   "what": "",
+   "why": "",
+   "url": "https://www.ukrinform.net/rubric-society/4198377-zelensky-briefs-pope-leo-xiv-on-russian-attacks-ahead-of-christmas.html",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-24T03:25:00Z",
+   "countries": [
+    "UKR",
+    "RUS"
+   ]
+  },
+  {
+   "headline": "Zelenskyy condemns Russian strikes ahead of Christmas ceasefire",
+   "what": "",
+   "why": "",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire?traffic_source=rss",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-23T23:23:27Z",
+   "countries": [
+    "RUS",
+    "UKR"
+   ]
+  },
+  {
+   "headline": "Ukraine’s Defense Forces pledge to observe Christmas and New Year ceasefire",
+   "what": "",
+   "why": "",
+   "url": "https://www.ukrinform.net/rubric-ato/4198397-ukraines-defense-forces-pledge-to-observe-christmas-and-new-year-ceasefire.html",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-24T04:26:00Z",
+   "countries": [
+    "UKR"
+   ]
+  },
+  {
+   "headline": "Air defenses down 40 of 52 Russian drones launched against Ukraine on Wednesday evening",
+   "what": "",
+   "why": "",
+   "url": "https://www.ukrinform.net/rubric-ato/4198449-air-defenses-down-40-of-52-russian-drones-launched-against-ukraine-on-wednesday-evening.html",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-24T07:17:00Z",
+   "countries": [
+    "RUS",
+    "UKR"
+   ]
+  },
+  {
+   "headline": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+   "what": "",
+   "why": "",
+   "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+   "sources": [
+    "CNBC"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-23T22:12:49Z",
+   "countries": [
+    "USA",
+    "CHN"
+   ]
+  },
+  {
    "headline": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz",
    "what": "",
    "why": "",
@@ -653,6 +950,21 @@
    "countries": [
     "IRN",
     "SAU"
+   ]
+  },
+  {
+   "headline": "Suicide attack kills several at funeral in Pakistan",
+   "what": "",
+   "why": "",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/suicide-attack-kills-several-at-funeral-in-pakistan?traffic_source=rss",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-24T08:46:50Z",
+   "countries": [
+    "PAK"
    ]
   },
   {
@@ -671,6 +983,102 @@
    "countries": [
     "USA",
     "IRN"
+   ]
+  },
+  {
+   "headline": "North Korea’s Arms Pipeline to Russia Dries Up as War in Ukraine Shifts",
+   "what": "",
+   "why": "",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-24/kim-s-arms-pipeline-to-putin-dries-up-as-ukraine-war-shifts",
+   "sources": [
+    "Bloomberg"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-24T01:00:00Z",
+   "countries": [
+    "PRK",
+    "RUS",
+    "UKR"
+   ]
+  },
+  {
+   "headline": "Saudi Defence Minister visits China as Houthi attacks intensify",
+   "what": "",
+   "why": "",
+   "url": "https://www.thenationalnews.com/news/mena/2026/12/24/saudi-defence-minister-visits-china-as-houthi-attacks-intensify/",
+   "sources": [
+    "The National"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-24T05:38:37Z",
+   "countries": [
+    "SAU",
+    "CHN"
+   ]
+  },
+  {
+   "headline": "Ukraine: Waves of Russian missiles launches hours before holiday ceasefire",
+   "what": "",
+   "why": "",
+   "url": "https://www.france24.com/en/ukraine-waves-of-russian-missiles-launches-hours-before-holiday-ceasefire",
+   "sources": [
+    "France 24",
+    "Interfax-Ukraine"
+   ],
+   "n_sources": 2,
+   "desk": "politics",
+   "time": "2026-12-23T18:27:06Z",
+   "countries": [
+    "UKR",
+    "RUS"
+   ]
+  },
+  {
+   "headline": "Ukraine urges SpaceX and U.S. Air Force to explain Starlink restrictions on interceptor drones",
+   "what": "",
+   "why": "",
+   "url": "https://www.ukrinform.net/rubric-polytics/4198425-ukraine-urges-spacex-and-us-air-force-to-explain-starlink-restrictions-on-interceptor-drones.html",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-24T05:18:00Z",
+   "countries": [
+    "UKR",
+    "USA"
+   ]
+  },
+  {
+   "headline": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
+   "what": "",
+   "why": "",
+   "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports?traffic_source=rss",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-23T19:50:40Z",
+   "countries": [
+    "IRQ"
+   ]
+  },
+  {
+   "headline": "Thai Rice Farmers Face Planting Cuts Despite Surging Prices",
+   "what": "",
+   "why": "",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-24/thai-rice-farmers-face-planting-cuts-despite-surging-prices",
+   "sources": [
+    "Bloomberg"
+   ],
+   "n_sources": 1,
+   "desk": "markets",
+   "time": "2026-12-24T04:37:48Z",
+   "countries": [
+    "THA"
    ]
   },
   {
@@ -769,20 +1177,69 @@
    ]
   },
   {
-   "headline": "Russian mass attack on Kyiv kills eight and injures more than 35",
+   "headline": "Can India challenge China’s manufacturing dominance?",
    "what": "",
    "why": "",
-   "url": "https://www.ukrinform.net/rubric-ato/4198329-russian-mass-attack-on-kyiv-kills-eight-and-injures-more-than-35.html",
+   "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/24/can-india-challenge-chinas-manufacturing-dominance?traffic_source=rss",
    "sources": [
-    "Interfax-Ukraine",
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-24T07:46:27Z",
+   "countries": [
+    "IND",
+    "CHN",
+    "USA",
+    "CAN"
+   ]
+  },
+  {
+   "headline": "Sybiha calls for increased pressure on Belarus over Russian missiles flying through its airspace",
+   "what": "",
+   "why": "",
+   "url": "https://www.ukrinform.net/rubric-polytics/4198470-sybiha-calls-for-increased-pressure-on-belarus-over-russian-missiles-flying-through-its-airspace.html",
+   "sources": [
     "Ukrinform"
    ],
-   "n_sources": 2,
+   "n_sources": 1,
    "desk": "politics",
-   "time": "2026-12-23T16:27:00Z",
+   "time": "2026-12-24T08:20:00Z",
    "countries": [
+    "BLR",
     "RUS",
     "UKR"
+   ]
+  },
+  {
+   "headline": "Iran using war as pretext to intensify crackdown, UN fact-finding mission says",
+   "what": "",
+   "why": "",
+   "url": "https://www.thenationalnews.com/news/gulf/2026/12/24/iran-using-war-as-pretext-to-intensify-crackdown-un-fact-finding-mission-says/",
+   "sources": [
+    "The National"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-24T05:58:22Z",
+   "countries": [
+    "IRN"
+   ]
+  },
+  {
+   "headline": "Pakistani air strikes kill several in Afghanistan as cross-border fighting escalates",
+   "what": "",
+   "why": "",
+   "url": "https://www.france24.com/en/asia-pacific/20261224-pakistani-airstrikes-kill-several-in-afghanistan-as-cross-border-fighting-escalates",
+   "sources": [
+    "France 24"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-24T04:19:44Z",
+   "countries": [
+    "PAK",
+    "AFG"
    ]
   },
   {
@@ -833,6 +1290,22 @@
    "countries": [
     "UKR",
     "RUS"
+   ]
+  },
+  {
+   "headline": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
+   "what": "",
+   "why": "",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-23T20:45:07Z",
+   "countries": [
+    "RUS",
+    "UKR"
    ]
   },
   {
@@ -916,24 +1389,6 @@
    ]
   },
   {
-   "headline": "Russian strikes pummel Ukraine ahead of Trump’s Christmas truce",
-   "what": "",
-   "why": "",
-   "url": "https://www.ft.com/content/e9095e5c-0624-4aa4-88cc-e4b207265b6f?syn-25a6b1a6=1",
-   "sources": [
-    "Financial Times",
-    "France 24"
-   ],
-   "n_sources": 2,
-   "desk": "politics",
-   "time": "2026-12-23T14:37:33Z",
-   "countries": [
-    "RUS",
-    "UKR",
-    "USA"
-   ]
-  },
-  {
    "headline": "Zelenskyy discusses ceasefire for Christmas and New Year holidays with Pope",
    "what": "",
    "why": "",
@@ -965,6 +1420,21 @@
    ]
   },
   {
+   "headline": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
+   "what": "",
+   "why": "",
+   "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-24T04:36:40Z",
+   "countries": [
+    "SAU"
+   ]
+  },
+  {
    "headline": "Russian drone attacks on Dnipro and surrounding region kill one and injure several, including child",
    "what": "",
    "why": "",
@@ -981,6 +1451,48 @@
    ]
   },
   {
+   "headline": "Zelenskyy: Only ballistic missiles intercepted due to shortage of interceptors",
+   "what": "",
+   "why": "",
+   "url": "https://en.interfax.com.ua/news/general/1257232.html",
+   "sources": [
+    "Interfax-Ukraine"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-23T17:25:57Z",
+   "countries": [
+    "UKR",
+    "RUS"
+   ]
+  },
+  {
+   "headline": "Bulk up your management for second-year soybeans",
+   "what": "",
+   "why": "",
+   "url": "https://www.farmprogress.com/soybean/bulk-up-your-management-for-second-year-soybeans",
+   "sources": [
+    "Farm Progress"
+   ],
+   "n_sources": 1,
+   "desk": "markets",
+   "time": "2026-12-24T08:00:00Z",
+   "countries": []
+  },
+  {
+   "headline": "Sanctions now cover a fifth of global crude tanker capacity",
+   "what": "",
+   "why": "",
+   "url": "https://splash247.com/sanctions-now-cover-a-fifth-of-global-crude-tanker-capacity/",
+   "sources": [
+    "Splash247"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-23T20:54:21Z",
+   "countries": []
+  },
+  {
    "headline": "US-China trade truce and chips",
    "what": "",
    "why": "",
@@ -994,6 +1506,23 @@
    "countries": [
     "USA",
     "CHN"
+   ]
+  },
+  {
+   "headline": "Ukraine strikes two bridges used by Russia to supply troops in southern Ukraine and Kupiansk sector",
+   "what": "",
+   "why": "",
+   "url": "https://www.ukrinform.net/rubric-ato/4198205-ukraine-strikes-two-bridges-used-by-russia-to-supply-troops-in-southern-ukraine-and-kupiansk-sector.html",
+   "sources": [
+    "Interfax-Ukraine",
+    "Ukrinform"
+   ],
+   "n_sources": 2,
+   "desk": "politics",
+   "time": "2026-12-23T11:21:00Z",
+   "countries": [
+    "UKR",
+    "RUS"
    ]
   },
   {
@@ -1080,6 +1609,80 @@
    ]
   },
   {
+   "headline": "‘It takes all the stress out and it’s just enjoyable now spreading fertiliser’",
+   "what": "",
+   "why": "",
+   "url": "https://www.agriland.ie/farming-news/it-takes-all-the-stress-out-and-its-just-enjoyable-now-spreading-fertiliser/",
+   "sources": [
+    "Agriland"
+   ],
+   "n_sources": 1,
+   "desk": "markets",
+   "time": "2026-12-24T06:00:00Z",
+   "countries": []
+  },
+  {
+   "headline": "Oil extends losses as traders weigh Middle East risks against resilient supply",
+   "what": "",
+   "why": "",
+   "url": "https://www.investing.com/news/commodities-news/oil-holds-losses-as-traders-weigh-middle-east-risks-against-resilient-supply-5103605",
+   "sources": [
+    "Investing.com"
+   ],
+   "n_sources": 1,
+   "desk": "markets",
+   "time": "2026-12-24T06:14:50Z",
+   "countries": []
+  },
+  {
+   "headline": "Middle East latest: Saudi-led coalition reports interception of drones over Riyadh",
+   "what": "",
+   "why": "",
+   "url": "https://www.thenationalnews.com/news/mena/2026/12/24/live-riyadh-drones-and-houthis-missile/",
+   "sources": [
+    "The National"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-24T03:42:22Z",
+   "countries": [
+    "SAU"
+   ]
+  },
+  {
+   "headline": "Russian mass attack on Kyiv kills eight and injures more than 35",
+   "what": "",
+   "why": "",
+   "url": "https://www.ukrinform.net/rubric-ato/4198329-russian-mass-attack-on-kyiv-kills-eight-and-injures-more-than-35.html",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-23T16:27:00Z",
+   "countries": [
+    "RUS",
+    "UKR"
+   ]
+  },
+  {
+   "headline": "Russian strikes pummel Ukraine ahead of Trump’s Christmas truce",
+   "what": "",
+   "why": "",
+   "url": "https://www.ft.com/content/e9095e5c-0624-4aa4-88cc-e4b207265b6f?syn-25a6b1a6=1",
+   "sources": [
+    "Financial Times"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-23T14:37:33Z",
+   "countries": [
+    "RUS",
+    "UKR",
+    "USA"
+   ]
+  },
+  {
    "headline": "Ukrainians shelter in Kyiv’s metro station before Christmas ceasefire",
    "what": "",
    "why": "",
@@ -1137,6 +1740,22 @@
    "n_sources": 1,
    "desk": "politics",
    "time": "2026-12-23T14:57:00Z",
+   "countries": [
+    "RUS",
+    "UKR"
+   ]
+  },
+  {
+   "headline": "Maternova casts doubt on Christmas truce, saying Russia is almost impossible to trust",
+   "what": "",
+   "why": "",
+   "url": "https://www.ukrinform.net/rubric-polytics/4198309-maternova-casts-doubt-on-christmas-truce-saying-russia-is-almost-impossible-to-trust.html",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-24T01:30:00Z",
    "countries": [
     "RUS",
     "UKR"
@@ -1202,22 +1821,6 @@
    ]
   },
   {
-   "headline": "Russia launches six waves of attacks using over 70 missiles of various types",
-   "what": "",
-   "why": "",
-   "url": "https://en.interfax.com.ua/news/general/1257244.html",
-   "sources": [
-    "Interfax-Ukraine"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-23T18:27:06Z",
-   "countries": [
-    "RUS",
-    "UKR"
-   ]
-  },
-  {
    "headline": "School and kindergarten buildings damaged in Kyiv during Russian attacks, debris on territory of dormitories",
    "what": "",
    "why": "",
@@ -1230,21 +1833,6 @@
    "time": "2026-12-23T11:56:19Z",
    "countries": [
     "UKR",
-    "RUS"
-   ]
-  },
-  {
-   "headline": "Russian night attack on Dnipropetrovsk region kills one and injures another",
-   "what": "",
-   "why": "",
-   "url": "https://www.ukrinform.net/rubric-ato/4198094-russian-night-attack-on-dnipropetrovsk-region-kills-one-and-injures-another.html",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-23T07:58:00Z",
-   "countries": [
     "RUS"
    ]
   },
@@ -1355,22 +1943,6 @@
    ]
   },
   {
-   "headline": "Ukraine strikes two bridges used by Russia to supply troops in southern Ukraine and Kupiansk sector",
-   "what": "",
-   "why": "",
-   "url": "https://www.ukrinform.net/rubric-ato/4198205-ukraine-strikes-two-bridges-used-by-russia-to-supply-troops-in-southern-ukraine-and-kupiansk-sector.html",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-23T11:21:00Z",
-   "countries": [
-    "UKR",
-    "RUS"
-   ]
-  },
-  {
    "headline": "Russia launches nearly 30 attacks on Dnipro and surrounding area in a day, killing two and injuring nine",
    "what": "",
    "why": "",
@@ -1396,6 +1968,38 @@
    "n_sources": 1,
    "desk": "politics",
    "time": "2026-12-23T09:12:25Z",
+   "countries": [
+    "RUS",
+    "UKR"
+   ]
+  },
+  {
+   "headline": "Ukrainian debt ‘unsustainable,’ IMF warns, ahead of holiday ceasefire with Russia",
+   "what": "",
+   "why": "",
+   "url": "https://www.cnbc.com/2026/12/23/imf-ukraine-debt-ceasfire-russia.html",
+   "sources": [
+    "CNBC"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-23T09:44:20Z",
+   "countries": [
+    "UKR",
+    "RUS"
+   ]
+  },
+  {
+   "headline": "Russia strikes Ukraine ahead of truce",
+   "what": "",
+   "why": "",
+   "url": "https://www.france24.com/en/russia-strikes-ukraine-ahead-of-truce",
+   "sources": [
+    "France 24"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-23T09:22:55Z",
    "countries": [
     "RUS",
     "UKR"
@@ -1480,36 +2084,18 @@
    ]
   },
   {
-   "headline": "Energy supply shock from Iran war will cast ‘dark and long shadow’, warns IEA",
+   "headline": "Five Russian military commanders convicted in absentia for shelling nuclear facility in Kharkiv",
    "what": "",
    "why": "",
-   "url": "https://www.ft.com/content/26a14a5e-391c-460f-9630-49f12b07bd8d?syn-25a6b1a6=1",
+   "url": "https://en.interfax.com.ua/news/general/1257263.html",
    "sources": [
-    "Financial Times",
-    "OilPrice.com"
-   ],
-   "n_sources": 2,
-   "desk": "politics",
-   "time": "2026-12-23T08:40:00Z",
-   "countries": [
-    "IRN"
-   ]
-  },
-  {
-   "headline": "Did Trump and Eisenkot strike a chord on Iran war in first meeting?",
-   "what": "",
-   "why": "",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/did-trump-and-eisenkot-strike-a-chord-on-iran-war-in-first-meeting?traffic_source=rss",
-   "sources": [
-    "Al Jazeera"
+    "Interfax-Ukraine"
    ],
    "n_sources": 1,
    "desk": "politics",
-   "time": "2026-12-23T07:55:25Z",
+   "time": "2026-12-23T18:39:50Z",
    "countries": [
-    "USA",
-    "IRN",
-    "ISR"
+    "RUS"
    ]
   },
   {
@@ -1524,21 +2110,6 @@
    "desk": "blacksea",
    "time": "2026-12-23T18:36:43Z",
    "countries": []
-  },
-  {
-   "headline": "Five Russian military commanders convicted in absentia for shelling nuclear facility in Kharkiv",
-   "what": "",
-   "why": "",
-   "url": "https://en.interfax.com.ua/news/general/1257263.html",
-   "sources": [
-    "Interfax-Ukraine"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-23T18:39:50Z",
-   "countries": [
-    "RUS"
-   ]
   },
   {
    "headline": "LNG Glut Pushed Back as Qatar’s Export Disruptions Drag Into 2027",
@@ -1588,22 +2159,6 @@
    ]
   },
   {
-   "headline": "Tariff thaw: electric SUVs spearhead Geely’s foray into Canada amid China’s go-global push",
-   "what": "",
-   "why": "",
-   "url": "https://www.scmp.com/business/china-business/article/3379086/tariff-thaw-electric-suvs-spearhead-geelys-foray-canada-amid-chinas-go-global-push",
-   "sources": [
-    "South China Morning Post"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-23T07:00:07Z",
-   "countries": [
-    "CAN",
-    "CHN"
-   ]
-  },
-  {
    "headline": "URCS community center in Zaporizhia damaged in Russian attack",
    "what": "",
    "why": "",
@@ -1632,38 +2187,6 @@
    "time": "2026-12-23T13:31:56Z",
    "countries": [
     "CAN"
-   ]
-  },
-  {
-   "headline": "Russia loses 1,538 troops in war against Ukraine over 24 hours",
-   "what": "",
-   "why": "",
-   "url": "https://www.ukrinform.net/rubric-ato/4198073-russia-loses-1538-troops-in-war-against-ukraine-over-24-hours.html",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-23T06:08:00Z",
-   "countries": [
-    "RUS",
-    "UKR"
-   ]
-  },
-  {
-   "headline": "Dutch defence company CEO calls Russia’s invasion of Ukraine attack on free world",
-   "what": "",
-   "why": "",
-   "url": "https://www.ukrinform.net/rubric-ato/4198071-dutch-defence-company-ceo-calls-russias-invasion-of-ukraine-attack-on-free-world.html",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-23T05:34:00Z",
-   "countries": [
-    "RUS",
-    "UKR"
    ]
   },
   {
@@ -1706,21 +2229,6 @@
    "desk": "markets",
    "time": "2026-12-23T12:00:07Z",
    "countries": []
-  },
-  {
-   "headline": "‘Music heals; explosions kill’: Ukrainian soldier swaps front line for bartending at Kyiv raves",
-   "what": "",
-   "why": "",
-   "url": "https://www.france24.com/en/europe/20261223-music-explosions-kill-ukrainian-soldier-front-line-bartending-kyiv-raves",
-   "sources": [
-    "France 24"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-23T06:21:32Z",
-   "countries": [
-    "UKR"
-   ]
   },
   {
    "headline": "Saudi Arabia steps up European defence diplomacy amid escalating Houthi attacks",
@@ -1802,23 +2310,6 @@
    ]
   },
   {
-   "headline": "Thailand Presses Russia Over Thais Believed Recruited for War",
-   "what": "",
-   "why": "",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-23/thailand-presses-russia-over-thais-believed-recruited-for-war",
-   "sources": [
-    "Bloomberg"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-23T06:21:37Z",
-   "countries": [
-    "THA",
-    "RUS",
-    "UKR"
-   ]
-  },
-  {
    "headline": "Goldman: Middle East Oil Exports Hold Up Despite Hormuz Slowdown",
    "what": "",
    "why": "",
@@ -1830,37 +2321,6 @@
    "desk": "blacksea",
    "time": "2026-12-23T13:00:00Z",
    "countries": []
-  },
-  {
-   "headline": "Afghanistan Says Pakistan Strike Kills 12 as Tensions Climb",
-   "what": "",
-   "why": "",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-23/afghanistan-says-pakistan-airstrike-kills-12-as-tensions-climb",
-   "sources": [
-    "Bloomberg"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-23T05:55:23Z",
-   "countries": [
-    "AFG",
-    "PAK"
-   ]
-  },
-  {
-   "headline": "Russian drone strike damages civilian infrastructure in Vinnytsia",
-   "what": "",
-   "why": "",
-   "url": "https://www.ukrinform.net/rubric-ato/4198095-russian-drone-strike-damages-civilian-infrastructure-in-vinnytsia.html",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-23T08:28:00Z",
-   "countries": [
-    "RUS"
-   ]
   },
   {
    "headline": "Baltic Dry Index falls to 3259 down 18 points",
@@ -1875,65 +2335,6 @@
    "time": "2026-12-23T13:00:01Z",
    "countries": [
     "GBR"
-   ]
-  },
-  {
-   "headline": "‘Iraqi livelihoods a red line’: Al Zaidi orders probe into drone attacks on tankers",
-   "what": "",
-   "why": "",
-   "url": "https://www.thenationalnews.com/news/mena/2026/12/23/iraq-forms-two-committees-over-tanker-attacks-and-warns-armed-groups-to-obey-state/",
-   "sources": [
-    "The National"
-   ],
-   "n_sources": 1,
-   "desk": "blacksea",
-   "time": "2026-12-23T07:58:52Z",
-   "countries": [
-    "IRQ"
-   ]
-  },
-  {
-   "headline": "African swine fever inches closer to U.S., vets urge caution",
-   "what": "",
-   "why": "",
-   "url": "https://www.farmprogress.com/hog-and-pork-news/african-swine-fever-inches-closer-to-u-s-vets-urge-caution",
-   "sources": [
-    "Farm Progress"
-   ],
-   "n_sources": 1,
-   "desk": "food",
-   "time": "2026-12-23T07:40:00Z",
-   "countries": [
-    "USA"
-   ]
-  },
-  {
-   "headline": "What’s really happening in your anhydrous ammonia band this winter?",
-   "what": "",
-   "why": "",
-   "url": "https://www.farmprogress.com/corn/what-s-really-happening-in-your-anhydrous-ammonia-band-this-winter-",
-   "sources": [
-    "Farm Progress"
-   ],
-   "n_sources": 1,
-   "desk": "markets",
-   "time": "2026-12-23T08:00:00Z",
-   "countries": []
-  },
-  {
-   "headline": "Nvidia chips 'found in Iranian drones' used to attack US troops",
-   "what": "",
-   "why": "",
-   "url": "https://www.thenationalnews.com/news/gulf/2026/12/23/nvidia-chips-found-in-iranian-drones-used-to-attack-us-forces/",
-   "sources": [
-    "The National"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-23T05:13:50Z",
-   "countries": [
-    "IRN",
-    "USA"
    ]
   },
   {
@@ -1967,139 +2368,6 @@
     "TUR",
     "SAU"
    ]
-  },
-  {
-   "headline": "Oil dips after sharp gains with Middle East attacks in focus",
-   "what": "",
-   "why": "",
-   "url": "https://www.investing.com/news/commodities-news/oil-steadies-after-3-jump-as-middle-east-attacks-threaten-supplies-5101750",
-   "sources": [
-    "Investing.com"
-   ],
-   "n_sources": 1,
-   "desk": "markets",
-   "time": "2026-12-23T06:14:00Z",
-   "countries": []
-  },
-  {
-   "headline": "USA Rice Outlook Conference strikes optimistic tone",
-   "what": "",
-   "why": "",
-   "url": "https://www.farmprogress.com/rice/usa-rice-outlook-conference-strikes-optimistic-tone",
-   "sources": [
-    "Farm Progress"
-   ],
-   "n_sources": 1,
-   "desk": "markets",
-   "time": "2026-12-23T08:00:00Z",
-   "countries": [
-    "USA"
-   ]
-  },
-  {
-   "headline": "257.7 bushels per acre: How a farmer set a sorghum yield record",
-   "what": "",
-   "why": "",
-   "url": "https://www.farmprogress.com/sorghum/257-7-bushels-per-acre-how-a-farmer-set-a-sorghum-yield-record",
-   "sources": [
-    "Farm Progress"
-   ],
-   "n_sources": 1,
-   "desk": "markets",
-   "time": "2026-12-23T08:00:00Z",
-   "countries": []
-  },
-  {
-   "headline": "How Iran war redrew world's energy map in 2026",
-   "what": "",
-   "why": "",
-   "url": "https://www.thenationalnews.com/business/energy/2026/12/23/how-iran-war-redrew-worlds-energy-map-in-2026/",
-   "sources": [
-    "The National"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-23T03:00:00Z",
-   "countries": [
-    "IRN",
-    "ARE"
-   ]
-  },
-  {
-   "headline": "Qatar’s hedge against Hormuz, and the opportunity beyond it",
-   "what": "",
-   "why": "",
-   "url": "https://www.aljazeera.com/opinions/2026/12/23/qatars-hedge-against-hormuz-and-the-opportunity-beyond-it?traffic_source=rss",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "desk": "blacksea",
-   "time": "2026-12-23T07:23:19Z",
-   "countries": [
-    "QAT",
-    "USA"
-   ]
-  },
-  {
-   "headline": "Soybeans Rise on Brazil Weather During Choppy Christmas Trade",
-   "what": "",
-   "why": "",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-23/soybeans-rise-on-brazil-weather-during-choppy-christmas-trade",
-   "sources": [
-    "Bloomberg"
-   ],
-   "n_sources": 1,
-   "desk": "markets",
-   "time": "2026-12-23T04:26:32Z",
-   "countries": [
-    "BRA",
-    "USA"
-   ]
-  },
-  {
-   "headline": "Middle East latest: Saudi Arabia intercepts Houthi missile and drone in western region",
-   "what": "",
-   "why": "",
-   "url": "https://www.thenationalnews.com/news/mena/2026/12/23/live-saudi-arabia-houthis/",
-   "sources": [
-    "The National"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-23T04:14:39Z",
-   "countries": [
-    "SAU"
-   ]
-  },
-  {
-   "headline": "Russian occupation forces report damage to another bridge leading to Crimea",
-   "what": "",
-   "why": "",
-   "url": "https://www.ukrinform.net/rubric-ato/4197942-russian-occupation-forces-report-damage-to-another-bridge-leading-to-crimea.html",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "desk": "blacksea",
-   "time": "2026-12-23T01:26:00Z",
-   "countries": [
-    "RUS",
-    "UKR"
-   ]
-  },
-  {
-   "headline": "Industry Surveys Point To Higher Oil for Longer",
-   "what": "",
-   "why": "",
-   "url": "https://oilprice.com/Energy/Crude-Oil/Industry-Surveys-Point-To-Higher-Oil-for-Longer.html",
-   "sources": [
-    "OilPrice.com"
-   ],
-   "n_sources": 1,
-   "desk": "markets",
-   "time": "2026-12-23T01:00:00Z",
-   "countries": []
   }
  ],
  "page": "https://sand4313.github.io/grain-hunger-radar/news.html"
