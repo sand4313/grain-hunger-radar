@@ -33,7 +33,41 @@
    "weight": 27.72
   },
   {
-   "id": "s11",
+   "id": "s5",
+   "headline": "US and China Play Truce or Dare With Chips and Rare Earths",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-24/insight-with-haslinda-amin-12-24-2026-video",
+   "source": "Bloomberg",
+   "desk": "politics",
+   "ai_headline": null,
+   "what": null,
+   "why": null,
+   "time": "2026-12-24T12:49:21Z",
+   "sources": [
+    "Bloomberg",
+    "The Guardian",
+    "CNBC",
+    "DW",
+    "Nikkei Asia",
+    "Daily Sabah",
+    "OilPrice.com",
+    "Farm Progress",
+    "France 24",
+    "NPR",
+    "inquisitr.com",
+    "Feedstuffs",
+    "BBC",
+    "The National"
+   ],
+   "n_sources": 14,
+   "days": [
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24"
+   ],
+   "weight": 25.54
+  },
+  {
+   "id": "s9",
    "headline": "Russia and Ukraine Begin Rare Holiday Truce as Peace Remains Elusive",
    "url": "https://www.bloomberg.com/news/articles/2026-12-23/russia-and-ukraine-begin-rare-holiday-truce-as-peace-remains-elusive",
    "source": "Bloomberg",
@@ -41,26 +75,28 @@
    "ai_headline": null,
    "what": null,
    "why": null,
-   "time": "2026-12-24T11:40:08Z",
+   "time": "2026-12-24T12:53:49Z",
    "sources": [
     "Bloomberg",
     "Financial Times",
+    "BBC",
+    "Al Jazeera",
     "France 24",
     "CNBC",
     "DW",
+    "Sky News",
     "NPR",
+    "Ukrinform",
     "Interfax-Ukraine",
-    "BBC",
-    "Al Jazeera",
-    "Ukrinform"
+    "The National"
    ],
-   "n_sources": 10,
+   "n_sources": 12,
    "days": [
     "2026-12-22",
     "2026-12-23",
     "2026-12-24"
    ],
-   "weight": 24.04
+   "weight": 25.42
   },
   {
    "id": "s14",
@@ -120,33 +156,7 @@
    "weight": 22.66
   },
   {
-   "id": "s24",
-   "headline": "Russian strikes pummel Ukraine ahead of Trump’s Christmas truce",
-   "url": "https://www.ft.com/content/e9095e5c-0624-4aa4-88cc-e4b207265b6f?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "desk": "politics",
-   "ai_headline": null,
-   "what": null,
-   "why": null,
-   "time": "2026-12-24T12:49:21Z",
-   "sources": [
-    "Financial Times",
-    "France 24",
-    "Nikkei Asia",
-    "Bloomberg",
-    "DW",
-    "Feedstuffs"
-   ],
-   "n_sources": 6,
-   "days": [
-    "2026-12-22",
-    "2026-12-23",
-    "2026-12-24"
-   ],
-   "weight": 20.18
-  },
-  {
-   "id": "s2",
+   "id": "s1",
    "headline": "Russia Launches Massive Drone Attack on Kyiv",
    "url": "https://www.bloomberg.com/news/videos/2026-12-23/russia-launches-massive-drone-attack-on-kyiv-video",
    "source": "Bloomberg",
@@ -154,7 +164,7 @@
    "ai_headline": null,
    "what": null,
    "why": null,
-   "time": "2026-12-23T20:56:43Z",
+   "time": "2026-12-24T15:40:00Z",
    "sources": [
     "Bloomberg",
     "The National",
@@ -162,10 +172,9 @@
     "Interfax-Ukraine",
     "BBC",
     "Politico Europe",
-    "DW",
-    "Al Jazeera"
+    "DW"
    ],
-   "n_sources": 8,
+   "n_sources": 7,
    "days": [
     "2026-12-22",
     "2026-12-23",
@@ -195,24 +204,23 @@
    "weight": 10.9
   },
   {
-   "id": "s156",
-   "headline": "‘Santa Claus rally’ gives grains a midweek boost",
-   "url": "https://www.feedstuffs.com/grain-market-news/afternoon-market-recap",
-   "source": "Feedstuffs",
+   "id": "s134",
+   "headline": "Euronext wheat edges up as Russia extends grain export duty waiver",
+   "url": "https://www.investing.com/news/commodities-news/euronext-wheat-edges-up-as-russia-extends-grain-export-duty-waiver-93CH-5103865",
+   "source": "Investing.com",
    "desk": "markets",
    "ai_headline": null,
    "what": null,
    "why": null,
-   "time": "2026-12-23T20:37:55Z",
+   "time": "2026-12-24T13:38:54Z",
    "sources": [
-    "Feedstuffs",
-    "Farm Progress"
+    "Investing.com"
    ],
-   "n_sources": 2,
+   "n_sources": 1,
    "days": [
     "2026-12-24"
    ],
-   "weight": 9.53
+   "weight": 10.4
   },
   {
    "id": "s136",
@@ -276,25 +284,6 @@
     "weight": 9.1
    },
    {
-    "id": "s16",
-    "headline": "Corn Edges Higher on Strong US Export Sales and Ethanol Output",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-24/corn-edges-higher-on-strong-us-export-sales-and-ethanol-output",
-    "source": "Bloomberg",
-    "desk": "markets",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-24T05:28:41Z",
-    "sources": [
-     "Bloomberg"
-    ],
-    "n_sources": 1,
-    "days": [
-     "2026-12-24"
-    ],
-    "weight": 8.05
-   },
-   {
     "id": "s17",
     "headline": "Conflicts in Iran, Ukraine Will Continue to Weigh on Oil Prices, Blanch Says",
     "url": "https://www.bloomberg.com/news/videos/2026-12-22/bofa-s-blanch-expects-oil-price-volatility-to-continue-video",
@@ -331,6 +320,25 @@
      "2026-12-20"
     ],
     "weight": 7.76
+   },
+   {
+    "id": "s169",
+    "headline": "Bennett: Demand key to ’27 bull story in corn, soybeans",
+    "url": "https://www.farmprogress.com/markets-and-quotes/morning-market-review",
+    "source": "Farm Progress",
+    "desk": "markets",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-23T13:29:51Z",
+    "sources": [
+     "Farm Progress"
+    ],
+    "n_sources": 1,
+    "days": [
+     "2026-12-23"
+    ],
+    "weight": 7.59
    }
   ],
   "blacksea": [
@@ -430,31 +438,6 @@
   ],
   "politics": [
    {
-    "id": "s12",
-    "headline": "EM Stocks, Currencies Gain as US-China Trade Truce Extended",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-24/em-stocks-currencies-gain-as-us-china-trade-truce-extended",
-    "source": "Bloomberg",
-    "desk": "politics",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-24T10:41:57Z",
-    "sources": [
-     "Bloomberg",
-     "BBC",
-     "The Guardian",
-     "DW",
-     "Nikkei Asia",
-     "Al Jazeera",
-     "The National"
-    ],
-    "n_sources": 7,
-    "days": [
-     "2026-12-24"
-    ],
-    "weight": 17.6
-   },
-   {
     "id": "s10",
     "headline": "UK and EU Agree Post-Brexit EV Deal Delaying Tariffs Again",
     "url": "https://www.bloomberg.com/news/articles/2026-12-21/uk-and-eu-agree-post-brexit-ev-deal-delaying-tariffs-again",
@@ -501,28 +484,48 @@
     "weight": 16.46
    },
    {
-    "id": "s52",
-    "headline": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
-    "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
-    "source": "CNBC",
+    "id": "s93",
+    "headline": "Russian night attack on Dnipropetrovsk region kills one and injures another",
+    "url": "https://www.ukrinform.net/rubric-ato/4198094-russian-night-attack-on-dnipropetrovsk-region-kills-one-and-injures-another.html",
+    "source": "Ukrinform",
     "desk": "politics",
     "ai_headline": null,
     "what": null,
     "why": null,
-    "time": "2026-12-23T22:23:17Z",
+    "time": "2026-12-23T07:58:00Z",
     "sources": [
-     "CNBC",
-     "OilPrice.com",
-     "Farm Progress",
-     "Bloomberg",
-     "The Guardian"
+     "Ukrinform"
     ],
-    "n_sources": 5,
+    "n_sources": 1,
     "days": [
-     "2026-12-23",
+     "2026-12-20",
+     "2026-12-21",
+     "2026-12-22",
+     "2026-12-23"
+    ],
+    "weight": 15.9
+   },
+   {
+    "id": "s27",
+    "headline": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+    "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "desk": "politics",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-24T15:27:23Z",
+    "sources": [
+     "BBC",
+     "The Guardian",
+     "France 24",
+     "Ukrinform"
+    ],
+    "n_sources": 4,
+    "days": [
      "2026-12-24"
     ],
-    "weight": 16.14
+    "weight": 15.86
    }
   ],
   "food": [
@@ -585,23 +588,23 @@
     "weight": 7.68
    },
    {
-    "id": "s24",
-    "headline": "As the US slashes food aid, charities in its capital struggle to keep up",
-    "url": "https://www.aljazeera.com/news/2026/12/19/as-the-us-slashes-food-aid-charities-in-its-capital-struggle-to-keep-up?traffic_source=rss",
-    "source": "Al Jazeera",
+    "id": "s162",
+    "headline": "Food price spikes to stoke inflation",
+    "url": "https://www.philstar.com/business/2026/12/25/2578977/food-price-spikes-stoke-inflation",
+    "source": "philstar.com",
     "desk": "food",
     "ai_headline": null,
     "what": null,
     "why": null,
-    "time": "2026-12-19T17:52:54Z",
+    "time": "2026-12-24T16:45:00Z",
     "sources": [
-     "Al Jazeera"
+     "philstar.com"
     ],
     "n_sources": 1,
     "days": [
-     "2026-12-19"
+     "2026-12-24"
     ],
-    "weight": 7.32
+    "weight": 7.48
    }
   ]
  },
