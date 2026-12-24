@@ -1,6 +1,6 @@
 {
- "from": "2026-12-17",
- "to": "2026-12-23",
+ "from": "2026-12-18",
+ "to": "2026-12-24",
  "top": [
   {
    "id": "s2",
@@ -33,6 +33,63 @@
    "weight": 27.72
   },
   {
+   "id": "s19",
+   "headline": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+   "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "desk": "politics",
+   "ai_headline": null,
+   "what": null,
+   "why": null,
+   "time": "2026-12-23T23:38:15Z",
+   "sources": [
+    "BBC",
+    "Al Jazeera",
+    "DW",
+    "France 24",
+    "CNBC",
+    "Interfax-Ukraine",
+    "Financial Times",
+    "hngn.com"
+   ],
+   "n_sources": 8,
+   "days": [
+    "2026-12-19",
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24"
+   ],
+   "weight": 25.22
+  },
+  {
+   "id": "s18",
+   "headline": "Three Iranians killed in drone strike in Iraq",
+   "url": "https://www.ft.com/content/29854c6c-72c0-421f-a583-62d4f7ea1e6f?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "desk": "politics",
+   "ai_headline": null,
+   "what": null,
+   "why": null,
+   "time": "2026-12-23T19:50:40Z",
+   "sources": [
+    "Financial Times",
+    "The Guardian",
+    "Al Jazeera",
+    "Hellenic Shipping News",
+    "BBC",
+    "gCaptain"
+   ],
+   "n_sources": 6,
+   "days": [
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24"
+   ],
+   "weight": 23.1
+  },
+  {
    "id": "s14",
    "headline": "Trump Says No Immediate Iran Strike Plan as Tanker Attacks Push Oil Higher",
    "url": "https://www.bloomberg.com/news/videos/2026-12-23/horizons-middle-east-africa-12-23-2026-video",
@@ -50,14 +107,13 @@
     "Hellenic Shipping News",
     "Investing.com",
     "OilPrice.com",
-    "Al Jazeera",
-    "The National"
+    "Al Jazeera"
    ],
-   "n_sources": 9,
+   "n_sources": 8,
    "days": [
-    "2026-12-17",
     "2026-12-22",
-    "2026-12-23"
+    "2026-12-23",
+    "2026-12-24"
    ],
    "weight": 22.7
   },
@@ -87,77 +143,69 @@
    "weight": 21.36
   },
   {
-   "id": "s22",
-   "headline": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-   "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "desk": "politics",
-   "ai_headline": null,
-   "what": null,
-   "why": null,
-   "time": "2026-12-23T09:44:20Z",
-   "sources": [
-    "BBC",
-    "Al Jazeera",
-    "DW",
-    "France 24",
-    "CNBC",
-    "Interfax-Ukraine"
-   ],
-   "n_sources": 6,
-   "days": [
-    "2026-12-22",
-    "2026-12-23"
-   ],
-   "weight": 20.72
-  },
-  {
-   "id": "s4",
-   "headline": "US-China trade truce and chips",
-   "url": "https://www.bloomberg.com/news/newsletters/2026-12-23/us-china-trade-truce-and-chips",
+   "id": "s14",
+   "headline": "Why the US-China Trade Truce Was Extended by Six Months",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-23/why-the-us-china-trade-truce-was-extended-by-six-months-video",
    "source": "Bloomberg",
    "desk": "politics",
    "ai_headline": null,
    "what": null,
    "why": null,
-   "time": "2026-12-23T17:50:20Z",
+   "time": "2026-12-24T00:34:02Z",
    "sources": [
     "Bloomberg",
-    "DW",
+    "Financial Times",
+    "BBC",
+    "The Guardian",
+    "CNBC",
     "Nikkei Asia",
-    "Feedstuffs"
+    "Farm Progress"
    ],
-   "n_sources": 4,
+   "n_sources": 7,
    "days": [
-    "2026-12-21",
-    "2026-12-22",
-    "2026-12-23"
+    "2026-12-24"
    ],
-   "weight": 18.16
+   "weight": 20.4
   },
   {
-   "id": "s24",
-   "headline": "What we know about Ukraine's new ballistic missile",
-   "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "desk": "politics",
+   "id": "s153",
+   "headline": "Bennett: Demand key to ’27 bull story in corn, soybeans",
+   "url": "https://www.farmprogress.com/markets-and-quotes/morning-market-review",
+   "source": "Farm Progress",
+   "desk": "markets",
    "ai_headline": null,
    "what": null,
    "why": null,
-   "time": "2026-12-23T10:08:00Z",
+   "time": "2026-12-23T13:29:51Z",
    "sources": [
-    "BBC",
-    "Politico Europe",
-    "DW",
-    "Interfax-Ukraine",
-    "Ukrinform"
+    "Farm Progress"
    ],
-   "n_sources": 5,
+   "n_sources": 1,
    "days": [
-    "2026-12-22",
-    "2026-12-23"
+    "2026-12-23",
+    "2026-12-24"
    ],
-   "weight": 17.12
+   "weight": 9.59
+  },
+  {
+   "id": "s155",
+   "headline": "‘Santa Claus rally’ gives grains a midweek boost",
+   "url": "https://www.feedstuffs.com/grain-market-news/afternoon-market-recap",
+   "source": "Feedstuffs",
+   "desk": "markets",
+   "ai_headline": null,
+   "what": null,
+   "why": null,
+   "time": "2026-12-23T20:37:55Z",
+   "sources": [
+    "Feedstuffs",
+    "Farm Progress"
+   ],
+   "n_sources": 2,
+   "days": [
+    "2026-12-24"
+   ],
+   "weight": 9.53
   },
   {
    "id": "s136",
@@ -179,25 +227,6 @@
    "weight": 9.19
   },
   {
-   "id": "s5",
-   "headline": "Rice Futures Surge to Highest Since 2008 in Fresh Inflation Risk",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-21/rice-futures-surge-to-highest-since-2008-in-fresh-inflation-risk",
-   "source": "Bloomberg",
-   "desk": "markets",
-   "ai_headline": null,
-   "what": null,
-   "why": null,
-   "time": "2026-12-21T07:32:07Z",
-   "sources": [
-    "Bloomberg"
-   ],
-   "n_sources": 1,
-   "days": [
-    "2026-12-21"
-   ],
-   "weight": 9.1
-  },
-  {
    "id": "s29",
    "headline": "Nigeria faces widespread electricity outage",
    "url": "https://www.france24.com/en/nigeria-faces-widespread-electricity-outage",
@@ -216,29 +245,68 @@
     "2026-12-20"
    ],
    "weight": 8.93
-  },
-  {
-   "id": "s100",
-   "headline": "Brazil’s Soybean and Corn Outlook: What to Expect in 2027",
-   "url": "https://farmdocdaily.illinois.edu/2026/12/brazils-soybean-and-corn-outlook-what-to-expect-in-2027.html",
-   "source": "farmdoc daily",
-   "desk": "markets",
-   "ai_headline": null,
-   "what": null,
-   "why": null,
-   "time": "2026-12-21T14:16:40Z",
-   "sources": [
-    "farmdoc daily"
-   ],
-   "n_sources": 1,
-   "days": [
-    "2026-12-21"
-   ],
-   "weight": 8.9
   }
  ],
  "desks": {
   "markets": [
+   {
+    "id": "s5",
+    "headline": "Rice Futures Surge to Highest Since 2008 in Fresh Inflation Risk",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-21/rice-futures-surge-to-highest-since-2008-in-fresh-inflation-risk",
+    "source": "Bloomberg",
+    "desk": "markets",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-21T07:32:07Z",
+    "sources": [
+     "Bloomberg"
+    ],
+    "n_sources": 1,
+    "days": [
+     "2026-12-21"
+    ],
+    "weight": 9.1
+   },
+   {
+    "id": "s100",
+    "headline": "Brazil’s Soybean and Corn Outlook: What to Expect in 2027",
+    "url": "https://farmdocdaily.illinois.edu/2026/12/brazils-soybean-and-corn-outlook-what-to-expect-in-2027.html",
+    "source": "farmdoc daily",
+    "desk": "markets",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-21T14:16:40Z",
+    "sources": [
+     "farmdoc daily"
+    ],
+    "n_sources": 1,
+    "days": [
+     "2026-12-21"
+    ],
+    "weight": 8.9
+   },
+   {
+    "id": "s130",
+    "headline": "CN and CPKC exceed 2025–26 grain revenue caps on record volume, triggering $6.8 million payment to WGRF",
+    "url": "https://www.realagriculture.com/2026/12/cn-and-cpkc-exceed-2025-26-grain-revenue-caps-on-record-volume-triggering-6-8-million-payment-to-wgrf/",
+    "source": "RealAgriculture",
+    "desk": "markets",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-23T15:32:57Z",
+    "sources": [
+     "RealAgriculture"
+    ],
+    "n_sources": 1,
+    "days": [
+     "2026-12-23",
+     "2026-12-24"
+    ],
+    "weight": 8.76
+   },
    {
     "id": "s17",
     "headline": "Conflicts in Iran, Ukraine Will Continue to Weigh on Oil Prices, Blanch Says",
@@ -257,63 +325,6 @@
      "2026-12-22"
     ],
     "weight": 7.8
-   },
-   {
-    "id": "s95",
-    "headline": "Canada-India deal, record beef demand, & a farmer check-in",
-    "url": "https://www.realagriculture.com/2026/12/canada-india-deal-record-beef-demand-a-farmer-check-in-realag-on-the-weekend-dec-19-20-26/",
-    "source": "RealAgriculture",
-    "desk": "markets",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-20T01:01:32Z",
-    "sources": [
-     "RealAgriculture"
-    ],
-    "n_sources": 1,
-    "days": [
-     "2026-12-20"
-    ],
-    "weight": 7.76
-   },
-   {
-    "id": "s169",
-    "headline": "Bennett: Demand key to ’27 bull story in corn, soybeans",
-    "url": "https://www.farmprogress.com/markets-and-quotes/morning-market-review",
-    "source": "Farm Progress",
-    "desk": "markets",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-23T13:29:51Z",
-    "sources": [
-     "Farm Progress"
-    ],
-    "n_sources": 1,
-    "days": [
-     "2026-12-23"
-    ],
-    "weight": 7.59
-   },
-   {
-    "id": "s103",
-    "headline": "On January 29, 2027, Lviv will host inaugural Grain Storage Forum—Ukraine’s largest forum on storage, processing, logistics, and trading of agricultural products",
-    "url": "https://en.interfax.com.ua/news/press-release/1254730.html",
-    "source": "Interfax-Ukraine",
-    "desk": "markets",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-18T13:48:13Z",
-    "sources": [
-     "Interfax-Ukraine"
-    ],
-    "n_sources": 1,
-    "days": [
-     "2026-12-18"
-    ],
-    "weight": 7.4
    }
   ],
   "blacksea": [
@@ -332,14 +343,14 @@
      "France 24",
      "Sky News",
      "OilPrice.com",
-     "hngn.com",
+     "Interfax-Ukraine",
      "Ukrinform"
     ],
     "n_sources": 6,
     "days": [
-     "2026-12-19",
      "2026-12-20",
-     "2026-12-21"
+     "2026-12-21",
+     "2026-12-24"
     ],
     "weight": 20.66
    },
@@ -368,6 +379,28 @@
     "weight": 17.86
    },
    {
+    "id": "s9",
+    "headline": "European Gas Fluctuates",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-23/european-gas-fluctuates-video",
+    "source": "Bloomberg",
+    "desk": "blacksea",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-23T12:00:00Z",
+    "sources": [
+     "Bloomberg",
+     "gCaptain",
+     "OilPrice.com"
+    ],
+    "n_sources": 3,
+    "days": [
+     "2026-12-23",
+     "2026-12-24"
+    ],
+    "weight": 17.12
+   },
+   {
     "id": "s31",
     "headline": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
     "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
@@ -381,43 +414,93 @@
      "CNBC",
      "The National",
      "Investing.com",
-     "OilPrice.com",
-     "Nasdaq",
-     "Hellenic Shipping News"
+     "OilPrice.com"
     ],
-    "n_sources": 6,
+    "n_sources": 4,
     "days": [
-     "2026-12-17",
      "2026-12-18",
      "2026-12-19"
     ],
-    "weight": 17.6
-   },
-   {
-    "id": "s19",
-    "headline": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
-    "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
-    "source": "Al Jazeera",
-    "desk": "blacksea",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-18T08:00:56Z",
-    "sources": [
-     "Al Jazeera",
-     "Splash247"
-    ],
-    "n_sources": 2,
-    "days": [
-     "2026-12-17",
-     "2026-12-18"
-    ],
-    "weight": 15.72
+    "weight": 15.6
    }
   ],
   "politics": [
    {
-    "id": "s93",
+    "id": "s4",
+    "headline": "US-China trade truce and chips",
+    "url": "https://www.bloomberg.com/news/newsletters/2026-12-23/us-china-trade-truce-and-chips",
+    "source": "Bloomberg",
+    "desk": "politics",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-23T17:50:20Z",
+    "sources": [
+     "Bloomberg",
+     "DW",
+     "Nikkei Asia",
+     "Feedstuffs"
+    ],
+    "n_sources": 4,
+    "days": [
+     "2026-12-21",
+     "2026-12-22",
+     "2026-12-23",
+     "2026-12-24"
+    ],
+    "weight": 20.16
+   },
+   {
+    "id": "s21",
+    "headline": "What we know about Ukraine's new ballistic missile",
+    "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "desk": "politics",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-23T17:25:57Z",
+    "sources": [
+     "BBC",
+     "Politico Europe",
+     "DW",
+     "Ukrinform",
+     "Interfax-Ukraine"
+    ],
+    "n_sources": 5,
+    "days": [
+     "2026-12-22",
+     "2026-12-23",
+     "2026-12-24"
+    ],
+    "weight": 20.12
+   },
+   {
+    "id": "s64",
+    "headline": "Russian mass attack on Kyiv kills eight and injures more than 35",
+    "url": "https://www.ukrinform.net/rubric-ato/4198329-russian-mass-attack-on-kyiv-kills-eight-and-injures-more-than-35.html",
+    "source": "Ukrinform",
+    "desk": "politics",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-23T16:27:00Z",
+    "sources": [
+     "Interfax-Ukraine",
+     "Ukrinform"
+    ],
+    "n_sources": 2,
+    "days": [
+     "2026-12-19",
+     "2026-12-20",
+     "2026-12-22",
+     "2026-12-23",
+     "2026-12-24"
+    ],
+    "weight": 18.3
+   },
+   {
+    "id": "s66",
     "headline": "Russian night attack on Dnipropetrovsk region kills one and injures another",
     "url": "https://www.ukrinform.net/rubric-ato/4198094-russian-night-attack-on-dnipropetrovsk-region-kills-one-and-injures-another.html",
     "source": "Ukrinform",
@@ -434,76 +517,10 @@
      "2026-12-20",
      "2026-12-21",
      "2026-12-22",
-     "2026-12-23"
+     "2026-12-23",
+     "2026-12-24"
     ],
-    "weight": 15.9
-   },
-   {
-    "id": "s82",
-    "headline": "Ukrainian forces strike Russian depots and drone base in Luhansk and Donetsk regions",
-    "url": "https://www.ukrinform.net/rubric-ato/4197927-ukrainian-forces-strike-russian-depots-and-drone-base-in-luhansk-and-donetsk-regions.html",
-    "source": "Ukrinform",
-    "desk": "politics",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-22T14:07:00Z",
-    "sources": [
-     "Ukrinform"
-    ],
-    "n_sources": 1,
-    "days": [
-     "2026-12-17",
-     "2026-12-18",
-     "2026-12-19",
-     "2026-12-21",
-     "2026-12-22"
-    ],
-    "weight": 15.9
-   },
-   {
-    "id": "s2",
-    "headline": "India, EU Sign Landmark Trade Agreement",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-17/india-eu-sign-landmark-trade-agreement-video",
-    "source": "Bloomberg",
-    "desk": "politics",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-17T20:26:51Z",
-    "sources": [
-     "Bloomberg",
-     "Al Jazeera",
-     "Politico Europe",
-     "DW",
-     "BBC",
-     "France 24"
-    ],
-    "n_sources": 6,
-    "days": [
-     "2026-12-17"
-    ],
-    "weight": 15.78
-   },
-   {
-    "id": "s10",
-    "headline": "UK and EU Agree Post-Brexit EV Deal Delaying Tariffs Again",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-21/uk-and-eu-agree-post-brexit-ev-deal-delaying-tariffs-again",
-    "source": "Bloomberg",
-    "desk": "politics",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-21T15:40:07Z",
-    "sources": [
-     "Bloomberg",
-     "Politico Europe"
-    ],
-    "n_sources": 2,
-    "days": [
-     "2026-12-21"
-    ],
-    "weight": 14.78
+    "weight": 17.9
    }
   ],
   "food": [
