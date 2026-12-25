@@ -1,6 +1,6 @@
 {
  "date": "2026-12-25",
- "updated": "2026-12-25T09:16:47Z",
+ "updated": "2026-12-25T12:40:00Z",
  "lead": [],
  "top": [
   {
@@ -10,16 +10,32 @@
    "url": "https://www.ft.com/content/354a790d-58e5-4005-a0dc-b43c4704367c?syn-25a6b1a6=1",
    "sources": [
     "Financial Times",
-    "DW",
     "France 24",
     "NPR"
    ],
-   "n_sources": 4,
+   "n_sources": 3,
    "desk": "politics",
    "time": "2026-12-25T06:18:22Z",
    "countries": [
     "RUS",
     "UKR",
+    "USA"
+   ]
+  },
+  {
+   "headline": "Kyiv, Moscow trade blame over ceasefire violations",
+   "what": "",
+   "why": "",
+   "url": "https://www.france24.com/en/kyiv-moscow-trade-blame-over-ceasefire-violations",
+   "sources": [
+    "France 24"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-25T11:33:43Z",
+   "countries": [
+    "UKR",
+    "RUS",
     "USA"
    ]
   },
@@ -43,38 +59,18 @@
    ]
   },
   {
-   "headline": "Trump Says He Will Sign Chip Export Control Legislation",
+   "headline": "Russia using Christmas ceasefire to transport weapons, military equipment to Crimea",
    "what": "",
    "why": "",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-24/trump-to-sign-new-export-controls-legislation-soon-nbc-reports",
+   "url": "https://www.ukrinform.net/rubric-ato/4198818-russia-using-christmas-ceasefire-to-transport-weapons-military-equipment-to-crimea-social-media.html",
    "sources": [
-    "Bloomberg",
-    "Financial Times",
-    "CNBC",
-    "Farm Progress"
-   ],
-   "n_sources": 4,
-   "desk": "politics",
-   "time": "2026-12-24T22:09:34Z",
-   "countries": [
-    "USA",
-    "CHN"
-   ]
-  },
-  {
-   "headline": "Russia Reopens Crimea Bridge to Passenger Cars on Temporary Plan",
-   "what": "",
-   "why": "",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-25/russia-reopens-crimea-bridge-to-passenger-cars-on-temporary-plan",
-   "sources": [
-    "Bloomberg"
+    "Ukrinform"
    ],
    "n_sources": 1,
    "desk": "blacksea",
-   "time": "2026-12-25T08:04:38Z",
+   "time": "2026-12-25T10:30:00Z",
    "countries": [
-    "RUS",
-    "UKR"
+    "RUS"
    ]
   },
   {
@@ -114,6 +110,22 @@
    }
   ],
   "blacksea": [
+   {
+    "headline": "Russia Reopens Crimea Bridge to Passenger Cars on Temporary Plan",
+    "what": "",
+    "why": "",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-25/russia-reopens-crimea-bridge-to-passenger-cars-on-temporary-plan",
+    "sources": [
+     "Bloomberg"
+    ],
+    "n_sources": 1,
+    "desk": "blacksea",
+    "time": "2026-12-25T08:04:38Z",
+    "countries": [
+     "RUS",
+     "UKR"
+    ]
+   },
    {
     "headline": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
     "what": "",
@@ -193,24 +205,62 @@
      "GBR",
      "IRN"
     ]
-   },
-   {
-    "headline": "Iran steps up attacks on shipping in and around Gulf as year draws to close",
-    "what": "",
-    "why": "",
-    "url": "https://www.thenationalnews.com/news/gulf/2026/12/24/iran-steps-up-attacks-on-shipping-in-and-around-gulf-as-year-draws-to-close/",
-    "sources": [
-     "The National"
-    ],
-    "n_sources": 1,
-    "desk": "blacksea",
-    "time": "2026-12-24T10:18:49Z",
-    "countries": [
-     "IRN"
-    ]
    }
   ],
   "politics": [
+   {
+    "headline": "Ukraine: Christmas ceasefire largely holding despite minor violations",
+    "what": "",
+    "why": "",
+    "url": "https://www.dw.com/en/ukraine-christmas-ceasefire-largely-holding-despite-minor-violations/live-80289926?maca=en-rss-en-all-1573-rdf",
+    "sources": [
+     "France 24",
+     "DW"
+    ],
+    "n_sources": 2,
+    "desk": "politics",
+    "time": "2026-12-25T10:03:00Z",
+    "countries": [
+     "UKR",
+     "RUS"
+    ]
+   },
+   {
+    "headline": "Russian attacks kill two in Ukraine amid claims of Christmas truce violations",
+    "what": "",
+    "why": "",
+    "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
+    "sources": [
+     "The Guardian"
+    ],
+    "n_sources": 1,
+    "desk": "politics",
+    "time": "2026-12-25T11:58:39Z",
+    "countries": [
+     "RUS",
+     "UKR"
+    ]
+   },
+   {
+    "headline": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+    "what": "",
+    "why": "",
+    "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+    "sources": [
+     "BBC",
+     "The Guardian",
+     "DW",
+     "Interfax-Ukraine",
+     "Ukrinform"
+    ],
+    "n_sources": 5,
+    "desk": "politics",
+    "time": "2026-12-24T18:59:00Z",
+    "countries": [
+     "UKR",
+     "RUS"
+    ]
+   },
    {
     "headline": "Several people injured in strikes on Ukraine’s Zaporizhzhia, authorities say",
     "what": "",
@@ -257,60 +307,6 @@
      "USA",
      "CHN",
      "UKR"
-    ]
-   },
-   {
-    "headline": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
-    "what": "",
-    "why": "",
-    "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-    "sources": [
-     "BBC"
-    ],
-    "n_sources": 1,
-    "desk": "politics",
-    "time": "2026-12-25T09:02:53Z",
-    "countries": [
-     "UKR",
-     "RUS"
-    ]
-   },
-   {
-    "headline": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
-    "what": "",
-    "why": "",
-    "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
-    "sources": [
-     "BBC",
-     "The Guardian",
-     "France 24",
-     "Ukrinform"
-    ],
-    "n_sources": 4,
-    "desk": "politics",
-    "time": "2026-12-24T15:27:23Z",
-    "countries": [
-     "UKR",
-     "RUS"
-    ]
-   },
-   {
-    "headline": "Stocks edge higher following US-China trade truce extension",
-    "what": "",
-    "why": "",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-surveillance-12-24-2026-video",
-    "sources": [
-     "Bloomberg",
-     "Financial Times",
-     "The Guardian",
-     "Daily Sabah"
-    ],
-    "n_sources": 4,
-    "desk": "politics",
-    "time": "2026-12-24T16:16:58Z",
-    "countries": [
-     "USA",
-     "CHN"
     ]
    }
   ],
@@ -425,22 +421,22 @@
    ]
   },
   {
+   "headline": "Brazil’s Soybean and Corn Outlook: What to Expect in 2027",
+   "url": "https://farmdocdaily.illinois.edu/2026/12/brazils-soybean-and-corn-outlook-what-to-expect-in-2027.html",
+   "desk": "markets",
+   "days": 3,
+   "sources": [
+    "farmdoc daily",
+    "Farm Progress"
+   ]
+  },
+  {
    "headline": "Euronext wheat edges up as Russia extends grain export duty waiver",
    "url": "https://www.investing.com/news/commodities-news/euronext-wheat-edges-up-as-russia-extends-grain-export-duty-waiver-93CH-5103865",
    "desk": "markets",
    "days": 2,
    "sources": [
     "Investing.com"
-   ]
-  },
-  {
-   "headline": "Brazil’s Soybean and Corn Outlook: What to Expect in 2027",
-   "url": "https://farmdocdaily.illinois.edu/2026/12/brazils-soybean-and-corn-outlook-what-to-expect-in-2027.html",
-   "desk": "markets",
-   "days": 2,
-   "sources": [
-    "farmdoc daily",
-    "Farm Progress"
    ]
   },
   {
@@ -470,17 +466,50 @@
    "url": "https://www.ft.com/content/354a790d-58e5-4005-a0dc-b43c4704367c?syn-25a6b1a6=1",
    "sources": [
     "Financial Times",
-    "DW",
     "France 24",
     "NPR"
    ],
-   "n_sources": 4,
+   "n_sources": 3,
    "desk": "politics",
    "time": "2026-12-25T06:18:22Z",
    "countries": [
     "RUS",
     "UKR",
     "USA"
+   ]
+  },
+  {
+   "headline": "Kyiv, Moscow trade blame over ceasefire violations",
+   "what": "",
+   "why": "",
+   "url": "https://www.france24.com/en/kyiv-moscow-trade-blame-over-ceasefire-violations",
+   "sources": [
+    "France 24"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-25T11:33:43Z",
+   "countries": [
+    "UKR",
+    "RUS",
+    "USA"
+   ]
+  },
+  {
+   "headline": "Ukraine: Christmas ceasefire largely holding despite minor violations",
+   "what": "",
+   "why": "",
+   "url": "https://www.dw.com/en/ukraine-christmas-ceasefire-largely-holding-despite-minor-violations/live-80289926?maca=en-rss-en-all-1573-rdf",
+   "sources": [
+    "France 24",
+    "DW"
+   ],
+   "n_sources": 2,
+   "desk": "politics",
+   "time": "2026-12-25T10:03:00Z",
+   "countries": [
+    "UKR",
+    "RUS"
    ]
   },
   {
@@ -503,22 +532,39 @@
    ]
   },
   {
-   "headline": "Trump Says He Will Sign Chip Export Control Legislation",
+   "headline": "Russian attacks kill two in Ukraine amid claims of Christmas truce violations",
    "what": "",
    "why": "",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-24/trump-to-sign-new-export-controls-legislation-soon-nbc-reports",
+   "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
    "sources": [
-    "Bloomberg",
-    "Financial Times",
-    "CNBC",
-    "Farm Progress"
+    "The Guardian"
    ],
-   "n_sources": 4,
+   "n_sources": 1,
    "desk": "politics",
-   "time": "2026-12-24T22:09:34Z",
+   "time": "2026-12-25T11:58:39Z",
    "countries": [
-    "USA",
-    "CHN"
+    "RUS",
+    "UKR"
+   ]
+  },
+  {
+   "headline": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+   "what": "",
+   "why": "",
+   "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    "BBC",
+    "The Guardian",
+    "DW",
+    "Interfax-Ukraine",
+    "Ukrinform"
+   ],
+   "n_sources": 5,
+   "desk": "politics",
+   "time": "2026-12-24T18:59:00Z",
+   "countries": [
+    "UKR",
+    "RUS"
    ]
   },
   {
@@ -586,44 +632,6 @@
    ]
   },
   {
-   "headline": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
-   "what": "",
-   "why": "",
-   "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
-   "sources": [
-    "BBC",
-    "The Guardian",
-    "France 24",
-    "Ukrinform"
-   ],
-   "n_sources": 4,
-   "desk": "politics",
-   "time": "2026-12-24T15:27:23Z",
-   "countries": [
-    "UKR",
-    "RUS"
-   ]
-  },
-  {
-   "headline": "Stocks edge higher following US-China trade truce extension",
-   "what": "",
-   "why": "",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-surveillance-12-24-2026-video",
-   "sources": [
-    "Bloomberg",
-    "Financial Times",
-    "The Guardian",
-    "Daily Sabah"
-   ],
-   "n_sources": 4,
-   "desk": "politics",
-   "time": "2026-12-24T16:16:58Z",
-   "countries": [
-    "USA",
-    "CHN"
-   ]
-  },
-  {
    "headline": "Russia loses 1,167 troops and two air defence systems in war against Ukraine over 24 hours",
    "what": "",
    "why": "",
@@ -637,6 +645,22 @@
    "countries": [
     "RUS",
     "UKR"
+   ]
+  },
+  {
+   "headline": "Sudan accuses RSF of launching attacks from Ethiopia",
+   "what": "",
+   "why": "",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/sudan-accuses-rsf-of-launching-attacks-from-ethiopia?traffic_source=rss",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-25T12:05:27Z",
+   "countries": [
+    "SDN",
+    "ETH"
    ]
   },
   {
@@ -675,6 +699,21 @@
    ]
   },
   {
+   "headline": "Russia using Christmas ceasefire to transport weapons, military equipment to Crimea",
+   "what": "",
+   "why": "",
+   "url": "https://www.ukrinform.net/rubric-ato/4198818-russia-using-christmas-ceasefire-to-transport-weapons-military-equipment-to-crimea-social-media.html",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "desk": "blacksea",
+   "time": "2026-12-25T10:30:00Z",
+   "countries": [
+    "RUS"
+   ]
+  },
+  {
    "headline": "Russia Reopens Crimea Bridge to Passenger Cars on Temporary Plan",
    "what": "",
    "why": "",
@@ -703,6 +742,22 @@
    "time": "2026-12-25T06:33:00Z",
    "countries": [
     "USA",
+    "UKR"
+   ]
+  },
+  {
+   "headline": "Russian advance near Kozacha Lopan could increase threat of FPV drone strikes on Kharkiv",
+   "what": "",
+   "why": "",
+   "url": "https://www.ukrinform.net/rubric-ato/4198846-russian-advance-near-kozacha-lopan-could-increase-threat-of-fpv-drone-strikes-on-kharkiv-military.html",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-25T11:37:00Z",
+   "countries": [
+    "RUS",
     "UKR"
    ]
   },
@@ -738,6 +793,24 @@
    ]
   },
   {
+   "headline": "Ukraine-Russia Christmas ceasefire takes effect as Kyiv calls for extended truce",
+   "what": "",
+   "why": "",
+   "url": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
+   "sources": [
+    "The Guardian",
+    "France 24",
+    "Ukrinform"
+   ],
+   "n_sources": 3,
+   "desk": "politics",
+   "time": "2026-12-24T15:27:23Z",
+   "countries": [
+    "UKR",
+    "RUS"
+   ]
+  },
+  {
    "headline": "Shooting down Russian targets over Ukraine would not constitute entry into war",
    "what": "",
    "why": "",
@@ -755,6 +828,22 @@
    ]
   },
   {
+   "headline": "Finland Says Missile It Shot Down Dec. 23 Was Likely Russian",
+   "what": "",
+   "why": "",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-25/stubb-says-finland-shot-down-a-likely-russian-missile-this-week",
+   "sources": [
+    "Bloomberg"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-25T10:58:42Z",
+   "countries": [
+    "FIN",
+    "RUS"
+   ]
+  },
+  {
    "headline": "Russian attacks kill two and injure six residents of Donetsk region in 24 hours",
    "what": "",
    "why": "",
@@ -767,6 +856,23 @@
    "time": "2026-12-25T08:59:00Z",
    "countries": [
     "RUS"
+   ]
+  },
+  {
+   "headline": "Trump Says He Will Sign Chip Export Control Legislation",
+   "what": "",
+   "why": "",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-24/trump-to-sign-new-export-controls-legislation-soon-nbc-reports",
+   "sources": [
+    "Bloomberg",
+    "Financial Times"
+   ],
+   "n_sources": 2,
+   "desk": "politics",
+   "time": "2026-12-24T22:09:34Z",
+   "countries": [
+    "USA",
+    "CHN"
    ]
   },
   {
@@ -812,24 +918,6 @@
    "time": "2026-12-25T05:28:55Z",
    "countries": [
     "SDN"
-   ]
-  },
-  {
-   "headline": "Two-day Ukraine-Russia ceasefire begins - as both sides warn they will 'respond' to violations",
-   "what": "",
-   "why": "",
-   "url": "https://news.sky.com/story/two-day-ukraine-russia-ceasefire-begins-as-both-sides-warn-they-will-respond-to-violations-13627170",
-   "sources": [
-    "Sky News",
-    "Interfax-Ukraine",
-    "Ukrinform"
-   ],
-   "n_sources": 3,
-   "desk": "politics",
-   "time": "2026-12-24T15:52:03Z",
-   "countries": [
-    "UKR",
-    "RUS"
    ]
   },
   {
@@ -897,22 +985,19 @@
    ]
   },
   {
-   "headline": "Ukraine and European allies call for 48-hour truce to extend into January",
+   "headline": "Stocks edge higher following US-China trade truce extension",
    "what": "",
    "why": "",
-   "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-surveillance-12-24-2026-video",
    "sources": [
-    "BBC",
-    "France 24",
-    "DW"
+    "Bloomberg"
    ],
-   "n_sources": 3,
+   "n_sources": 1,
    "desk": "politics",
-   "time": "2026-12-24T12:14:10Z",
+   "time": "2026-12-24T16:16:58Z",
    "countries": [
-    "UKR",
-    "GBR",
-    "FRA"
+    "USA",
+    "CHN"
    ]
   },
   {
@@ -962,24 +1047,6 @@
    ]
   },
   {
-   "headline": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
-   "what": "",
-   "why": "",
-   "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss",
-   "sources": [
-    "Al Jazeera",
-    "France 24"
-   ],
-   "n_sources": 2,
-   "desk": "politics",
-   "time": "2026-12-24T11:03:44Z",
-   "countries": [
-    "RUS",
-    "UKR",
-    "USA"
-   ]
-  },
-  {
    "headline": "Euronext wheat edges up as Russia extends grain export duty waiver",
    "what": "",
    "why": "",
@@ -991,22 +1058,6 @@
    "desk": "markets",
    "time": "2026-12-24T13:38:54Z",
    "countries": [
-    "RUS"
-   ]
-  },
-  {
-   "headline": "Ukraine: Zelenskyy, Putin say Christmas ceasefire is holding",
-   "what": "",
-   "why": "",
-   "url": "https://www.dw.com/en/ukraine-zelenskyy-putin-say-christmas-ceasefire-is-holding/live-80289926?maca=en-rss-en-all-1573-rdf",
-   "sources": [
-    "DW"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-24T18:59:00Z",
-   "countries": [
-    "UKR",
     "RUS"
    ]
   },
@@ -1026,39 +1077,6 @@
    ]
   },
   {
-   "headline": "US-China trade ‘truce’ extended amid chip law tension",
-   "what": "",
-   "why": "",
-   "url": "https://www.theguardian.com/us-news/2026/dec/24/first-thing-us-china-trade-truce-extended-ai-chip-tension-nvidia",
-   "sources": [
-    "The Guardian",
-    "DW"
-   ],
-   "n_sources": 2,
-   "desk": "politics",
-   "time": "2026-12-24T10:41:57Z",
-   "countries": [
-    "USA",
-    "CHN"
-   ]
-  },
-  {
-   "headline": "Ukraine Says Frozen Russian Assets Should Fund Its War Needs",
-   "what": "",
-   "why": "",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-24/ukraine-says-frozen-russian-assets-should-fund-its-war-needs",
-   "sources": [
-    "Bloomberg"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-24T15:31:42Z",
-   "countries": [
-    "UKR",
-    "RUS"
-   ]
-  },
-  {
    "headline": "Putin says ceasefire between Russia and Ukraine 'generally being observed'",
    "what": "",
    "why": "",
@@ -1075,33 +1093,16 @@
    ]
   },
   {
-   "headline": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+   "headline": "Ukraine Says Frozen Russian Assets Should Fund Its War Needs",
    "what": "",
    "why": "",
-   "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-24/ukraine-says-frozen-russian-assets-should-fund-its-war-needs",
    "sources": [
-    "BBC",
-    "Al Jazeera",
-    "France 24"
-   ],
-   "n_sources": 3,
-   "desk": "politics",
-   "time": "2026-12-24T11:08:00Z",
-   "countries": [
-    "UKR"
-   ]
-  },
-  {
-   "headline": "Ukraine and Russia trade blame over violations as Christmas truce begins",
-   "what": "",
-   "why": "",
-   "url": "https://www.france24.com/en/video/20261224-ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins",
-   "sources": [
-    "France 24"
+    "Bloomberg"
    ],
    "n_sources": 1,
    "desk": "politics",
-   "time": "2026-12-24T15:54:34Z",
+   "time": "2026-12-24T15:31:42Z",
    "countries": [
     "UKR",
     "RUS"
@@ -1122,39 +1123,6 @@
     "UKR",
     "RUS",
     "FRA"
-   ]
-  },
-  {
-   "headline": "Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides",
-   "what": "",
-   "why": "",
-   "url": "https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides",
-   "sources": [
-    "France 24"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-24T19:54:09Z",
-   "countries": [
-    "UKR",
-    "RUS",
-    "USA"
-   ]
-  },
-  {
-   "headline": "US & China Agree to Extend Trade Truce, US Diesel Falls Below $5 a Gallon",
-   "what": "",
-   "why": "",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-24/the-opening-trade-12-24-2026-video",
-   "sources": [
-    "Bloomberg"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-24T11:55:23Z",
-   "countries": [
-    "USA",
-    "CHN"
    ]
   },
   {
@@ -1223,38 +1191,6 @@
    ]
   },
   {
-   "headline": "US-China trade truce",
-   "what": "",
-   "why": "",
-   "url": "https://www.bloomberg.com/news/newsletters/2026-12-24/us-china-trade-truce",
-   "sources": [
-    "Bloomberg"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-24T10:45:01Z",
-   "countries": [
-    "USA",
-    "CHN"
-   ]
-  },
-  {
-   "headline": "EM Stocks, Currencies Gain as US-China Trade Truce Extended",
-   "what": "",
-   "why": "",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-24/em-stocks-currencies-gain-as-us-china-trade-truce-extended",
-   "sources": [
-    "Bloomberg"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-24T10:31:09Z",
-   "countries": [
-    "USA",
-    "CHN"
-   ]
-  },
-  {
    "headline": "Business deals to end Ukraine war would effectively mean start of world war",
    "what": "",
    "why": "",
@@ -1283,23 +1219,6 @@
    "desk": "food",
    "time": "2026-12-24T16:45:00Z",
    "countries": []
-  },
-  {
-   "headline": "US-China Trade Truce Extended By Six Months",
-   "what": "",
-   "why": "",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-24/daybreak-europe-12-24-2026-video",
-   "sources": [
-    "Bloomberg"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-24T09:36:03Z",
-   "countries": [
-    "USA",
-    "CHN",
-    "GBR"
-   ]
   },
   {
    "headline": "Ukrainian radar and electronic surveillance systems detect the use of Belarusian territory for missile strike on Kyiv",
@@ -1379,38 +1298,6 @@
    ]
   },
   {
-   "headline": "Ukrainians relieved as 48-hour Christmas ceasefire begins",
-   "what": "",
-   "why": "",
-   "url": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss",
-   "sources": [
-    "BBC"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-24T12:22:55Z",
-   "countries": [
-    "UKR",
-    "RUS"
-   ]
-  },
-  {
-   "headline": "Zelensky thanks European leaders for support after Russian shelling and their stance on ceasefire",
-   "what": "",
-   "why": "",
-   "url": "https://www.ukrinform.net/rubric-polytics/4198562-zelensky-thanks-european-leaders-for-support-after-russian-shelling-and-their-stance-on-ceasefire.html",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-24T12:27:00Z",
-   "countries": [
-    "UKR",
-    "RUS"
-   ]
-  },
-  {
    "headline": "Le Pen condemns Russian drone strike on ICRC office in Kyiv",
    "what": "",
    "why": "",
@@ -1425,38 +1312,6 @@
     "RUS",
     "UKR",
     "FRA"
-   ]
-  },
-  {
-   "headline": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
-   "what": "",
-   "why": "",
-   "url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
-   "sources": [
-    "BBC"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-24T12:35:23Z",
-   "countries": [
-    "ZAF",
-    "ZWE"
-   ]
-  },
-  {
-   "headline": "Zelenskyy discusses POW and child returns, strikes on churches with Bartholomew",
-   "what": "",
-   "why": "",
-   "url": "https://en.interfax.com.ua/news/general/1257524.html",
-   "sources": [
-    "Interfax-Ukraine"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-24T11:21:03Z",
-   "countries": [
-    "UKR",
-    "RUS"
    ]
   },
   {
@@ -1522,22 +1377,6 @@
    ]
   },
   {
-   "headline": "Russia-Ukraine ceasefire begins. History suggests these deals rarely hold",
-   "what": "",
-   "why": "",
-   "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-ceasefire-begins-history-suggests-these-deals-rarely-hold?traffic_source=rss",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-24T10:34:32Z",
-   "countries": [
-    "RUS",
-    "UKR"
-   ]
-  },
-  {
    "headline": "Tower for trade deal: Vietnam takes advantage of Trump's private business",
    "what": "",
    "why": "",
@@ -1570,22 +1409,6 @@
    ]
   },
   {
-   "headline": "Ukraine: Foster families offer children a new home amid war",
-   "what": "",
-   "why": "",
-   "url": "https://www.france24.com/en/video/20261224-ukraine-foster-families-offer-children-a-new-home",
-   "sources": [
-    "France 24"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-24T10:01:22Z",
-   "countries": [
-    "UKR",
-    "RUS"
-   ]
-  },
-  {
    "headline": "Seafarers Missing and Injured as Iranian Attacks Continue Unabated",
    "what": "",
    "why": "",
@@ -1598,22 +1421,6 @@
    "time": "2026-12-24T17:31:49Z",
    "countries": [
     "IRN"
-   ]
-  },
-  {
-   "headline": "Nobel Peace Prize laureate discusses Christmas in Ukraine amid ongoing war",
-   "what": "",
-   "why": "",
-   "url": "https://www.npr.org/2026/12/24/nx-s1-6089999/nobel-peace-prize-laureate-discusses-christmas-in-ukraine-amid-ongoing-war",
-   "sources": [
-    "NPR"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-24T09:46:00Z",
-   "countries": [
-    "UKR",
-    "RUS"
    ]
   },
   {
@@ -1631,38 +1438,6 @@
     "OMN",
     "GBR",
     "IRN"
-   ]
-  },
-  {
-   "headline": "Trump Ramps Up Pressure on Cuba With First Sanctions on Private Business",
-   "what": "",
-   "why": "",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-24/trump-ramps-up-pressure-on-cuba-with-first-sanctions-on-private-business",
-   "sources": [
-    "Bloomberg"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-24T11:00:00Z",
-   "countries": [
-    "USA",
-    "CUB"
-   ]
-  },
-  {
-   "headline": "Erdogan says Russia’s war against Ukraine triggered series of international crises",
-   "what": "",
-   "why": "",
-   "url": "https://www.ukrinform.net/rubric-polytics/4198526-erdogan-says-russias-war-against-ukraine-triggered-series-of-international-crises.html",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-24T10:01:00Z",
-   "countries": [
-    "RUS",
-    "UKR"
    ]
   },
   {
@@ -1698,22 +1473,6 @@
    ]
   },
   {
-   "headline": "Military recorded the downing of a jet-powered \"Geran-5\" Shahed using a Ukrainian \"LITAVR\" drone with a terminal guidance system, - F-Drones",
-   "what": "",
-   "why": "",
-   "url": "https://en.interfax.com.ua/news/press-release/1257571.html",
-   "sources": [
-    "Interfax-Ukraine"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-24T12:19:14Z",
-   "countries": [
-    "UKR",
-    "RUS"
-   ]
-  },
-  {
    "headline": "Russia War Risks Expanding, Clouding Trump’s Second Term",
    "what": "",
    "why": "",
@@ -1727,53 +1486,6 @@
    "countries": [
     "RUS",
     "USA"
-   ]
-  },
-  {
-   "headline": "Making Christmas miracles possible in Ukraine’s frontline communities",
-   "what": "",
-   "why": "",
-   "url": "https://news.un.org/feed/view/en/story/2026/12/1169063",
-   "sources": [
-    "UN News"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-24T12:00:00Z",
-   "countries": [
-    "UKR"
-   ]
-  },
-  {
-   "headline": "Turkiye begins transfer of Russian S-400 missile systems",
-   "what": "",
-   "why": "",
-   "url": "https://www.aljazeera.com/news/2026/12/24/turkiye-begins-transfer-of-russian-s-400-missile-systems?traffic_source=rss",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-24T11:43:44Z",
-   "countries": [
-    "TUR",
-    "RUS",
-    "USA"
-   ]
-  },
-  {
-   "headline": "Iran steps up attacks on shipping in and around Gulf as year draws to close",
-   "what": "",
-   "why": "",
-   "url": "https://www.thenationalnews.com/news/gulf/2026/12/24/iran-steps-up-attacks-on-shipping-in-and-around-gulf-as-year-draws-to-close/",
-   "sources": [
-    "The National"
-   ],
-   "n_sources": 1,
-   "desk": "blacksea",
-   "time": "2026-12-24T10:18:49Z",
-   "countries": [
-    "IRN"
    ]
   },
   {
@@ -1792,37 +1504,6 @@
    ]
   },
   {
-   "headline": "War-torn Sudan launches polio vaccine drive in 12 states",
-   "what": "",
-   "why": "",
-   "url": "https://news.un.org/feed/view/en/story/2026/12/1169070",
-   "sources": [
-    "UN News"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-24T12:00:00Z",
-   "countries": [
-    "SDN"
-   ]
-  },
-  {
-   "headline": "Afghanistan claims retaliatory strikes on Pakistan",
-   "what": "",
-   "why": "",
-   "url": "https://www.dw.com/en/afghanistan-claims-retaliatory-strikes-on-pakistan/a-80290910?maca=en-rss-en-all-1573-rdf",
-   "sources": [
-    "DW"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-24T10:38:00Z",
-   "countries": [
-    "AFG",
-    "PAK"
-   ]
-  },
-  {
    "headline": "FDA revokes approval of solvents used to make food colors",
    "what": "",
    "why": "",
@@ -1834,22 +1515,6 @@
    "desk": "food",
    "time": "2026-12-24T17:52:22Z",
    "countries": []
-  },
-  {
-   "headline": "Latest advice on travel to UAE as US updates guidance over regional war",
-   "what": "",
-   "why": "",
-   "url": "https://www.thenationalnews.com/news/uae/2026/12/24/latest-advice-on-travel-to-uae-as-us-updates-guidance-over-regional-war/",
-   "sources": [
-    "The National"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-24T10:17:09Z",
-   "countries": [
-    "ARE",
-    "USA"
-   ]
   },
   {
    "headline": "Waskada grain elevator rubble removed",
@@ -1876,21 +1541,6 @@
    "desk": "markets",
    "time": "2026-12-24T16:00:00Z",
    "countries": []
-  },
-  {
-   "headline": "Russian forces launch drone towards Zaporizhzhia during Christmas truce",
-   "what": "",
-   "why": "",
-   "url": "https://www.ukrinform.net/rubric-ato/4198551-russian-forces-launch-drone-towards-zaporizhzhia-during-christmas-truce.html",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-24T10:57:00Z",
-   "countries": [
-    "RUS"
-   ]
   }
  ],
  "page": "https://sand4313.github.io/grain-hunger-radar/news.html"
