@@ -1,5 +1,6 @@
 ## Due for a re-check
 
+- Route **Greater Odesa sea corridor**: last verified 2026-12-17. Note: "No large ships since 22 July; rail deliveries to the ports picked up a little in early December"
 - Route **Danube ports (Izmail, Reni, Kiliia)**: last verified 2026-12-14. Note: "Working at about 0.7 Mt a month, under repeated attack, with long queues at Sulina"
 - Route **Romania, Constanța by river and rail**: last verified 2026-12-14. Note: "Open and not attacked, but its sea approaches are, and volumes are down on normal"
 - Route **Rail via Hungary**: last verified 2026-12-14. Note: "Open for transit and growing; the largest rail route"
@@ -15,3 +16,4 @@
 - Route **Suez Canal and the Red Sea**: last verified 2026-12-14. Note: "Open and busiest since 2023; Houthi threat has shifted to Saudi Red Sea ports"
 - Route **Strait of Hormuz**: last verified 2026-12-14. Note: "Effectively closed to normal commercial traffic since 28 February 2026"
 - Route **Strait of Gibraltar**: last verified 2026-12-14. Note: "Open"
+- Route **Panama Canal**: last verified 2026-12-17. Note: "Open; the draft limit for the largest ships drops to 49 ft on 27 December as the lakes run low"
