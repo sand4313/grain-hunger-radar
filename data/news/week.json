@@ -21,12 +21,12 @@
     "Daily Sabah",
     "OilPrice.com",
     "Farm Progress",
-    "BBC",
     "France 24",
     "NPR",
     "inquisitr.com",
-    "Feedstuffs",
     "Financial Times",
+    "Feedstuffs",
+    "BBC",
     "The National"
    ],
    "n_sources": 15,
@@ -183,29 +183,7 @@
    "weight": 20.66
   },
   {
-   "id": "s100",
-   "headline": "Brazil’s Soybean and Corn Outlook: What to Expect in 2027",
-   "url": "https://farmdocdaily.illinois.edu/2026/12/brazils-soybean-and-corn-outlook-what-to-expect-in-2027.html",
-   "source": "farmdoc daily",
-   "desk": "markets",
-   "ai_headline": null,
-   "what": null,
-   "why": null,
-   "time": "2026-12-21T14:16:40Z",
-   "sources": [
-    "farmdoc daily",
-    "Farm Progress"
-   ],
-   "n_sources": 2,
-   "days": [
-    "2026-12-21",
-    "2026-12-24",
-    "2026-12-25"
-   ],
-   "weight": 12.9
-  },
-  {
-   "id": "s126",
+   "id": "s103",
    "headline": "Euronext wheat edges up as Russia extends grain export duty waiver",
    "url": "https://www.investing.com/news/commodities-news/euronext-wheat-edges-up-as-russia-extends-grain-export-duty-waiver-93CH-5103865",
    "source": "Investing.com",
@@ -225,7 +203,28 @@
    "weight": 12.4
   },
   {
-   "id": "s153",
+   "id": "s100",
+   "headline": "Brazil’s Soybean and Corn Outlook: What to Expect in 2027",
+   "url": "https://farmdocdaily.illinois.edu/2026/12/brazils-soybean-and-corn-outlook-what-to-expect-in-2027.html",
+   "source": "farmdoc daily",
+   "desk": "markets",
+   "ai_headline": null,
+   "what": null,
+   "why": null,
+   "time": "2026-12-21T14:16:40Z",
+   "sources": [
+    "farmdoc daily",
+    "Farm Progress"
+   ],
+   "n_sources": 2,
+   "days": [
+    "2026-12-21",
+    "2026-12-24"
+   ],
+   "weight": 10.9
+  },
+  {
+   "id": "s131",
    "headline": "Food price spikes to stoke inflation",
    "url": "https://www.philstar.com/business/2026/12/25/2578977/food-price-spikes-stoke-inflation",
    "source": "philstar.com",
@@ -431,7 +430,7 @@
   ],
   "politics": [
    {
-    "id": "s21",
+    "id": "s25",
     "headline": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
     "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
     "source": "BBC",
@@ -502,24 +501,28 @@
     "weight": 15.9
    },
    {
-    "id": "s10",
-    "headline": "UK and EU Agree Post-Brexit EV Deal Delaying Tariffs Again",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-21/uk-and-eu-agree-post-brexit-ev-deal-delaying-tariffs-again",
-    "source": "Bloomberg",
+    "id": "s121",
+    "headline": "Russian drone attacks on Dnipro and surrounding region kill one and injure several, including child",
+    "url": "https://www.ukrinform.net/rubric-ato/4198301-russian-drone-attacks-on-dnipro-and-surrounding-region-kill-one-and-injure-several-including-a-child.html",
+    "source": "Ukrinform",
     "desk": "politics",
     "ai_headline": null,
     "what": null,
     "why": null,
-    "time": "2026-12-21T15:40:07Z",
+    "time": "2026-12-23T15:34:00Z",
     "sources": [
-     "Bloomberg",
-     "Politico Europe"
+     "Ukrinform",
+     "Interfax-Ukraine",
+     "Investing.com"
     ],
-    "n_sources": 2,
+    "n_sources": 3,
     "days": [
-     "2026-12-21"
+     "2026-12-19",
+     "2026-12-22",
+     "2026-12-23",
+     "2026-12-25"
     ],
-    "weight": 14.78
+    "weight": 15.3
    }
   ],
   "food": [
@@ -542,26 +545,6 @@
      "2026-12-20"
     ],
     "weight": 8.93
-   },
-   {
-    "id": "s155",
-    "headline": "Trump signs bill that protects farmers and delays food aid cuts",
-    "url": "https://www.columbian.com/news/2026/dec/24/trump-signs-bill-that-protects-farmers-and-delays-food-aid-cuts/",
-    "source": "columbian.com",
-    "desk": "food",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-24T16:45:00Z",
-    "sources": [
-     "columbian.com"
-    ],
-    "n_sources": 1,
-    "days": [
-     "2026-12-24",
-     "2026-12-25"
-    ],
-    "weight": 8.48
    },
    {
     "id": "s46",
@@ -601,6 +584,25 @@
      "2026-12-20"
     ],
     "weight": 7.68
+   },
+   {
+    "id": "s24",
+    "headline": "As the US slashes food aid, charities in its capital struggle to keep up",
+    "url": "https://www.aljazeera.com/news/2026/12/19/as-the-us-slashes-food-aid-charities-in-its-capital-struggle-to-keep-up?traffic_source=rss",
+    "source": "Al Jazeera",
+    "desk": "food",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-19T17:52:54Z",
+    "sources": [
+     "Al Jazeera"
+    ],
+    "n_sources": 1,
+    "days": [
+     "2026-12-19"
+    ],
+    "weight": 7.32
    }
   ]
  },
