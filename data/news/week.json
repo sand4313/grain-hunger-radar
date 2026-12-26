@@ -1,7 +1,41 @@
 {
- "from": "2026-12-19",
- "to": "2026-12-25",
+ "from": "2026-12-20",
+ "to": "2026-12-26",
  "top": [
+  {
+   "id": "s9",
+   "headline": "Russia and Ukraine Begin Rare Holiday Truce as Peace Remains Elusive",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-23/russia-and-ukraine-begin-rare-holiday-truce-as-peace-remains-elusive",
+   "source": "Bloomberg",
+   "desk": "politics",
+   "ai_headline": null,
+   "what": null,
+   "why": null,
+   "time": "2026-12-24T12:53:49Z",
+   "sources": [
+    "Bloomberg",
+    "Financial Times",
+    "BBC",
+    "Al Jazeera",
+    "France 24",
+    "CNBC",
+    "DW",
+    "Sky News",
+    "NPR",
+    "Ukrinform",
+    "Interfax-Ukraine",
+    "The National"
+   ],
+   "n_sources": 12,
+   "days": [
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26"
+   ],
+   "weight": 29.42
+  },
   {
    "id": "s5",
    "headline": "US and China Play Truce or Dare With Chips and Rare Earths",
@@ -38,68 +72,6 @@
    "weight": 27.54
   },
   {
-   "id": "s9",
-   "headline": "Russia and Ukraine Begin Rare Holiday Truce as Peace Remains Elusive",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-23/russia-and-ukraine-begin-rare-holiday-truce-as-peace-remains-elusive",
-   "source": "Bloomberg",
-   "desk": "politics",
-   "ai_headline": null,
-   "what": null,
-   "why": null,
-   "time": "2026-12-24T12:53:49Z",
-   "sources": [
-    "Bloomberg",
-    "Financial Times",
-    "BBC",
-    "Al Jazeera",
-    "France 24",
-    "CNBC",
-    "DW",
-    "Sky News",
-    "NPR",
-    "Ukrinform",
-    "Interfax-Ukraine",
-    "The National"
-   ],
-   "n_sources": 12,
-   "days": [
-    "2026-12-22",
-    "2026-12-23",
-    "2026-12-24",
-    "2026-12-25"
-   ],
-   "weight": 27.42
-  },
-  {
-   "id": "s2",
-   "headline": "Romania Says Three Cargo Ships Struck by Drones in Black Sea",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-18/romania-says-three-cargo-ships-struck-by-drones-in-black-sea",
-   "source": "Bloomberg",
-   "desk": "blacksea",
-   "ai_headline": null,
-   "what": null,
-   "why": null,
-   "time": "2026-12-19T17:25:00Z",
-   "sources": [
-    "Bloomberg",
-    "BBC",
-    "Politico Europe",
-    "DW",
-    "Ukrinform",
-    "Interfax-Ukraine",
-    "France 24",
-    "The Maritime Executive",
-    "Investing.com"
-   ],
-   "n_sources": 9,
-   "days": [
-    "2026-12-19",
-    "2026-12-20",
-    "2026-12-22"
-   ],
-   "weight": 25.72
-  },
-  {
    "id": "s14",
    "headline": "Trump Says No Immediate Iran Strike Plan as Tanker Attacks Push Oil Higher",
    "url": "https://www.bloomberg.com/news/videos/2026-12-23/horizons-middle-east-africa-12-23-2026-video",
@@ -128,30 +100,28 @@
    "weight": 22.7
   },
   {
-   "id": "s23",
-   "headline": "Russia’s Crimea crisis: How is Ukraine striking the Kerch Bridge again?",
-   "url": "https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again?traffic_source=rss",
-   "source": "Al Jazeera",
+   "id": "s12",
+   "headline": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+   "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
    "desk": "blacksea",
    "ai_headline": null,
    "what": null,
    "why": null,
-   "time": "2026-12-21T15:00:00Z",
+   "time": "2026-12-21T13:49:18Z",
    "sources": [
-    "Al Jazeera",
-    "France 24",
-    "Sky News",
-    "OilPrice.com",
-    "hngn.com",
+    "BBC",
+    "The Guardian",
+    "DW",
     "Ukrinform"
    ],
-   "n_sources": 6,
+   "n_sources": 4,
    "days": [
-    "2026-12-19",
     "2026-12-20",
-    "2026-12-21"
+    "2026-12-21",
+    "2026-12-22"
    ],
-   "weight": 20.66
+   "weight": 21.36
   },
   {
    "id": "s1",
@@ -179,6 +149,30 @@
     "2026-12-24"
    ],
    "weight": 19.3
+  },
+  {
+   "id": "s23",
+   "headline": "Russia’s Crimea crisis: How is Ukraine striking the Kerch Bridge again?",
+   "url": "https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again?traffic_source=rss",
+   "source": "Al Jazeera",
+   "desk": "blacksea",
+   "ai_headline": null,
+   "what": null,
+   "why": null,
+   "time": "2026-12-21T15:00:00Z",
+   "sources": [
+    "Al Jazeera",
+    "France 24",
+    "Sky News",
+    "OilPrice.com",
+    "Ukrinform"
+   ],
+   "n_sources": 5,
+   "days": [
+    "2026-12-20",
+    "2026-12-21"
+   ],
+   "weight": 18.66
   },
   {
    "id": "s100",
@@ -240,24 +234,24 @@
    "weight": 9.19
   },
   {
-   "id": "s29",
-   "headline": "Nigeria faces widespread electricity outage",
-   "url": "https://www.france24.com/en/nigeria-faces-widespread-electricity-outage",
-   "source": "France 24",
+   "id": "s46",
+   "headline": "Famine projected in three areas of South Sudan as UN agencies call for urgent action",
+   "url": "https://www.fao.org/newsroom/detail/famine-projected-in-three-areas-of-south-sudan-as-un-agencies-call-for-urgent-action/en",
+   "source": "FAO",
    "desk": "food",
    "ai_headline": null,
    "what": null,
    "why": null,
-   "time": "2026-12-19T21:17:44Z",
+   "time": "2026-12-21T12:00:00Z",
    "sources": [
-    "France 24"
+    "FAO",
+    "UN News"
    ],
-   "n_sources": 1,
+   "n_sources": 2,
    "days": [
-    "2026-12-19",
-    "2026-12-20"
+    "2026-12-21"
    ],
-   "weight": 8.93
+   "weight": 7.94
   }
  ],
  "desks": {
@@ -341,27 +335,28 @@
   ],
   "blacksea": [
    {
-    "id": "s12",
-    "headline": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-    "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC",
+    "id": "s32",
+    "headline": "Two Indian crew missing after tankers struck off Oman coast",
+    "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
+    "source": "Al Jazeera",
     "desk": "blacksea",
     "ai_headline": null,
     "what": null,
     "why": null,
-    "time": "2026-12-21T13:49:18Z",
+    "time": "2026-12-25T05:52:42Z",
     "sources": [
-     "BBC",
-     "The Guardian",
+     "Al Jazeera",
      "DW",
-     "Ukrinform"
+     "gCaptain",
+     "The National"
     ],
     "n_sources": 4,
     "days": [
-     "2026-12-20",
-     "2026-12-21"
+     "2026-12-24",
+     "2026-12-25",
+     "2026-12-26"
     ],
-    "weight": 19.36
+    "weight": 16.3
    },
    {
     "id": "s15",
@@ -386,26 +381,23 @@
    },
    {
     "id": "s32",
-    "headline": "Two Indian crew missing after tankers struck off Oman coast",
-    "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
-    "source": "Al Jazeera",
+    "headline": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
+    "url": "https://www.france24.com/en/romanian-president-blames-russia-for-drone-attacks-on-3-ships-in-black-sea",
+    "source": "France 24",
     "desk": "blacksea",
     "ai_headline": null,
     "what": null,
     "why": null,
-    "time": "2026-12-25T05:52:42Z",
+    "time": "2026-12-20T10:02:02Z",
     "sources": [
-     "Al Jazeera",
-     "DW",
-     "gCaptain",
-     "The National"
+     "France 24",
+     "Ukrinform"
     ],
-    "n_sources": 4,
+    "n_sources": 2,
     "days": [
-     "2026-12-24",
-     "2026-12-25"
+     "2026-12-20"
     ],
-    "weight": 14.3
+    "weight": 13.58
    },
    {
     "id": "s21",
@@ -500,51 +492,30 @@
     "weight": 15.9
    },
    {
-    "id": "s121",
-    "headline": "Russian drone attacks on Dnipro and surrounding region kill one and injure several, including child",
-    "url": "https://www.ukrinform.net/rubric-ato/4198301-russian-drone-attacks-on-dnipro-and-surrounding-region-kill-one-and-injure-several-including-a-child.html",
+    "id": "s68",
+    "headline": "Russia loses 1,167 troops and two air defence systems in war against Ukraine over 24 hours",
+    "url": "https://www.ukrinform.net/rubric-ato/4198752-russia-loses-1167-troops-and-two-air-defence-systems-in-war-against-ukraine-over-24-hours.html",
     "source": "Ukrinform",
     "desk": "politics",
     "ai_headline": null,
     "what": null,
     "why": null,
-    "time": "2026-12-23T15:34:00Z",
+    "time": "2026-12-25T06:58:00Z",
     "sources": [
-     "Ukrinform",
-     "Interfax-Ukraine",
-     "Investing.com"
+     "Ukrinform"
     ],
-    "n_sources": 3,
+    "n_sources": 1,
     "days": [
-     "2026-12-19",
+     "2026-12-20",
      "2026-12-22",
      "2026-12-23",
-     "2026-12-25"
+     "2026-12-25",
+     "2026-12-26"
     ],
-    "weight": 15.3
+    "weight": 15.9
    }
   ],
   "food": [
-   {
-    "id": "s46",
-    "headline": "Famine projected in three areas of South Sudan as UN agencies call for urgent action",
-    "url": "https://www.fao.org/newsroom/detail/famine-projected-in-three-areas-of-south-sudan-as-un-agencies-call-for-urgent-action/en",
-    "source": "FAO",
-    "desk": "food",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-21T12:00:00Z",
-    "sources": [
-     "FAO",
-     "UN News"
-    ],
-    "n_sources": 2,
-    "days": [
-     "2026-12-21"
-    ],
-    "weight": 7.94
-   },
    {
     "id": "s37",
     "headline": "Ukrainian Holodomor survivor, 102, remembers losing family to famine",
@@ -584,23 +555,42 @@
     "weight": 7.48
    },
    {
-    "id": "s24",
-    "headline": "As the US slashes food aid, charities in its capital struggle to keep up",
-    "url": "https://www.aljazeera.com/news/2026/12/19/as-the-us-slashes-food-aid-charities-in-its-capital-struggle-to-keep-up?traffic_source=rss",
-    "source": "Al Jazeera",
+    "id": "s63",
+    "headline": "As famine looms, the people of the world's youngest nation are losing hope",
+    "url": "https://www.npr.org/2026/12/22/g-s1-159952/famine-healthcare-south-sudan",
+    "source": "NPR",
     "desk": "food",
     "ai_headline": null,
     "what": null,
     "why": null,
-    "time": "2026-12-19T17:52:54Z",
+    "time": "2026-12-22T14:43:21Z",
     "sources": [
-     "Al Jazeera"
+     "NPR"
     ],
     "n_sources": 1,
     "days": [
-     "2026-12-19"
+     "2026-12-22"
     ],
-    "weight": 7.32
+    "weight": 7.29
+   },
+   {
+    "id": "s29",
+    "headline": "Nigeria faces widespread electricity outage",
+    "url": "https://www.france24.com/en/nigeria-faces-widespread-electricity-outage",
+    "source": "France 24",
+    "desk": "food",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-19T21:17:44Z",
+    "sources": [
+     "France 24"
+    ],
+    "n_sources": 1,
+    "days": [
+     "2026-12-20"
+    ],
+    "weight": 6.93
    }
   ]
  },
