@@ -100,6 +100,31 @@
    "weight": 22.7
   },
   {
+   "id": "s12",
+   "headline": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+   "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "desk": "blacksea",
+   "ai_headline": null,
+   "what": null,
+   "why": null,
+   "time": "2026-12-21T13:49:18Z",
+   "sources": [
+    "BBC",
+    "The Guardian",
+    "DW",
+    "Ukrinform",
+    "France 24"
+   ],
+   "n_sources": 5,
+   "days": [
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-26"
+   ],
+   "weight": 21.36
+  },
+  {
    "id": "s1",
    "headline": "Russia Launches Massive Drone Attack on Kyiv",
    "url": "https://www.bloomberg.com/news/videos/2026-12-23/russia-launches-massive-drone-attack-on-kyiv-video",
@@ -127,29 +152,6 @@
     "2026-12-26"
    ],
    "weight": 21.3
-  },
-  {
-   "id": "s12",
-   "headline": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-   "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "desk": "blacksea",
-   "ai_headline": null,
-   "what": null,
-   "why": null,
-   "time": "2026-12-21T13:49:18Z",
-   "sources": [
-    "BBC",
-    "The Guardian",
-    "DW",
-    "Ukrinform"
-   ],
-   "n_sources": 4,
-   "days": [
-    "2026-12-20",
-    "2026-12-21"
-   ],
-   "weight": 19.36
   },
   {
    "id": "s23",
@@ -336,6 +338,29 @@
   ],
   "blacksea": [
    {
+    "id": "s76",
+    "headline": "Houthi Strike Kills One Worker at Saudi Port of Jazan",
+    "url": "https://maritime-executive.com/article/houthi-strike-kills-one-worker-at-saudi-port-of-jazan",
+    "source": "The Maritime Executive",
+    "desk": "blacksea",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-21T21:43:00Z",
+    "sources": [
+     "The National",
+     "The Maritime Executive",
+     "Ukrinform"
+    ],
+    "n_sources": 3,
+    "days": [
+     "2026-12-21",
+     "2026-12-22",
+     "2026-12-26"
+    ],
+    "weight": 15.3
+   },
+   {
     "id": "s15",
     "headline": "European Gas Fluctuates",
     "url": "https://www.bloomberg.com/news/videos/2026-12-23/european-gas-fluctuates-video",
@@ -399,27 +424,6 @@
      "2026-12-20"
     ],
     "weight": 13.58
-   },
-   {
-    "id": "s54",
-    "headline": "One killed, five injured in Russian strike on apartment block in Zaporizhzhia",
-    "url": "https://www.ukrinform.net/rubric-ato/4199104-one-killed-five-injured-in-russian-strike-on-apartment-block-in-zaporizhzhia.html",
-    "source": "Ukrinform",
-    "desk": "blacksea",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-26T10:41:00Z",
-    "sources": [
-     "Ukrinform"
-    ],
-    "n_sources": 1,
-    "days": [
-     "2026-12-21",
-     "2026-12-25",
-     "2026-12-26"
-    ],
-    "weight": 13.4
    }
   ],
   "politics": [
@@ -473,7 +477,7 @@
     "weight": 16.46
    },
    {
-    "id": "s5",
+    "id": "s6",
     "headline": "Russia launches missile strikes on Ukraine as ceasefire ends",
     "url": "https://www.ft.com/content/5ae852fa-4c64-4db0-a5c4-2fde23e9162e",
     "source": "Financial Times",
