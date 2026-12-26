@@ -1,26 +1,8 @@
 {
  "date": "2026-12-26",
- "updated": "2026-12-26T16:55:39Z",
+ "updated": "2026-12-26T21:00:32Z",
  "lead": [],
  "top": [
-  {
-   "headline": "Russia launches missile strikes on Ukraine as ceasefire ends",
-   "what": "",
-   "why": "",
-   "url": "https://www.ft.com/content/5ae852fa-4c64-4db0-a5c4-2fde23e9162e",
-   "sources": [
-    "BBC",
-    "Financial Times",
-    "Al Jazeera"
-   ],
-   "n_sources": 3,
-   "desk": "politics",
-   "time": "2026-12-26T09:33:47Z",
-   "countries": [
-    "RUS",
-    "UKR"
-   ]
-  },
   {
    "headline": "Russia preparing new massive strike for year's final days",
    "what": "",
@@ -39,6 +21,38 @@
    ]
   },
   {
+   "headline": "Russia launches missile strikes on Ukraine as ceasefire ends",
+   "what": "",
+   "why": "",
+   "url": "https://www.ft.com/content/5ae852fa-4c64-4db0-a5c4-2fde23e9162e",
+   "sources": [
+    "BBC",
+    "Financial Times"
+   ],
+   "n_sources": 2,
+   "desk": "politics",
+   "time": "2026-12-26T09:33:47Z",
+   "countries": [
+    "RUS",
+    "UKR"
+   ]
+  },
+  {
+   "headline": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
+   "what": "",
+   "why": "",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "desk": "blacksea",
+   "time": "2026-12-26T16:55:29Z",
+   "countries": [
+    "IRN"
+   ]
+  },
+  {
    "headline": "Russian forces attack civilian infrastructure in Odesa region",
    "what": "",
    "why": "",
@@ -52,22 +66,6 @@
    "countries": [
     "UKR",
     "RUS"
-   ]
-  },
-  {
-   "headline": "Iraq sends pro-Iran politician to Tehran over oil tanker drone attacks that caused $700 million in damage",
-   "what": "",
-   "why": "",
-   "url": "https://www.thenationalnews.com/news/mena/2026/12/26/iraq-sends-pro-iran-politician-to-tehran-over-oil-tanker-drone-attacks-that-caused-700-million-in-damage/",
-   "sources": [
-    "The National"
-   ],
-   "n_sources": 1,
-   "desk": "blacksea",
-   "time": "2026-12-26T08:31:41Z",
-   "countries": [
-    "IRQ",
-    "IRN"
    ]
   },
   {
@@ -88,18 +86,19 @@
   "markets": [],
   "blacksea": [
    {
-    "headline": "Air strike hits Yemen fuel port as Houthis claim gains in Taiz",
+    "headline": "Iraq sends pro-Iran politician to Tehran over oil tanker drone attacks that caused $700 million in damage",
     "what": "",
     "why": "",
-    "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss",
+    "url": "https://www.thenationalnews.com/news/mena/2026/12/26/iraq-sends-pro-iran-politician-to-tehran-over-oil-tanker-drone-attacks-that-caused-700-million-in-damage/",
     "sources": [
-     "Al Jazeera"
+     "The National"
     ],
     "n_sources": 1,
     "desk": "blacksea",
-    "time": "2026-12-25T17:51:58Z",
+    "time": "2026-12-26T08:31:41Z",
     "countries": [
-     "YEM"
+     "IRQ",
+     "IRN"
     ]
    },
    {
@@ -120,6 +119,72 @@
   ],
   "politics": [
    {
+    "headline": "Three trucks catch fire, house damaged in Russian attack on Kyiv region",
+    "what": "",
+    "why": "",
+    "url": "https://www.ukrinform.net/rubric-ato/4199202-three-trucks-catch-fire-house-damaged-in-russian-attack-on-kyiv-region.html",
+    "sources": [
+     "Ukrinform"
+    ],
+    "n_sources": 1,
+    "desk": "politics",
+    "time": "2026-12-26T19:23:00Z",
+    "countries": [
+     "RUS",
+     "UKR"
+    ]
+   },
+   {
+    "headline": "Ukraine: Zelenskyy warns of large Russian strikes before New Year",
+    "what": "",
+    "why": "",
+    "url": "https://www.dw.com/en/ukraine-zelenskyy-warns-of-large-russian-strikes-before-new-year/live-80297150?maca=en-rss-en-all-1573-rdf",
+    "sources": [
+     "DW"
+    ],
+    "n_sources": 1,
+    "desk": "politics",
+    "time": "2026-12-26T17:10:00Z",
+    "countries": [
+     "UKR",
+     "RUS"
+    ]
+   },
+   {
+    "headline": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
+    "what": "",
+    "why": "",
+    "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss",
+    "sources": [
+     "Al Jazeera",
+     "DW",
+     "NPR"
+    ],
+    "n_sources": 3,
+    "desk": "politics",
+    "time": "2026-12-26T09:09:57Z",
+    "countries": [
+     "RUS",
+     "UKR"
+    ]
+   },
+   {
+    "headline": "Ukraine: One killed, 13 wounded in Kyiv as Christmas ceasefire ends",
+    "what": "",
+    "why": "",
+    "url": "https://www.france24.com/en/ukraine-one-killed-13-wounded-in-kyiv-as-christmas-ceasefire-ends",
+    "sources": [
+     "France 24"
+    ],
+    "n_sources": 1,
+    "desk": "politics",
+    "time": "2026-12-26T16:58:49Z",
+    "countries": [
+     "UKR",
+     "RUS"
+    ]
+   },
+   {
     "headline": "Zelensky: Putin’s strikes around Christmas send message of disrespect to Ukraine’s partners",
     "what": "",
     "why": "",
@@ -137,82 +202,17 @@
     ]
    },
    {
-    "headline": "Ukrainian war widow joins border guards after husband’s death",
+    "headline": "Russian attack triggers large-scale power outage in Dnipropetrovsk region",
     "what": "",
     "why": "",
-    "url": "https://www.aljazeera.com/features/longform/2026/12/26/ukrainian-war-widow-joins-border-guards-after-husbands-death?traffic_source=rss",
-    "sources": [
-     "Al Jazeera"
-    ],
-    "n_sources": 1,
-    "desk": "politics",
-    "time": "2026-12-26T15:27:40Z",
-    "countries": [
-     "UKR"
-    ]
-   },
-   {
-    "headline": "US and China extend trade truce by 6 months to July 10",
-    "what": "",
-    "why": "",
-    "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-and-china-extend-trade-truce-by-6-months-to-july-10",
-    "sources": [
-     "Nikkei Asia"
-    ],
-    "n_sources": 1,
-    "desk": "politics",
-    "time": "2026-12-26T11:58:03Z",
-    "countries": [
-     "USA",
-     "CHN"
-    ]
-   },
-   {
-    "headline": "Russia fires 11 ballistic missiles in latest attack, over 3,000 Kyiv buildings without heat",
-    "what": "",
-    "why": "",
-    "url": "https://en.interfax.com.ua/news/general/1258228.html",
-    "sources": [
-     "Interfax-Ukraine"
-    ],
-    "n_sources": 1,
-    "desk": "politics",
-    "time": "2026-12-26T14:09:49Z",
-    "countries": [
-     "RUS",
-     "UKR",
-     "PRK"
-    ]
-   },
-   {
-    "headline": "FM Sybiha calls for continued support for Ukraine’s air defense following Russian attacks",
-    "what": "",
-    "why": "",
-    "url": "https://www.ukrinform.net/rubric-polytics/4199141-fm-sybiha-calls-for-continued-support-for-ukraines-air-defense-following-russian-attacks.html",
+    "url": "https://www.ukrinform.net/rubric-ato/4199195-russian-attack-triggers-largescale-power-outage-in-dnipropetrovsk-region.html",
     "sources": [
      "Ukrinform"
     ],
     "n_sources": 1,
     "desk": "politics",
-    "time": "2026-12-26T14:00:00Z",
+    "time": "2026-12-26T18:36:00Z",
     "countries": [
-     "UKR",
-     "RUS"
-    ]
-   },
-   {
-    "headline": "Ukraine’s Defense Forces strike Russian UAV command post, MESH network relay",
-    "what": "",
-    "why": "",
-    "url": "https://www.ukrinform.net/rubric-ato/4199156-ukraines-defense-forces-strike-russian-uav-command-post-mesh-network-relay.html",
-    "sources": [
-     "Ukrinform"
-    ],
-    "n_sources": 1,
-    "desk": "politics",
-    "time": "2026-12-26T15:25:00Z",
-    "countries": [
-     "UKR",
      "RUS"
     ]
    }
@@ -237,7 +237,7 @@
    "headline": "Russia and Ukraine Begin Rare Holiday Truce as Peace Remains Elusive",
    "url": "https://www.bloomberg.com/news/articles/2026-12-23/russia-and-ukraine-begin-rare-holiday-truce-as-peace-remains-elusive",
    "desk": "politics",
-   "days": 4,
+   "days": 5,
    "sources": [
     "Bloomberg",
     "Financial Times",
@@ -339,24 +339,6 @@
  ],
  "stories": [
   {
-   "headline": "Russia launches missile strikes on Ukraine as ceasefire ends",
-   "what": "",
-   "why": "",
-   "url": "https://www.ft.com/content/5ae852fa-4c64-4db0-a5c4-2fde23e9162e",
-   "sources": [
-    "BBC",
-    "Financial Times",
-    "Al Jazeera"
-   ],
-   "n_sources": 3,
-   "desk": "politics",
-   "time": "2026-12-26T09:33:47Z",
-   "countries": [
-    "RUS",
-    "UKR"
-   ]
-  },
-  {
    "headline": "Russia preparing new massive strike for year's final days",
    "what": "",
    "why": "",
@@ -374,6 +356,104 @@
    ]
   },
   {
+   "headline": "Russia launches missile strikes on Ukraine as ceasefire ends",
+   "what": "",
+   "why": "",
+   "url": "https://www.ft.com/content/5ae852fa-4c64-4db0-a5c4-2fde23e9162e",
+   "sources": [
+    "BBC",
+    "Financial Times"
+   ],
+   "n_sources": 2,
+   "desk": "politics",
+   "time": "2026-12-26T09:33:47Z",
+   "countries": [
+    "RUS",
+    "UKR"
+   ]
+  },
+  {
+   "headline": "Three trucks catch fire, house damaged in Russian attack on Kyiv region",
+   "what": "",
+   "why": "",
+   "url": "https://www.ukrinform.net/rubric-ato/4199202-three-trucks-catch-fire-house-damaged-in-russian-attack-on-kyiv-region.html",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-26T19:23:00Z",
+   "countries": [
+    "RUS",
+    "UKR"
+   ]
+  },
+  {
+   "headline": "Ukraine: Zelenskyy warns of large Russian strikes before New Year",
+   "what": "",
+   "why": "",
+   "url": "https://www.dw.com/en/ukraine-zelenskyy-warns-of-large-russian-strikes-before-new-year/live-80297150?maca=en-rss-en-all-1573-rdf",
+   "sources": [
+    "DW"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-26T17:10:00Z",
+   "countries": [
+    "UKR",
+    "RUS"
+   ]
+  },
+  {
+   "headline": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
+   "what": "",
+   "why": "",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "desk": "blacksea",
+   "time": "2026-12-26T16:55:29Z",
+   "countries": [
+    "IRN"
+   ]
+  },
+  {
+   "headline": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
+   "what": "",
+   "why": "",
+   "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss",
+   "sources": [
+    "Al Jazeera",
+    "DW",
+    "NPR"
+   ],
+   "n_sources": 3,
+   "desk": "politics",
+   "time": "2026-12-26T09:09:57Z",
+   "countries": [
+    "RUS",
+    "UKR"
+   ]
+  },
+  {
+   "headline": "Ukraine: One killed, 13 wounded in Kyiv as Christmas ceasefire ends",
+   "what": "",
+   "why": "",
+   "url": "https://www.france24.com/en/ukraine-one-killed-13-wounded-in-kyiv-as-christmas-ceasefire-ends",
+   "sources": [
+    "France 24"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-26T16:58:49Z",
+   "countries": [
+    "UKR",
+    "RUS"
+   ]
+  },
+  {
    "headline": "Zelensky: Putin’s strikes around Christmas send message of disrespect to Ukraine’s partners",
    "what": "",
    "why": "",
@@ -388,6 +468,37 @@
     "UKR",
     "RUS",
     "USA"
+   ]
+  },
+  {
+   "headline": "Russian attack triggers large-scale power outage in Dnipropetrovsk region",
+   "what": "",
+   "why": "",
+   "url": "https://www.ukrinform.net/rubric-ato/4199195-russian-attack-triggers-largescale-power-outage-in-dnipropetrovsk-region.html",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-26T18:36:00Z",
+   "countries": [
+    "RUS"
+   ]
+  },
+  {
+   "headline": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
+   "what": "",
+   "why": "",
+   "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-26T18:44:12Z",
+   "countries": [
+    "UKR",
+    "RUS"
    ]
   },
   {
@@ -487,6 +598,39 @@
    ]
   },
   {
+   "headline": "Air defenses neutralize 146 Russian Shahed drones over Ukraine during the day",
+   "what": "",
+   "why": "",
+   "url": "https://www.ukrinform.net/rubric-ato/4199180-air-defenses-neutralize-146-russian-shahed-drones-over-ukraine-during-the-day.html",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-26T17:23:00Z",
+   "countries": [
+    "RUS",
+    "UKR"
+   ]
+  },
+  {
+   "headline": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
+   "what": "",
+   "why": "",
+   "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
+   "sources": [
+    "Al Jazeera",
+    "The National"
+   ],
+   "n_sources": 2,
+   "desk": "politics",
+   "time": "2026-12-26T17:54:47Z",
+   "countries": [
+    "SAU",
+    "YEM"
+   ]
+  },
+  {
    "headline": "Ukraine: Several Russian strikes reported after Christmas truce ends",
    "what": "",
    "why": "",
@@ -565,6 +709,21 @@
    ]
   },
   {
+   "headline": "Russian air attack damages store and power lines, injures one in Rivne region",
+   "what": "",
+   "why": "",
+   "url": "https://www.ukrinform.net/rubric-ato/4199188-russian-air-attack-damages-store-and-power-lines-injures-one-in-rivne-region.html",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-26T18:09:00Z",
+   "countries": [
+    "RUS"
+   ]
+  },
+  {
    "headline": "India scores 3 trade deals with US, EU and Canada, but what's in store now?",
    "what": "",
    "why": "",
@@ -594,21 +753,6 @@
    "time": "2026-12-26T16:48:08Z",
    "countries": [
     "FIN",
-    "RUS"
-   ]
-  },
-  {
-   "headline": "Russian strike on Zaporizhzhia apartment building kills one, injures six",
-   "what": "",
-   "why": "",
-   "url": "https://www.ukrinform.net/rubric-ato/4199116-russian-strike-on-zaporizhzhia-apartment-building-kills-one-injures-six.html",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-26T11:45:00Z",
-   "countries": [
     "RUS"
    ]
   },
@@ -673,6 +817,22 @@
    "countries": [
     "RUS",
     "UKR"
+   ]
+  },
+  {
+   "headline": "Poland says Russian drone violated its airspace",
+   "what": "",
+   "why": "",
+   "url": "https://www.ukrinform.net/rubric-ato/4199210-poland-says-russian-drone-violated-its-airspace.html",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-26T20:32:00Z",
+   "countries": [
+    "POL",
+    "RUS"
    ]
   },
   {
@@ -786,53 +946,6 @@
    ]
   },
   {
-   "headline": "Russia hits Kyiv with missiles after Christmas truce ends",
-   "what": "",
-   "why": "",
-   "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
-   "sources": [
-    "NPR"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-26T09:09:57Z",
-   "countries": [
-    "RUS",
-    "UKR"
-   ]
-  },
-  {
-   "headline": "Two ​women killed by debris of Houthi cruise missile in Riyadh",
-   "what": "",
-   "why": "",
-   "url": "https://www.thenationalnews.com/news/mena/2026/12/26/two-women-killed-by-debris-of-houthi-cruise-missile-in-riyadh/",
-   "sources": [
-    "The National"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-26T16:50:20Z",
-   "countries": [
-    "SAU"
-   ]
-  },
-  {
-   "headline": "Ukraine: Russian missiles hit Kyiv as Christmas truce ends",
-   "what": "",
-   "why": "",
-   "url": "https://www.dw.com/en/ukraine-russian-missiles-hit-kyiv-as-christmas-truce-ends/live-80297150?maca=en-rss-en-all-1573-rdf",
-   "sources": [
-    "DW"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-26T07:40:00Z",
-   "countries": [
-    "UKR",
-    "RUS"
-   ]
-  },
-  {
    "headline": "At least 11 injured in Russian missile attack on Kyiv, water supply disrupted in several districts",
    "what": "",
    "why": "",
@@ -881,22 +994,6 @@
    ]
   },
   {
-   "headline": "Air defenses down 56 Russian drones launched at Ukraine overnight",
-   "what": "",
-   "why": "",
-   "url": "https://www.ukrinform.net/rubric-ato/4199040-air-defenses-down-56-russian-drones-launched-at-ukraine-overnight.html",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-26T07:41:00Z",
-   "countries": [
-    "RUS",
-    "UKR"
-   ]
-  },
-  {
    "headline": "Russian forces strike Sloviansk with aerial bombs, killing one and injuring another",
    "what": "",
    "why": "",
@@ -939,22 +1036,6 @@
    "time": "2026-12-26T06:13:39Z",
    "countries": [
     "ARE"
-   ]
-  },
-  {
-   "headline": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
-   "what": "",
-   "why": "",
-   "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-26T01:27:27Z",
-   "countries": [
-    "RUS",
-    "UKR"
    ]
   },
   {
@@ -1060,22 +1141,6 @@
    ]
   },
   {
-   "headline": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
-   "what": "",
-   "why": "",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-25T20:18:38Z",
-   "countries": [
-    "UKR",
-    "USA"
-   ]
-  },
-  {
    "headline": "Russian air attack damages residential area in Vinnytsia",
    "what": "",
    "why": "",
@@ -1122,71 +1187,6 @@
    "countries": [
     "RUS",
     "UKR"
-   ]
-  },
-  {
-   "headline": "Air strike hits Yemen fuel port as Houthis claim gains in Taiz",
-   "what": "",
-   "why": "",
-   "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "desk": "blacksea",
-   "time": "2026-12-25T17:51:58Z",
-   "countries": [
-    "YEM"
-   ]
-  },
-  {
-   "headline": "Sudan accuses RSF of launching attacks from Ethiopia",
-   "what": "",
-   "why": "",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/sudan-accuses-rsf-of-launching-attacks-from-ethiopia?traffic_source=rss",
-   "sources": [
-    "Al Jazeera",
-    "DW"
-   ],
-   "n_sources": 2,
-   "desk": "politics",
-   "time": "2026-12-25T17:49:00Z",
-   "countries": [
-    "SDN",
-    "ETH"
-   ]
-  },
-  {
-   "headline": "EUCOM says Ukraine-Russia ceasefire holding over last 24 hrs",
-   "what": "",
-   "why": "",
-   "url": "https://www.ukrinform.net/rubric-ato/4198960-eucom-says-ukrainerussia-ceasefire-holding-over-last-24-hrs.html",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-25T17:41:00Z",
-   "countries": [
-    "UKR",
-    "RUS",
-    "USA"
-   ]
-  },
-  {
-   "headline": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
-   "what": "",
-   "why": "",
-   "url": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-25T20:12:52Z",
-   "countries": [
-    "USA",
-    "IRN"
    ]
   },
   {
@@ -1276,68 +1276,6 @@
    "countries": [
     "RUS",
     "FIN"
-   ]
-  },
-  {
-   "headline": "Finnish Border Guard releases aerial photos of crash site of Russian missile",
-   "what": "",
-   "why": "",
-   "url": "https://www.ukrinform.net/rubric-emergencies/4198967-finnish-border-guard-releases-aerial-photos-of-crash-site-of-russian-missile.html",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-25T18:27:00Z",
-   "countries": [
-    "RUS"
-   ]
-  },
-  {
-   "headline": "Kuwait accuses armed groups in Iraq of launching drone attack on Thursday",
-   "what": "",
-   "why": "",
-   "url": "https://www.thenationalnews.com/news/gulf/2026/12/25/kuwait-accuses-armed-groups-in-iraq-of-launching-drone-attack-on-thursday/",
-   "sources": [
-    "The National"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-25T18:00:15Z",
-   "countries": [
-    "KWT",
-    "IRQ"
-   ]
-  },
-  {
-   "headline": "Iraq's Kataib Hezbollah claims responsibility for drone attack on Kuwait",
-   "what": "",
-   "why": "",
-   "url": "https://www.thenationalnews.com/news/gulf/2026/12/26/iraqs-kataib-hezbollah-claims-responsibility-for-drone-attack-on-kuwait/",
-   "sources": [
-    "The National"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-25T18:00:15Z",
-   "countries": [
-    "IRQ",
-    "KWT"
-   ]
-  },
-  {
-   "headline": "Can Nigeria Become an Oil Powerhouse and a Clean Energy Leader?",
-   "what": "",
-   "why": "",
-   "url": "https://oilprice.com/Energy/Energy-General/Can-Nigeria-Become-an-Oil-Powerhouse-and-a-Clean-Energy-Leader.html",
-   "sources": [
-    "OilPrice.com"
-   ],
-   "n_sources": 1,
-   "desk": "markets",
-   "time": "2026-12-25T20:00:00Z",
-   "countries": [
-    "NGA"
    ]
   }
  ],

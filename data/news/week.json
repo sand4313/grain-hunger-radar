@@ -67,9 +67,10 @@
     "2026-12-22",
     "2026-12-23",
     "2026-12-24",
-    "2026-12-25"
+    "2026-12-25",
+    "2026-12-26"
    ],
-   "weight": 27.42
+   "weight": 29.42
   },
   {
    "id": "s14",
@@ -141,10 +142,9 @@
     "Interfax-Ukraine",
     "BBC",
     "Politico Europe",
-    "DW",
-    "NPR"
+    "DW"
    ],
-   "n_sources": 8,
+   "n_sources": 7,
    "days": [
     "2026-12-22",
     "2026-12-23",
@@ -382,6 +382,29 @@
     "weight": 15.12
    },
    {
+    "id": "s66",
+    "headline": "Iran says two more tankers hit Hormuz mines; Houthis threaten Saudi Red Sea ports",
+    "url": "https://www.hellenicshippingnews.com/iran-says-two-more-tankers-hit-hormuz-mines-houthis-threaten-saudi-red-sea-ports/",
+    "source": "Hellenic Shipping News",
+    "desk": "blacksea",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-21T12:06:26Z",
+    "sources": [
+     "Hellenic Shipping News",
+     "OilPrice.com",
+     "Al Jazeera"
+    ],
+    "n_sources": 3,
+    "days": [
+     "2026-12-21",
+     "2026-12-22",
+     "2026-12-26"
+    ],
+    "weight": 15.02
+   },
+   {
     "id": "s32",
     "headline": "Two Indian crew missing after tankers struck off Oman coast",
     "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
@@ -403,27 +426,6 @@
      "2026-12-25"
     ],
     "weight": 14.3
-   },
-   {
-    "id": "s32",
-    "headline": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
-    "url": "https://www.france24.com/en/romanian-president-blames-russia-for-drone-attacks-on-3-ships-in-black-sea",
-    "source": "France 24",
-    "desk": "blacksea",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-20T10:02:02Z",
-    "sources": [
-     "France 24",
-     "Ukrinform",
-     "Al Jazeera"
-    ],
-    "n_sources": 3,
-    "days": [
-     "2026-12-20"
-    ],
-    "weight": 13.58
    }
   ],
   "politics": [
@@ -477,28 +479,6 @@
     "weight": 16.46
    },
    {
-    "id": "s6",
-    "headline": "Russia launches missile strikes on Ukraine as ceasefire ends",
-    "url": "https://www.ft.com/content/5ae852fa-4c64-4db0-a5c4-2fde23e9162e",
-    "source": "Financial Times",
-    "desk": "politics",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-26T09:33:47Z",
-    "sources": [
-     "BBC",
-     "Financial Times",
-     "Al Jazeera"
-    ],
-    "n_sources": 3,
-    "days": [
-     "2026-12-25",
-     "2026-12-26"
-    ],
-    "weight": 16.24
-   },
-   {
     "id": "s93",
     "headline": "Russian night attack on Dnipropetrovsk region kills one and injures another",
     "url": "https://www.ukrinform.net/rubric-ato/4198094-russian-night-attack-on-dnipropetrovsk-region-kills-one-and-injures-another.html",
@@ -519,6 +499,30 @@
      "2026-12-23"
     ],
     "weight": 15.9
+   },
+   {
+    "id": "s41",
+    "headline": "Russia says ceasefire holding as both sides report thousands of violations",
+    "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss",
+    "source": "Al Jazeera",
+    "desk": "politics",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-25T13:23:27Z",
+    "sources": [
+     "Al Jazeera",
+     "France 24",
+     "DW",
+     "The Guardian"
+    ],
+    "n_sources": 4,
+    "days": [
+     "2026-12-24",
+     "2026-12-25",
+     "2026-12-26"
+    ],
+    "weight": 15.68
    }
   ],
   "food": [
