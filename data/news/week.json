@@ -3,40 +3,6 @@
  "to": "2026-12-26",
  "top": [
   {
-   "id": "s9",
-   "headline": "Russia and Ukraine Begin Rare Holiday Truce as Peace Remains Elusive",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-23/russia-and-ukraine-begin-rare-holiday-truce-as-peace-remains-elusive",
-   "source": "Bloomberg",
-   "desk": "politics",
-   "ai_headline": null,
-   "what": null,
-   "why": null,
-   "time": "2026-12-24T12:53:49Z",
-   "sources": [
-    "Bloomberg",
-    "Financial Times",
-    "BBC",
-    "Al Jazeera",
-    "France 24",
-    "CNBC",
-    "DW",
-    "Sky News",
-    "NPR",
-    "Ukrinform",
-    "Interfax-Ukraine",
-    "The National"
-   ],
-   "n_sources": 12,
-   "days": [
-    "2026-12-22",
-    "2026-12-23",
-    "2026-12-24",
-    "2026-12-25",
-    "2026-12-26"
-   ],
-   "weight": 29.42
-  },
-  {
    "id": "s5",
    "headline": "US and China Play Truce or Dare With Chips and Rare Earths",
    "url": "https://www.bloomberg.com/news/videos/2026-12-24/insight-with-haslinda-amin-12-24-2026-video",
@@ -67,9 +33,43 @@
     "2026-12-22",
     "2026-12-23",
     "2026-12-24",
+    "2026-12-25",
+    "2026-12-26"
+   ],
+   "weight": 29.54
+  },
+  {
+   "id": "s9",
+   "headline": "Russia and Ukraine Begin Rare Holiday Truce as Peace Remains Elusive",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-23/russia-and-ukraine-begin-rare-holiday-truce-as-peace-remains-elusive",
+   "source": "Bloomberg",
+   "desk": "politics",
+   "ai_headline": null,
+   "what": null,
+   "why": null,
+   "time": "2026-12-24T12:53:49Z",
+   "sources": [
+    "Bloomberg",
+    "Financial Times",
+    "BBC",
+    "Al Jazeera",
+    "France 24",
+    "CNBC",
+    "DW",
+    "Sky News",
+    "NPR",
+    "Ukrinform",
+    "Interfax-Ukraine",
+    "The National"
+   ],
+   "n_sources": 12,
+   "days": [
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24",
     "2026-12-25"
    ],
-   "weight": 27.54
+   "weight": 27.42
   },
   {
    "id": "s14",
@@ -100,6 +100,35 @@
    "weight": 22.7
   },
   {
+   "id": "s1",
+   "headline": "Russia Launches Massive Drone Attack on Kyiv",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-23/russia-launches-massive-drone-attack-on-kyiv-video",
+   "source": "Bloomberg",
+   "desk": "politics",
+   "ai_headline": null,
+   "what": null,
+   "why": null,
+   "time": "2026-12-24T15:40:00Z",
+   "sources": [
+    "Bloomberg",
+    "The National",
+    "Ukrinform",
+    "Interfax-Ukraine",
+    "BBC",
+    "Politico Europe",
+    "DW",
+    "NPR"
+   ],
+   "n_sources": 8,
+   "days": [
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-26"
+   ],
+   "weight": 21.3
+  },
+  {
    "id": "s12",
    "headline": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
    "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
@@ -118,38 +147,9 @@
    "n_sources": 4,
    "days": [
     "2026-12-20",
-    "2026-12-21",
-    "2026-12-22"
+    "2026-12-21"
    ],
-   "weight": 21.36
-  },
-  {
-   "id": "s1",
-   "headline": "Russia Launches Massive Drone Attack on Kyiv",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-23/russia-launches-massive-drone-attack-on-kyiv-video",
-   "source": "Bloomberg",
-   "desk": "politics",
-   "ai_headline": null,
-   "what": null,
-   "why": null,
-   "time": "2026-12-24T15:40:00Z",
-   "sources": [
-    "Bloomberg",
-    "The National",
-    "Ukrinform",
-    "Interfax-Ukraine",
-    "BBC",
-    "Politico Europe",
-    "DW"
-   ],
-   "n_sources": 7,
-   "days": [
-    "2026-12-22",
-    "2026-12-23",
-    "2026-12-24",
-    "2026-12-26"
-   ],
-   "weight": 21.3
+   "weight": 19.36
   },
   {
    "id": "s23",
@@ -401,25 +401,25 @@
     "weight": 13.58
    },
    {
-    "id": "s76",
-    "headline": "Houthi Strike Kills One Worker at Saudi Port of Jazan",
-    "url": "https://maritime-executive.com/article/houthi-strike-kills-one-worker-at-saudi-port-of-jazan",
-    "source": "The Maritime Executive",
+    "id": "s54",
+    "headline": "One killed, five injured in Russian strike on apartment block in Zaporizhzhia",
+    "url": "https://www.ukrinform.net/rubric-ato/4199104-one-killed-five-injured-in-russian-strike-on-apartment-block-in-zaporizhzhia.html",
+    "source": "Ukrinform",
     "desk": "blacksea",
     "ai_headline": null,
     "what": null,
     "why": null,
-    "time": "2026-12-21T21:43:00Z",
+    "time": "2026-12-26T10:41:00Z",
     "sources": [
-     "The National",
-     "The Maritime Executive"
+     "Ukrinform"
     ],
-    "n_sources": 2,
+    "n_sources": 1,
     "days": [
      "2026-12-21",
-     "2026-12-22"
+     "2026-12-25",
+     "2026-12-26"
     ],
-    "weight": 13.3
+    "weight": 13.4
    }
   ],
   "politics": [
@@ -473,6 +473,28 @@
     "weight": 16.46
    },
    {
+    "id": "s5",
+    "headline": "Russia launches missile strikes on Ukraine as ceasefire ends",
+    "url": "https://www.ft.com/content/5ae852fa-4c64-4db0-a5c4-2fde23e9162e",
+    "source": "Financial Times",
+    "desk": "politics",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-26T09:33:47Z",
+    "sources": [
+     "BBC",
+     "Financial Times",
+     "Al Jazeera"
+    ],
+    "n_sources": 3,
+    "days": [
+     "2026-12-25",
+     "2026-12-26"
+    ],
+    "weight": 16.24
+   },
+   {
     "id": "s93",
     "headline": "Russian night attack on Dnipropetrovsk region kills one and injures another",
     "url": "https://www.ukrinform.net/rubric-ato/4198094-russian-night-attack-on-dnipropetrovsk-region-kills-one-and-injures-another.html",
@@ -493,30 +515,6 @@
      "2026-12-23"
     ],
     "weight": 15.9
-   },
-   {
-    "id": "s41",
-    "headline": "Russia says ceasefire holding as both sides report thousands of violations",
-    "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss",
-    "source": "Al Jazeera",
-    "desk": "politics",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-25T13:23:27Z",
-    "sources": [
-     "Al Jazeera",
-     "France 24",
-     "DW",
-     "The Guardian"
-    ],
-    "n_sources": 4,
-    "days": [
-     "2026-12-24",
-     "2026-12-25",
-     "2026-12-26"
-    ],
-    "weight": 15.68
    }
   ],
   "food": [
