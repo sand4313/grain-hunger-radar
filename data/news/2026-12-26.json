@@ -1,40 +1,295 @@
 {
  "date": "2026-12-26",
- "updated": "2026-12-26T00:20:26Z",
+ "updated": "2026-12-26T08:52:03Z",
  "lead": [],
  "top": [
-  "s16",
-  "s31",
-  "s29",
-  "s6",
-  "s89"
+  "s53",
+  "s30",
+  "s67",
+  "s35",
+  "s72"
  ],
  "desks": {
   "markets": [],
   "blacksea": [
-   "s73",
-   "s70",
-   "s63"
+   "s17",
+   "s45",
+   "s60"
   ],
   "politics": [
-   "s7",
-   "s17",
-   "s28",
-   "s27",
-   "s82",
-   "s30"
+   "s66",
+   "s31",
+   "s63",
+   "s24",
+   "s69",
+   "s7"
   ],
   "food": []
  },
  "stats": {
-  "read": 2383,
-  "relevant": 117,
-  "stories": 50,
-  "outlets": 14
+  "read": 2292,
+  "relevant": 83,
+  "stories": 55,
+  "outlets": 16
  },
  "ranked": [
   {
-   "id": "s16",
+   "id": "s53",
+   "headline": "Russian forces attack civilian infrastructure in Odesa region",
+   "url": "https://www.ukrinform.net/rubric-ato/4199048-russian-forces-attack-civilian-infrastructure-in-odesa-region.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-26T08:19:00Z",
+   "first_seen": "2026-12-25T17:20:00Z",
+   "desk": "blacksea",
+   "score": 8.4,
+   "rank": 8.2,
+   "lang": "en",
+   "teaser": "Russian forces struck civilian infrastructure in the Odesa region, setting a private house in Bilhorod-Dnistrovskyi on fire.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-ato/4198959-russian-forces-continue-attacks-on-kherson-region-on-christmas-five-civilians-injured.html",
+    "https://www.ukrinform.net/rubric-ato/4198975-russian-forces-attack-civilian-car-in-zaporizhzhia-region-on-christmas-one-killed-two-injured.html",
+    "https://www.ukrinform.net/rubric-ato/4199047-one-killed-13-injured-in-russian-attack-on-kyiv.html",
+    "https://www.ukrinform.net/rubric-ato/4199048-russian-forces-attack-civilian-infrastructure-in-odesa-region.html"
+   ],
+   "tokens": [
+    "attack",
+    "car",
+    "christma",
+    "civilian",
+    "continue",
+    "five",
+    "force",
+    "infrastructure",
+    "injured",
+    "kherson",
+    "killed",
+    "odesa",
+    "one",
+    "region",
+    "russia",
+    "two",
+    "ukraine",
+    "zaporizhzhia"
+   ]
+  },
+  {
+   "id": "s30",
+   "headline": "Ukraine war live: Russian missiles strike Kyiv as Christmas truce ends, killing 1 and wounding 13",
+   "url": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends",
+   "source": "France 24",
+   "sources": [
+    "France 24"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-26T06:05:34Z",
+   "first_seen": "2026-12-26T06:05:34Z",
+   "desk": "politics",
+   "score": 9.18,
+   "rank": 8.14,
+   "lang": "en",
+   "teaser": "Russian ballistic missiles struck Kyiv about an hour after the 48-hour Christmas ceasefire expired, killing at least one and wounding 13. Explosions rocked the Ukrainian capital and residents were urged to take shelter, Kyiv Mayor Vitali Klitschko said. Follow our liveblog for…",
+   "urls": [
+    "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends"
+   ],
+   "tokens": [
+    "christma",
+    "end",
+    "killing",
+    "missile",
+    "russia",
+    "strike",
+    "truce",
+    "ukraine",
+    "war",
+    "wounding"
+   ]
+  },
+  {
+   "id": "s67",
+   "headline": "Russia’s war casualty toll in Ukraine up by 1,015 over past day",
+   "url": "https://www.ukrinform.net/rubric-ato/4199031-russias-war-casualty-toll-in-ukraine-up-by-1015-over-past-day.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-26T06:40:00Z",
+   "first_seen": "2026-12-26T06:40:00Z",
+   "desk": "politics",
+   "score": 7.9,
+   "rank": 7.18,
+   "lang": "en",
+   "teaser": "Russia's total combat losses in Ukraine since the start of its full-scale invasion on February 24, 2022, have reached approximately 1,705,641 personnel, including 1,015 over the past day.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-ato/4199031-russias-war-casualty-toll-in-ukraine-up-by-1015-over-past-day.html"
+   ],
+   "tokens": [
+    "015",
+    "casualty",
+    "past",
+    "russia",
+    "toll",
+    "ukraine",
+    "war"
+   ]
+  },
+  {
+   "id": "s66",
+   "headline": "Russia breaches 48-hour ceasefire 7,383 times, Ukraine's General Staff says",
+   "url": "https://www.ukrinform.net/rubric-ato/4199027-russia-breaches-48hour-ceasefire-more-than-7300-times-ukraines-general-staff-says.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-26T06:20:00Z",
+   "first_seen": "2026-12-26T06:20:00Z",
+   "desk": "politics",
+   "score": 7.9,
+   "rank": 7.08,
+   "lang": "en",
+   "teaser": "Russia violated the 48-hour ceasefire 7,383 times, according to Ukraine's General Staff.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-ato/4199027-russia-breaches-48hour-ceasefire-more-than-7300-times-ukraines-general-staff-says.html"
+   ],
+   "tokens": [
+    "383",
+    "breache",
+    "ceasefire",
+    "general",
+    "hour",
+    "russia",
+    "staff",
+    "time",
+    "ukraine"
+   ]
+  },
+  {
+   "id": "s31",
+   "headline": "Ukraine: Russian missiles hit Kyiv as Christmas truce ends",
+   "url": "https://www.dw.com/en/ukraine-russian-missiles-hit-kyiv-as-christmas-truce-ends/live-80297150?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "sources": [
+    "DW"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-26T07:40:00Z",
+   "first_seen": "2026-12-26T07:40:00Z",
+   "desk": "politics",
+   "score": 7.18,
+   "rank": 6.82,
+   "lang": "en",
+   "teaser": "Russia has launched renewed missile attacks on Kyiv after ignoring calls to extend a truce beyond Christmas. Two more ceasefires are planned in the next weeks. DW has more.",
+   "urls": [
+    "https://www.dw.com/en/ukraine-russian-missiles-hit-kyiv-as-christmas-truce-ends/live-80297150?maca=en-rss-en-all-1573-rdf"
+   ],
+   "tokens": [
+    "christma",
+    "end",
+    "hit",
+    "missile",
+    "russia",
+    "truce",
+    "ukraine"
+   ]
+  },
+  {
+   "id": "s63",
+   "headline": "At least 11 injured in Russian missile attack on Kyiv, water supply disrupted in several districts",
+   "url": "https://www.ukrinform.net/rubric-ato/4199020-at-least-11-injured-in-russian-missile-attack-on-kyiv-water-supply-disrupted-in-several-districts.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-26T05:18:00Z",
+   "first_seen": "2026-12-26T05:18:00Z",
+   "desk": "politics",
+   "score": 7.9,
+   "rank": 6.77,
+   "lang": "en",
+   "teaser": "At least 11 people have been injured in a Russian missile attack on Kyiv, while several districts are without water following a strike on an infrastructure facility.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-ato/4199020-at-least-11-injured-in-russian-missile-attack-on-kyiv-water-supply-disrupted-in-several-districts.html"
+   ],
+   "tokens": [
+    "attack",
+    "disrupted",
+    "district",
+    "injured",
+    "least",
+    "missile",
+    "russia",
+    "several",
+    "supply",
+    "ukraine",
+    "water"
+   ]
+  },
+  {
+   "id": "s24",
+   "headline": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
+   "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
+   "source": "Al Jazeera",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-26T07:55:15Z",
+   "first_seen": "2026-12-26T07:55:15Z",
+   "desk": "politics",
+   "score": 6.82,
+   "rank": 6.55,
+   "lang": "en",
+   "teaser": "Sudan's foreign minister calls for immediate international intervention to prevent further escalation.",
+   "urls": [
+    "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss"
+   ],
+   "tokens": [
+    "aggression",
+    "declaration",
+    "ethiopian",
+    "rsf",
+    "sudan",
+    "through",
+    "war"
+   ]
+  },
+  {
+   "id": "s69",
+   "headline": "Air defenses down 56 Russian drones launched at Ukraine overnight",
+   "url": "https://www.ukrinform.net/rubric-ato/4199040-air-defenses-down-56-russian-drones-launched-at-ukraine-overnight.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-26T07:41:00Z",
+   "first_seen": "2026-12-26T07:41:00Z",
+   "desk": "politics",
+   "score": 6.9,
+   "rank": 6.55,
+   "lang": "en",
+   "teaser": "Ukraine’s air defense forces neutralized 56 drones launched by Russian forces in attacks on the country from the evening of December 25.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-ato/4199040-air-defenses-down-56-russian-drones-launched-at-ukraine-overnight.html"
+   ],
+   "tokens": [
+    "air",
+    "defense",
+    "drone",
+    "launched",
+    "overnight",
+    "russia",
+    "ukraine"
+   ]
+  },
+  {
+   "id": "s7",
    "headline": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
    "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
@@ -46,7 +301,7 @@
    "first_seen": "2026-12-25T23:21:36Z",
    "desk": "politics",
    "score": 9.46,
-   "rank": 9.07,
+   "rank": 6.27,
    "lang": "en",
    "teaser": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
    "urls": [
@@ -64,7 +319,227 @@
    ]
   },
   {
-   "id": "s31",
+   "id": "s65",
+   "headline": "UAE calls on government and private sectors to immediately report cyber attacks",
+   "url": "https://www.thenationalnews.com/news/uae/2026/12/26/uae-calls-on-government-and-private-sectors-to-immediately-report-cyber-attacks/",
+   "source": "The National",
+   "sources": [
+    "The National"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-26T06:13:39Z",
+   "first_seen": "2026-12-26T06:13:39Z",
+   "desk": "politics",
+   "score": 6.9,
+   "rank": 6.15,
+   "lang": "en",
+   "teaser": "",
+   "urls": [
+    "https://www.thenationalnews.com/news/uae/2026/12/26/uae-calls-on-government-and-private-sectors-to-immediately-report-cyber-attacks/"
+   ],
+   "tokens": [
+    "attack",
+    "call",
+    "cyber",
+    "government",
+    "immediately",
+    "private",
+    "sector",
+    "uae"
+   ]
+  },
+  {
+   "id": "s22",
+   "headline": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
+   "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss",
+   "source": "Al Jazeera",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-26T01:27:27Z",
+   "first_seen": "2026-12-26T01:27:27Z",
+   "desk": "politics",
+   "score": 8.32,
+   "rank": 6.04,
+   "lang": "en",
+   "teaser": "Ballistic missile attack hits infrastructure facility, Mayor Vitali Klitschko says after 48-hour ceasefire expires.",
+   "urls": [
+    "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss"
+   ],
+   "tokens": [
+    "attack",
+    "christma",
+    "end",
+    "hit",
+    "mayor",
+    "missile",
+    "russia",
+    "truce",
+    "ukraine"
+   ]
+  },
+  {
+   "id": "s70",
+   "headline": "Russian strike hits apartment building in Zaporizhzhia, injuries reported",
+   "url": "https://www.ukrinform.net/rubric-ato/4199053-russian-strike-hits-apartment-building-in-zaporizhzhia.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-26T08:38:00Z",
+   "first_seen": "2026-12-26T08:38:00Z",
+   "desk": "politics",
+   "score": 5.9,
+   "rank": 5.84,
+   "lang": "en",
+   "teaser": "Russian forces struck an apartment building in the Khortytskyi district of Zaporizhzhia. Three floors are on fire, and people may be trapped inside.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-ato/4199053-russian-strike-hits-apartment-building-in-zaporizhzhia.html"
+   ],
+   "tokens": [
+    "apartment",
+    "building",
+    "hit",
+    "injurie",
+    "reported",
+    "russia",
+    "strike",
+    "zaporizhzhia"
+   ]
+  },
+  {
+   "id": "s32",
+   "headline": "Foreign marques are gaining ground in China’s EV war. Can the costly comeback last?",
+   "url": "https://www.scmp.com/business/china-evs/article/3378434/foreign-marques-are-gaining-ground-chinas-ev-war-can-costly-comeback-last",
+   "source": "South China Morning Post",
+   "sources": [
+    "South China Morning Post"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-26T08:00:07Z",
+   "first_seen": "2026-12-26T08:00:07Z",
+   "desk": "politics",
+   "score": 6.04,
+   "rank": 5.82,
+   "lang": "en",
+   "teaser": "Foreign carmakers such as Toyota and BMW face a costly battle to regain lost ground in mainland China’s cutthroat electric vehicle (EV) market, where they are pouring billions into new technologies as they struggle to keep pace with their local rivals. Despite signs that some of…",
+   "urls": [
+    "https://www.scmp.com/business/china-evs/article/3378434/foreign-marques-are-gaining-ground-chinas-ev-war-can-costly-comeback-last"
+   ],
+   "tokens": [
+    "china",
+    "comeback",
+    "costly",
+    "foreign",
+    "gaining",
+    "ground",
+    "marque",
+    "war"
+   ]
+  },
+  {
+   "id": "s35",
+   "headline": "Iraq sends pro-Iran politician to Tehran over oil tanker drone attacks that caused $700 million in damage",
+   "url": "https://www.thenationalnews.com/news/mena/2026/12/26/iraq-sends-pro-iran-politician-to-tehran-over-oil-tanker-drone-attacks-that-caused-700-million-in-damage/",
+   "source": "The National",
+   "sources": [
+    "The National"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-26T08:31:41Z",
+   "first_seen": "2026-12-25T04:27:51Z",
+   "desk": "blacksea",
+   "score": 5.9,
+   "rank": 5.81,
+   "lang": "en",
+   "teaser": "",
+   "urls": [
+    "https://www.thenationalnews.com/news/mena/2026/12/25/live-iran-war-tanker-strikes-iraq-damage-shipping/",
+    "https://www.thenationalnews.com/news/mena/2026/12/26/iraq-sends-pro-iran-politician-to-tehran-over-oil-tanker-drone-attacks-that-caused-700-million-in-damage/"
+   ],
+   "tokens": [
+    "700",
+    "attack",
+    "caused",
+    "damage",
+    "drone",
+    "east",
+    "iran",
+    "iraq",
+    "middle",
+    "million",
+    "oil",
+    "politician",
+    "pro",
+    "send",
+    "suffer",
+    "tanker",
+    "tehran"
+   ]
+  },
+  {
+   "id": "s23",
+   "headline": "War and inflation define uncertain future prospects for Iranians",
+   "url": "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss",
+   "source": "Al Jazeera",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-26T06:26:45Z",
+   "first_seen": "2026-12-26T06:26:45Z",
+   "desk": "politics",
+   "score": 6.32,
+   "rank": 5.69,
+   "lang": "en",
+   "teaser": "Job losses, energy crises, and food shortages amplify hardships for Iranians caught in a cycle of economic instability.",
+   "urls": [
+    "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss"
+   ],
+   "tokens": [
+    "define",
+    "future",
+    "inflation",
+    "iran",
+    "prospect",
+    "uncertain",
+    "war"
+   ]
+  },
+  {
+   "id": "s68",
+   "headline": "Russian nighttime attack damages energy infrastructure in Ternopil region",
+   "url": "https://www.ukrinform.net/rubric-ato/4199036-russian-nighttime-attack-damages-energy-infrastructure-in-ternopil-region.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-26T07:21:00Z",
+   "first_seen": "2026-12-26T07:21:00Z",
+   "desk": "politics",
+   "score": 5.9,
+   "rank": 5.52,
+   "lang": "en",
+   "teaser": "Russian forces attacked the Ternopil region overnight, damaging an energy infrastructure facility.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-ato/4199036-russian-nighttime-attack-damages-energy-infrastructure-in-ternopil-region.html"
+   ],
+   "tokens": [
+    "attack",
+    "damage",
+    "energy",
+    "infrastructure",
+    "nighttime",
+    "region",
+    "russia",
+    "ternopil"
+   ]
+  },
+  {
+   "id": "s19",
    "headline": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
    "source": "Al Jazeera",
@@ -76,7 +551,7 @@
    "first_seen": "2026-12-25T20:18:38Z",
    "desk": "politics",
    "score": 9.32,
-   "rank": 7.83,
+   "rank": 5.41,
    "lang": "en",
    "teaser": "Christmas brought a brief US-brokered pause in fighting in Ukraine’s major cities.",
    "urls": [
@@ -93,7 +568,7 @@
    ]
   },
   {
-   "id": "s7",
+   "id": "s1",
    "headline": "Finland Says Missile It Shot Down Dec. 23 Was Likely Russian",
    "url": "https://www.bloomberg.com/news/articles/2026-12-25/stubb-says-finland-shot-down-a-likely-russian-missile-this-week",
    "source": "Bloomberg",
@@ -108,7 +583,7 @@
    "first_seen": "2026-12-25T10:58:42Z",
    "desk": "politics",
    "score": 11.36,
-   "rank": 7.63,
+   "rank": 5.28,
    "lang": "en",
    "teaser": "Finland said the missile its air force shot down in the country’s airspace on Wednesday was “highly likely” Russian.",
    "urls": [
@@ -133,7 +608,36 @@
    ]
   },
   {
-   "id": "s17",
+   "id": "s64",
+   "headline": "Russian air attack damages residential area in Vinnytsia",
+   "url": "https://www.ukrinform.net/rubric-ato/4199024-russian-air-attack-damages-residential-area-in-vinnytsia.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-26T06:00:00Z",
+   "first_seen": "2026-12-26T06:00:00Z",
+   "desk": "politics",
+   "score": 5.9,
+   "rank": 5.21,
+   "lang": "en",
+   "teaser": "A residential area in one of Vinnytsia's neighborhoods has been damaged in a Russian air attack.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-ato/4199024-russian-air-attack-damages-residential-area-in-vinnytsia.html"
+   ],
+   "tokens": [
+    "air",
+    "area",
+    "attack",
+    "damage",
+    "residential",
+    "russia",
+    "vinnytsia"
+   ]
+  },
+  {
+   "id": "s8",
    "headline": "Finland says downed object was probably a Russian cruise missile",
    "url": "https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6?syn-25a6b1a6=1",
    "source": "Financial Times",
@@ -146,7 +650,7 @@
    "first_seen": "2026-12-25T13:45:00Z",
    "desk": "politics",
    "score": 7.64,
-   "rank": 7.36,
+   "rank": 5.09,
    "lang": "en",
    "teaser": "Incursions into Nato airspace come as Moscow marks end of Ukraine Christmas ceasefire with missile attack on Kyiv",
    "urls": [
@@ -166,47 +670,7 @@
    ]
   },
   {
-   "id": "s28",
-   "headline": "Russia says ceasefire holding as both sides report thousands of violations",
-   "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss",
-   "source": "Al Jazeera",
-   "sources": [
-    "Al Jazeera",
-    "France 24",
-    "DW"
-   ],
-   "n_sources": 3,
-   "time": "2026-12-25T13:23:27Z",
-   "first_seen": "2026-12-24T19:54:09Z",
-   "desk": "politics",
-   "score": 11.68,
-   "rank": 7.27,
-   "lang": "en",
-   "teaser": "Ukraine reports 4,000 kamikaze drones in 24 hours as Russia accuses Kyiv of over 3,000 Christmas truce violations.",
-   "urls": [
-    "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss",
-    "https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides",
-    "https://www.dw.com/en/ukraine-christmas-ceasefire-largely-holding-despite-minor-violations/live-80289926?maca=en-rss-en-all-1573-rdf"
-   ],
-   "tokens": [
-    "both",
-    "ceasefire",
-    "christma",
-    "despite",
-    "holding",
-    "largely",
-    "minor",
-    "reported",
-    "russia",
-    "side",
-    "thousand",
-    "truce",
-    "ukraine",
-    "violation"
-   ]
-  },
-  {
-   "id": "s29",
+   "id": "s17",
    "headline": "Air strike hits Yemen fuel port as Houthis claim gains in Taiz",
    "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss",
    "source": "Al Jazeera",
@@ -218,7 +682,7 @@
    "first_seen": "2026-12-25T17:51:58Z",
    "desk": "blacksea",
    "score": 9.32,
-   "rank": 7.04,
+   "rank": 4.87,
    "lang": "en",
    "teaser": "Houthi media report two dead in the Ras Isa attack as thousands of families flee fighting in southwestern Yemen.",
    "urls": [
@@ -238,7 +702,36 @@
    ]
   },
   {
-   "id": "s27",
+   "id": "s62",
+   "headline": "Russian oligarchs brace for two more years of war after meeting with Putin",
+   "url": "https://www.ukrinform.net/rubric-polytics/4198965-russian-oligarchs-brace-for-two-more-years-of-war-after-meeting-with-putin-media.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-26T04:27:00Z",
+   "first_seen": "2026-12-26T04:27:00Z",
+   "desk": "politics",
+   "score": 5.9,
+   "rank": 4.87,
+   "lang": "en",
+   "teaser": "Owners of Russia’s largest companies and heads of state corporations who attended Vladimir Putin’s annual meeting do not see prospects for an early end to the war against Ukraine.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-polytics/4198965-russian-oligarchs-brace-for-two-more-years-of-war-after-meeting-with-putin-media.html"
+   ],
+   "tokens": [
+    "brace",
+    "meeting",
+    "oligarch",
+    "putin",
+    "russia",
+    "two",
+    "war"
+   ]
+  },
+  {
+   "id": "s15",
    "headline": "Sudan accuses RSF of launching attacks from Ethiopia",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/sudan-accuses-rsf-of-launching-attacks-from-ethiopia?traffic_source=rss",
    "source": "Al Jazeera",
@@ -251,7 +744,7 @@
    "first_seen": "2026-12-25T12:05:27Z",
    "desk": "politics",
    "score": 8.0,
-   "rank": 6.03,
+   "rank": 4.17,
    "lang": "en",
    "teaser": "Sudan’s army says RSF fighters crossed from Ethiopian territory to launch attacks in Gadarif",
    "urls": [
@@ -271,35 +764,7 @@
    ]
   },
   {
-   "id": "s82",
-   "headline": "EUCOM says Ukraine-Russia ceasefire holding over last 24 hrs",
-   "url": "https://www.ukrinform.net/rubric-ato/4198960-eucom-says-ukrainerussia-ceasefire-holding-over-last-24-hrs.html",
-   "source": "Ukrinform",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-25T17:41:00Z",
-   "first_seen": "2026-12-25T17:41:00Z",
-   "desk": "politics",
-   "score": 7.9,
-   "rank": 5.92,
-   "lang": "en",
-   "teaser": "The U.S. European Command (EUCOM) says the ceasefire between Ukraine and Russia has held for 24 hours.",
-   "urls": [
-    "https://www.ukrinform.net/rubric-ato/4198960-eucom-says-ukrainerussia-ceasefire-holding-over-last-24-hrs.html"
-   ],
-   "tokens": [
-    "ceasefire",
-    "eucom",
-    "holding",
-    "hrs",
-    "russia",
-    "ukraine"
-   ]
-  },
-  {
-   "id": "s30",
+   "id": "s18",
    "headline": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
    "url": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss",
    "source": "Al Jazeera",
@@ -311,7 +776,7 @@
    "first_seen": "2026-12-25T20:12:52Z",
    "desk": "politics",
    "score": 7.07,
-   "rank": 5.91,
+   "rank": 4.09,
    "lang": "en",
    "teaser": "A likely breakthrough in diplomacy and more negative impacts on global energy trade are some of the predictions.",
    "urls": [
@@ -327,7 +792,91 @@
    ]
   },
   {
-   "id": "s32",
+   "id": "s54",
+   "headline": "EUCOM says Ukraine-Russia ceasefire holding over last 24 hrs",
+   "url": "https://www.ukrinform.net/rubric-ato/4198960-eucom-says-ukrainerussia-ceasefire-holding-over-last-24-hrs.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-25T17:41:00Z",
+   "first_seen": "2026-12-25T17:41:00Z",
+   "desk": "politics",
+   "score": 7.9,
+   "rank": 4.09,
+   "lang": "en",
+   "teaser": "The U.S. European Command (EUCOM) says the ceasefire between Ukraine and Russia has held for 24 hours.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-ato/4198960-eucom-says-ukrainerussia-ceasefire-holding-over-last-24-hrs.html"
+   ],
+   "tokens": [
+    "ceasefire",
+    "eucom",
+    "holding",
+    "hrs",
+    "russia",
+    "ukraine"
+   ]
+  },
+  {
+   "id": "s72",
+   "headline": "2026 tillage year ends on a high note",
+   "url": "https://www.agriland.ie/farming-news/2026-tillage-year-ends-on-a-high-note/",
+   "source": "Agriland",
+   "sources": [
+    "Agriland"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-26T06:30:00Z",
+   "first_seen": "2026-12-26T06:30:00Z",
+   "desk": "markets",
+   "score": 4.48,
+   "rank": 4.04,
+   "lang": "en",
+   "teaser": "The 2026 tillage year ends with winter cereals and oilseed rape crops looking extremely healthy in all areas of the country. According to Teagasc tillage specialist, Shay Phelan, while there’s a fair bit of time to elapse between now and the spring, right now, most growers are…",
+   "urls": [
+    "https://www.agriland.ie/farming-news/2026-tillage-year-ends-on-a-high-note/"
+   ],
+   "tokens": [
+    "end",
+    "high",
+    "note",
+    "tillage"
+   ]
+  },
+  {
+   "id": "s61",
+   "headline": "From nuclear power to drones and space: Emiratis test limits of AI in governance",
+   "url": "https://www.thenationalnews.com/news/uae/2026/12/26/from-nuclear-power-to-drones-and-space-emiratis-test-limits-of-ai-in-governance/",
+   "source": "The National",
+   "sources": [
+    "The National"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-26T04:22:37Z",
+   "first_seen": "2026-12-26T04:22:37Z",
+   "desk": "politics",
+   "score": 4.9,
+   "rank": 4.03,
+   "lang": "en",
+   "teaser": "",
+   "urls": [
+    "https://www.thenationalnews.com/news/uae/2026/12/26/from-nuclear-power-to-drones-and-space-emiratis-test-limits-of-ai-in-governance/"
+   ],
+   "tokens": [
+    "drone",
+    "emirati",
+    "governance",
+    "limit",
+    "nuclear",
+    "power",
+    "space",
+    "test"
+   ]
+  },
+  {
+   "id": "s20",
    "headline": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
    "url": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
    "source": "Al Jazeera",
@@ -339,7 +888,7 @@
    "first_seen": "2026-12-25T22:13:39Z",
    "desk": "politics",
    "score": 6.32,
-   "rank": 5.77,
+   "rank": 3.99,
    "lang": "en",
    "teaser": "Iran's spokesman threatens US-linked AI infrastructure across the Gulf as it warns against renewed military action.",
    "urls": [
@@ -356,7 +905,7 @@
    ]
   },
   {
-   "id": "s22",
+   "id": "s10",
    "headline": "Trump welcomes Russia-Ukraine Christmas ceasefire",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-trump-russia-ukraineceasefire?traffic_source=rss",
    "source": "Al Jazeera",
@@ -369,7 +918,7 @@
    "first_seen": "2026-12-25T03:58:01Z",
    "desk": "politics",
    "score": 9.8,
-   "rank": 5.74,
+   "rank": 3.97,
    "lang": "en",
    "teaser": "US President Donald Trump says he has spoken with Ukrainian President and Russian President Vladimir Putin.",
    "urls": [
@@ -395,7 +944,7 @@
    ]
   },
   {
-   "id": "s76",
+   "id": "s48",
    "headline": "Despite declared ceasefire, Russian forces attacked Ukrainian Armed Forces positions over 100 times",
    "url": "https://en.interfax.com.ua/news/general/1258024.html",
    "source": "Interfax-Ukraine",
@@ -407,7 +956,7 @@
    "first_seen": "2026-12-25T14:02:40Z",
    "desk": "politics",
    "score": 8.9,
-   "rank": 5.7,
+   "rank": 3.94,
    "lang": "en",
    "teaser": "Despite the declared ceasefire, Russian occupiers continued their assault operations, massive kamikaze drone strikes, and shelling of Ukrainian troop positions and civilian settlements throughout the past day, December 24, the General Staff of the Armed Forces of Ukraine reports.",
    "urls": [
@@ -428,7 +977,40 @@
    ]
   },
   {
-   "id": "s86",
+   "id": "s60",
+   "headline": "Russian occupation authorities ‘nationalise’ three wineries, vineyards and unfinished production facility in Crimea",
+   "url": "https://www.ukrinform.net/rubric-society/4198907-russian-occupation-authorities-nationalise-three-wineries-vineyards-and-unfinished-production-facility-in-crimea.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-26T01:37:00Z",
+   "first_seen": "2026-12-26T01:37:00Z",
+   "desk": "blacksea",
+   "score": 5.4,
+   "rank": 3.94,
+   "lang": "en",
+   "teaser": "The occupying forces have seized a further three wineries in the temporarily occupied Crimea, as well as vineyards and an unfinished production facility. They refer to the re-registration of property on the peninsula under Russian law as ‘nationalisation’.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-society/4198907-russian-occupation-authorities-nationalise-three-wineries-vineyards-and-unfinished-production-facility-in-crimea.html"
+   ],
+   "tokens": [
+    "authoritie",
+    "crimea",
+    "facility",
+    "nationalise",
+    "occupation",
+    "production",
+    "russia",
+    "three",
+    "unfinished",
+    "vineyard",
+    "winerie"
+   ]
+  },
+  {
+   "id": "s59",
    "headline": "Youth and Sports Ministry opens exhibition on sports facilities destroyed by Russian attacks",
    "url": "https://www.ukrinform.net/rubric-vidbudova/4198817-youth-and-sports-ministry-opens-exhibition-on-sports-facilities-destroyed-by-russian-attacks.html",
    "source": "Ukrinform",
@@ -440,7 +1022,7 @@
    "first_seen": "2026-12-25T23:30:00Z",
    "desk": "politics",
    "score": 5.9,
-   "rank": 5.69,
+   "rank": 3.93,
    "lang": "en",
    "teaser": "The Ministry of Youth and Sports of Ukraine has opened an exhibition dedicated to the country's sports facilities destroyed by Russian aggression.",
    "urls": [
@@ -459,39 +1041,7 @@
    ]
   },
   {
-   "id": "s34",
-   "headline": "Kyiv, Moscow trade blame over ceasefire violations",
-   "url": "https://www.france24.com/en/kyiv-moscow-trade-blame-over-ceasefire-violations",
-   "source": "France 24",
-   "sources": [
-    "France 24"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-25T11:33:43Z",
-   "first_seen": "2026-12-24T15:54:34Z",
-   "desk": "politics",
-   "score": 9.68,
-   "rank": 5.56,
-   "lang": "en",
-   "teaser": "A temporary US-brokered Christmas truce on Thursday was largely holding between Kyiv and Moscow, despite each accusing the other of violations along the front line. The 48-hour ceasefire is the first of three planned around the holidays, but negotiations to end the war remain…",
-   "urls": [
-    "https://www.france24.com/en/video/20261224-ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins",
-    "https://www.france24.com/en/kyiv-moscow-trade-blame-over-ceasefire-violations"
-   ],
-   "tokens": [
-    "begin",
-    "blame",
-    "ceasefire",
-    "christma",
-    "russia",
-    "trade",
-    "truce",
-    "ukraine",
-    "violation"
-   ]
-  },
-  {
-   "id": "s85",
+   "id": "s58",
    "headline": "Russian attacks damage over 200 apartment buildings in Zaporizhzhia in one week",
    "url": "https://www.ukrinform.net/rubric-vidbudova/4198987-russian-attacks-damage-over-200-apartment-buildings-in-zaporizhzhia-in-one-week-pm-koretsky.html",
    "source": "Ukrinform",
@@ -503,7 +1053,7 @@
    "first_seen": "2026-12-25T20:32:00Z",
    "desk": "politics",
    "score": 6.4,
-   "rank": 5.43,
+   "rank": 3.75,
    "lang": "en",
    "teaser": "Prime Minister of Ukraine Sergii Koretsky inspected residential buildings in Zaporizhzhia that were damaged by Russian attacks.",
    "urls": [
@@ -521,7 +1071,7 @@
    ]
   },
   {
-   "id": "s79",
+   "id": "s51",
    "headline": "Ukraine offers Finland help strengthening air defences after Russian missile incident",
    "url": "https://www.ukrinform.net/rubric-polytics/4198939-ukraine-offers-finland-help-strengthening-air-defences-after-russian-missile-incident.html",
    "source": "Ukrinform",
@@ -533,7 +1083,7 @@
    "first_seen": "2026-12-25T15:37:00Z",
    "desk": "politics",
    "score": 7.65,
-   "rank": 5.24,
+   "rank": 3.62,
    "lang": "en",
    "teaser": "Ukraine is ready to share its combat experience with Finland and provide practical assistance in strengthening its air defence capabilities, particularly within the framework of the Drone Deal, following the violation of Finnish airspace by a Russian cruise missile.",
    "urls": [
@@ -553,7 +1103,7 @@
    ]
   },
   {
-   "id": "s33",
+   "id": "s21",
    "headline": "Nato to bolster defences after suspected Russian missile shot down over Finland",
    "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
    "source": "The Guardian",
@@ -565,7 +1115,7 @@
    "first_seen": "2026-12-25T22:54:57Z",
    "desk": "politics",
    "score": 5.32,
-   "rank": 5.0,
+   "rank": 3.46,
    "lang": "en",
    "teaser": "Alliance’s secretary general says it will ‘continue to strengthen’ security along eastern flank after incursion Nato has said it will continue ⁠to ​strengthen its eastern defences after Finland reported that an airspace violation ⁠two days ago was likely ​to ‌have been ‌a…",
    "urls": [
@@ -583,7 +1133,7 @@
    ]
   },
   {
-   "id": "s26",
+   "id": "s14",
    "headline": "Russian attacks kill two in Ukraine amid claims of Christmas truce violations",
    "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
    "source": "The Guardian",
@@ -595,7 +1145,7 @@
    "first_seen": "2026-12-25T11:58:39Z",
    "desk": "politics",
    "score": 8.32,
-   "rank": 4.87,
+   "rank": 3.37,
    "lang": "en",
    "teaser": "Moscow and Kyiv accuse each other of breaches but first of three ceasefires over holiday period largely holding Russian attacks on Ukraine have killed two people and wounded eight more as Moscow and Kyiv continue to accuse each other of violating the first in a series of 48-hour…",
    "urls": [
@@ -614,45 +1164,35 @@
    ]
   },
   {
-   "id": "s81",
-   "headline": "Russian forces attack civilian car in Zaporizhzhia region on Christmas, one killed, two injured",
-   "url": "https://www.ukrinform.net/rubric-ato/4198975-russian-forces-attack-civilian-car-in-zaporizhzhia-region-on-christmas-one-killed-two-injured.html",
-   "source": "Ukrinform",
+   "id": "s28",
+   "headline": "Kyiv, Moscow trade blame over ceasefire violations",
+   "url": "https://www.france24.com/en/kyiv-moscow-trade-blame-over-ceasefire-violations",
+   "source": "France 24",
    "sources": [
-    "Ukrinform"
+    "France 24"
    ],
    "n_sources": 1,
-   "time": "2026-12-25T19:15:00Z",
-   "first_seen": "2026-12-25T17:20:00Z",
+   "time": "2026-12-25T11:33:43Z",
+   "first_seen": "2026-12-25T11:33:43Z",
    "desk": "politics",
-   "score": 5.9,
-   "rank": 4.73,
+   "score": 8.18,
+   "rank": 3.25,
    "lang": "en",
-   "teaser": "Russian forces attacked a civilian car with drones in the village of Tavriiske, Zaporizhzhia region. One person was killed and two others were injured.",
+   "teaser": "A temporary US-brokered Christmas truce on Thursday was largely holding between Kyiv and Moscow, despite each accusing the other of violations along the front line. The 48-hour ceasefire is the first of three planned around the holidays, but negotiations to end the war remain…",
    "urls": [
-    "https://www.ukrinform.net/rubric-ato/4198959-russian-forces-continue-attacks-on-kherson-region-on-christmas-five-civilians-injured.html",
-    "https://www.ukrinform.net/rubric-ato/4198975-russian-forces-attack-civilian-car-in-zaporizhzhia-region-on-christmas-one-killed-two-injured.html"
+    "https://www.france24.com/en/kyiv-moscow-trade-blame-over-ceasefire-violations"
    ],
    "tokens": [
-    "attack",
-    "car",
-    "christma",
-    "civilian",
-    "continue",
-    "five",
-    "force",
-    "injured",
-    "kherson",
-    "killed",
-    "one",
-    "region",
+    "blame",
+    "ceasefire",
     "russia",
-    "two",
-    "zaporizhzhia"
+    "trade",
+    "ukraine",
+    "violation"
    ]
   },
   {
-   "id": "s84",
+   "id": "s57",
    "headline": "Finnish Border Guard releases aerial photos of crash site of Russian missile",
    "url": "https://www.ukrinform.net/rubric-emergencies/4198967-finnish-border-guard-releases-aerial-photos-of-crash-site-of-russian-missile.html",
    "source": "Ukrinform",
@@ -664,7 +1204,7 @@
    "first_seen": "2026-12-25T18:27:00Z",
    "desk": "politics",
    "score": 5.9,
-   "rank": 4.57,
+   "rank": 3.16,
    "lang": "en",
    "teaser": "The Finnish Border Guard has released aerial photographs of the site where a Russian missile, intercepted on December 23, crashed.",
    "urls": [
@@ -684,7 +1224,7 @@
    ]
   },
   {
-   "id": "s77",
+   "id": "s49",
    "headline": "Russian forces target civilians despite ceasefire, injuring three in drone strikes in Kherson region",
    "url": "https://www.ukrinform.net/rubric-ato/4198920-russian-forces-target-civilians-despite-ceasefire-injuring-three-in-drone-strikes-in-kherson-region.html",
    "source": "Ukrinform",
@@ -696,7 +1236,7 @@
    "first_seen": "2026-12-25T14:35:00Z",
    "desk": "politics",
    "score": 6.9,
-   "rank": 4.52,
+   "rank": 3.12,
    "lang": "en",
    "teaser": "On Christmas Day, 25 December, Russian forces in the Kherson region attacked civilians with drones – three people are known to have been injured.",
    "urls": [
@@ -718,7 +1258,7 @@
    ]
   },
   {
-   "id": "s83",
+   "id": "s55",
    "headline": "Kuwait accuses armed groups in Iraq of launching drone attack on Thursday",
    "url": "https://www.thenationalnews.com/news/gulf/2026/12/25/kuwait-accuses-armed-groups-in-iraq-of-launching-drone-attack-on-thursday/",
    "source": "The National",
@@ -730,7 +1270,7 @@
    "first_seen": "2026-12-25T18:00:15Z",
    "desk": "politics",
    "score": 5.9,
-   "rank": 4.48,
+   "rank": 3.1,
    "lang": "en",
    "teaser": "",
    "urls": [
@@ -749,7 +1289,67 @@
    ]
   },
   {
-   "id": "s39",
+   "id": "s56",
+   "headline": "Iraq's Kataib Hezbollah claims responsibility for drone attack on Kuwait",
+   "url": "https://www.thenationalnews.com/news/gulf/2026/12/26/iraqs-kataib-hezbollah-claims-responsibility-for-drone-attack-on-kuwait/",
+   "source": "The National",
+   "sources": [
+    "The National"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-25T18:00:15Z",
+   "first_seen": "2026-12-25T18:00:15Z",
+   "desk": "politics",
+   "score": 5.9,
+   "rank": 3.1,
+   "lang": "en",
+   "teaser": "",
+   "urls": [
+    "https://www.thenationalnews.com/news/gulf/2026/12/26/iraqs-kataib-hezbollah-claims-responsibility-for-drone-attack-on-kuwait/"
+   ],
+   "tokens": [
+    "attack",
+    "claim",
+    "drone",
+    "hezbollah",
+    "iraq",
+    "kataib",
+    "kuwait",
+    "responsibility"
+   ]
+  },
+  {
+   "id": "s26",
+   "headline": "Ukraine: Christmas ceasefire largely holding despite minor violations",
+   "url": "https://www.dw.com/en/ukraine-christmas-ceasefire-largely-holding-despite-minor-violations/live-80289926?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "sources": [
+    "DW"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-25T10:03:00Z",
+   "first_seen": "2026-12-25T10:03:00Z",
+   "desk": "politics",
+   "score": 8.18,
+   "rank": 3.04,
+   "lang": "en",
+   "teaser": "A Christmas ceasefire was still holding as of Thursday, despite both Ukraine and Russia accusing the other of violating the two-day truce. This is the first of three ceasefires over the holiday period.",
+   "urls": [
+    "https://www.dw.com/en/ukraine-christmas-ceasefire-largely-holding-despite-minor-violations/live-80289926?maca=en-rss-en-all-1573-rdf"
+   ],
+   "tokens": [
+    "ceasefire",
+    "christma",
+    "despite",
+    "holding",
+    "largely",
+    "minor",
+    "ukraine",
+    "violation"
+   ]
+  },
+  {
+   "id": "s27",
    "headline": "Ukraine: 48-hour Christmas ceasefire with Russia comes to an end",
    "url": "https://www.dw.com/en/ukraine-48-hour-christmas-ceasefire-with-russia-comes-to-an-end/live-80289926?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
@@ -761,7 +1361,7 @@
    "first_seen": "2026-12-25T10:03:00Z",
    "desk": "politics",
    "score": 8.18,
-   "rank": 4.4,
+   "rank": 3.04,
    "lang": "en",
    "teaser": "The ceasefire largely held, despite both Ukraine and Russia accusing the other of violating the two-day truce. This was the first of three ceasefires over the holiday period.",
    "urls": [
@@ -778,7 +1378,7 @@
    ]
   },
   {
-   "id": "s15",
+   "id": "s6",
    "headline": "China warns of global economic chaos over US chip law",
    "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
@@ -790,7 +1390,7 @@
    "first_seen": "2026-12-25T14:01:20Z",
    "desk": "politics",
    "score": 6.71,
-   "rank": 4.29,
+   "rank": 2.97,
    "lang": "en",
    "teaser": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
    "urls": [
@@ -808,40 +1408,7 @@
    ]
   },
   {
-   "id": "s38",
-   "headline": "Ukraine war live: four wounded in Russian strikes on Zaporizhzhia in 24 hours despite holiday truce",
-   "url": "https://www.france24.com/en/europe/20261225-ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-despite-holiday-truce",
-   "source": "France 24",
-   "sources": [
-    "France 24"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-25T06:18:22Z",
-   "first_seen": "2026-12-25T06:18:22Z",
-   "desk": "politics",
-   "score": 9.18,
-   "rank": 4.2,
-   "lang": "en",
-   "teaser": "Russia rejected a call from Ukraine to extend their Christmas ceasefire, due to end on Friday, as both sides accused each other of violations. In Ukraine’s southern Zaporizhzhia region, four people were wounded in strikes in the past 24 hours, according to a regional official.…",
-   "urls": [
-    "https://www.france24.com/en/europe/20261225-ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-despite-holiday-truce"
-   ],
-   "tokens": [
-    "despite",
-    "four",
-    "holiday",
-    "hour",
-    "russia",
-    "strike",
-    "truce",
-    "ukraine",
-    "war",
-    "wounded",
-    "zaporizhzhia"
-   ]
-  },
-  {
-   "id": "s71",
+   "id": "s43",
    "headline": "Several people injured in strikes on Ukraine’s Zaporizhzhia, authorities say",
    "url": "https://www.investing.com/news/commodities-news/several-people-injured-in-strikes-on-ukraines-zaporizhzhia-authorities-say-5104074",
    "source": "Investing.com",
@@ -853,7 +1420,7 @@
    "first_seen": "2026-12-25T08:54:03Z",
    "desk": "politics",
    "score": 7.9,
-   "rank": 4.05,
+   "rank": 2.8,
    "lang": "en",
    "teaser": "",
    "urls": [
@@ -870,36 +1437,36 @@
    ]
   },
   {
-   "id": "s25",
-   "headline": "Russia launches blitz on Ukraine before ceasefire, insists it is winning",
-   "url": "https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning?traffic_source=rss",
+   "id": "s16",
+   "headline": "Russia says ceasefire holding as both sides report thousands of violations",
+   "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss",
    "source": "Al Jazeera",
    "sources": [
     "Al Jazeera"
    ],
    "n_sources": 1,
-   "time": "2026-12-25T07:26:31Z",
-   "first_seen": "2026-12-25T07:26:31Z",
+   "time": "2026-12-25T13:23:27Z",
+   "first_seen": "2026-12-25T13:23:27Z",
    "desk": "politics",
-   "score": 8.32,
-   "rank": 4.0,
+   "score": 6.32,
+   "rank": 2.72,
    "lang": "en",
-   "teaser": "Russia launches major air attacks on Ukraine before planned Christmas ceasefire, targeting Kyiv and other cities.",
+   "teaser": "Ukraine reports 4,000 kamikaze drones in 24 hours as Russia accuses Kyiv of over 3,000 Christmas truce violations.",
    "urls": [
-    "https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning?traffic_source=rss"
+    "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss"
    ],
    "tokens": [
-    "blitz",
+    "both",
     "ceasefire",
-    "insist",
-    "launche",
+    "holding",
     "russia",
-    "ukraine",
-    "winning"
+    "side",
+    "thousand",
+    "violation"
    ]
   },
   {
-   "id": "s14",
+   "id": "s5",
    "headline": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
    "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
@@ -911,7 +1478,7 @@
    "first_seen": "2026-12-25T09:02:53Z",
    "desk": "politics",
    "score": 7.46,
-   "rank": 3.85,
+   "rank": 2.66,
    "lang": "en",
    "teaser": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
    "urls": [
@@ -929,70 +1496,7 @@
    ]
   },
   {
-   "id": "s68",
-   "headline": "Russia loses 1,167 troops and two air defence systems in war against Ukraine over 24 hours",
-   "url": "https://www.ukrinform.net/rubric-ato/4198752-russia-loses-1167-troops-and-two-air-defence-systems-in-war-against-ukraine-over-24-hours.html",
-   "source": "Ukrinform",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-25T06:58:00Z",
-   "first_seen": "2026-12-25T06:58:00Z",
-   "desk": "politics",
-   "score": 7.9,
-   "rank": 3.72,
-   "lang": "en",
-   "teaser": "Even under the declared ceasefire, the enemy has not ceased its assaults and is attempting to advance. Total combat losses among Russian troops from 24 February 2022 to 25 December 2026 have reached approximately 1,704,626 personnel, 1,167 of whom were lost by the enemy in the…",
-   "urls": [
-    "https://www.ukrinform.net/rubric-ato/4198752-russia-loses-1167-troops-and-two-air-defence-systems-in-war-against-ukraine-over-24-hours.html"
-   ],
-   "tokens": [
-    "167",
-    "air",
-    "defence",
-    "hour",
-    "lose",
-    "russia",
-    "system",
-    "troop",
-    "two",
-    "ukraine",
-    "war"
-   ]
-  },
-  {
-   "id": "s6",
-   "headline": "Russia Reopens Crimea Bridge to Passenger Cars on Temporary Plan",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-25/russia-reopens-crimea-bridge-to-passenger-cars-on-temporary-plan",
-   "source": "Bloomberg",
-   "sources": [
-    "Bloomberg"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-25T08:04:38Z",
-   "first_seen": "2026-12-25T08:04:38Z",
-   "desk": "blacksea",
-   "score": 7.1,
-   "rank": 3.51,
-   "lang": "en",
-   "teaser": "Russia has resumed road traffic across the Crimea Bridge under temporary traffic arrangements following damage sustained in Ukrainian attacks.",
-   "urls": [
-    "https://www.bloomberg.com/news/articles/2026-12-25/russia-reopens-crimea-bridge-to-passenger-cars-on-temporary-plan"
-   ],
-   "tokens": [
-    "bridge",
-    "car",
-    "crimea",
-    "passenger",
-    "plan",
-    "reopen",
-    "russia",
-    "temporary"
-   ]
-  },
-  {
-   "id": "s73",
+   "id": "s45",
    "headline": "Russia using Christmas ceasefire to transport weapons, military equipment to Crimea",
    "url": "https://www.ukrinform.net/rubric-ato/4198818-russia-using-christmas-ceasefire-to-transport-weapons-military-equipment-to-crimea-social-media.html",
    "source": "Ukrinform",
@@ -1004,7 +1508,7 @@
    "first_seen": "2026-12-25T10:30:00Z",
    "desk": "blacksea",
    "score": 6.4,
-   "rank": 3.51,
+   "rank": 2.43,
    "lang": "en",
    "teaser": "Russia is using the Christmas ceasefire to transport weapons and military equipment to temporarily occupied Crimea.",
    "urls": [
@@ -1023,7 +1527,7 @@
    ]
   },
   {
-   "id": "s80",
+   "id": "s52",
    "headline": "Finnish authorities say Russian missile was heading towards arms depot before being shot down",
    "url": "https://www.ukrinform.net/rubric-ato/4198948-finnish-authorities-say-russian-missile-was-heading-towards-arms-depot-before-being-shot-down.html",
    "source": "Ukrinform",
@@ -1035,7 +1539,7 @@
    "first_seen": "2026-12-25T16:15:00Z",
    "desk": "politics",
    "score": 4.9,
-   "rank": 3.45,
+   "rank": 2.39,
    "lang": "en",
    "teaser": "The Commander of the Finnish Air Force, Major General Timo Herranen, stated that the Russian missile was shot down because it was heading towards an arms depot.",
    "urls": [
@@ -1054,39 +1558,7 @@
    ]
   },
   {
-   "id": "s67",
-   "headline": "Trump says Ukraine will receive new US Patriot missile shipment through NATO allies",
-   "url": "https://www.ukrinform.net/rubric-polytics/4198749-trump-says-ukraine-will-receive-new-us-patriot-missile-shipment-through-nato-allies.html",
-   "source": "Ukrinform",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-25T06:33:00Z",
-   "first_seen": "2026-12-25T06:33:00Z",
-   "desk": "politics",
-   "score": 7.4,
-   "rank": 3.42,
-   "lang": "en",
-   "teaser": "President Donald Trump has stated that Ukraine will receive a new batch of American Patriot missiles via NATO allies, saying that Kyiv is in ‘desperate’ need of air defence interceptors.",
-   "urls": [
-    "https://www.ukrinform.net/rubric-polytics/4198749-trump-says-ukraine-will-receive-new-us-patriot-missile-shipment-through-nato-allies.html"
-   ],
-   "tokens": [
-    "allie",
-    "missile",
-    "nato",
-    "patriot",
-    "receive",
-    "shipment",
-    "through",
-    "trump",
-    "ukraine",
-    "us"
-   ]
-  },
-  {
-   "id": "s89",
+   "id": "s71",
    "headline": "Can Nigeria Become an Oil Powerhouse and a Clean Energy Leader?",
    "url": "https://oilprice.com/Energy/Energy-General/Can-Nigeria-Become-an-Oil-Powerhouse-and-a-Clean-Energy-Leader.html",
    "source": "OilPrice.com",
@@ -1098,7 +1570,7 @@
    "first_seen": "2026-12-25T20:00:00Z",
    "desk": "markets",
    "score": 4.12,
-   "rank": 3.41,
+   "rank": 2.36,
    "lang": "en",
    "teaser": "Nigeria is steadily expanding its oil and gas production while also pursuing long-term ambitions to develop its renewable energy capacity to support a green transition. The government hopes to add value to drilling operations by developing the country’s refining capacity.…",
    "urls": [
@@ -1115,7 +1587,7 @@
    ]
   },
   {
-   "id": "s74",
+   "id": "s46",
    "headline": "Russian advance near Kozacha Lopan could increase threat of FPV drone strikes on Kharkiv",
    "url": "https://www.ukrinform.net/rubric-ato/4198846-russian-advance-near-kozacha-lopan-could-increase-threat-of-fpv-drone-strikes-on-kharkiv-military.html",
    "source": "Ukrinform",
@@ -1127,7 +1599,7 @@
    "first_seen": "2026-12-25T11:37:00Z",
    "desk": "politics",
    "score": 5.9,
-   "rank": 3.4,
+   "rank": 2.35,
    "lang": "en",
    "teaser": "The advance of Russian forces south of Ukraine’s state border could shorten the distance from which they can deploy FPV drones and increase the threat to Kharkiv.",
    "urls": [
@@ -1148,41 +1620,7 @@
    ]
   },
   {
-   "id": "s64",
-   "headline": "Oman tanker attack kills sailors, Hezbollah pauses protests and UAE sets rules for event coverage",
-   "url": "https://www.thenationalnews.com/podcasts/trending-middle-east/2026/12/25/oman-tanker-attack-kills-sailors-hezbollah-pauses-protests-and-uae-sets-rules-for-event-coverage/",
-   "source": "The National",
-   "sources": [
-    "The National"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-25T05:52:42Z",
-   "first_seen": "2026-12-25T05:52:42Z",
-   "desk": "politics",
-   "score": 7.4,
-   "rank": 3.33,
-   "lang": "en",
-   "teaser": "",
-   "urls": [
-    "https://www.thenationalnews.com/podcasts/trending-middle-east/2026/12/25/oman-tanker-attack-kills-sailors-hezbollah-pauses-protests-and-uae-sets-rules-for-event-coverage/"
-   ],
-   "tokens": [
-    "attack",
-    "coverage",
-    "event",
-    "hezbollah",
-    "kill",
-    "oman",
-    "pause",
-    "protest",
-    "rule",
-    "sailor",
-    "tanker",
-    "uae"
-   ]
-  },
-  {
-   "id": "s78",
+   "id": "s50",
    "headline": "Sudanese military says it pushed back major RSF offensive in eastern region",
    "url": "https://www.thenationalnews.com/news/mena/2026/12/25/sudanese-military-says-it-pushed-back-major-rsf-offensive-in-eastern-region/",
    "source": "The National",
@@ -1194,7 +1632,7 @@
    "first_seen": "2026-12-25T15:13:41Z",
    "desk": "politics",
    "score": 4.9,
-   "rank": 3.3,
+   "rank": 2.28,
    "lang": "en",
    "teaser": "",
    "urls": [
@@ -1212,38 +1650,7 @@
    ]
   },
   {
-   "id": "s13",
-   "headline": "Swiss Army knife regears for mushrooms and 3D printing after Trump tariff hit",
-   "url": "https://www.ft.com/content/28b534e2-cd13-4618-a6a2-113a9ec8f872?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "sources": [
-    "Financial Times"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-25T05:00:09Z",
-   "first_seen": "2026-12-25T05:00:09Z",
-   "desk": "politics",
-   "score": 7.46,
-   "rank": 3.23,
-   "lang": "en",
-   "teaser": "Manufacturer Victorinox is struggling with US import tariffs of almost 30% on its Swiss-made knives",
-   "urls": [
-    "https://www.ft.com/content/28b534e2-cd13-4618-a6a2-113a9ec8f872?syn-25a6b1a6=1"
-   ],
-   "tokens": [
-    "army",
-    "hit",
-    "knife",
-    "mushroom",
-    "printing",
-    "regear",
-    "swiss",
-    "tariff",
-    "trump"
-   ]
-  },
-  {
-   "id": "s40",
+   "id": "s29",
    "headline": "Iran: Victims without justice one year after protests",
    "url": "https://www.dw.com/en/iran-victims-without-justice-one-year-after-protests/a-80295560?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
@@ -1255,7 +1662,7 @@
    "first_seen": "2026-12-25T13:20:00Z",
    "desk": "politics",
    "score": 5.18,
-   "rank": 3.22,
+   "rank": 2.22,
    "lang": "en",
    "teaser": "A year ago, Iranians rose up against the regime in mass protests which escalated into nationwide unrest and triggered a brutal government response.",
    "urls": [
@@ -1271,36 +1678,7 @@
    ]
   },
   {
-   "id": "s62",
-   "headline": "Shooting down Russian targets over Ukraine would not constitute entry into war",
-   "url": "https://www.ukrinform.net/rubric-polytics/4198627-shooting-down-russian-targets-over-ukraine-would-not-constitute-entry-into-war-ukraines-ambassador-to-poland.html",
-   "source": "Ukrinform",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-25T03:32:00Z",
-   "first_seen": "2026-12-25T03:32:00Z",
-   "desk": "politics",
-   "score": 7.9,
-   "rank": 3.21,
-   "lang": "en",
-   "teaser": "Ukraine proposed back in 2024 that Poland consider shooting down Russian missiles and drones over Ukrainian territory. Such actions cannot be interpreted as Poland or NATO becoming involved in the war, as they would amount to defending against airborne threats to Polish citizens.",
-   "urls": [
-    "https://www.ukrinform.net/rubric-polytics/4198627-shooting-down-russian-targets-over-ukraine-would-not-constitute-entry-into-war-ukraines-ambassador-to-poland.html"
-   ],
-   "tokens": [
-    "constitute",
-    "entry",
-    "russia",
-    "shooting",
-    "target",
-    "ukraine",
-    "war"
-   ]
-  },
-  {
-   "id": "s72",
+   "id": "s44",
    "headline": "Russian attacks kill two and injure six residents of Donetsk region in 24 hours",
    "url": "https://www.ukrinform.net/rubric-ato/4198770-russian-attacks-kill-two-and-injure-six-residents-of-donetsk-region-in-24-hours.html",
    "source": "Ukrinform",
@@ -1312,7 +1690,7 @@
    "first_seen": "2026-12-25T08:59:00Z",
    "desk": "politics",
    "score": 5.9,
-   "rank": 3.03,
+   "rank": 2.1,
    "lang": "en",
    "teaser": "Over the past 24 hours, on 24 December, Russian invaders killed two residents of the Donetsk region and wounded six others.",
    "urls": [
@@ -1332,37 +1710,7 @@
    ]
   },
   {
-   "id": "s70",
-   "headline": "Oil settles flat for the week even as Iran escalates ship attacks",
-   "url": "https://www.thenationalnews.com/business/energy/2026/12/25/oil-settles-flat-for-the-week-even-as-iran-escalates-ship-attacks/",
-   "source": "The National",
-   "sources": [
-    "The National"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-25T08:25:30Z",
-   "first_seen": "2026-12-25T08:25:30Z",
-   "desk": "blacksea",
-   "score": 5.9,
-   "rank": 2.96,
-   "lang": "en",
-   "teaser": "",
-   "urls": [
-    "https://www.thenationalnews.com/business/energy/2026/12/25/oil-settles-flat-for-the-week-even-as-iran-escalates-ship-attacks/"
-   ],
-   "tokens": [
-    "attack",
-    "escalate",
-    "even",
-    "flat",
-    "iran",
-    "oil",
-    "settle",
-    "ship"
-   ]
-  },
-  {
-   "id": "s75",
+   "id": "s47",
    "headline": "Russian forces worn down, forced to concentrate on key frontline sectors",
    "url": "https://www.ukrinform.net/rubric-ato/4198865-russian-forces-worn-down-forced-to-concentrate-on-key-frontline-sectors-military.html",
    "source": "Ukrinform",
@@ -1374,7 +1722,7 @@
    "first_seen": "2026-12-25T12:30:00Z",
    "desk": "politics",
    "score": 4.9,
-   "rank": 2.93,
+   "rank": 2.03,
    "lang": "en",
    "teaser": "The intensity of Russia’s offensive has declined due to the exhaustion of its armed forces and the need to concentrate resources on priority sectors of the front.",
    "urls": [
@@ -1390,220 +1738,8 @@
     "sector",
     "worn"
    ]
-  },
-  {
-   "id": "s69",
-   "headline": "Russian drone attack on Kherson high-rise injures two overnight",
-   "url": "https://www.ukrinform.net/rubric-ato/4198764-russian-drone-attack-on-kherson-highrise-injures-two-overnight.html",
-   "source": "Ukrinform",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-25T07:58:00Z",
-   "first_seen": "2026-12-25T07:58:00Z",
-   "desk": "politics",
-   "score": 5.9,
-   "rank": 2.9,
-   "lang": "en",
-   "teaser": "In Kherson, on Christmas Eve, Russian forces attacked a multi-storey building with a drone; the strike caused a fire, leaving two people injured.",
-   "urls": [
-    "https://www.ukrinform.net/rubric-ato/4198764-russian-drone-attack-on-kherson-highrise-injures-two-overnight.html"
-   ],
-   "tokens": [
-    "attack",
-    "drone",
-    "high",
-    "injure",
-    "kherson",
-    "overnight",
-    "rise",
-    "russia",
-    "two"
-   ]
-  },
-  {
-   "id": "s23",
-   "headline": "Khartoum’s Christians look to church for hope after years of Sudan war",
-   "url": "https://www.aljazeera.com/news/2026/12/25/khartoums-christians-look-to-church-for-hope-after-years-of-sudan-war?traffic_source=rss",
-   "source": "Al Jazeera",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-25T05:28:55Z",
-   "first_seen": "2026-12-25T05:28:55Z",
-   "desk": "politics",
-   "score": 6.32,
-   "rank": 2.79,
-   "lang": "en",
-   "teaser": "Scattered congregations make it hard for Christians returning to Sudan's capital to worship together again.",
-   "urls": [
-    "https://www.aljazeera.com/news/2026/12/25/khartoums-christians-look-to-church-for-hope-after-years-of-sudan-war?traffic_source=rss"
-   ],
-   "tokens": [
-    "christian",
-    "church",
-    "hope",
-    "khartoum",
-    "look",
-    "sudan",
-    "war"
-   ]
-  },
-  {
-   "id": "s66",
-   "headline": "Russian forces carry out more than 3,300 strikes in Sumy region over three months, including 249 on Sumy city",
-   "url": "https://www.ukrinform.net/rubric-ato/4198748-russian-forces-carry-out-more-than-3300-strikes-in-sumy-region-over-three-months-including-249-on-sumy-city.html",
-   "source": "Ukrinform",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-25T06:06:00Z",
-   "first_seen": "2026-12-25T06:06:00Z",
-   "desk": "politics",
-   "score": 5.9,
-   "rank": 2.68,
-   "lang": "en",
-   "teaser": "In the last three months alone, Russian troops have carried out over 3,300 strikes on the Sumy region, 249 of which were on the city of Sumy.",
-   "urls": [
-    "https://www.ukrinform.net/rubric-ato/4198748-russian-forces-carry-out-more-than-3300-strikes-in-sumy-region-over-three-months-including-249-on-sumy-city.html"
-   ],
-   "tokens": [
-    "249",
-    "300",
-    "carry",
-    "city",
-    "force",
-    "including",
-    "region",
-    "russia",
-    "strike",
-    "sumy",
-    "three"
-   ]
-  },
-  {
-   "id": "s61",
-   "headline": "Moldova’s President launches fundraiser to support Ukrainians",
-   "url": "https://www.ukrinform.net/rubric-polytics/4198603-moldovas-president-launches-fundraiser-to-support-ukrainians.html",
-   "source": "Ukrinform",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-25T02:26:00Z",
-   "first_seen": "2026-12-25T02:26:00Z",
-   "desk": "politics",
-   "score": 6.9,
-   "rank": 2.67,
-   "lang": "en",
-   "teaser": "Moldovan President Maia Sandu has announced the launch of a fundraising campaign to support Ukrainians affected by Russian attacks on cities and energy infrastructure.",
-   "urls": [
-    "https://www.ukrinform.net/rubric-polytics/4198603-moldovas-president-launches-fundraiser-to-support-ukrainians.html"
-   ],
-   "tokens": [
-    "fundraiser",
-    "launche",
-    "moldova",
-    "president",
-    "support",
-    "ukraine"
-   ]
-  },
-  {
-   "id": "s65",
-   "headline": "Former commander criticises US 'hubris' over Iran war",
-   "url": "https://www.thenationalnews.com/news/mena/2026/12/25/former-commander-criticises-us-hubris-over-iran-war/",
-   "source": "The National",
-   "sources": [
-    "The National"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-25T06:00:01Z",
-   "first_seen": "2026-12-25T06:00:01Z",
-   "desk": "politics",
-   "score": 5.9,
-   "rank": 2.67,
-   "lang": "en",
-   "teaser": "",
-   "urls": [
-    "https://www.thenationalnews.com/news/mena/2026/12/25/former-commander-criticises-us-hubris-over-iran-war/"
-   ],
-   "tokens": [
-    "commander",
-    "criticise",
-    "former",
-    "hubri",
-    "iran",
-    "us",
-    "war"
-   ]
-  },
-  {
-   "id": "s24",
-   "headline": "Did Iran use smuggled Nvidia chips on its drones to target US bases?",
-   "url": "https://www.aljazeera.com/news/2026/12/25/did-iran-use-smuggled-nvidia-chips-on-its-drones-to-target-us-bases?traffic_source=rss",
-   "source": "Al Jazeera",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-25T06:47:54Z",
-   "first_seen": "2026-12-25T06:47:54Z",
-   "desk": "politics",
-   "score": 5.32,
-   "rank": 2.49,
-   "lang": "en",
-   "teaser": "Nvidia chips have found their way into Iran despite a US ban on semiconductor sales to Tehran, the NY Times reports.",
-   "urls": [
-    "https://www.aljazeera.com/news/2026/12/25/did-iran-use-smuggled-nvidia-chips-on-its-drones-to-target-us-bases?traffic_source=rss"
-   ],
-   "tokens": [
-    "base",
-    "chip",
-    "drone",
-    "iran",
-    "nvidia",
-    "smuggled",
-    "target",
-    "us",
-    "use"
-   ]
-  },
-  {
-   "id": "s63",
-   "headline": "Middle East latest: Iraq suffers more than $700 million in damage from tanker attacks",
-   "url": "https://www.thenationalnews.com/news/mena/2026/12/25/live-iran-war-tanker-strikes-iraq-damage-shipping/",
-   "source": "The National",
-   "sources": [
-    "The National"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-25T04:27:51Z",
-   "first_seen": "2026-12-25T04:27:51Z",
-   "desk": "blacksea",
-   "score": 5.9,
-   "rank": 2.49,
-   "lang": "en",
-   "teaser": "",
-   "urls": [
-    "https://www.thenationalnews.com/news/mena/2026/12/25/live-iran-war-tanker-strikes-iraq-damage-shipping/"
-   ],
-   "tokens": [
-    "700",
-    "attack",
-    "damage",
-    "east",
-    "iraq",
-    "middle",
-    "million",
-    "suffer",
-    "tanker"
-   ]
   }
  ],
- "feeds_ok": 43,
+ "feeds_ok": 42,
  "feeds_total": 46
 }

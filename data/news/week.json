@@ -146,9 +146,10 @@
    "days": [
     "2026-12-22",
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-26"
    ],
-   "weight": 19.3
+   "weight": 21.3
   },
   {
    "id": "s23",
@@ -335,30 +336,6 @@
   ],
   "blacksea": [
    {
-    "id": "s32",
-    "headline": "Two Indian crew missing after tankers struck off Oman coast",
-    "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
-    "source": "Al Jazeera",
-    "desk": "blacksea",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-25T05:52:42Z",
-    "sources": [
-     "Al Jazeera",
-     "DW",
-     "gCaptain",
-     "The National"
-    ],
-    "n_sources": 4,
-    "days": [
-     "2026-12-24",
-     "2026-12-25",
-     "2026-12-26"
-    ],
-    "weight": 16.3
-   },
-   {
     "id": "s15",
     "headline": "European Gas Fluctuates",
     "url": "https://www.bloomberg.com/news/videos/2026-12-23/european-gas-fluctuates-video",
@@ -381,6 +358,29 @@
    },
    {
     "id": "s32",
+    "headline": "Two Indian crew missing after tankers struck off Oman coast",
+    "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
+    "source": "Al Jazeera",
+    "desk": "blacksea",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-25T05:52:42Z",
+    "sources": [
+     "Al Jazeera",
+     "DW",
+     "gCaptain",
+     "The National"
+    ],
+    "n_sources": 4,
+    "days": [
+     "2026-12-24",
+     "2026-12-25"
+    ],
+    "weight": 14.3
+   },
+   {
+    "id": "s32",
     "headline": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
     "url": "https://www.france24.com/en/romanian-president-blames-russia-for-drone-attacks-on-3-ships-in-black-sea",
     "source": "France 24",
@@ -391,32 +391,35 @@
     "time": "2026-12-20T10:02:02Z",
     "sources": [
      "France 24",
-     "Ukrinform"
+     "Ukrinform",
+     "Al Jazeera"
     ],
-    "n_sources": 2,
+    "n_sources": 3,
     "days": [
      "2026-12-20"
     ],
     "weight": 13.58
    },
    {
-    "id": "s21",
-    "headline": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
-    "url": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss",
-    "source": "Al Jazeera",
+    "id": "s76",
+    "headline": "Houthi Strike Kills One Worker at Saudi Port of Jazan",
+    "url": "https://maritime-executive.com/article/houthi-strike-kills-one-worker-at-saudi-port-of-jazan",
+    "source": "The Maritime Executive",
     "desk": "blacksea",
     "ai_headline": null,
     "what": null,
     "why": null,
-    "time": "2026-12-20T16:46:28Z",
+    "time": "2026-12-21T21:43:00Z",
     "sources": [
-     "Al Jazeera"
+     "The National",
+     "The Maritime Executive"
     ],
-    "n_sources": 1,
+    "n_sources": 2,
     "days": [
-     "2026-12-20"
+     "2026-12-21",
+     "2026-12-22"
     ],
-    "weight": 13.32
+    "weight": 13.3
    }
   ],
   "politics": [
@@ -492,27 +495,28 @@
     "weight": 15.9
    },
    {
-    "id": "s68",
-    "headline": "Russia loses 1,167 troops and two air defence systems in war against Ukraine over 24 hours",
-    "url": "https://www.ukrinform.net/rubric-ato/4198752-russia-loses-1167-troops-and-two-air-defence-systems-in-war-against-ukraine-over-24-hours.html",
-    "source": "Ukrinform",
+    "id": "s41",
+    "headline": "Russia says ceasefire holding as both sides report thousands of violations",
+    "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss",
+    "source": "Al Jazeera",
     "desk": "politics",
     "ai_headline": null,
     "what": null,
     "why": null,
-    "time": "2026-12-25T06:58:00Z",
+    "time": "2026-12-25T13:23:27Z",
     "sources": [
-     "Ukrinform"
+     "Al Jazeera",
+     "France 24",
+     "DW",
+     "The Guardian"
     ],
-    "n_sources": 1,
+    "n_sources": 4,
     "days": [
-     "2026-12-20",
-     "2026-12-22",
-     "2026-12-23",
+     "2026-12-24",
      "2026-12-25",
      "2026-12-26"
     ],
-    "weight": 15.9
+    "weight": 15.68
    }
   ],
   "food": [
