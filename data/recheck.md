@@ -17,3 +17,4 @@
 - Route **Strait of Hormuz**: last verified 2026-12-14. Note: "Effectively closed to normal commercial traffic since 28 February 2026"
 - Route **Strait of Gibraltar**: last verified 2026-12-14. Note: "Open"
 - Route **Panama Canal**: last verified 2026-12-17. Note: "Open; the draft limit for the largest ships drops to 49 ft on 27 December as the lakes run low"
+- Ukraine's export figures are 8 days old (to 18 December 2026); look for a newer ministry update
