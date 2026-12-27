@@ -1,39 +1,75 @@
 {
  "date": "2026-12-27",
- "updated": "2026-12-27T15:30:10Z",
+ "updated": "2026-12-27T21:30:43Z",
  "lead": [],
  "top": [
   {
-   "headline": "Russia launches missile strikes on Ukraine as ceasefire ends",
+   "headline": "Ukraine strikes Russia with domestic ballistic missiles for first time",
    "what": "",
    "why": "",
-   "url": "https://www.ft.com/content/5ae852fa-4c64-4db0-a5c4-2fde23e9162e",
+   "url": "https://www.dw.com/en/ukraine-strikes-russia-with-domestic-ballistic-missiles-for-first-time/a-80301714?maca=en-rss-en-all-1573-rdf",
    "sources": [
-    "Financial Times",
-    "France 24",
-    "Ukrinform"
+    "DW",
+    "Ukrinform",
+    "Interfax-Ukraine"
    ],
    "n_sources": 3,
    "desk": "politics",
-   "time": "2026-12-27T11:44:00Z",
+   "time": "2026-12-27T17:38:00Z",
+   "countries": [
+    "UKR",
+    "RUS"
+   ]
+  },
+  {
+   "headline": "Russian attacks kill at least 13 across Ukraine",
+   "what": "",
+   "why": "",
+   "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss",
+   "sources": [
+    "Al Jazeera",
+    "France 24"
+   ],
+   "n_sources": 2,
+   "desk": "politics",
+   "time": "2026-12-27T21:11:34Z",
    "countries": [
     "RUS",
     "UKR"
    ]
   },
   {
-   "headline": "Hormuz attacks cause ‘catastrophic’ oil spills",
+   "headline": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
    "what": "",
    "why": "",
-   "url": "https://www.ft.com/content/ffeec70b-fe7a-4521-8ae0-766c4924646f",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
    "sources": [
-    "Financial Times",
-    "Al Jazeera"
+    "Al Jazeera",
+    "Hellenic Shipping News"
    ],
    "n_sources": 2,
    "desk": "blacksea",
-   "time": "2026-12-27T15:06:02Z",
-   "countries": []
+   "time": "2026-12-27T18:00:56Z",
+   "countries": [
+    "IRN"
+   ]
+  },
+  {
+   "headline": "Projectile strikes tanker off Saudi Arabia’s Al Jubail, UKMTO says",
+   "what": "",
+   "why": "",
+   "url": "https://www.hellenicshippingnews.com/projectile-strikes-tanker-off-saudi-arabias-al-jubail-ukmto-says/",
+   "sources": [
+    "The National",
+    "Hellenic Shipping News"
+   ],
+   "n_sources": 2,
+   "desk": "blacksea",
+   "time": "2026-12-27T18:00:58Z",
+   "countries": [
+    "SAU",
+    "GBR"
+   ]
   },
   {
    "headline": "Sissala farmers demand grains board after GH¢3m losses and price crash",
@@ -47,38 +83,6 @@
    "desk": "markets",
    "time": "2026-12-27T13:30:00Z",
    "countries": []
-  },
-  {
-   "headline": "Russia says it struck cargo vessel near Ukraine Odesa",
-   "what": "",
-   "why": "",
-   "url": "https://www.freemalaysiatoday.com/category/world/2026/12/27/russia-says-it-struck-cargo-vessel-near-ukraine-s-odesa",
-   "sources": [
-    "freemalaysiatoday.com"
-   ],
-   "n_sources": 1,
-   "desk": "blacksea",
-   "time": "2026-12-27T14:30:00Z",
-   "countries": [
-    "UKR",
-    "RUS"
-   ]
-  },
-  {
-   "headline": "Russian attack damages apartment building in Kyiv, leaving one dead, one injured",
-   "what": "",
-   "why": "",
-   "url": "https://www.ukrinform.net/rubric-ato/4199369-russian-attack-damages-apartment-building-in-kyiv-leaving-one-dead-one-injured.html",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-27T15:05:00Z",
-   "countries": [
-    "RUS",
-    "UKR"
-   ]
   }
  ],
  "desks": {
@@ -112,6 +116,52 @@
   ],
   "blacksea": [
    {
+    "headline": "Deadly Christmas Attacks on Shipping Push Gulf Maritime Crisis Past 250 Incidents",
+    "what": "",
+    "why": "",
+    "url": "https://gcaptain.com/deadly-christmas-attacks-on-shipping-push-gulf-maritime-crisis-past-250-incidents/",
+    "sources": [
+     "gCaptain"
+    ],
+    "n_sources": 1,
+    "desk": "blacksea",
+    "time": "2026-12-27T18:17:16Z",
+    "countries": [
+     "OMN"
+    ]
+   },
+   {
+    "headline": "Russia says it struck cargo vessel near Ukraine Odesa",
+    "what": "",
+    "why": "",
+    "url": "https://www.freemalaysiatoday.com/category/world/2026/12/27/russia-says-it-struck-cargo-vessel-near-ukraine-s-odesa",
+    "sources": [
+     "freemalaysiatoday.com"
+    ],
+    "n_sources": 1,
+    "desk": "blacksea",
+    "time": "2026-12-27T14:30:00Z",
+    "countries": [
+     "UKR",
+     "RUS"
+    ]
+   },
+   {
+    "headline": "Sailors killed and oil spills mount as Iran war engulfs Hormuz",
+    "what": "",
+    "why": "",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss",
+    "sources": [
+     "Al Jazeera"
+    ],
+    "n_sources": 1,
+    "desk": "blacksea",
+    "time": "2026-12-27T15:06:02Z",
+    "countries": [
+     "IRN"
+    ]
+   },
+   {
     "headline": "Russian drone strikes spark fires at warehouses and truck parking lot in Odesa region",
     "what": "",
     "why": "",
@@ -128,17 +178,18 @@
     ]
    },
    {
-    "headline": "Two people injured, civilian infrastructure damaged in Russian attacks on Cherkasy region",
+    "headline": "Russian attack on Mykolaiv kills pregnant woman, damages tram and homes",
     "what": "",
     "why": "",
-    "url": "https://www.ukrinform.net/rubric-ato/4199255-two-people-injured-civilian-infrastructure-damaged-in-russian-attacks-on-cherkasy-region.html",
+    "url": "https://www.ukrinform.net/rubric-ato/4199381-russian-attack-on-mykolaiv-kills-pregnant-woman-damages-tram-and-homes.html",
     "sources": [
      "Ukrinform"
     ],
     "n_sources": 1,
     "desk": "blacksea",
-    "time": "2026-12-27T08:20:00Z",
+    "time": "2026-12-27T16:01:00Z",
     "countries": [
+     "UKR",
      "RUS"
     ]
    },
@@ -156,120 +207,106 @@
     "countries": [
      "UKR"
     ]
-   },
-   {
-    "headline": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
-    "what": "",
-    "why": "",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
-    "sources": [
-     "Al Jazeera"
-    ],
-    "n_sources": 1,
-    "desk": "blacksea",
-    "time": "2026-12-26T16:55:29Z",
-    "countries": [
-     "IRN"
-    ]
    }
   ],
   "politics": [
    {
-    "headline": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+    "headline": "Kremlin’s war against Ukraine spills across borders",
     "what": "",
     "why": "",
-    "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+    "url": "https://www.ft.com/content/7ed8961c-0c36-46de-b256-9e3c67005e42?syn-25a6b1a6=1",
     "sources": [
-     "BBC",
-     "Al Jazeera",
-     "The National"
+     "Financial Times"
     ],
-    "n_sources": 3,
+    "n_sources": 1,
     "desk": "politics",
-    "time": "2026-12-27T12:01:12Z",
+    "time": "2026-12-27T17:03:44Z",
     "countries": [
-     "SAU",
-     "IRN"
+     "RUS",
+     "UKR",
+     "POL",
+     "MDA",
+     "FIN"
     ]
    },
    {
-    "headline": "Ukraine’s own ballistic missiles strike Russian military facility for first time",
+    "headline": "Injury toll in Russian attack on Kyiv rises to three, one person killed",
     "what": "",
     "why": "",
-    "url": "https://www.ukrinform.net/rubric-ato/4199355-ukraines-own-ballistic-missiles-strike-russian-military-facility-for-first-time-zelensky.html",
+    "url": "https://www.ukrinform.net/rubric-ato/4199391-injury-toll-in-russian-attack-on-kyiv-rises-to-three-one-person-killed.html",
     "sources": [
      "Ukrinform"
     ],
     "n_sources": 1,
     "desk": "politics",
-    "time": "2026-12-27T13:45:00Z",
+    "time": "2026-12-27T16:40:00Z",
+    "countries": [
+     "RUS",
+     "UKR"
+    ]
+   },
+   {
+    "headline": "Fire extinguished in Kyiv high-rise after Russian drone strike",
+    "what": "",
+    "why": "",
+    "url": "https://www.ukrinform.net/rubric-ato/4199424-fire-extinguished-in-kyiv-highrise-after-russian-drone-strike.html",
+    "sources": [
+     "Ukrinform"
+    ],
+    "n_sources": 1,
+    "desk": "politics",
+    "time": "2026-12-27T19:22:00Z",
     "countries": [
      "UKR",
      "RUS"
     ]
    },
    {
-    "headline": "Russian drones damage apartment building in Kyiv region’s Brovary district",
+    "headline": "US popularity among Japanese falls to record low amid Iran war",
     "what": "",
     "why": "",
-    "url": "https://www.ukrinform.net/rubric-ato/4199299-russian-drones-damage-apartment-building-in-kyiv-regions-brovary-district.html",
+    "url": "https://asia.nikkei.com/politics/international-relations/us-popularity-among-japanese-falls-to-record-low-amid-iran-war",
+    "sources": [
+     "Nikkei Asia"
+    ],
+    "n_sources": 1,
+    "desk": "politics",
+    "time": "2026-12-27T21:30:43Z",
+    "countries": [
+     "USA",
+     "JPN",
+     "IRN"
+    ]
+   },
+   {
+    "headline": "Russian drone attack on Kyiv kills one, injures four, including 13-year-old child",
+    "what": "",
+    "why": "",
+    "url": "https://www.ukrinform.net/rubric-ato/4199410-russian-drone-attack-on-kyiv-kills-one-injures-four-including-13yearold-child.html",
     "sources": [
      "Ukrinform"
     ],
     "n_sources": 1,
     "desk": "politics",
-    "time": "2026-12-27T10:25:00Z",
+    "time": "2026-12-27T17:50:00Z",
     "countries": [
      "RUS",
      "UKR"
     ]
    },
    {
-    "headline": "Russian attacks leave consumers without power in Kyiv and five regions",
+    "headline": "12 Defining Market Trades of 2026: Iran War Bets, AI Riches, Polymarket Profit",
     "what": "",
     "why": "",
-    "url": "https://www.ukrinform.net/rubric-economy/4199273-russian-attacks-leave-consumers-without-power-in-kyiv-and-five-regions.html",
+    "url": "https://www.bloomberg.com/news/features/2026-12-27/12-defining-market-trades-of-2026-iran-war-bets-ai-riches-polymarket-profit",
     "sources": [
-     "Ukrinform"
+     "Bloomberg"
     ],
     "n_sources": 1,
     "desk": "politics",
-    "time": "2026-12-27T09:11:00Z",
+    "time": "2026-12-27T21:00:27Z",
     "countries": [
-     "RUS",
-     "UKR"
-    ]
-   },
-   {
-    "headline": "Air defenses down 192 drones in Russian overnight attack on Ukraine",
-    "what": "",
-    "why": "",
-    "url": "https://www.ukrinform.net/rubric-ato/4199235-air-defenses-down-192-drones-in-russian-overnight-attack-on-ukraine.html",
-    "sources": [
-     "Ukrinform"
-    ],
-    "n_sources": 1,
-    "desk": "politics",
-    "time": "2026-12-27T06:55:00Z",
-    "countries": [
-     "RUS",
-     "UKR"
-    ]
-   },
-   {
-    "headline": "Russia’s war casualty toll in Ukraine up by 2,110 over past day",
-    "what": "",
-    "why": "",
-    "url": "https://www.ukrinform.net/rubric-ato/4199231-russias-war-casualty-toll-in-ukraine-up-by-2110-over-past-day.html",
-    "sources": [
-     "Ukrinform"
-    ],
-    "n_sources": 1,
-    "desk": "politics",
-    "time": "2026-12-27T06:10:00Z",
-    "countries": [
-     "RUS",
-     "UKR"
+     "IRN"
     ]
    }
   ],
@@ -302,6 +339,21 @@
     "desk": "food",
     "time": "2026-12-27T07:00:00Z",
     "countries": []
+   },
+   {
+    "headline": "‘My baby cries day and night’: Mothers go hungry as famine threatens South Sudan",
+    "what": "",
+    "why": "",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1169072",
+    "sources": [
+     "UN News"
+    ],
+    "n_sources": 1,
+    "desk": "food",
+    "time": "2026-12-27T12:00:00Z",
+    "countries": [
+     "SSD"
+    ]
    }
   ]
  },
@@ -372,14 +424,15 @@
    ]
   },
   {
-   "headline": "Iran says two more tankers hit Hormuz mines; Houthis threaten Saudi Red Sea ports",
-   "url": "https://www.hellenicshippingnews.com/iran-says-two-more-tankers-hit-hormuz-mines-houthis-threaten-saudi-red-sea-ports/",
+   "headline": "Russia’s Crimea crisis: How is Ukraine striking the Kerch Bridge again?",
+   "url": "https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again?traffic_source=rss",
    "desk": "blacksea",
-   "days": 4,
+   "days": 1,
    "sources": [
-    "Hellenic Shipping News",
-    "OilPrice.com",
-    "Al Jazeera"
+    "Al Jazeera",
+    "France 24",
+    "Sky News",
+    "OilPrice.com"
    ]
   },
   {
@@ -423,36 +476,155 @@
  ],
  "stories": [
   {
-   "headline": "Russia launches missile strikes on Ukraine as ceasefire ends",
+   "headline": "Ukraine strikes Russia with domestic ballistic missiles for first time",
    "what": "",
    "why": "",
-   "url": "https://www.ft.com/content/5ae852fa-4c64-4db0-a5c4-2fde23e9162e",
+   "url": "https://www.dw.com/en/ukraine-strikes-russia-with-domestic-ballistic-missiles-for-first-time/a-80301714?maca=en-rss-en-all-1573-rdf",
    "sources": [
-    "Financial Times",
-    "France 24",
-    "Ukrinform"
+    "DW",
+    "Ukrinform",
+    "Interfax-Ukraine"
    ],
    "n_sources": 3,
    "desk": "politics",
-   "time": "2026-12-27T11:44:00Z",
+   "time": "2026-12-27T17:38:00Z",
+   "countries": [
+    "UKR",
+    "RUS"
+   ]
+  },
+  {
+   "headline": "Russian attacks kill at least 13 across Ukraine",
+   "what": "",
+   "why": "",
+   "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss",
+   "sources": [
+    "Al Jazeera",
+    "France 24"
+   ],
+   "n_sources": 2,
+   "desk": "politics",
+   "time": "2026-12-27T21:11:34Z",
    "countries": [
     "RUS",
     "UKR"
    ]
   },
   {
-   "headline": "Hormuz attacks cause ‘catastrophic’ oil spills",
+   "headline": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
    "what": "",
    "why": "",
-   "url": "https://www.ft.com/content/ffeec70b-fe7a-4521-8ae0-766c4924646f",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
    "sources": [
-    "Financial Times",
-    "Al Jazeera"
+    "Al Jazeera",
+    "Hellenic Shipping News"
    ],
    "n_sources": 2,
    "desk": "blacksea",
-   "time": "2026-12-27T15:06:02Z",
-   "countries": []
+   "time": "2026-12-27T18:00:56Z",
+   "countries": [
+    "IRN"
+   ]
+  },
+  {
+   "headline": "Kremlin’s war against Ukraine spills across borders",
+   "what": "",
+   "why": "",
+   "url": "https://www.ft.com/content/7ed8961c-0c36-46de-b256-9e3c67005e42?syn-25a6b1a6=1",
+   "sources": [
+    "Financial Times"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-27T17:03:44Z",
+   "countries": [
+    "RUS",
+    "UKR",
+    "POL",
+    "MDA",
+    "FIN"
+   ]
+  },
+  {
+   "headline": "Injury toll in Russian attack on Kyiv rises to three, one person killed",
+   "what": "",
+   "why": "",
+   "url": "https://www.ukrinform.net/rubric-ato/4199391-injury-toll-in-russian-attack-on-kyiv-rises-to-three-one-person-killed.html",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-27T16:40:00Z",
+   "countries": [
+    "RUS",
+    "UKR"
+   ]
+  },
+  {
+   "headline": "Fire extinguished in Kyiv high-rise after Russian drone strike",
+   "what": "",
+   "why": "",
+   "url": "https://www.ukrinform.net/rubric-ato/4199424-fire-extinguished-in-kyiv-highrise-after-russian-drone-strike.html",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-27T19:22:00Z",
+   "countries": [
+    "UKR",
+    "RUS"
+   ]
+  },
+  {
+   "headline": "Projectile strikes tanker off Saudi Arabia’s Al Jubail, UKMTO says",
+   "what": "",
+   "why": "",
+   "url": "https://www.hellenicshippingnews.com/projectile-strikes-tanker-off-saudi-arabias-al-jubail-ukmto-says/",
+   "sources": [
+    "The National",
+    "Hellenic Shipping News"
+   ],
+   "n_sources": 2,
+   "desk": "blacksea",
+   "time": "2026-12-27T18:00:58Z",
+   "countries": [
+    "SAU",
+    "GBR"
+   ]
+  },
+  {
+   "headline": "US popularity among Japanese falls to record low amid Iran war",
+   "what": "",
+   "why": "",
+   "url": "https://asia.nikkei.com/politics/international-relations/us-popularity-among-japanese-falls-to-record-low-amid-iran-war",
+   "sources": [
+    "Nikkei Asia"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-27T21:30:43Z",
+   "countries": [
+    "USA",
+    "JPN",
+    "IRN"
+   ]
+  },
+  {
+   "headline": "Deadly Christmas Attacks on Shipping Push Gulf Maritime Crisis Past 250 Incidents",
+   "what": "",
+   "why": "",
+   "url": "https://gcaptain.com/deadly-christmas-attacks-on-shipping-push-gulf-maritime-crisis-past-250-incidents/",
+   "sources": [
+    "gCaptain"
+   ],
+   "n_sources": 1,
+   "desk": "blacksea",
+   "time": "2026-12-27T18:17:16Z",
+   "countries": [
+    "OMN"
+   ]
   },
   {
    "headline": "Sissala farmers demand grains board after GH¢3m losses and price crash",
@@ -466,6 +638,37 @@
    "desk": "markets",
    "time": "2026-12-27T13:30:00Z",
    "countries": []
+  },
+  {
+   "headline": "Russian drone attack on Kyiv kills one, injures four, including 13-year-old child",
+   "what": "",
+   "why": "",
+   "url": "https://www.ukrinform.net/rubric-ato/4199410-russian-drone-attack-on-kyiv-kills-one-injures-four-including-13yearold-child.html",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-27T17:50:00Z",
+   "countries": [
+    "RUS",
+    "UKR"
+   ]
+  },
+  {
+   "headline": "12 Defining Market Trades of 2026: Iran War Bets, AI Riches, Polymarket Profit",
+   "what": "",
+   "why": "",
+   "url": "https://www.bloomberg.com/news/features/2026-12-27/12-defining-market-trades-of-2026-iran-war-bets-ai-riches-polymarket-profit",
+   "sources": [
+    "Bloomberg"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-27T21:00:27Z",
+   "countries": [
+    "IRN"
+   ]
   },
   {
    "headline": "Russia says it struck cargo vessel near Ukraine Odesa",
@@ -484,6 +687,38 @@
    ]
   },
   {
+   "headline": "Ukraine’s air defenses neutralize 127 of 161 Russian drones over Ukraine",
+   "what": "",
+   "why": "",
+   "url": "https://www.ukrinform.net/rubric-ato/4199423-ukraines-air-defenses-neutralize-127-of-161-russian-drones-over-ukraine.html",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-27T19:04:00Z",
+   "countries": [
+    "UKR",
+    "RUS"
+   ]
+  },
+  {
+   "headline": "Recovery from Russian strikes most challenging in Kyiv, Zaporizhzhia and Dnipropetrovsk region",
+   "what": "",
+   "why": "",
+   "url": "https://www.ukrinform.net/rubric-ato/4199376-recovery-from-russian-strikes-most-challenging-in-kyiv-zaporizhzhia-and-dnipropetrovsk-region-zelensky.html",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-27T15:25:00Z",
+   "countries": [
+    "RUS",
+    "UKR"
+   ]
+  },
+  {
    "headline": "Russian attack damages apartment building in Kyiv, leaving one dead, one injured",
    "what": "",
    "why": "",
@@ -497,6 +732,37 @@
    "countries": [
     "RUS",
     "UKR"
+   ]
+  },
+  {
+   "headline": "Russian attack on Zaporizhzhia injures thee, damages buildings and six cars",
+   "what": "",
+   "why": "",
+   "url": "https://www.ukrinform.net/rubric-ato/4199408-russian-attack-on-zaporizhzhia-injures-two-damages-buildings-and-six-cars.html",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-27T17:34:00Z",
+   "countries": [
+    "RUS"
+   ]
+  },
+  {
+   "headline": "Sudan declares Ethiopia an aggressor state over alleged attacks",
+   "what": "",
+   "why": "",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-attacks?traffic_source=rss",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-27T19:27:35Z",
+   "countries": [
+    "SDN",
+    "ETH"
    ]
   },
   {
@@ -518,18 +784,63 @@
    ]
   },
   {
-   "headline": "Ukraine’s own ballistic missiles strike Russian military facility for first time",
+   "headline": "Sailors killed and oil spills mount as Iran war engulfs Hormuz",
    "what": "",
    "why": "",
-   "url": "https://www.ukrinform.net/rubric-ato/4199355-ukraines-own-ballistic-missiles-strike-russian-military-facility-for-first-time-zelensky.html",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "desk": "blacksea",
+   "time": "2026-12-27T15:06:02Z",
+   "countries": [
+    "IRN"
+   ]
+  },
+  {
+   "headline": "Russian drone attack kills one, injures another in Kovel; several trucks set ablaze",
+   "what": "",
+   "why": "",
+   "url": "https://www.ukrinform.net/rubric-ato/4199434-russian-drone-attack-kills-one-injures-another-in-kovel-several-trucks-set-ablaze.html",
    "sources": [
     "Ukrinform"
    ],
    "n_sources": 1,
    "desk": "politics",
-   "time": "2026-12-27T13:45:00Z",
+   "time": "2026-12-27T20:36:00Z",
    "countries": [
-    "UKR",
+    "RUS"
+   ]
+  },
+  {
+   "headline": "Saudi Forces Hit Four More Tankers at Ras Isa",
+   "what": "",
+   "why": "",
+   "url": "https://maritime-executive.com/article/saudi-forces-hit-four-more-tankers-at-ras-isa",
+   "sources": [
+    "The Maritime Executive"
+   ],
+   "n_sources": 1,
+   "desk": "blacksea",
+   "time": "2026-12-27T20:35:00Z",
+   "countries": [
+    "SAU",
+    "YEM"
+   ]
+  },
+  {
+   "headline": "Russian drone attack on Kremenchuk kills one, injures 29",
+   "what": "",
+   "why": "",
+   "url": "https://www.ukrinform.net/rubric-ato/4199416-russian-drone-attack-on-kremenchuk-kills-one-injures-29.html",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-27T18:19:00Z",
+   "countries": [
     "RUS"
    ]
   },
@@ -544,6 +855,37 @@
    "n_sources": 1,
    "desk": "blacksea",
    "time": "2026-12-27T10:07:00Z",
+   "countries": [
+    "UKR",
+    "RUS"
+   ]
+  },
+  {
+   "headline": "Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz",
+   "what": "",
+   "why": "",
+   "url": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-27T20:37:26Z",
+   "countries": [
+    "YEM"
+   ]
+  },
+  {
+   "headline": "Russian attack on Mykolaiv kills pregnant woman, damages tram and homes",
+   "what": "",
+   "why": "",
+   "url": "https://www.ukrinform.net/rubric-ato/4199381-russian-attack-on-mykolaiv-kills-pregnant-woman-damages-tram-and-homes.html",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "desk": "blacksea",
+   "time": "2026-12-27T16:01:00Z",
    "countries": [
     "UKR",
     "RUS"
@@ -566,16 +908,31 @@
    ]
   },
   {
-   "headline": "Two people injured, civilian infrastructure damaged in Russian attacks on Cherkasy region",
+   "headline": "Search and rescue operation completed at site of Russian airstrike on Kramatorsk, two killed",
    "what": "",
    "why": "",
-   "url": "https://www.ukrinform.net/rubric-ato/4199255-two-people-injured-civilian-infrastructure-damaged-in-russian-attacks-on-cherkasy-region.html",
+   "url": "https://www.ukrinform.net/rubric-ato/4199388-search-and-rescue-operation-completed-at-site-of-russian-airstrike-on-kramatorsk-two-killed.html",
    "sources": [
     "Ukrinform"
    ],
    "n_sources": 1,
-   "desk": "blacksea",
-   "time": "2026-12-27T08:20:00Z",
+   "desk": "politics",
+   "time": "2026-12-27T16:20:00Z",
+   "countries": [
+    "RUS"
+   ]
+  },
+  {
+   "headline": "Russian shelling leaves Kherson and part of district without power",
+   "what": "",
+   "why": "",
+   "url": "https://www.ukrinform.net/rubric-ato/4199432-russian-shelling-leaves-kherson-and-part-of-district-without-power.html",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-27T20:18:41Z",
    "countries": [
     "RUS"
    ]
@@ -597,18 +954,19 @@
    ]
   },
   {
-   "headline": "Injury toll from Russian strike on Kremenchuk rises to 26, one killed",
+   "headline": "Russia launches 87 missiles, more than 1,750 drones and nearly 1,000 guided bombs at Ukraine in a week",
    "what": "",
    "why": "",
-   "url": "https://www.ukrinform.net/rubric-ato/4199365-injury-toll-from-russian-strike-on-kremenchuk-rises-to-26-one-killed.html",
+   "url": "https://www.ukrinform.net/rubric-ato/4199316-russia-launches-87-missiles-more-than-1750-drones-and-nearly-1000-guided-bombs-at-ukraine-in-a-week-zelensky.html",
    "sources": [
     "Ukrinform"
    ],
    "n_sources": 1,
    "desk": "politics",
-   "time": "2026-12-27T14:45:00Z",
+   "time": "2026-12-27T11:44:00Z",
    "countries": [
-    "RUS"
+    "RUS",
+    "UKR"
    ]
   },
   {
@@ -721,6 +1079,21 @@
    ]
   },
   {
+   "headline": "‘My baby cries day and night’: Mothers go hungry as famine threatens South Sudan",
+   "what": "",
+   "why": "",
+   "url": "https://news.un.org/feed/view/en/story/2026/12/1169072",
+   "sources": [
+    "UN News"
+   ],
+   "n_sources": 1,
+   "desk": "food",
+   "time": "2026-12-27T12:00:00Z",
+   "countries": [
+    "SSD"
+   ]
+  },
+  {
    "headline": "Houthi Attack Kills Two People, Injures Dozens in Riyadh",
    "what": "",
    "why": "",
@@ -779,6 +1152,34 @@
    ]
   },
   {
+   "headline": "Deep rooted devotion : North Philly community - first venue Sunflower Hill belongs to the neighborhood",
+   "what": "",
+   "why": "",
+   "url": "http://philadelphiaweekly.com/phillys-finest/deep-rooted-devotion-north-philly-community-first-venue-sunflower-hill-belongs-to-the-neighborhood-2/",
+   "sources": [
+    "philadelphiaweekly.com"
+   ],
+   "n_sources": 1,
+   "desk": "markets",
+   "time": "2026-12-27T17:45:00Z",
+   "countries": []
+  },
+  {
+   "headline": "Two people injured, civilian infrastructure damaged in Russian attacks on Cherkasy region",
+   "what": "",
+   "why": "",
+   "url": "https://www.ukrinform.net/rubric-ato/4199255-two-people-injured-civilian-infrastructure-damaged-in-russian-attacks-on-cherkasy-region.html",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-27T08:20:00Z",
+   "countries": [
+    "RUS"
+   ]
+  },
+  {
    "headline": "Russian LNG Rushes to Make It to EU Before Looming Import Ban",
    "what": "",
    "why": "",
@@ -823,6 +1224,32 @@
    "countries": [
     "UKR"
    ]
+  },
+  {
+   "headline": "Hormuz attacks cause ‘catastrophic’ oil spills",
+   "what": "",
+   "why": "",
+   "url": "https://www.ft.com/content/ffeec70b-fe7a-4521-8ae0-766c4924646f",
+   "sources": [
+    "Financial Times"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-27T05:00:11Z",
+   "countries": []
+  },
+  {
+   "headline": "Govt trims wheat auction quota for processors amid tepid demand , opens sales to traders via rakes",
+   "what": "",
+   "why": "",
+   "url": "https://www.thehindubusinessline.com/economy/agri-business/govt-trims-wheat-auction-quota-for-processors-amid-tepid-demand-opens-sales-to-traders-via-rakes/article71861848.ece",
+   "sources": [
+    "thehindubusinessline.com"
+   ],
+   "n_sources": 1,
+   "desk": "markets",
+   "time": "2026-12-27T16:00:00Z",
+   "countries": []
   },
   {
    "headline": "Russian drone hits five-story apartment block in Kremenchuk",
@@ -889,21 +1316,6 @@
    ]
   },
   {
-   "headline": "Middle East latest: Tanker struck by unknown projectile off Saudi Arabia",
-   "what": "",
-   "why": "",
-   "url": "https://www.thenationalnews.com/news/mena/2026/12/27/live-iran-war-tanker-strikes-saudi-arabia/",
-   "sources": [
-    "The National"
-   ],
-   "n_sources": 1,
-   "desk": "blacksea",
-   "time": "2026-12-27T08:02:17Z",
-   "countries": [
-    "SAU"
-   ]
-  },
-  {
    "headline": "Defense plant in Russia’s Bryansk region hit by missiles of various types",
    "what": "",
    "why": "",
@@ -935,38 +1347,6 @@
    ]
   },
   {
-   "headline": "Ukraine: Zelenskyy warns of large Russian strikes before New Year",
-   "what": "",
-   "why": "",
-   "url": "https://www.dw.com/en/ukraine-zelenskyy-warns-of-large-russian-strikes-before-new-year/live-80297150?maca=en-rss-en-all-1573-rdf",
-   "sources": [
-    "DW"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-26T17:10:00Z",
-   "countries": [
-    "UKR",
-    "RUS"
-   ]
-  },
-  {
-   "headline": "Three trucks catch fire, house damaged in Russian attack on Kyiv region",
-   "what": "",
-   "why": "",
-   "url": "https://www.ukrinform.net/rubric-ato/4199202-three-trucks-catch-fire-house-damaged-in-russian-attack-on-kyiv-region.html",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-26T19:23:00Z",
-   "countries": [
-    "RUS",
-    "UKR"
-   ]
-  },
-  {
    "headline": "Govt plans wheat imports amid protest",
    "what": "",
    "why": "",
@@ -978,85 +1358,6 @@
    "desk": "markets",
    "time": "2026-12-27T07:00:00Z",
    "countries": []
-  },
-  {
-   "headline": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
-   "what": "",
-   "why": "",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "desk": "blacksea",
-   "time": "2026-12-26T16:55:29Z",
-   "countries": [
-    "IRN"
-   ]
-  },
-  {
-   "headline": "Ukraine: One killed, 13 wounded in Kyiv as Christmas ceasefire ends",
-   "what": "",
-   "why": "",
-   "url": "https://www.france24.com/en/ukraine-one-killed-13-wounded-in-kyiv-as-christmas-ceasefire-ends",
-   "sources": [
-    "France 24"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-26T16:58:49Z",
-   "countries": [
-    "UKR",
-    "RUS"
-   ]
-  },
-  {
-   "headline": "Zelensky: Putin’s strikes around Christmas send message of disrespect to Ukraine’s partners",
-   "what": "",
-   "why": "",
-   "url": "https://www.ukrinform.net/rubric-polytics/4199166-zelensky-putins-strikes-around-christmas-send-message-of-disrespect-to-ukraines-partners.html",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-26T16:21:00Z",
-   "countries": [
-    "UKR",
-    "RUS",
-    "USA"
-   ]
-  },
-  {
-   "headline": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
-   "what": "",
-   "why": "",
-   "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-26T18:44:12Z",
-   "countries": [
-    "UKR",
-    "RUS"
-   ]
-  },
-  {
-   "headline": "Russian attack triggers large-scale power outage in Dnipropetrovsk region",
-   "what": "",
-   "why": "",
-   "url": "https://www.ukrinform.net/rubric-ato/4199195-russian-attack-triggers-largescale-power-outage-in-dnipropetrovsk-region.html",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-26T18:36:00Z",
-   "countries": [
-    "RUS"
-   ]
   },
   {
    "headline": "Germany calls for stronger NATO eastern flank after Russian missile incident in Finland",
@@ -1077,53 +1378,6 @@
    ]
   },
   {
-   "headline": "Air defenses neutralize 146 Russian Shahed drones over Ukraine during the day",
-   "what": "",
-   "why": "",
-   "url": "https://www.ukrinform.net/rubric-ato/4199180-air-defenses-neutralize-146-russian-shahed-drones-over-ukraine-during-the-day.html",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-26T17:23:00Z",
-   "countries": [
-    "RUS",
-    "UKR"
-   ]
-  },
-  {
-   "headline": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
-   "what": "",
-   "why": "",
-   "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
-   "sources": [
-    "The Guardian"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-26T16:23:08Z",
-   "countries": [
-    "YEM",
-    "IRN"
-   ]
-  },
-  {
-   "headline": "Russian air attack damages store and power lines, injures one in Rivne region",
-   "what": "",
-   "why": "",
-   "url": "https://www.ukrinform.net/rubric-ato/4199188-russian-air-attack-damages-store-and-power-lines-injures-one-in-rivne-region.html",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-26T18:09:00Z",
-   "countries": [
-    "RUS"
-   ]
-  },
-  {
    "headline": "OCP Raises Its Share of World Phosphate Fertilizer Exports to 32 %",
    "what": "",
    "why": "",
@@ -1137,22 +1391,6 @@
    "countries": []
   },
   {
-   "headline": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-   "what": "",
-   "why": "",
-   "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-   "sources": [
-    "BBC"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-26T16:48:08Z",
-   "countries": [
-    "FIN",
-    "RUS"
-   ]
-  },
-  {
    "headline": "In Trinidad , One of the Best Street Food Dinners Starts With Corn Soup at Queen Park Savannah",
    "what": "",
    "why": "",
@@ -1164,22 +1402,6 @@
    "desk": "markets",
    "time": "2026-12-27T02:00:00Z",
    "countries": []
-  },
-  {
-   "headline": "Poland says Russian drone violated its airspace",
-   "what": "",
-   "why": "",
-   "url": "https://www.ukrinform.net/rubric-ato/4199210-poland-says-russian-drone-violated-its-airspace.html",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-26T20:32:00Z",
-   "countries": [
-    "POL",
-    "RUS"
-   ]
   },
   {
    "headline": "Inside The U.S. Oil Play Unlocking Iraq’s 12 Million Bpd Megafield Reset",
@@ -1208,19 +1430,6 @@
    "n_sources": 1,
    "desk": "markets",
    "time": "2026-12-26T23:30:00Z",
-   "countries": []
-  },
-  {
-   "headline": "7 Commodities That Could Choke the Clean Energy Boom",
-   "what": "",
-   "why": "",
-   "url": "https://oilprice.com/Metals/Commodities/7-Commodities-That-Could-Choke-the-Clean-Energy-Boom.html",
-   "sources": [
-    "OilPrice.com"
-   ],
-   "n_sources": 1,
-   "desk": "markets",
-   "time": "2026-12-26T16:00:00Z",
    "countries": []
   }
  ],

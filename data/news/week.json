@@ -154,28 +154,26 @@
    "weight": 21.3
   },
   {
-   "id": "s66",
-   "headline": "Iran says two more tankers hit Hormuz mines; Houthis threaten Saudi Red Sea ports",
-   "url": "https://www.hellenicshippingnews.com/iran-says-two-more-tankers-hit-hormuz-mines-houthis-threaten-saudi-red-sea-ports/",
-   "source": "Hellenic Shipping News",
+   "id": "s23",
+   "headline": "Russia’s Crimea crisis: How is Ukraine striking the Kerch Bridge again?",
+   "url": "https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again?traffic_source=rss",
+   "source": "Al Jazeera",
    "desk": "blacksea",
    "ai_headline": null,
    "what": null,
    "why": null,
-   "time": "2026-12-21T12:06:26Z",
+   "time": "2026-12-21T15:00:00Z",
    "sources": [
-    "Hellenic Shipping News",
-    "OilPrice.com",
-    "Al Jazeera"
+    "Al Jazeera",
+    "France 24",
+    "Sky News",
+    "OilPrice.com"
    ],
-   "n_sources": 3,
+   "n_sources": 4,
    "days": [
-    "2026-12-21",
-    "2026-12-22",
-    "2026-12-26",
-    "2026-12-27"
+    "2026-12-21"
    ],
-   "weight": 17.02
+   "weight": 16.66
   },
   {
    "id": "s100",
@@ -218,7 +216,7 @@
    "weight": 10.4
   },
   {
-   "id": "s85",
+   "id": "s86",
    "headline": "Sissala farmers demand grains board after GH¢3m losses and price crash",
    "url": "https://www.ghanamma.com/2026/12/27/sissala-farmers-demand-grains-board-after-gh%C2%A23m-losses-and-price-crash/",
    "source": "ghanamma.com",
@@ -338,28 +336,6 @@
   ],
   "blacksea": [
    {
-    "id": "s23",
-    "headline": "Russia’s Crimea crisis: How is Ukraine striking the Kerch Bridge again?",
-    "url": "https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again?traffic_source=rss",
-    "source": "Al Jazeera",
-    "desk": "blacksea",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-21T15:00:00Z",
-    "sources": [
-     "Al Jazeera",
-     "France 24",
-     "Sky News",
-     "OilPrice.com"
-    ],
-    "n_sources": 4,
-    "days": [
-     "2026-12-21"
-    ],
-    "weight": 16.66
-   },
-   {
     "id": "s76",
     "headline": "Houthi Strike Kills One Worker at Saudi Port of Jazan",
     "url": "https://maritime-executive.com/article/houthi-strike-kills-one-worker-at-saudi-port-of-jazan",
@@ -402,6 +378,29 @@
      "2026-12-23"
     ],
     "weight": 15.12
+   },
+   {
+    "id": "s66",
+    "headline": "Iran says two more tankers hit Hormuz mines; Houthis threaten Saudi Red Sea ports",
+    "url": "https://www.hellenicshippingnews.com/iran-says-two-more-tankers-hit-hormuz-mines-houthis-threaten-saudi-red-sea-ports/",
+    "source": "Hellenic Shipping News",
+    "desk": "blacksea",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-21T12:06:26Z",
+    "sources": [
+     "Hellenic Shipping News",
+     "OilPrice.com",
+     "Al Jazeera"
+    ],
+    "n_sources": 3,
+    "days": [
+     "2026-12-21",
+     "2026-12-22",
+     "2026-12-26"
+    ],
+    "weight": 15.02
    },
    {
     "id": "s32",
@@ -454,6 +453,31 @@
     "weight": 17.86
    },
    {
+    "id": "s121",
+    "headline": "Russian drone attacks on Dnipro and surrounding region kill one and injure several, including child",
+    "url": "https://www.ukrinform.net/rubric-ato/4198301-russian-drone-attacks-on-dnipro-and-surrounding-region-kill-one-and-injure-several-including-a-child.html",
+    "source": "Ukrinform",
+    "desk": "politics",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-23T15:34:00Z",
+    "sources": [
+     "Ukrinform",
+     "Interfax-Ukraine",
+     "Investing.com"
+    ],
+    "n_sources": 3,
+    "days": [
+     "2026-12-22",
+     "2026-12-23",
+     "2026-12-25",
+     "2026-12-26",
+     "2026-12-27"
+    ],
+    "weight": 17.3
+   },
+   {
     "id": "s25",
     "headline": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
     "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
@@ -478,52 +502,26 @@
     "weight": 16.46
    },
    {
-    "id": "s41",
-    "headline": "Russia says ceasefire holding as both sides report thousands of violations",
-    "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss",
-    "source": "Al Jazeera",
-    "desk": "politics",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-25T13:23:27Z",
-    "sources": [
-     "Al Jazeera",
-     "France 24",
-     "DW",
-     "The Guardian"
-    ],
-    "n_sources": 4,
-    "days": [
-     "2026-12-24",
-     "2026-12-25",
-     "2026-12-26"
-    ],
-    "weight": 15.68
-   },
-   {
-    "id": "s121",
-    "headline": "Russian drone attacks on Dnipro and surrounding region kill one and injure several, including child",
-    "url": "https://www.ukrinform.net/rubric-ato/4198301-russian-drone-attacks-on-dnipro-and-surrounding-region-kill-one-and-injure-several-including-a-child.html",
+    "id": "s93",
+    "headline": "Russian night attack on Dnipropetrovsk region kills one and injures another",
+    "url": "https://www.ukrinform.net/rubric-ato/4198094-russian-night-attack-on-dnipropetrovsk-region-kills-one-and-injures-another.html",
     "source": "Ukrinform",
     "desk": "politics",
     "ai_headline": null,
     "what": null,
     "why": null,
-    "time": "2026-12-23T15:34:00Z",
+    "time": "2026-12-23T07:58:00Z",
     "sources": [
-     "Ukrinform",
-     "Interfax-Ukraine",
-     "Investing.com"
+     "Ukrinform"
     ],
-    "n_sources": 3,
+    "n_sources": 1,
     "days": [
+     "2026-12-21",
      "2026-12-22",
      "2026-12-23",
-     "2026-12-25",
-     "2026-12-26"
+     "2026-12-27"
     ],
-    "weight": 15.3
+    "weight": 15.9
    }
   ],
   "food": [
@@ -547,7 +545,7 @@
     "weight": 7.48
    },
    {
-    "id": "s5",
+    "id": "s6",
     "headline": "Top trader raises alarm on ‘Balkanisation’ of food supply",
     "url": "https://www.ft.com/content/c33093f5-6156-467f-97ab-842d99cb154c?syn-25a6b1a6=1",
     "source": "Financial Times",
@@ -585,7 +583,7 @@
     "weight": 7.29
    },
    {
-    "id": "s86",
+    "id": "s87",
     "headline": "How have global agri-food systems changed in the last 25 years?",
     "url": "https://www.agriland.ie/farming-news/how-have-global-agri-food-systems-changed-in-the-last-25-years/",
     "source": "Agriland",
