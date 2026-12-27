@@ -1,6 +1,6 @@
 {
- "from": "2026-12-20",
- "to": "2026-12-26",
+ "from": "2026-12-21",
+ "to": "2026-12-27",
  "top": [
   {
    "id": "s5",
@@ -34,9 +34,10 @@
     "2026-12-23",
     "2026-12-24",
     "2026-12-25",
-    "2026-12-26"
+    "2026-12-26",
+    "2026-12-27"
    ],
-   "weight": 29.54
+   "weight": 31.54
   },
   {
    "id": "s9",
@@ -68,9 +69,66 @@
     "2026-12-23",
     "2026-12-24",
     "2026-12-25",
-    "2026-12-26"
+    "2026-12-26",
+    "2026-12-27"
    ],
-   "weight": 29.42
+   "weight": 31.42
+  },
+  {
+   "id": "s12",
+   "headline": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+   "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "desk": "blacksea",
+   "ai_headline": null,
+   "what": null,
+   "why": null,
+   "time": "2026-12-21T13:49:18Z",
+   "sources": [
+    "BBC",
+    "The Guardian",
+    "DW",
+    "Ukrinform",
+    "France 24"
+   ],
+   "n_sources": 5,
+   "days": [
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "weight": 23.36
+  },
+  {
+   "id": "s1",
+   "headline": "Russia Launches Massive Drone Attack on Kyiv",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-23/russia-launches-massive-drone-attack-on-kyiv-video",
+   "source": "Bloomberg",
+   "desk": "politics",
+   "ai_headline": null,
+   "what": null,
+   "why": null,
+   "time": "2026-12-24T15:40:00Z",
+   "sources": [
+    "Bloomberg",
+    "The National",
+    "Ukrinform",
+    "Interfax-Ukraine",
+    "BBC",
+    "Politico Europe",
+    "DW",
+    "NPR"
+   ],
+   "n_sources": 8,
+   "days": [
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "weight": 23.3
   },
   {
    "id": "s14",
@@ -101,81 +159,28 @@
    "weight": 22.7
   },
   {
-   "id": "s12",
-   "headline": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-   "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
+   "id": "s76",
+   "headline": "Houthi Strike Kills One Worker at Saudi Port of Jazan",
+   "url": "https://maritime-executive.com/article/houthi-strike-kills-one-worker-at-saudi-port-of-jazan",
+   "source": "The Maritime Executive",
    "desk": "blacksea",
    "ai_headline": null,
    "what": null,
    "why": null,
-   "time": "2026-12-21T13:49:18Z",
+   "time": "2026-12-21T21:43:00Z",
    "sources": [
-    "BBC",
-    "The Guardian",
-    "DW",
-    "Ukrinform",
-    "France 24"
-   ],
-   "n_sources": 5,
-   "days": [
-    "2026-12-20",
-    "2026-12-21",
-    "2026-12-26"
-   ],
-   "weight": 21.36
-  },
-  {
-   "id": "s1",
-   "headline": "Russia Launches Massive Drone Attack on Kyiv",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-23/russia-launches-massive-drone-attack-on-kyiv-video",
-   "source": "Bloomberg",
-   "desk": "politics",
-   "ai_headline": null,
-   "what": null,
-   "why": null,
-   "time": "2026-12-24T15:40:00Z",
-   "sources": [
-    "Bloomberg",
     "The National",
-    "Ukrinform",
-    "Interfax-Ukraine",
-    "BBC",
-    "Politico Europe",
-    "DW"
-   ],
-   "n_sources": 7,
-   "days": [
-    "2026-12-22",
-    "2026-12-23",
-    "2026-12-24",
-    "2026-12-26"
-   ],
-   "weight": 21.3
-  },
-  {
-   "id": "s23",
-   "headline": "Russia’s Crimea crisis: How is Ukraine striking the Kerch Bridge again?",
-   "url": "https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again?traffic_source=rss",
-   "source": "Al Jazeera",
-   "desk": "blacksea",
-   "ai_headline": null,
-   "what": null,
-   "why": null,
-   "time": "2026-12-21T15:00:00Z",
-   "sources": [
-    "Al Jazeera",
-    "France 24",
-    "Sky News",
-    "OilPrice.com",
+    "The Maritime Executive",
     "Ukrinform"
    ],
-   "n_sources": 5,
+   "n_sources": 3,
    "days": [
-    "2026-12-20",
-    "2026-12-21"
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-26",
+    "2026-12-27"
    ],
-   "weight": 18.66
+   "weight": 17.3
   },
   {
    "id": "s100",
@@ -298,25 +303,6 @@
     "weight": 7.8
    },
    {
-    "id": "s95",
-    "headline": "Canada-India deal, record beef demand, & a farmer check-in",
-    "url": "https://www.realagriculture.com/2026/12/canada-india-deal-record-beef-demand-a-farmer-check-in-realag-on-the-weekend-dec-19-20-26/",
-    "source": "RealAgriculture",
-    "desk": "markets",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-20T01:01:32Z",
-    "sources": [
-     "RealAgriculture"
-    ],
-    "n_sources": 1,
-    "days": [
-     "2026-12-20"
-    ],
-    "weight": 7.76
-   },
-   {
     "id": "s169",
     "headline": "Bennett: Demand key to ’27 bull story in corn, soybeans",
     "url": "https://www.farmprogress.com/markets-and-quotes/morning-market-review",
@@ -334,31 +320,73 @@
      "2026-12-23"
     ],
     "weight": 7.59
+   },
+   {
+    "id": "s129",
+    "headline": "Goldman Sachs Sees Upside Risk for Oil After $30 Price Crash",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Goldman-Sachs-Sees-Upside-Risk-for-Oil-After-30-Price-Crash.html",
+    "source": "OilPrice.com",
+    "desk": "markets",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-21T10:45:00Z",
+    "sources": [
+     "OilPrice.com"
+    ],
+    "n_sources": 1,
+    "days": [
+     "2026-12-21"
+    ],
+    "weight": 6.82
    }
   ],
   "blacksea": [
    {
-    "id": "s76",
-    "headline": "Houthi Strike Kills One Worker at Saudi Port of Jazan",
-    "url": "https://maritime-executive.com/article/houthi-strike-kills-one-worker-at-saudi-port-of-jazan",
-    "source": "The Maritime Executive",
+    "id": "s66",
+    "headline": "Iran says two more tankers hit Hormuz mines; Houthis threaten Saudi Red Sea ports",
+    "url": "https://www.hellenicshippingnews.com/iran-says-two-more-tankers-hit-hormuz-mines-houthis-threaten-saudi-red-sea-ports/",
+    "source": "Hellenic Shipping News",
     "desk": "blacksea",
     "ai_headline": null,
     "what": null,
     "why": null,
-    "time": "2026-12-21T21:43:00Z",
+    "time": "2026-12-21T12:06:26Z",
     "sources": [
-     "The National",
-     "The Maritime Executive",
-     "Ukrinform"
+     "Hellenic Shipping News",
+     "OilPrice.com",
+     "Al Jazeera"
     ],
     "n_sources": 3,
     "days": [
      "2026-12-21",
      "2026-12-22",
-     "2026-12-26"
+     "2026-12-26",
+     "2026-12-27"
     ],
-    "weight": 15.3
+    "weight": 17.02
+   },
+   {
+    "id": "s23",
+    "headline": "Russia’s Crimea crisis: How is Ukraine striking the Kerch Bridge again?",
+    "url": "https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again?traffic_source=rss",
+    "source": "Al Jazeera",
+    "desk": "blacksea",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-21T15:00:00Z",
+    "sources": [
+     "Al Jazeera",
+     "France 24",
+     "Sky News",
+     "OilPrice.com"
+    ],
+    "n_sources": 4,
+    "days": [
+     "2026-12-21"
+    ],
+    "weight": 16.66
    },
    {
     "id": "s15",
@@ -380,29 +408,6 @@
      "2026-12-23"
     ],
     "weight": 15.12
-   },
-   {
-    "id": "s66",
-    "headline": "Iran says two more tankers hit Hormuz mines; Houthis threaten Saudi Red Sea ports",
-    "url": "https://www.hellenicshippingnews.com/iran-says-two-more-tankers-hit-hormuz-mines-houthis-threaten-saudi-red-sea-ports/",
-    "source": "Hellenic Shipping News",
-    "desk": "blacksea",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-21T12:06:26Z",
-    "sources": [
-     "Hellenic Shipping News",
-     "OilPrice.com",
-     "Al Jazeera"
-    ],
-    "n_sources": 3,
-    "days": [
-     "2026-12-21",
-     "2026-12-22",
-     "2026-12-26"
-    ],
-    "weight": 15.02
    },
    {
     "id": "s32",
@@ -455,6 +460,55 @@
     "weight": 17.86
    },
    {
+    "id": "s41",
+    "headline": "Russia says ceasefire holding as both sides report thousands of violations",
+    "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss",
+    "source": "Al Jazeera",
+    "desk": "politics",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-25T13:23:27Z",
+    "sources": [
+     "Al Jazeera",
+     "France 24",
+     "DW"
+    ],
+    "n_sources": 3,
+    "days": [
+     "2026-12-24",
+     "2026-12-25",
+     "2026-12-26",
+     "2026-12-27"
+    ],
+    "weight": 17.68
+   },
+   {
+    "id": "s121",
+    "headline": "Russian drone attacks on Dnipro and surrounding region kill one and injure several, including child",
+    "url": "https://www.ukrinform.net/rubric-ato/4198301-russian-drone-attacks-on-dnipro-and-surrounding-region-kill-one-and-injure-several-including-a-child.html",
+    "source": "Ukrinform",
+    "desk": "politics",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-23T15:34:00Z",
+    "sources": [
+     "Ukrinform",
+     "Interfax-Ukraine",
+     "Investing.com"
+    ],
+    "n_sources": 3,
+    "days": [
+     "2026-12-22",
+     "2026-12-23",
+     "2026-12-25",
+     "2026-12-26",
+     "2026-12-27"
+    ],
+    "weight": 17.3
+   },
+   {
     "id": "s25",
     "headline": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
     "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
@@ -477,74 +531,9 @@
      "2026-12-24"
     ],
     "weight": 16.46
-   },
-   {
-    "id": "s93",
-    "headline": "Russian night attack on Dnipropetrovsk region kills one and injures another",
-    "url": "https://www.ukrinform.net/rubric-ato/4198094-russian-night-attack-on-dnipropetrovsk-region-kills-one-and-injures-another.html",
-    "source": "Ukrinform",
-    "desk": "politics",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-23T07:58:00Z",
-    "sources": [
-     "Ukrinform"
-    ],
-    "n_sources": 1,
-    "days": [
-     "2026-12-20",
-     "2026-12-21",
-     "2026-12-22",
-     "2026-12-23"
-    ],
-    "weight": 15.9
-   },
-   {
-    "id": "s41",
-    "headline": "Russia says ceasefire holding as both sides report thousands of violations",
-    "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss",
-    "source": "Al Jazeera",
-    "desk": "politics",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-25T13:23:27Z",
-    "sources": [
-     "Al Jazeera",
-     "France 24",
-     "DW",
-     "The Guardian"
-    ],
-    "n_sources": 4,
-    "days": [
-     "2026-12-24",
-     "2026-12-25",
-     "2026-12-26"
-    ],
-    "weight": 15.68
    }
   ],
   "food": [
-   {
-    "id": "s37",
-    "headline": "Ukrainian Holodomor survivor, 102, remembers losing family to famine",
-    "url": "https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-all-1573-rdf",
-    "source": "DW",
-    "desk": "food",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-20T19:05:00Z",
-    "sources": [
-     "DW"
-    ],
-    "n_sources": 1,
-    "days": [
-     "2026-12-20"
-    ],
-    "weight": 7.68
-   },
    {
     "id": "s162",
     "headline": "Food price spikes to stoke inflation",
@@ -584,23 +573,42 @@
     "weight": 7.29
    },
    {
-    "id": "s29",
-    "headline": "Nigeria faces widespread electricity outage",
-    "url": "https://www.france24.com/en/nigeria-faces-widespread-electricity-outage",
-    "source": "France 24",
+    "id": "s164",
+    "headline": "Trump signs bill that protects farmers and delays food aid cuts",
+    "url": "https://www.columbian.com/news/2026/dec/24/trump-signs-bill-that-protects-farmers-and-delays-food-aid-cuts/",
+    "source": "columbian.com",
     "desk": "food",
     "ai_headline": null,
     "what": null,
     "why": null,
-    "time": "2026-12-19T21:17:44Z",
+    "time": "2026-12-24T16:45:00Z",
     "sources": [
-     "France 24"
+     "columbian.com"
     ],
     "n_sources": 1,
     "days": [
-     "2026-12-20"
+     "2026-12-24"
     ],
-    "weight": 6.93
+    "weight": 6.48
+   },
+   {
+    "id": "s18",
+    "headline": "Brazil Inflation Tops 5% on Food Even as Rates Weigh on Growth",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-23/brazil-inflation-breaches-5-despite-hefty-borrowing-costs",
+    "source": "Bloomberg",
+    "desk": "food",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-23T12:11:22Z",
+    "sources": [
+     "Bloomberg"
+    ],
+    "n_sources": 1,
+    "days": [
+     "2026-12-23"
+    ],
+    "weight": 5.6
    }
   ]
  },
