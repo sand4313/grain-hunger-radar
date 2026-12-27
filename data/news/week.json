@@ -3,43 +3,6 @@
  "to": "2026-12-27",
  "top": [
   {
-   "id": "s5",
-   "headline": "US and China Play Truce or Dare With Chips and Rare Earths",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-24/insight-with-haslinda-amin-12-24-2026-video",
-   "source": "Bloomberg",
-   "desk": "politics",
-   "ai_headline": null,
-   "what": null,
-   "why": null,
-   "time": "2026-12-24T12:49:21Z",
-   "sources": [
-    "Bloomberg",
-    "The Guardian",
-    "CNBC",
-    "DW",
-    "Nikkei Asia",
-    "Daily Sabah",
-    "OilPrice.com",
-    "Farm Progress",
-    "NPR",
-    "France 24",
-    "inquisitr.com",
-    "Feedstuffs",
-    "BBC",
-    "The National"
-   ],
-   "n_sources": 14,
-   "days": [
-    "2026-12-22",
-    "2026-12-23",
-    "2026-12-24",
-    "2026-12-25",
-    "2026-12-26",
-    "2026-12-27"
-   ],
-   "weight": 31.54
-  },
-  {
    "id": "s9",
    "headline": "Russia and Ukraine Begin Rare Holiday Truce as Peace Remains Elusive",
    "url": "https://www.bloomberg.com/news/articles/2026-12-23/russia-and-ukraine-begin-rare-holiday-truce-as-peace-remains-elusive",
@@ -73,6 +36,42 @@
     "2026-12-27"
    ],
    "weight": 31.42
+  },
+  {
+   "id": "s5",
+   "headline": "US and China Play Truce or Dare With Chips and Rare Earths",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-24/insight-with-haslinda-amin-12-24-2026-video",
+   "source": "Bloomberg",
+   "desk": "politics",
+   "ai_headline": null,
+   "what": null,
+   "why": null,
+   "time": "2026-12-24T12:49:21Z",
+   "sources": [
+    "Bloomberg",
+    "The Guardian",
+    "CNBC",
+    "DW",
+    "Nikkei Asia",
+    "Daily Sabah",
+    "OilPrice.com",
+    "Farm Progress",
+    "NPR",
+    "France 24",
+    "inquisitr.com",
+    "Feedstuffs",
+    "BBC",
+    "The National"
+   ],
+   "n_sources": 14,
+   "days": [
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26"
+   ],
+   "weight": 29.54
   },
   {
    "id": "s12",
@@ -117,10 +116,9 @@
     "Interfax-Ukraine",
     "BBC",
     "Politico Europe",
-    "DW",
-    "NPR"
+    "DW"
    ],
-   "n_sources": 8,
+   "n_sources": 7,
    "days": [
     "2026-12-22",
     "2026-12-23",
@@ -159,19 +157,19 @@
    "weight": 22.7
   },
   {
-   "id": "s76",
-   "headline": "Houthi Strike Kills One Worker at Saudi Port of Jazan",
-   "url": "https://maritime-executive.com/article/houthi-strike-kills-one-worker-at-saudi-port-of-jazan",
-   "source": "The Maritime Executive",
+   "id": "s66",
+   "headline": "Iran says two more tankers hit Hormuz mines; Houthis threaten Saudi Red Sea ports",
+   "url": "https://www.hellenicshippingnews.com/iran-says-two-more-tankers-hit-hormuz-mines-houthis-threaten-saudi-red-sea-ports/",
+   "source": "Hellenic Shipping News",
    "desk": "blacksea",
    "ai_headline": null,
    "what": null,
    "why": null,
-   "time": "2026-12-21T21:43:00Z",
+   "time": "2026-12-21T12:06:26Z",
    "sources": [
-    "The National",
-    "The Maritime Executive",
-    "Ukrinform"
+    "Hellenic Shipping News",
+    "OilPrice.com",
+    "Al Jazeera"
    ],
    "n_sources": 3,
    "days": [
@@ -180,7 +178,7 @@
     "2026-12-26",
     "2026-12-27"
    ],
-   "weight": 17.3
+   "weight": 17.02
   },
   {
    "id": "s100",
@@ -223,23 +221,23 @@
    "weight": 10.4
   },
   {
-   "id": "s136",
-   "headline": "Consider these 4 grain pricing strategies",
-   "url": "https://www.farmprogress.com/marketing/consider-these-4-grain-pricing-strategies",
-   "source": "Farm Progress",
+   "id": "s80",
+   "headline": "Maize price crashes from GH¢600 to GH¢180 as Sissala farmers demand Grains Board",
+   "url": "https://www.ghanamma.com/2026/12/27/maize-price-crashes-from-gh%C2%A2600-to-gh%C2%A2180-as-sissala-farmers-demand-grains-board-6/",
+   "source": "ghanamma.com",
    "desk": "markets",
    "ai_headline": null,
    "what": null,
    "why": null,
-   "time": "2026-12-21T17:15:26Z",
+   "time": "2026-12-27T07:00:00Z",
    "sources": [
-    "Farm Progress"
+    "ghanamma.com"
    ],
    "n_sources": 1,
    "days": [
-    "2026-12-21"
+    "2026-12-27"
    ],
-   "weight": 9.19
+   "weight": 9.68
   },
   {
    "id": "s46",
@@ -264,6 +262,25 @@
  ],
  "desks": {
   "markets": [
+   {
+    "id": "s136",
+    "headline": "Consider these 4 grain pricing strategies",
+    "url": "https://www.farmprogress.com/marketing/consider-these-4-grain-pricing-strategies",
+    "source": "Farm Progress",
+    "desk": "markets",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-21T17:15:26Z",
+    "sources": [
+     "Farm Progress"
+    ],
+    "n_sources": 1,
+    "days": [
+     "2026-12-21"
+    ],
+    "weight": 9.19
+   },
    {
     "id": "s5",
     "headline": "Rice Futures Surge to Highest Since 2008 in Fresh Inflation Risk",
@@ -320,52 +337,9 @@
      "2026-12-23"
     ],
     "weight": 7.59
-   },
-   {
-    "id": "s129",
-    "headline": "Goldman Sachs Sees Upside Risk for Oil After $30 Price Crash",
-    "url": "https://oilprice.com/Latest-Energy-News/World-News/Goldman-Sachs-Sees-Upside-Risk-for-Oil-After-30-Price-Crash.html",
-    "source": "OilPrice.com",
-    "desk": "markets",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-21T10:45:00Z",
-    "sources": [
-     "OilPrice.com"
-    ],
-    "n_sources": 1,
-    "days": [
-     "2026-12-21"
-    ],
-    "weight": 6.82
    }
   ],
   "blacksea": [
-   {
-    "id": "s66",
-    "headline": "Iran says two more tankers hit Hormuz mines; Houthis threaten Saudi Red Sea ports",
-    "url": "https://www.hellenicshippingnews.com/iran-says-two-more-tankers-hit-hormuz-mines-houthis-threaten-saudi-red-sea-ports/",
-    "source": "Hellenic Shipping News",
-    "desk": "blacksea",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-21T12:06:26Z",
-    "sources": [
-     "Hellenic Shipping News",
-     "OilPrice.com",
-     "Al Jazeera"
-    ],
-    "n_sources": 3,
-    "days": [
-     "2026-12-21",
-     "2026-12-22",
-     "2026-12-26",
-     "2026-12-27"
-    ],
-    "weight": 17.02
-   },
    {
     "id": "s23",
     "headline": "Russia’s Crimea crisis: How is Ukraine striking the Kerch Bridge again?",
@@ -387,6 +361,29 @@
      "2026-12-21"
     ],
     "weight": 16.66
+   },
+   {
+    "id": "s76",
+    "headline": "Houthi Strike Kills One Worker at Saudi Port of Jazan",
+    "url": "https://maritime-executive.com/article/houthi-strike-kills-one-worker-at-saudi-port-of-jazan",
+    "source": "The Maritime Executive",
+    "desk": "blacksea",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-21T21:43:00Z",
+    "sources": [
+     "The National",
+     "The Maritime Executive",
+     "Ukrinform"
+    ],
+    "n_sources": 3,
+    "days": [
+     "2026-12-21",
+     "2026-12-22",
+     "2026-12-26"
+    ],
+    "weight": 15.3
    },
    {
     "id": "s15",
@@ -472,9 +469,10 @@
     "sources": [
      "Al Jazeera",
      "France 24",
-     "DW"
+     "DW",
+     "The Guardian"
     ],
-    "n_sources": 3,
+    "n_sources": 4,
     "days": [
      "2026-12-24",
      "2026-12-25",
@@ -482,31 +480,6 @@
      "2026-12-27"
     ],
     "weight": 17.68
-   },
-   {
-    "id": "s121",
-    "headline": "Russian drone attacks on Dnipro and surrounding region kill one and injure several, including child",
-    "url": "https://www.ukrinform.net/rubric-ato/4198301-russian-drone-attacks-on-dnipro-and-surrounding-region-kill-one-and-injure-several-including-a-child.html",
-    "source": "Ukrinform",
-    "desk": "politics",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-23T15:34:00Z",
-    "sources": [
-     "Ukrinform",
-     "Interfax-Ukraine",
-     "Investing.com"
-    ],
-    "n_sources": 3,
-    "days": [
-     "2026-12-22",
-     "2026-12-23",
-     "2026-12-25",
-     "2026-12-26",
-     "2026-12-27"
-    ],
-    "weight": 17.3
    },
    {
     "id": "s25",
@@ -531,6 +504,30 @@
      "2026-12-24"
     ],
     "weight": 16.46
+   },
+   {
+    "id": "s121",
+    "headline": "Russian drone attacks on Dnipro and surrounding region kill one and injure several, including child",
+    "url": "https://www.ukrinform.net/rubric-ato/4198301-russian-drone-attacks-on-dnipro-and-surrounding-region-kill-one-and-injure-several-including-a-child.html",
+    "source": "Ukrinform",
+    "desk": "politics",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-23T15:34:00Z",
+    "sources": [
+     "Ukrinform",
+     "Interfax-Ukraine",
+     "Investing.com"
+    ],
+    "n_sources": 3,
+    "days": [
+     "2026-12-22",
+     "2026-12-23",
+     "2026-12-25",
+     "2026-12-26"
+    ],
+    "weight": 15.3
    }
   ],
   "food": [
@@ -554,6 +551,25 @@
     "weight": 7.48
    },
    {
+    "id": "s4",
+    "headline": "Top trader raises alarm on ‘Balkanisation’ of food supply",
+    "url": "https://www.ft.com/content/c33093f5-6156-467f-97ab-842d99cb154c?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "desk": "food",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-27T05:00:11Z",
+    "sources": [
+     "Financial Times"
+    ],
+    "n_sources": 1,
+    "days": [
+     "2026-12-27"
+    ],
+    "weight": 7.46
+   },
+   {
     "id": "s63",
     "headline": "As famine looms, the people of the world's youngest nation are losing hope",
     "url": "https://www.npr.org/2026/12/22/g-s1-159952/famine-healthcare-south-sudan",
@@ -573,42 +589,23 @@
     "weight": 7.29
    },
    {
-    "id": "s164",
-    "headline": "Trump signs bill that protects farmers and delays food aid cuts",
-    "url": "https://www.columbian.com/news/2026/dec/24/trump-signs-bill-that-protects-farmers-and-delays-food-aid-cuts/",
-    "source": "columbian.com",
+    "id": "s81",
+    "headline": "How have global agri-food systems changed in the last 25 years?",
+    "url": "https://www.agriland.ie/farming-news/how-have-global-agri-food-systems-changed-in-the-last-25-years/",
+    "source": "Agriland",
     "desk": "food",
     "ai_headline": null,
     "what": null,
     "why": null,
-    "time": "2026-12-24T16:45:00Z",
+    "time": "2026-12-27T07:00:00Z",
     "sources": [
-     "columbian.com"
+     "Agriland"
     ],
     "n_sources": 1,
     "days": [
-     "2026-12-24"
+     "2026-12-27"
     ],
     "weight": 6.48
-   },
-   {
-    "id": "s18",
-    "headline": "Brazil Inflation Tops 5% on Food Even as Rates Weigh on Growth",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-23/brazil-inflation-breaches-5-despite-hefty-borrowing-costs",
-    "source": "Bloomberg",
-    "desk": "food",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-23T12:11:22Z",
-    "sources": [
-     "Bloomberg"
-    ],
-    "n_sources": 1,
-    "days": [
-     "2026-12-23"
-    ],
-    "weight": 5.6
    }
   ]
  },
