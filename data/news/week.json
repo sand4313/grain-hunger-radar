@@ -34,10 +34,9 @@
     "2026-12-23",
     "2026-12-24",
     "2026-12-25",
-    "2026-12-26",
-    "2026-12-28"
+    "2026-12-26"
    ],
-   "weight": 31.54
+   "weight": 29.54
   },
   {
    "id": "s9",
@@ -131,30 +130,6 @@
    "weight": 21.3
   },
   {
-   "id": "s13",
-   "headline": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
-   "source": "Al Jazeera",
-   "desk": "blacksea",
-   "ai_headline": null,
-   "what": null,
-   "why": null,
-   "time": "2026-12-27T18:00:56Z",
-   "sources": [
-    "Al Jazeera",
-    "Hellenic Shipping News",
-    "OilPrice.com"
-   ],
-   "n_sources": 3,
-   "days": [
-    "2026-12-22",
-    "2026-12-26",
-    "2026-12-27",
-    "2026-12-28"
-   ],
-   "weight": 16.72
-  },
-  {
    "id": "s15",
    "headline": "European Gas Fluctuates",
    "url": "https://www.bloomberg.com/news/videos/2026-12-23/european-gas-fluctuates-video",
@@ -176,6 +151,48 @@
    "weight": 15.12
   },
   {
+   "id": "s13",
+   "headline": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
+   "source": "Al Jazeera",
+   "desk": "blacksea",
+   "ai_headline": null,
+   "what": null,
+   "why": null,
+   "time": "2026-12-27T18:00:56Z",
+   "sources": [
+    "Al Jazeera",
+    "Hellenic Shipping News",
+    "OilPrice.com"
+   ],
+   "n_sources": 3,
+   "days": [
+    "2026-12-22",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "weight": 14.72
+  },
+  {
+   "id": "s3",
+   "headline": "Soybeans, Grains Tumble as US Chip Curbs Risk China Retaliation",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-28/soybeans-grains-tumble-as-us-chip-curbs-risk-china-retaliation",
+   "source": "Bloomberg",
+   "desk": "markets",
+   "ai_headline": null,
+   "what": null,
+   "why": null,
+   "time": "2026-12-28T16:47:16Z",
+   "sources": [
+    "Bloomberg"
+   ],
+   "n_sources": 1,
+   "days": [
+    "2026-12-28"
+   ],
+   "weight": 11.7
+  },
+  {
    "id": "s134",
    "headline": "Euronext wheat edges up as Russia extends grain export duty waiver",
    "url": "https://www.investing.com/news/commodities-news/euronext-wheat-edges-up-as-russia-extends-grain-export-duty-waiver-93CH-5103865",
@@ -195,7 +212,7 @@
    "weight": 10.4
   },
   {
-   "id": "s111",
+   "id": "s141",
    "headline": "Winter wheat sinks; biofuels buoy corn, soy",
    "url": "https://www.farmprogress.com/markets-and-quotes/morning-market-review",
    "source": "Farm Progress",
@@ -204,25 +221,6 @@
    "what": null,
    "why": null,
    "time": "2026-12-28T13:39:10Z",
-   "sources": [
-    "Farm Progress"
-   ],
-   "n_sources": 1,
-   "days": [
-    "2026-12-28"
-   ],
-   "weight": 9.84
-  },
-  {
-   "id": "s110",
-   "headline": "What domestic demand means for corn, soybeans and wheat prices",
-   "url": "https://www.farmprogress.com/marketing/what-domestic-demand-means-for-corn-soybeans-and-wheat-prices",
-   "source": "Farm Progress",
-   "desk": "markets",
-   "ai_headline": null,
-   "what": null,
-   "why": null,
-   "time": "2026-12-28T08:00:00Z",
    "sources": [
     "Farm Progress"
    ],
@@ -255,6 +253,25 @@
  "desks": {
   "markets": [
    {
+    "id": "s140",
+    "headline": "What domestic demand means for corn, soybeans and wheat prices",
+    "url": "https://www.farmprogress.com/marketing/what-domestic-demand-means-for-corn-soybeans-and-wheat-prices",
+    "source": "Farm Progress",
+    "desk": "markets",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-28T08:00:00Z",
+    "sources": [
+     "Farm Progress"
+    ],
+    "n_sources": 1,
+    "days": [
+     "2026-12-28"
+    ],
+    "weight": 9.84
+   },
+   {
     "id": "s86",
     "headline": "Sissala farmers demand grains board after GH¢3m losses and price crash",
     "url": "https://www.ghanamma.com/2026/12/27/sissala-farmers-demand-grains-board-after-gh%C2%A23m-losses-and-price-crash/",
@@ -274,6 +291,25 @@
     "weight": 9.68
    },
    {
+    "id": "s128",
+    "headline": "Could cereal crops fix nitrogen ? Research suggests it possible",
+    "url": "https://www.agweek.com/crops/could-cereal-crops-fix-nitrogen-research-suggests-its-possible",
+    "source": "agweek.com",
+    "desk": "markets",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-28T12:15:00Z",
+    "sources": [
+     "agweek.com"
+    ],
+    "n_sources": 1,
+    "days": [
+     "2026-12-28"
+    ],
+    "weight": 7.98
+   },
+   {
     "id": "s174",
     "headline": "El Niño cuts Brazil's corn forecast, threatens soy crop",
     "url": "https://www.farmprogress.com/tv-and-radio/el-ni-o-cuts-brazil-s-corn-forecast-threatens-soy-crop",
@@ -291,44 +327,6 @@
      "2026-12-24"
     ],
     "weight": 7.84
-   },
-   {
-    "id": "s17",
-    "headline": "Conflicts in Iran, Ukraine Will Continue to Weigh on Oil Prices, Blanch Says",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-22/bofa-s-blanch-expects-oil-price-volatility-to-continue-video",
-    "source": "Bloomberg",
-    "desk": "markets",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-22T14:56:46Z",
-    "sources": [
-     "Bloomberg"
-    ],
-    "n_sources": 1,
-    "days": [
-     "2026-12-22"
-    ],
-    "weight": 7.8
-   },
-   {
-    "id": "s169",
-    "headline": "Bennett: Demand key to ’27 bull story in corn, soybeans",
-    "url": "https://www.farmprogress.com/markets-and-quotes/morning-market-review",
-    "source": "Farm Progress",
-    "desk": "markets",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-23T13:29:51Z",
-    "sources": [
-     "Farm Progress"
-    ],
-    "n_sources": 1,
-    "days": [
-     "2026-12-23"
-    ],
-    "weight": 7.59
    }
   ],
   "blacksea": [
@@ -470,6 +468,28 @@
     "weight": 17.3
    },
    {
+    "id": "s12",
+    "headline": "Russian attacks kill at least 13 across Ukraine",
+    "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss",
+    "source": "Al Jazeera",
+    "desk": "politics",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-28T17:07:01Z",
+    "sources": [
+     "Al Jazeera",
+     "France 24"
+    ],
+    "n_sources": 2,
+    "days": [
+     "2026-12-26",
+     "2026-12-27",
+     "2026-12-28"
+    ],
+    "weight": 16.5
+   },
+   {
     "id": "s25",
     "headline": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
     "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
@@ -492,28 +512,6 @@
      "2026-12-24"
     ],
     "weight": 16.46
-   },
-   {
-    "id": "s93",
-    "headline": "Russian night attack on Dnipropetrovsk region kills one and injures another",
-    "url": "https://www.ukrinform.net/rubric-ato/4198094-russian-night-attack-on-dnipropetrovsk-region-kills-one-and-injures-another.html",
-    "source": "Ukrinform",
-    "desk": "politics",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-23T07:58:00Z",
-    "sources": [
-     "Ukrinform"
-    ],
-    "n_sources": 1,
-    "days": [
-     "2026-12-22",
-     "2026-12-23",
-     "2026-12-27",
-     "2026-12-28"
-    ],
-    "weight": 15.9
    }
   ],
   "food": [
