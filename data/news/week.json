@@ -34,9 +34,10 @@
     "2026-12-23",
     "2026-12-24",
     "2026-12-25",
-    "2026-12-26"
+    "2026-12-26",
+    "2026-12-28"
    ],
-   "weight": 29.54
+   "weight": 31.54
   },
   {
    "id": "s9",
@@ -130,7 +131,7 @@
    "weight": 21.3
   },
   {
-   "id": "s12",
+   "id": "s13",
    "headline": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
    "source": "Al Jazeera",
@@ -175,26 +176,6 @@
    "weight": 15.12
   },
   {
-   "id": "s76",
-   "headline": "Sissala farmers demand grains board after GH¢3m losses and price crash",
-   "url": "https://www.ghanamma.com/2026/12/27/sissala-farmers-demand-grains-board-after-gh%C2%A23m-losses-and-price-crash/",
-   "source": "ghanamma.com",
-   "desk": "markets",
-   "ai_headline": null,
-   "what": null,
-   "why": null,
-   "time": "2026-12-27T13:30:00Z",
-   "sources": [
-    "ghanamma.com"
-   ],
-   "n_sources": 1,
-   "days": [
-    "2026-12-27",
-    "2026-12-28"
-   ],
-   "weight": 11.68
-  },
-  {
    "id": "s134",
    "headline": "Euronext wheat edges up as Russia extends grain export duty waiver",
    "url": "https://www.investing.com/news/commodities-news/euronext-wheat-edges-up-as-russia-extends-grain-export-duty-waiver-93CH-5103865",
@@ -214,48 +195,84 @@
    "weight": 10.4
   },
   {
-   "id": "s5",
-   "headline": "Top trader raises alarm on ‘Balkanisation’ of food supply",
-   "url": "https://www.ft.com/content/c33093f5-6156-467f-97ab-842d99cb154c?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "desk": "food",
+   "id": "s111",
+   "headline": "Winter wheat sinks; biofuels buoy corn, soy",
+   "url": "https://www.farmprogress.com/markets-and-quotes/morning-market-review",
+   "source": "Farm Progress",
+   "desk": "markets",
    "ai_headline": null,
    "what": null,
    "why": null,
-   "time": "2026-12-27T05:00:11Z",
+   "time": "2026-12-28T13:39:10Z",
    "sources": [
-    "Financial Times"
+    "Farm Progress"
    ],
    "n_sources": 1,
    "days": [
-    "2026-12-27",
     "2026-12-28"
    ],
-   "weight": 9.46
+   "weight": 9.84
   },
   {
-   "id": "s77",
-   "headline": "How have global agri-food systems changed in the last 25 years?",
-   "url": "https://www.agriland.ie/farming-news/how-have-global-agri-food-systems-changed-in-the-last-25-years/",
-   "source": "Agriland",
+   "id": "s110",
+   "headline": "What domestic demand means for corn, soybeans and wheat prices",
+   "url": "https://www.farmprogress.com/marketing/what-domestic-demand-means-for-corn-soybeans-and-wheat-prices",
+   "source": "Farm Progress",
+   "desk": "markets",
+   "ai_headline": null,
+   "what": null,
+   "why": null,
+   "time": "2026-12-28T08:00:00Z",
+   "sources": [
+    "Farm Progress"
+   ],
+   "n_sources": 1,
+   "days": [
+    "2026-12-28"
+   ],
+   "weight": 9.84
+  },
+  {
+   "id": "s162",
+   "headline": "Food price spikes to stoke inflation",
+   "url": "https://www.philstar.com/business/2026/12/25/2578977/food-price-spikes-stoke-inflation",
+   "source": "philstar.com",
    "desk": "food",
    "ai_headline": null,
    "what": null,
    "why": null,
-   "time": "2026-12-27T07:00:00Z",
+   "time": "2026-12-24T16:45:00Z",
    "sources": [
-    "Agriland"
+    "philstar.com"
    ],
    "n_sources": 1,
    "days": [
-    "2026-12-27",
-    "2026-12-28"
+    "2026-12-24"
    ],
-   "weight": 8.48
+   "weight": 7.48
   }
  ],
  "desks": {
   "markets": [
+   {
+    "id": "s86",
+    "headline": "Sissala farmers demand grains board after GH¢3m losses and price crash",
+    "url": "https://www.ghanamma.com/2026/12/27/sissala-farmers-demand-grains-board-after-gh%C2%A23m-losses-and-price-crash/",
+    "source": "ghanamma.com",
+    "desk": "markets",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-27T13:30:00Z",
+    "sources": [
+     "ghanamma.com"
+    ],
+    "n_sources": 1,
+    "days": [
+     "2026-12-27"
+    ],
+    "weight": 9.68
+   },
    {
     "id": "s174",
     "headline": "El Niño cuts Brazil's corn forecast, threatens soy crop",
@@ -312,50 +329,9 @@
      "2026-12-23"
     ],
     "weight": 7.59
-   },
-   {
-    "id": "s143",
-    "headline": "CN and CPKC exceed 2025–26 grain revenue caps on record volume, triggering $6.8 million payment to WGRF",
-    "url": "https://www.realagriculture.com/2026/12/cn-and-cpkc-exceed-2025-26-grain-revenue-caps-on-record-volume-triggering-6-8-million-payment-to-wgrf/",
-    "source": "RealAgriculture",
-    "desk": "markets",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-23T15:32:57Z",
-    "sources": [
-     "RealAgriculture"
-    ],
-    "n_sources": 1,
-    "days": [
-     "2026-12-23"
-    ],
-    "weight": 6.76
    }
   ],
   "blacksea": [
-   {
-    "id": "s44",
-    "headline": "Russian forces attack civilian infrastructure in Odesa region",
-    "url": "https://www.ukrinform.net/rubric-ato/4199048-russian-forces-attack-civilian-infrastructure-in-odesa-region.html",
-    "source": "Ukrinform",
-    "desk": "blacksea",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-26T08:19:00Z",
-    "sources": [
-     "Ukrinform"
-    ],
-    "n_sources": 1,
-    "days": [
-     "2026-12-25",
-     "2026-12-26",
-     "2026-12-27",
-     "2026-12-28"
-    ],
-    "weight": 14.4
-   },
    {
     "id": "s32",
     "headline": "Two Indian crew missing after tankers struck off Oman coast",
@@ -419,35 +395,30 @@
      "2026-12-22"
     ],
     "weight": 12.9
-   }
-  ],
-  "politics": [
+   },
    {
-    "id": "s121",
-    "headline": "Russian drone attacks on Dnipro and surrounding region kill one and injure several, including child",
-    "url": "https://www.ukrinform.net/rubric-ato/4198301-russian-drone-attacks-on-dnipro-and-surrounding-region-kill-one-and-injure-several-including-a-child.html",
+    "id": "s44",
+    "headline": "Russian forces attack civilian infrastructure in Odesa region",
+    "url": "https://www.ukrinform.net/rubric-ato/4199048-russian-forces-attack-civilian-infrastructure-in-odesa-region.html",
     "source": "Ukrinform",
-    "desk": "politics",
+    "desk": "blacksea",
     "ai_headline": null,
     "what": null,
     "why": null,
-    "time": "2026-12-23T15:34:00Z",
+    "time": "2026-12-26T08:19:00Z",
     "sources": [
-     "Ukrinform",
-     "Interfax-Ukraine",
-     "Investing.com"
+     "Ukrinform"
     ],
-    "n_sources": 3,
+    "n_sources": 1,
     "days": [
-     "2026-12-22",
-     "2026-12-23",
      "2026-12-25",
      "2026-12-26",
-     "2026-12-27",
-     "2026-12-28"
+     "2026-12-27"
     ],
-    "weight": 19.3
-   },
+    "weight": 12.4
+   }
+  ],
+  "politics": [
    {
     "id": "s27",
     "headline": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
@@ -472,6 +443,31 @@
      "2026-12-25"
     ],
     "weight": 17.86
+   },
+   {
+    "id": "s121",
+    "headline": "Russian drone attacks on Dnipro and surrounding region kill one and injure several, including child",
+    "url": "https://www.ukrinform.net/rubric-ato/4198301-russian-drone-attacks-on-dnipro-and-surrounding-region-kill-one-and-injure-several-including-a-child.html",
+    "source": "Ukrinform",
+    "desk": "politics",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-23T15:34:00Z",
+    "sources": [
+     "Ukrinform",
+     "Interfax-Ukraine",
+     "Investing.com"
+    ],
+    "n_sources": 3,
+    "days": [
+     "2026-12-22",
+     "2026-12-23",
+     "2026-12-25",
+     "2026-12-26",
+     "2026-12-27"
+    ],
+    "weight": 17.3
    },
    {
     "id": "s25",
@@ -522,43 +518,23 @@
   ],
   "food": [
    {
-    "id": "s162",
-    "headline": "Food price spikes to stoke inflation",
-    "url": "https://www.philstar.com/business/2026/12/25/2578977/food-price-spikes-stoke-inflation",
-    "source": "philstar.com",
+    "id": "s6",
+    "headline": "Top trader raises alarm on ‘Balkanisation’ of food supply",
+    "url": "https://www.ft.com/content/c33093f5-6156-467f-97ab-842d99cb154c?syn-25a6b1a6=1",
+    "source": "Financial Times",
     "desk": "food",
     "ai_headline": null,
     "what": null,
     "why": null,
-    "time": "2026-12-24T16:45:00Z",
+    "time": "2026-12-27T05:00:11Z",
     "sources": [
-     "philstar.com"
+     "Financial Times"
     ],
     "n_sources": 1,
     "days": [
-     "2026-12-24"
+     "2026-12-27"
     ],
-    "weight": 7.48
-   },
-   {
-    "id": "s50",
-    "headline": "‘My baby cries day and night’: Mothers go hungry as famine threatens South Sudan",
-    "url": "https://news.un.org/feed/view/en/story/2026/12/1169072",
-    "source": "UN News",
-    "desk": "food",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-27T12:00:00Z",
-    "sources": [
-     "UN News"
-    ],
-    "n_sources": 1,
-    "days": [
-     "2026-12-27",
-     "2026-12-28"
-    ],
-    "weight": 7.4
+    "weight": 7.46
    },
    {
     "id": "s63",
@@ -578,6 +554,25 @@
      "2026-12-22"
     ],
     "weight": 7.29
+   },
+   {
+    "id": "s87",
+    "headline": "How have global agri-food systems changed in the last 25 years?",
+    "url": "https://www.agriland.ie/farming-news/how-have-global-agri-food-systems-changed-in-the-last-25-years/",
+    "source": "Agriland",
+    "desk": "food",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-27T07:00:00Z",
+    "sources": [
+     "Agriland"
+    ],
+    "n_sources": 1,
+    "days": [
+     "2026-12-27"
+    ],
+    "weight": 6.48
    },
    {
     "id": "s164",

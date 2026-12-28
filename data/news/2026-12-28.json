@@ -1,51 +1,452 @@
 {
  "date": "2026-12-28",
- "updated": "2026-12-28T03:00:35Z",
+ "updated": "2026-12-28T14:52:43Z",
  "lead": [],
  "top": [
-  "s9",
-  "s17",
-  "s67",
-  "s12",
-  "s76"
+  "s6",
+  "s111",
+  "s84",
+  "s110",
+  "s67"
  ],
  "desks": {
   "markets": [
-   "s84",
-   "s85",
-   "s83"
+   "s77",
+   "s76",
+   "s97",
+   "s4"
   ],
   "blacksea": [
-   "s42",
-   "s60",
-   "s79",
-   "s16",
-   "s48",
-   "s57"
+   "s96",
+   "s57",
+   "s51",
+   "s32",
+   "s52",
+   "s13"
   ],
   "politics": [
-   "s24",
-   "s20",
-   "s8",
-   "s3",
-   "s54",
-   "s62"
+   "s23",
+   "s82",
+   "s90",
+   "s89",
+   "s83",
+   "s86"
   ],
-  "food": [
-   "s5",
-   "s77",
-   "s50"
-  ]
+  "food": []
  },
  "stats": {
-  "read": 2364,
-  "relevant": 104,
-  "stories": 66,
+  "read": 2429,
+  "relevant": 131,
+  "stories": 87,
   "outlets": 25
  },
  "ranked": [
   {
-   "id": "s9",
+   "id": "s6",
+   "headline": "Trump to Let China Chip Curbs Become Law, Risking Trade Truce",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-28/trump-to-let-china-chip-curbs-become-law-video",
+   "source": "Bloomberg",
+   "sources": [
+    "Bloomberg"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-28T14:24:35Z",
+   "first_seen": "2026-12-28T14:24:35Z",
+   "desk": "politics",
+   "score": 10.6,
+   "rank": 10.39,
+   "lang": "en",
+   "teaser": "President Donald Trump signaled he’ll allow new restrictions on China’s ability to access artificial intelligence chips to become law, raising the prospect of a new round of trade hostilities between the world’s largest economies. Ros Mathieson, Chief Asia Correspondent for…",
+   "urls": [
+    "https://www.bloomberg.com/news/videos/2026-12-28/trump-to-let-china-chip-curbs-become-law-video"
+   ],
+   "tokens": [
+    "become",
+    "china",
+    "chip",
+    "curb",
+    "law",
+    "let",
+    "risking",
+    "trade",
+    "truce",
+    "trump"
+   ]
+  },
+  {
+   "id": "s111",
+   "headline": "Winter wheat sinks; biofuels buoy corn, soy",
+   "url": "https://www.farmprogress.com/markets-and-quotes/morning-market-review",
+   "source": "Farm Progress",
+   "sources": [
+    "Farm Progress"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-28T13:39:10Z",
+   "first_seen": "2026-12-28T13:39:10Z",
+   "desk": "markets",
+   "score": 9.84,
+   "rank": 9.33,
+   "lang": "en",
+   "teaser": "Morning Market Analysis: Nearby winter wheat contracts slip below preholiday settlements, while ethanol and renewable diesel usage keep a floor beneath corn and oilseeds.",
+   "urls": [
+    "https://www.farmprogress.com/markets-and-quotes/morning-market-review"
+   ],
+   "tokens": [
+    "biofuel",
+    "buoy",
+    "corn",
+    "sink",
+    "soy",
+    "wheat",
+    "winter"
+   ]
+  },
+  {
+   "id": "s84",
+   "headline": "Zelenskyy: electricity shortage in Kyiv and region grows after Shahed strikes on transmission lines",
+   "url": "https://en.interfax.com.ua/news/general/1258679.html",
+   "source": "Interfax-Ukraine",
+   "sources": [
+    "Interfax-Ukraine"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-28T12:20:03Z",
+   "first_seen": "2026-12-28T12:20:03Z",
+   "desk": "politics",
+   "score": 9.4,
+   "rank": 8.42,
+   "lang": "en",
+   "teaser": "Ukrainian President Volodymyr Zelenskyy said after a video conference meeting that Russian drone strikes on power transmission lines have increased the electricity shortage, primarily in Kyiv and the region.",
+   "urls": [
+    "https://en.interfax.com.ua/news/general/1258679.html"
+   ],
+   "tokens": [
+    "electricity",
+    "grow",
+    "line",
+    "region",
+    "shahed",
+    "shortage",
+    "strike",
+    "transmission",
+    "ukraine",
+    "zelenskyy"
+   ]
+  },
+  {
+   "id": "s23",
+   "headline": "‘No joy’: Russia steps up attacks on Ukrainians, economy",
+   "url": "https://www.aljazeera.com/news/2026/12/28/no-joy-russia-steps-up-attacks-on-ukrainians-economy?traffic_source=rss",
+   "source": "Al Jazeera",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-28T14:25:55Z",
+   "first_seen": "2026-12-28T14:25:55Z",
+   "desk": "politics",
+   "score": 8.32,
+   "rank": 8.16,
+   "lang": "en",
+   "teaser": "In 2026, civilians across Ukraine bore the brunt of intensifying attacks amid mounting economic woes.",
+   "urls": [
+    "https://www.aljazeera.com/news/2026/12/28/no-joy-russia-steps-up-attacks-on-ukrainians-economy?traffic_source=rss"
+   ],
+   "tokens": [
+    "attack",
+    "economy",
+    "joy",
+    "russia",
+    "step",
+    "ukraine"
+   ]
+  },
+  {
+   "id": "s82",
+   "headline": "Russia preparing massive missile strike on Ukraine in next 48 hours",
+   "url": "https://en.interfax.com.ua/news/general/1258714.html",
+   "source": "Interfax-Ukraine",
+   "sources": [
+    "Interfax-Ukraine"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-28T13:07:39Z",
+   "first_seen": "2026-12-28T12:09:46Z",
+   "desk": "politics",
+   "score": 8.4,
+   "rank": 7.79,
+   "lang": "en",
+   "teaser": "The General Staff of the Armed Forces of Ukraine has reported that the aggressor state is preparing a massive missile strike on Ukraine within the next two days, with infrastructure facilities as targets.",
+   "urls": [
+    "https://en.interfax.com.ua/news/general/1258673.html",
+    "https://en.interfax.com.ua/news/general/1258714.html"
+   ],
+   "tokens": [
+    "hour",
+    "infrastructure",
+    "massive",
+    "missile",
+    "preparing",
+    "russia",
+    "strike",
+    "ukraine",
+    "zelenskyy"
+   ]
+  },
+  {
+   "id": "s90",
+   "headline": "Sybiha: Ukraine sends notes to intl organizations regarding Russia’s preparation for massive strike; this is not ‘safari’ for hunting people—take action immediately",
+   "url": "https://en.interfax.com.ua/news/general/1258773.html",
+   "source": "Interfax-Ukraine",
+   "sources": [
+    "Interfax-Ukraine"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-28T14:21:58Z",
+   "first_seen": "2026-12-28T14:21:58Z",
+   "desk": "politics",
+   "score": 7.9,
+   "rank": 7.73,
+   "lang": "en",
+   "teaser": "Ukraine is informing the foreign diplomatic corps and sending official notes to the UN, the OSCE, the Council of Europe, the EU, NATO, and other organizations regarding Russia’s preparation for an attack involving more than 70 missiles and hundreds of drones; it is also calling…",
+   "urls": [
+    "https://en.interfax.com.ua/news/general/1258773.html"
+   ],
+   "tokens": [
+    "action",
+    "hunting",
+    "immediately",
+    "intl",
+    "massive",
+    "note",
+    "organization",
+    "people",
+    "preparation",
+    "regarding",
+    "russia",
+    "safari",
+    "send",
+    "strike",
+    "sybiha",
+    "thi",
+    "ukraine"
+   ]
+  },
+  {
+   "id": "s89",
+   "headline": "Ukraine’s MFA expresses solidarity with Cuban people after US strikes",
+   "url": "https://www.ukrinform.net/rubric-polytics/4199625-ukraines-mfa-expresses-solidarity-with-cuban-people-after-us-strikes.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-28T13:59:00Z",
+   "first_seen": "2026-12-28T13:59:00Z",
+   "desk": "politics",
+   "score": 7.9,
+   "rank": 7.6,
+   "lang": "en",
+   "teaser": "The Ukrainian Ministry of Foreign Affairs has expressed solidarity with the Cuban people in their aspiration for development free from authoritarian coercion following the US strikes, and has reiterated the country’s leadership’s support for Russian aggression.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-polytics/4199625-ukraines-mfa-expresses-solidarity-with-cuban-people-after-us-strikes.html"
+   ],
+   "tokens": [
+    "cuban",
+    "expresse",
+    "mfa",
+    "people",
+    "solidarity",
+    "strike",
+    "ukraine",
+    "us"
+   ]
+  },
+  {
+   "id": "s83",
+   "headline": "Russia preparing missile attack with about 70 missiles, Zelensky warns",
+   "url": "https://www.ukrinform.net/rubric-ato/4199592-russia-preparing-missile-attack-with-about-70-missiles-zelensky-warns.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-28T12:10:00Z",
+   "first_seen": "2026-12-28T12:10:00Z",
+   "desk": "politics",
+   "score": 8.4,
+   "rank": 7.47,
+   "lang": "en",
+   "teaser": "Ukrainian President Volodymyr Zelensky said intelligence indicates that Russia is preparing a new large-scale attack involving about 70 missiles of various types, with energy, water supply, and transport infrastructure among the main targets.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-ato/4199592-russia-preparing-missile-attack-with-about-70-missiles-zelensky-warns.html"
+   ],
+   "tokens": [
+    "attack",
+    "missile",
+    "preparing",
+    "russia",
+    "warn",
+    "zelensky"
+   ]
+  },
+  {
+   "id": "s110",
+   "headline": "What domestic demand means for corn, soybeans and wheat prices",
+   "url": "https://www.farmprogress.com/marketing/what-domestic-demand-means-for-corn-soybeans-and-wheat-prices",
+   "source": "Farm Progress",
+   "sources": [
+    "Farm Progress"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-28T08:00:00Z",
+   "first_seen": "2026-12-28T08:00:00Z",
+   "desk": "markets",
+   "score": 9.84,
+   "rank": 7.3,
+   "lang": "en",
+   "teaser": "Advanced Marketing Class: Exports matter, but domestic demand is reshaping farm margins: Wheat loses food consumption, corn leans on ethanol, and soybeans surge on renewable diesel.",
+   "urls": [
+    "https://www.farmprogress.com/marketing/what-domestic-demand-means-for-corn-soybeans-and-wheat-prices"
+   ],
+   "tokens": [
+    "corn",
+    "demand",
+    "domestic",
+    "mean",
+    "price",
+    "soy",
+    "wheat"
+   ]
+  },
+  {
+   "id": "s86",
+   "headline": "Ukrainian Navy strikes Russian Pantsir-S1 air defense system in Sevastopol",
+   "url": "https://www.ukrinform.net/rubric-ato/4199607-ukrainian-navy-strikes-russian-pantsirs1-air-defense-system-in-sevastopol.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-28T12:50:00Z",
+   "first_seen": "2026-12-28T12:50:00Z",
+   "desk": "politics",
+   "score": 7.9,
+   "rank": 7.23,
+   "lang": "en",
+   "teaser": "The Ukrainian Navy has struck a Russian Pantsir-S1 air defense missile-and-gun system at Cape Khersones in temporarily occupied Sevastopol.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-ato/4199607-ukrainian-navy-strikes-russian-pantsirs1-air-defense-system-in-sevastopol.html"
+   ],
+   "tokens": [
+    "air",
+    "defense",
+    "navy",
+    "pantsir",
+    "russia",
+    "sevastopol",
+    "strike",
+    "system",
+    "ukraine"
+   ]
+  },
+  {
+   "id": "s85",
+   "headline": "MFA: About 300 Ukrainians in Cuba, and we remind Diaz-Canel of his wish of 'success' for Russia in war against Ukraine",
+   "url": "https://en.interfax.com.ua/news/general/1258702.html",
+   "source": "Interfax-Ukraine",
+   "sources": [
+    "Interfax-Ukraine"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-28T12:41:37Z",
+   "first_seen": "2026-12-28T12:41:37Z",
+   "desk": "politics",
+   "score": 7.9,
+   "rank": 7.19,
+   "lang": "en",
+   "teaser": "About 300 Ukrainian citizens are currently in Cuba, and Ukrainian consuls are keeping the situation under control, the Ministry of Foreign Affairs said, while at the same time reminding the country's leader Miguel Diaz-Canel of his wish in 2024 for Russia's \"success\" in the war…",
+   "urls": [
+    "https://en.interfax.com.ua/news/general/1258702.html"
+   ],
+   "tokens": [
+    "300",
+    "canel",
+    "cuba",
+    "diaz",
+    "mfa",
+    "remind",
+    "russia",
+    "success",
+    "ukraine",
+    "war",
+    "wish"
+   ]
+  },
+  {
+   "id": "s79",
+   "headline": "Red Cross volunteers help victims of Russian strikes in Kyiv",
+   "url": "https://en.interfax.com.ua/news/general/1258617.html",
+   "source": "Interfax-Ukraine",
+   "sources": [
+    "Interfax-Ukraine"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-28T11:09:05Z",
+   "first_seen": "2026-12-28T11:09:05Z",
+   "desk": "politics",
+   "score": 7.9,
+   "rank": 6.72,
+   "lang": "en",
+   "teaser": "Ukrainian Red Cross Society (URCS) volunteers responded to three Russian strike sites in Kyiv on Sunday to assist those affected.",
+   "urls": [
+    "https://en.interfax.com.ua/news/general/1258617.html"
+   ],
+   "tokens": [
+    "cross",
+    "help",
+    "red",
+    "russia",
+    "strike",
+    "ukraine",
+    "victim",
+    "volunteer"
+   ]
+  },
+  {
+   "id": "s74",
+   "headline": "Iran says no talks with US unless sanctions lifted, naval blockade ended",
+   "url": "https://www.investing.com/news/commodities-news/iran-says-no-talks-with-us-unless-sanctions-lifted-naval-blockade-ended-5104322",
+   "source": "Investing.com",
+   "sources": [
+    "Investing.com"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-28T10:42:42Z",
+   "first_seen": "2026-12-28T10:42:42Z",
+   "desk": "politics",
+   "score": 7.9,
+   "rank": 6.6,
+   "lang": "en",
+   "teaser": "",
+   "urls": [
+    "https://www.investing.com/news/commodities-news/iran-says-no-talks-with-us-unless-sanctions-lifted-naval-blockade-ended-5104322"
+   ],
+   "tokens": [
+    "blockade",
+    "ended",
+    "iran",
+    "lifted",
+    "naval",
+    "sanction",
+    "talk",
+    "unless",
+    "us"
+   ]
+  },
+  {
+   "id": "s11",
    "headline": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
    "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
@@ -59,7 +460,7 @@
    "first_seen": "2026-12-27T13:45:00Z",
    "desk": "politics",
    "score": 13.04,
-   "rank": 11.01,
+   "rank": 6.58,
    "lang": "en",
    "teaser": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
    "urls": [
@@ -85,7 +486,693 @@
    ]
   },
   {
-   "id": "s17",
+   "id": "s27",
+   "headline": "17,000 consumers without power in Zaporizhzhia region following Russian attacks",
+   "url": "https://www.ukrinform.net/rubric-ato/4199549-17000-consumers-without-power-in-zaporizhzhia-region-following-russian-attacks.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-28T10:21:00Z",
+   "first_seen": "2026-12-27T05:23:00Z",
+   "desk": "politics",
+   "score": 7.9,
+   "rank": 6.49,
+   "lang": "en",
+   "teaser": "Russian forces repeatedly struck energy infrastructure in the Zaporizhzhia region over the past weekend. Power has been restored to more than 82,000 consumers, while another 17,000 remain without electricity.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-ato/4199226-russian-attack-leaves-over-50000-households-without-power-in-zaporizhzhia-region.html",
+    "https://www.ukrinform.net/rubric-economy/4199273-russian-attacks-leave-consumers-without-power-in-kyiv-and-five-regions.html",
+    "https://www.ukrinform.net/rubric-ato/4199549-17000-consumers-without-power-in-zaporizhzhia-region-following-russian-attacks.html"
+   ],
+   "tokens": [
+    "000",
+    "attack",
+    "consumer",
+    "five",
+    "following",
+    "household",
+    "leave",
+    "power",
+    "region",
+    "russia",
+    "ukraine",
+    "without",
+    "zaporizhzhia"
+   ]
+  },
+  {
+   "id": "s67",
+   "headline": "Russian attack damages energy facility in Odesa region",
+   "url": "https://www.ukrinform.net/rubric-ato/4199494-russian-attack-damages-energy-facility-in-odesa-region.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-28T08:39:00Z",
+   "first_seen": "2026-12-28T08:39:00Z",
+   "desk": "blacksea",
+   "score": 8.4,
+   "rank": 6.41,
+   "lang": "en",
+   "teaser": "Russian forces attacked the Odesa region overnight on December 28, damaging an energy facility.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-ato/4199494-russian-attack-damages-energy-facility-in-odesa-region.html"
+   ],
+   "tokens": [
+    "attack",
+    "damage",
+    "energy",
+    "facility",
+    "odesa",
+    "region",
+    "russia"
+   ]
+  },
+  {
+   "id": "s71",
+   "headline": "Ukraine’s SOF show strikes on Russian bridges and crossings",
+   "url": "https://www.ukrinform.net/rubric-ato/4199514-ukraines-sof-show-strikes-on-russian-bridges-and-crossings.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-28T09:38:00Z",
+   "first_seen": "2026-12-28T09:38:00Z",
+   "desk": "politics",
+   "score": 7.9,
+   "rank": 6.29,
+   "lang": "en",
+   "teaser": "Ukraine’s Special Operations Forces (SOF) have released footage showing operations targeting Russian surface infrastructure.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-ato/4199514-ukraines-sof-show-strikes-on-russian-bridges-and-crossings.html"
+   ],
+   "tokens": [
+    "bridge",
+    "crossing",
+    "russia",
+    "show",
+    "sof",
+    "strike",
+    "ukraine"
+   ]
+  },
+  {
+   "id": "s5",
+   "headline": "China Slams US for Violating Cuba’s Sovereignty With Airstrikes",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-28/china-slams-us-for-violating-cuba-s-sovereignty-with-airstrikes",
+   "source": "Bloomberg",
+   "sources": [
+    "Bloomberg"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-28T11:53:00Z",
+   "first_seen": "2026-12-28T11:53:00Z",
+   "desk": "politics",
+   "score": 7.1,
+   "rank": 6.24,
+   "lang": "en",
+   "teaser": "China condemned American airstrikes on Cuba and demanded the US end its military action, hours after US President Donald Trump escalated a pressure campaign against Havana.",
+   "urls": [
+    "https://www.bloomberg.com/news/articles/2026-12-28/china-slams-us-for-violating-cuba-s-sovereignty-with-airstrikes"
+   ],
+   "tokens": [
+    "airstrike",
+    "china",
+    "cuba",
+    "slam",
+    "sovereignty",
+    "us",
+    "violating"
+   ]
+  },
+  {
+   "id": "s21",
+   "headline": "Kremlin condemns US strike on Cuba, calling it ‘unprovoked’",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/kremlin-condemns-us-strike-on-cuba-calling-it?traffic_source=rss",
+   "source": "Al Jazeera",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-28T11:00:17Z",
+   "first_seen": "2026-12-28T11:00:17Z",
+   "desk": "politics",
+   "score": 7.32,
+   "rank": 6.19,
+   "lang": "en",
+   "teaser": "Kremlin aide Yuri Ushakov has called the US strikes on Cuba ‘unprecedented’.",
+   "urls": [
+    "https://www.aljazeera.com/video/newsfeed/2026/12/28/kremlin-condemns-us-strike-on-cuba-calling-it?traffic_source=rss"
+   ],
+   "tokens": [
+    "calling",
+    "condemn",
+    "cuba",
+    "kremlin",
+    "strike",
+    "unprovoked",
+    "us"
+   ]
+  },
+  {
+   "id": "s73",
+   "headline": "Missile intercepted over Finland likely Russian, Zelensky says after call with Stubb",
+   "url": "https://www.ukrinform.net/rubric-polytics/4199553-missile-intercepted-over-finland-likely-russian-zelensky-says-after-call-with-stubb.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-28T10:35:00Z",
+   "first_seen": "2026-12-28T10:35:00Z",
+   "desk": "politics",
+   "score": 7.4,
+   "rank": 6.14,
+   "lang": "en",
+   "teaser": "Ukrainian President Volodymyr Zelensky and Finnish President Alexander Stubb discussed key issues on their agenda, including the ongoing investigation into the missile intercepted by Finnish air defenses.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-polytics/4199553-missile-intercepted-over-finland-likely-russian-zelensky-says-after-call-with-stubb.html"
+   ],
+   "tokens": [
+    "call",
+    "finland",
+    "intercepted",
+    "likely",
+    "missile",
+    "russia",
+    "stubb",
+    "zelensky"
+   ]
+  },
+  {
+   "id": "s44",
+   "headline": "Death toll from Russian strike on Zaporizhzhia rises to three",
+   "url": "https://www.ukrinform.net/rubric-ato/4199454-death-toll-from-russian-strike-on-zaporizhzhia-rises-to-three.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-28T06:06:00Z",
+   "first_seen": "2026-12-27T14:45:00Z",
+   "desk": "politics",
+   "score": 8.9,
+   "rank": 6.08,
+   "lang": "en",
+   "teaser": "The death toll from the Russian strike on the Dniprovskyi district of Zaporizhzhia has risen to three.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-ato/4199365-injury-toll-from-russian-strike-on-kremenchuk-rises-to-26-one-killed.html",
+    "https://www.ukrinform.net/rubric-ato/4199391-injury-toll-in-russian-attack-on-kyiv-rises-to-three-one-person-killed.html",
+    "https://www.ukrinform.net/rubric-ato/4199454-death-toll-from-russian-strike-on-zaporizhzhia-rises-to-three.html"
+   ],
+   "tokens": [
+    "attack",
+    "death",
+    "injury",
+    "killed",
+    "kremenchuk",
+    "one",
+    "person",
+    "rise",
+    "russia",
+    "strike",
+    "three",
+    "toll",
+    "ukraine",
+    "zaporizhzhia"
+   ]
+  },
+  {
+   "id": "s22",
+   "headline": "Iran dismisses US proposal of direct talks as propaganda to ‘prepare ground for another attack’",
+   "url": "https://www.theguardian.com/world/2026/dec/28/iran-dismisses-us-proposal-of-direct-talks",
+   "source": "The Guardian",
+   "sources": [
+    "The Guardian"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-28T12:06:48Z",
+   "first_seen": "2026-12-28T12:06:48Z",
+   "desk": "politics",
+   "score": 6.82,
+   "rank": 6.05,
+   "lang": "en",
+   "teaser": "Tehran says US attack on Cuba another example of Trump’s disregard for international law over use of force US attacks Cuba – live updates The leak to US media of a three-week-old letter from the US vice-president, JD Vance, and the treasury secretary, Scott Bessent, to the…",
+   "urls": [
+    "https://www.theguardian.com/world/2026/dec/28/iran-dismisses-us-proposal-of-direct-talks"
+   ],
+   "tokens": [
+    "another",
+    "attack",
+    "direct",
+    "dismisse",
+    "ground",
+    "iran",
+    "prepare",
+    "propaganda",
+    "proposal",
+    "talk",
+    "us"
+   ]
+  },
+  {
+   "id": "s96",
+   "headline": "Iran Steps Up Attacks on Ships in the Middle East",
+   "url": "https://oilprice.com/Energy/Energy-General/Iran-Steps-Up-Attacks-on-Ships-in-the-Middle-East.html",
+   "source": "OilPrice.com",
+   "sources": [
+    "OilPrice.com"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-28T10:25:00Z",
+   "first_seen": "2026-12-28T10:25:00Z",
+   "desk": "blacksea",
+   "score": 7.12,
+   "rank": 5.87,
+   "lang": "en",
+   "teaser": "A total of seven vessels have come under attack in the Persian Gulf, the Strait of Hormuz, and the Gulf of Oman since December 24, as Iran continues to target oil shipments from the Middle East, keeping the market on alert about potential large supply disruptions. As of early…",
+   "urls": [
+    "https://oilprice.com/Energy/Energy-General/Iran-Steps-Up-Attacks-on-Ships-in-the-Middle-East.html"
+   ],
+   "tokens": [
+    "attack",
+    "east",
+    "iran",
+    "middle",
+    "ship",
+    "step"
+   ]
+  },
+  {
+   "id": "s70",
+   "headline": "Stubb, Zelenskyy discuss Russian missile downed by Finland",
+   "url": "https://en.interfax.com.ua/news/general/1258560.html",
+   "source": "Interfax-Ukraine",
+   "sources": [
+    "Interfax-Ukraine"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-28T09:25:33Z",
+   "first_seen": "2026-12-28T09:25:33Z",
+   "desk": "politics",
+   "score": 7.4,
+   "rank": 5.84,
+   "lang": "en",
+   "teaser": "Finnish President Alexander Stubb held a phone conversation with Ukrainian President Volodymyr Zelenskyy about the Russian missile shot down by the Finnish Air Force on December 23.",
+   "urls": [
+    "https://en.interfax.com.ua/news/general/1258560.html"
+   ],
+   "tokens": [
+    "discuss",
+    "downed",
+    "finland",
+    "missile",
+    "russia",
+    "stubb",
+    "zelenskyy"
+   ]
+  },
+  {
+   "id": "s78",
+   "headline": "Sanctioned Tankers Loiter Among North Sea Oil Fields East of Shetland",
+   "url": "https://www.hellenicshippingnews.com/sanctioned-tankers-loiter-among-north-sea-oil-fields-east-of-shetland/",
+   "source": "Hellenic Shipping News",
+   "sources": [
+    "Hellenic Shipping News"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-28T11:00:59Z",
+   "first_seen": "2026-12-28T11:00:59Z",
+   "desk": "politics",
+   "score": 6.9,
+   "rank": 5.84,
+   "lang": "en",
+   "teaser": "Seven sanctioned tankers sailing from Russia slowed to a crawl among UK and Norwegian oil fields east of Shetland this year, each staying a day or more. It is a small number, but it is more than four times the rate for other tankers and cargo ships crossing the same waters. It…",
+   "urls": [
+    "https://www.hellenicshippingnews.com/sanctioned-tankers-loiter-among-north-sea-oil-fields-east-of-shetland/"
+   ],
+   "tokens": [
+    "among",
+    "east",
+    "field",
+    "loiter",
+    "north",
+    "oil",
+    "sanctioned",
+    "sea",
+    "shetland",
+    "tanker"
+   ]
+  },
+  {
+   "id": "s29",
+   "headline": "Ukraine shoots down 165 Russian drones in overnight attack",
+   "url": "https://www.ukrinform.net/rubric-ato/4199465-ukraine-shoots-down-165-russian-drones-in-overnight-attack.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-28T07:18:00Z",
+   "first_seen": "2026-12-27T06:55:00Z",
+   "desk": "politics",
+   "score": 7.9,
+   "rank": 5.69,
+   "lang": "en",
+   "teaser": "Ukraine’s air defense forces neutralized 165 of the 197 drones launched by Russian forces against the country since the evening of December 27.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-ato/4199235-air-defenses-down-192-drones-in-russian-overnight-attack-on-ukraine.html",
+    "https://www.ukrinform.net/rubric-ato/4199423-ukraines-air-defenses-neutralize-127-of-161-russian-drones-over-ukraine.html",
+    "https://www.ukrinform.net/rubric-ato/4199465-ukraine-shoots-down-165-russian-drones-in-overnight-attack.html"
+   ],
+   "tokens": [
+    "127",
+    "161",
+    "165",
+    "192",
+    "air",
+    "attack",
+    "defense",
+    "drone",
+    "neutralize",
+    "overnight",
+    "russia",
+    "shoot",
+    "ukraine"
+   ]
+  },
+  {
+   "id": "s26",
+   "headline": "War-weary Americans grow less willing to defend Taiwan against a possible Chinese attack",
+   "url": "https://www.npr.org/2026/12/28/nx-s1-6085695/poll-americans-support-for-u-s-involvement-in-china-taiwan-conflict-has-dropped",
+   "source": "NPR",
+   "sources": [
+    "NPR"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-28T09:49:18Z",
+   "first_seen": "2026-12-28T09:49:18Z",
+   "desk": "politics",
+   "score": 7.04,
+   "rank": 5.65,
+   "lang": "en",
+   "teaser": "Amid the wars, data shows Americans' support for direct intervention in a potential Chinese invasion of Taiwan dropped this year. Though overall support stays high, experts cite conflict fatigue.",
+   "urls": [
+    "https://www.npr.org/2026/12/28/nx-s1-6085695/poll-americans-support-for-u-s-involvement-in-china-taiwan-conflict-has-dropped"
+   ],
+   "tokens": [
+    "attack",
+    "china",
+    "defend",
+    "grow",
+    "possible",
+    "taiwan",
+    "us",
+    "war",
+    "weary",
+    "willing"
+   ]
+  },
+  {
+   "id": "s64",
+   "headline": "Russia loses another 1,635 troops in war against Ukraine",
+   "url": "https://www.ukrinform.net/rubric-ato/4199459-russia-loses-another-1635-troops-in-war-against-ukraine.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-28T06:58:00Z",
+   "first_seen": "2026-12-28T06:58:00Z",
+   "desk": "politics",
+   "score": 7.9,
+   "rank": 5.61,
+   "lang": "en",
+   "teaser": "Total combat losses among Russian forces since the start of the full-scale invasion of Ukraine on 24 February 2022 up to 28 December 2026 amount to approximately 1,709,386 personnel, including 1,635 over the past 24 hours.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-ato/4199459-russia-loses-another-1635-troops-in-war-against-ukraine.html"
+   ],
+   "tokens": [
+    "635",
+    "another",
+    "lose",
+    "russia",
+    "troop",
+    "ukraine",
+    "war"
+   ]
+  },
+  {
+   "id": "s88",
+   "headline": "China, Russia and France condemn US attack on Cuba as breach of international law",
+   "url": "https://www.thenationalnews.com/news/2026/12/28/china-russia-and-france-condemn-us-attack-on-cuba-as-breach-of-international-law/",
+   "source": "The National",
+   "sources": [
+    "The National"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-28T13:34:12Z",
+   "first_seen": "2026-12-28T13:34:12Z",
+   "desk": "politics",
+   "score": 5.9,
+   "rank": 5.57,
+   "lang": "en",
+   "teaser": "",
+   "urls": [
+    "https://www.thenationalnews.com/news/2026/12/28/china-russia-and-france-condemn-us-attack-on-cuba-as-breach-of-international-law/"
+   ],
+   "tokens": [
+    "attack",
+    "breach",
+    "china",
+    "condemn",
+    "cuba",
+    "france",
+    "international",
+    "law",
+    "russia",
+    "us"
+   ]
+  },
+  {
+   "id": "s87",
+   "headline": "Sudan's military-backed government claims major RSF offensive thwarted",
+   "url": "https://www.thenationalnews.com/news/mena/2026/12/28/sudans-military-backed-government-claims-major-rsf-offensive-thwarted/",
+   "source": "The National",
+   "sources": [
+    "The National"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-28T13:18:34Z",
+   "first_seen": "2026-12-28T13:18:34Z",
+   "desk": "politics",
+   "score": 5.9,
+   "rank": 5.51,
+   "lang": "en",
+   "teaser": "",
+   "urls": [
+    "https://www.thenationalnews.com/news/mena/2026/12/28/sudans-military-backed-government-claims-major-rsf-offensive-thwarted/"
+   ],
+   "tokens": [
+    "backed",
+    "claim",
+    "government",
+    "major",
+    "military",
+    "offensive",
+    "rsf",
+    "sudan",
+    "thwarted"
+   ]
+  },
+  {
+   "id": "s63",
+   "headline": "Ukraine’s defence forces neutralise 6,500 Russian attack drones in week",
+   "url": "https://www.ukrinform.net/rubric-ato/4199458-ukraines-defence-forces-neutralise-6500-russian-attack-drones-in-a-week.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-28T06:29:00Z",
+   "first_seen": "2026-12-28T06:29:00Z",
+   "desk": "politics",
+   "score": 7.9,
+   "rank": 5.49,
+   "lang": "en",
+   "teaser": "Over the course of the week, the Ukrainian Defence Forces neutralised 6,495 attack drones used by the Russian army to attack Ukrainian towns and villages and the positions of Ukrainian defenders.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-ato/4199458-ukraines-defence-forces-neutralise-6500-russian-attack-drones-in-a-week.html"
+   ],
+   "tokens": [
+    "500",
+    "attack",
+    "defence",
+    "drone",
+    "force",
+    "neutralise",
+    "russia",
+    "ukraine"
+   ]
+  },
+  {
+   "id": "s92",
+   "headline": "Russians trim New Year feasts as war drives up costs",
+   "url": "https://www.dailysabah.com/business/economy/russians-trim-new-year-feasts-as-war-drives-up-costs",
+   "source": "Daily Sabah",
+   "sources": [
+    "Daily Sabah"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-28T12:58:00Z",
+   "first_seen": "2026-12-28T12:58:00Z",
+   "desk": "politics",
+   "score": 5.76,
+   "rank": 5.3,
+   "lang": "en",
+   "teaser": "Facing soaring living costs amid the ongoing war in Ukraine, many Russians, including 27-year-old auto worker Andrei, are scaling back to \"modest\" dinners for New Year's, the natio...",
+   "urls": [
+    "https://www.dailysabah.com/business/economy/russians-trim-new-year-feasts-as-war-drives-up-costs"
+   ],
+   "tokens": [
+    "cost",
+    "drive",
+    "feast",
+    "russia",
+    "trim",
+    "war"
+   ]
+  },
+  {
+   "id": "s77",
+   "headline": "Wheat Hits Over 10-Month Low",
+   "url": "https://www.hellenicshippingnews.com/wheat-hits-over-10-month-low/",
+   "source": "Hellenic Shipping News",
+   "sources": [
+    "Hellenic Shipping News",
+    "pakistantoday.com.pk"
+   ],
+   "n_sources": 2,
+   "time": "2026-12-28T11:00:35Z",
+   "first_seen": "2026-12-27T21:15:00Z",
+   "desk": "markets",
+   "score": 6.23,
+   "rank": 5.27,
+   "lang": "en",
+   "teaser": "Wheat prices fell to around $5.40 per bushel in late December, their lowest level since February 17, as ample global supplies and a firm US dollar kept US exports on the back foot. Expectations of larger crops in competing exporters added to pressure, with Canada raising its…",
+   "urls": [
+    "https://www.hellenicshippingnews.com/wheat-hits-over-10-month-low/",
+    "https://www.pakistantoday.com.pk/2026/12/28/flour-prices-surge-in-karachi-as-wheat-shortage-drives-up-lahore-rates"
+   ],
+   "tokens": [
+    "flour",
+    "hit",
+    "karachi",
+    "lahore",
+    "low",
+    "price",
+    "rise",
+    "sharply",
+    "wheat"
+   ]
+  },
+  {
+   "id": "s20",
+   "headline": "Cuba’s ambassador to Qatar strongly condemns US attack on Cuba",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/cubas-ambassador-to-qatar-strongly-condemns-us-attack-on-cuba?traffic_source=rss",
+   "source": "Al Jazeera",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-28T10:29:32Z",
+   "first_seen": "2026-12-28T10:29:32Z",
+   "desk": "politics",
+   "score": 6.32,
+   "rank": 5.23,
+   "lang": "en",
+   "teaser": "Cuba’s ambassador to Qatar tells Al Jazeera he strongly condemns US military strikes on Cuba as a ‘crime'.",
+   "urls": [
+    "https://www.aljazeera.com/video/newsfeed/2026/12/28/cubas-ambassador-to-qatar-strongly-condemns-us-attack-on-cuba?traffic_source=rss"
+   ],
+   "tokens": [
+    "ambassador",
+    "attack",
+    "condemn",
+    "cuba",
+    "qatar",
+    "strongly",
+    "us"
+   ]
+  },
+  {
+   "id": "s19",
+   "headline": "As Yemen’s war escalates, consumers cut spending and businesses suffer",
+   "url": "https://www.aljazeera.com/features/2026/12/28/as-yemens-war-escalates-consumers-cut-spending-and-businesses-suffer?traffic_source=rss",
+   "source": "Al Jazeera",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-28T10:15:52Z",
+   "first_seen": "2026-12-28T10:15:52Z",
+   "desk": "politics",
+   "score": 6.32,
+   "rank": 5.17,
+   "lang": "en",
+   "teaser": "Yemen's purchasing power collapses as war and economic challenges push basic goods and services out of reach for many.",
+   "urls": [
+    "https://www.aljazeera.com/features/2026/12/28/as-yemens-war-escalates-consumers-cut-spending-and-businesses-suffer?traffic_source=rss"
+   ],
+   "tokens": [
+    "businesse",
+    "consumer",
+    "cut",
+    "escalate",
+    "spending",
+    "suffer",
+    "war",
+    "yemen"
+   ]
+  },
+  {
+   "id": "s80",
+   "headline": "Russia unlikely to come to Cuba’s aid; no repeat of Cuban missile crisis expected",
+   "url": "https://www.ukrinform.net/rubric-polytics/4199583-russia-unlikely-to-come-to-cubas-aid-no-repeat-of-cuban-missile-crisis-expected-analyst.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-28T11:41:00Z",
+   "first_seen": "2026-12-28T11:41:00Z",
+   "desk": "politics",
+   "score": 5.9,
+   "rank": 5.14,
+   "lang": "en",
+   "teaser": "Russia will not come to Cuba's assistance in its standoff with the United States, making a repeat of the Cuban Missile Crisis unlikely, according to Yevhen Mahda, director of the Institute of World Policy.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-polytics/4199583-russia-unlikely-to-come-to-cubas-aid-no-repeat-of-cuban-missile-crisis-expected-analyst.html"
+   ],
+   "tokens": [
+    "aid",
+    "come",
+    "crisi",
+    "cuba",
+    "cuban",
+    "expected",
+    "missile",
+    "repeat",
+    "russia",
+    "unlikely"
+   ]
+  },
+  {
+   "id": "s14",
    "headline": "Russian attacks kill at least 13 across Ukraine",
    "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss",
    "source": "Al Jazeera",
@@ -98,7 +1185,7 @@
    "first_seen": "2026-12-27T16:30:35Z",
    "desk": "politics",
    "score": 11.0,
-   "rank": 8.55,
+   "rank": 5.11,
    "lang": "en",
    "teaser": "Russia continues drone and aerial bomb attacks as Ukraine says it has struck a Russian missile components factory.",
    "urls": [
@@ -120,7 +1207,94 @@
    ]
   },
   {
-   "id": "s67",
+   "id": "s76",
+   "headline": "Soybeans Slip on US-China Trade Concerns",
+   "url": "https://www.hellenicshippingnews.com/soybeans-slip-on-us-china-trade-concerns/",
+   "source": "Hellenic Shipping News",
+   "sources": [
+    "Hellenic Shipping News"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-28T11:00:33Z",
+   "first_seen": "2026-12-28T11:00:33Z",
+   "desk": "markets",
+   "score": 6.0,
+   "rank": 5.07,
+   "lang": "en",
+   "teaser": "Soybean futures dropped toward $12.5 per bushel, retreating from multi-week highs as concerns over renewed US-China trade tensions raised doubts about Chinese demand for American agricultural products. US President Donald Trump said he would allow a bill tightening export…",
+   "urls": [
+    "https://www.hellenicshippingnews.com/soybeans-slip-on-us-china-trade-concerns/"
+   ],
+   "tokens": [
+    "china",
+    "concern",
+    "slip",
+    "soy",
+    "trade",
+    "us"
+   ]
+  },
+  {
+   "id": "s97",
+   "headline": "Trump Attacks Cuba After Nearly a Year of Oil Blockade",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Trump-Attacks-Cuba-After-Nearly-a-Year-of-Oil-Blockade.html",
+   "source": "OilPrice.com",
+   "sources": [
+    "OilPrice.com"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-28T10:31:00Z",
+   "first_seen": "2026-12-28T10:31:00Z",
+   "desk": "markets",
+   "score": 6.12,
+   "rank": 5.07,
+   "lang": "en",
+   "teaser": "President Donald Trump launched military strikes on Cuba early Monday, nearly a year after Washington cut off the island's access to Venezuelan oil and began pressuring other countries to halt fuel shipments in an effort to force political change in Havana. Trump claimed the…",
+   "urls": [
+    "https://oilprice.com/Latest-Energy-News/World-News/Trump-Attacks-Cuba-After-Nearly-a-Year-of-Oil-Blockade.html"
+   ],
+   "tokens": [
+    "attack",
+    "blockade",
+    "cuba",
+    "nearly",
+    "oil",
+    "trump"
+   ]
+  },
+  {
+   "id": "s4",
+   "headline": "Grains Plunge as US Chip Curbs Risk China Trade Retaliation",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-28/grains-plunge-as-us-chip-curbs-risk-china-trade-retaliation",
+   "source": "Bloomberg",
+   "sources": [
+    "Bloomberg"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-28T05:14:41Z",
+   "first_seen": "2026-12-28T05:14:41Z",
+   "desk": "markets",
+   "score": 7.35,
+   "rank": 4.84,
+   "lang": "en",
+   "teaser": "Grain futures plunged on concerns that US legislation restricting China’s access to advanced chips could threaten agricultural trade between the world’s two biggest economies.",
+   "urls": [
+    "https://www.bloomberg.com/news/articles/2026-12-28/grains-plunge-as-us-chip-curbs-risk-china-trade-retaliation"
+   ],
+   "tokens": [
+    "china",
+    "chip",
+    "curb",
+    "grain",
+    "plunge",
+    "retaliation",
+    "risk",
+    "trade",
+    "us"
+   ]
+  },
+  {
+   "id": "s57",
    "headline": "Rare Onboard Video Shows Attack on Bulker off Novorossiysk",
    "url": "https://maritime-executive.com/article/rare-onboard-video-shows-attack-on-bulker-off-novorossiysk",
    "source": "The Maritime Executive",
@@ -132,7 +1306,7 @@
    "first_seen": "2026-12-27T23:23:00Z",
    "desk": "blacksea",
    "score": 9.4,
-   "rank": 8.03,
+   "rank": 4.8,
    "lang": "en",
    "teaser": "Rare onboard crew video footage has emerged of the moment of a drone strike on the Turkish-operated bulker Barra, which was hit in an attack off Novor...",
    "urls": [
@@ -149,6 +1323,69 @@
    ]
   },
   {
+   "id": "s91",
+   "headline": "Türkiye clears 2 ballistic missiles to boost long-range strike capacity",
+   "url": "https://www.dailysabah.com/business/economy/turkiye-clears-2-ballistic-missiles-to-boost-long-range-strike-capacity",
+   "source": "Daily Sabah",
+   "sources": [
+    "Daily Sabah"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-28T10:41:00Z",
+   "first_seen": "2026-12-28T10:41:00Z",
+   "desk": "politics",
+   "score": 5.76,
+   "rank": 4.8,
+   "lang": "en",
+   "teaser": "Türkiye has completed batch acceptance tests for two variants of its domestically developed Tayfun ballistic missile, marking another milestone in strengthening the country's deter...",
+   "urls": [
+    "https://www.dailysabah.com/business/economy/turkiye-clears-2-ballistic-missiles-to-boost-long-range-strike-capacity"
+   ],
+   "tokens": [
+    "ballistic",
+    "boost",
+    "capacity",
+    "clear",
+    "long",
+    "missile",
+    "range",
+    "strike",
+    "turkey"
+   ]
+  },
+  {
+   "id": "s75",
+   "headline": "Oil slips as global surplus fears outweigh renewed Middle East tensions",
+   "url": "https://www.hellenicshippingnews.com/oil-slips-as-global-surplus-fears-outweigh-renewed-middle-east-tensions/",
+   "source": "Hellenic Shipping News",
+   "sources": [
+    "Hellenic Shipping News"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-28T11:00:31Z",
+   "first_seen": "2026-12-28T11:00:31Z",
+   "desk": "blacksea",
+   "score": 5.65,
+   "rank": 4.78,
+   "lang": "en",
+   "teaser": "Oil prices fell on Monday as uncertainty over the U.S.-Iran conflict persisted, with Tehran ruling out meaningful negotiations and fresh attacks on commercial shipping around the Strait of Hormuz keeping supply concerns elevated, while expectations of a global surplus continued…",
+   "urls": [
+    "https://www.hellenicshippingnews.com/oil-slips-as-global-surplus-fears-outweigh-renewed-middle-east-tensions/"
+   ],
+   "tokens": [
+    "east",
+    "fear",
+    "global",
+    "middle",
+    "oil",
+    "outweigh",
+    "renewed",
+    "slip",
+    "surplu",
+    "tension"
+   ]
+  },
+  {
    "id": "s24",
    "headline": "Trump says he will not sign bill tightening AI chip export restrictions",
    "url": "https://www.france24.com/en/technology/20261227-trump-bill-ai-chip-export-restrictions",
@@ -162,7 +1399,7 @@
    "first_seen": "2026-12-27T22:38:00Z",
    "desk": "politics",
    "score": 8.16,
-   "rank": 7.98,
+   "rank": 4.77,
    "lang": "en",
    "teaser": "US President Donald Trump said on Sunday he would allow legislation tightening chip export controls to become law without his signature, citing national security concerns and risks to relations with China. Congress overwhelmingly passed the bill earlier this month, drawing…",
    "urls": [
@@ -186,44 +1423,184 @@
    ]
   },
   {
-   "id": "s12",
-   "headline": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
-   "source": "Al Jazeera",
+   "id": "s69",
+   "headline": "Jet-powered drones account for more than two-thirds of Russia’s aerial attacks",
+   "url": "https://www.ukrinform.net/rubric-ato/4199511-jetpowered-drones-account-for-more-than-twothirds-of-russias-aerial-attacks-air-force.html",
+   "source": "Ukrinform",
    "sources": [
-    "Al Jazeera",
-    "Hellenic Shipping News"
+    "Ukrinform"
    ],
-   "n_sources": 2,
-   "time": "2026-12-27T18:00:56Z",
-   "first_seen": "2026-12-26T16:55:29Z",
-   "desk": "blacksea",
-   "score": 10.72,
-   "rank": 7.26,
+   "n_sources": 1,
+   "time": "2026-12-28T09:18:00Z",
+   "first_seen": "2026-12-28T09:18:00Z",
+   "desk": "politics",
+   "score": 5.9,
+   "rank": 4.63,
    "lang": "en",
-   "teaser": "An oil tanker caught fire after hitting a naval mine in the Strait of Hormuz, Iran’s navy said.",
+   "teaser": "More than two-thirds of the weapons Russia uses to carry out aerial attacks on Ukraine are jet-powered UAVs.",
    "urls": [
-    "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
-    "https://www.hellenicshippingnews.com/iran-says-four-oil-tankers-hit-sea-mines-and-caught-fire-in-strait-of-hormuz/"
+    "https://www.ukrinform.net/rubric-ato/4199511-jetpowered-drones-account-for-more-than-twothirds-of-russias-aerial-attacks-air-force.html"
    ],
    "tokens": [
-    "ablaze",
-    "caught",
-    "collision",
-    "fire",
-    "four",
-    "hit",
-    "hormuz",
-    "iran",
-    "mine",
-    "oil",
-    "sea",
-    "strait",
-    "tanker"
+    "account",
+    "aerial",
+    "attack",
+    "drone",
+    "jet",
+    "powered",
+    "russia",
+    "third",
+    "two"
    ]
   },
   {
-   "id": "s20",
+   "id": "s68",
+   "headline": "Yemeni government says Houthi missile killed 18 people in Taiz market",
+   "url": "https://www.thenationalnews.com/news/gulf/2026/12/28/houthis-and-yemen-government-forces-trade-blame-over-deadly-market-strike/",
+   "source": "The National",
+   "sources": [
+    "The National"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-28T09:09:20Z",
+   "first_seen": "2026-12-28T09:09:20Z",
+   "desk": "politics",
+   "score": 5.9,
+   "rank": 4.6,
+   "lang": "en",
+   "teaser": "",
+   "urls": [
+    "https://www.thenationalnews.com/news/gulf/2026/12/28/houthis-and-yemen-government-forces-trade-blame-over-deadly-market-strike/"
+   ],
+   "tokens": [
+    "government",
+    "houthi",
+    "killed",
+    "market",
+    "missile",
+    "people",
+    "taiz",
+    "yemeni"
+   ]
+  },
+  {
+   "id": "s66",
+   "headline": "Russia reports attack on Smolensk Aviation Plant",
+   "url": "https://www.ukrinform.net/rubric-ato/4199479-russia-reports-attack-on-smolensk-aviation-plant.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-28T08:00:00Z",
+   "first_seen": "2026-12-28T08:00:00Z",
+   "desk": "politics",
+   "score": 5.9,
+   "rank": 4.38,
+   "lang": "en",
+   "teaser": "The Smolensk Aviation Plant (SmAZ), which manufactures, among other things, Kh-59 missiles used by Russia to strike Ukraine, was attacked overnight on December 28.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-ato/4199479-russia-reports-attack-on-smolensk-aviation-plant.html"
+   ],
+   "tokens": [
+    "attack",
+    "aviation",
+    "plant",
+    "russia",
+    "smolensk"
+   ]
+  },
+  {
+   "id": "s65",
+   "headline": "Trump says chip curbs on China could spark third world war",
+   "url": "https://www.thenationalnews.com/news/us/2026/12/28/trump-says-chip-curbs-on-china-could-spark-third-world-war/",
+   "source": "The National",
+   "sources": [
+    "The National"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-28T07:50:26Z",
+   "first_seen": "2026-12-28T07:50:26Z",
+   "desk": "politics",
+   "score": 5.9,
+   "rank": 4.35,
+   "lang": "en",
+   "teaser": "",
+   "urls": [
+    "https://www.thenationalnews.com/news/us/2026/12/28/trump-says-chip-curbs-on-china-could-spark-third-world-war/"
+   ],
+   "tokens": [
+    "china",
+    "chip",
+    "curb",
+    "spark",
+    "third",
+    "trump",
+    "war",
+    "world"
+   ]
+  },
+  {
+   "id": "s109",
+   "headline": "Quality was top of mind at USA Rice Outlook Conference",
+   "url": "https://www.farmprogress.com/rice/quality-was-top-of-mind-at-usa-rice-outlook-conference",
+   "source": "Farm Progress",
+   "sources": [
+    "Farm Progress"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-28T08:00:00Z",
+   "first_seen": "2026-12-28T08:00:00Z",
+   "desk": "markets",
+   "score": 5.84,
+   "rank": 4.34,
+   "lang": "en",
+   "teaser": "Rice is the money crop in the Midsouth, especially in Arkansas. Here is what the industry recommends to preserve grain quality and maintain your return on investment.",
+   "urls": [
+    "https://www.farmprogress.com/rice/quality-was-top-of-mind-at-usa-rice-outlook-conference"
+   ],
+   "tokens": [
+    "conference",
+    "mind",
+    "outlook",
+    "quality",
+    "rice",
+    "top",
+    "us"
+   ]
+  },
+  {
+   "id": "s81",
+   "headline": "Russian drone damages homes, power lines in Poltava region",
+   "url": "https://www.ukrinform.net/rubric-ato/4199588-russian-drone-damages-homes-power-lines-in-poltava-region.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-28T12:00:00Z",
+   "first_seen": "2026-12-28T12:00:00Z",
+   "desk": "politics",
+   "score": 4.9,
+   "rank": 4.33,
+   "lang": "en",
+   "teaser": "A Russian drone crashed in an open area in the Poltava region’s Reshetylivka community, damaging windows in nearby private homes and power lines.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-ato/4199588-russian-drone-damages-homes-power-lines-in-poltava-region.html"
+   ],
+   "tokens": [
+    "damage",
+    "drone",
+    "home",
+    "line",
+    "poltava",
+    "power",
+    "region",
+    "russia"
+   ]
+  },
+  {
+   "id": "s17",
    "headline": "Iran war live: Explosions hit Beirut’s Hay Madi amid Hezbollah protests",
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone?traffic_source=rss",
    "source": "Al Jazeera",
@@ -235,7 +1612,7 @@
    "first_seen": "2026-12-28T00:00:00Z",
    "desk": "politics",
    "score": 7.82,
-   "rank": 6.86,
+   "rank": 4.1,
    "lang": "en",
    "teaser": "The explosions come a day after Israeli forces assassinated a Hezbollah commander south of Beirut.",
    "urls": [
@@ -254,7 +1631,166 @@
    ]
   },
   {
-   "id": "s8",
+   "id": "s98",
+   "headline": "Asia Bargains for Better Term Oil Supply Deals for 2027",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Asia-Bargains-for-Better-Term-Oil-Supply-Deals-for-2027.html",
+   "source": "OilPrice.com",
+   "sources": [
+    "OilPrice.com"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-28T14:00:00Z",
+   "first_seen": "2026-12-28T14:00:00Z",
+   "desk": "markets",
+   "score": 4.12,
+   "rank": 3.97,
+   "lang": "en",
+   "teaser": "Refiners across Asia are still dragging their feet on the 2027 term oil supply deals with Middle Eastern producers as some importers want contract clauses freeing them from penalties in case they cancel cargoes or change logistics, anonymous traders involved in the talks told…",
+   "urls": [
+    "https://oilprice.com/Latest-Energy-News/World-News/Asia-Bargains-for-Better-Term-Oil-Supply-Deals-for-2027.html"
+   ],
+   "tokens": [
+    "asia",
+    "bargain",
+    "better",
+    "deal",
+    "oil",
+    "supply",
+    "term"
+   ]
+  },
+  {
+   "id": "s61",
+   "headline": "Iran war latest: US 'sought direct talks in letter ignored by Tehran'",
+   "url": "https://www.thenationalnews.com/news/mena/2026/12/28/live-iran-war-us-letter-whatsapp-number/",
+   "source": "The National",
+   "sources": [
+    "The National"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-28T05:40:26Z",
+   "first_seen": "2026-12-28T05:07:41Z",
+   "desk": "politics",
+   "score": 5.9,
+   "rank": 3.96,
+   "lang": "en",
+   "teaser": "",
+   "urls": [
+    "https://www.thenationalnews.com/news/gulf/2026/12/28/trumps-secret-letter-to-iran-tehran-rejects-offer-for-direct-talks-to-avert-renewed-war/",
+    "https://www.thenationalnews.com/news/mena/2026/12/28/live-iran-war-us-letter-whatsapp-number/"
+   ],
+   "tokens": [
+    "avert",
+    "direct",
+    "ignored",
+    "iran",
+    "letter",
+    "offer",
+    "reject",
+    "renewed",
+    "secret",
+    "sought",
+    "talk",
+    "tehran",
+    "trump",
+    "us",
+    "war"
+   ]
+  },
+  {
+   "id": "s72",
+   "headline": "Russian drone hits residential building near Vinnytsia, injuring three",
+   "url": "https://www.ukrinform.net/rubric-ato/4199519-russian-drone-hits-residential-building-near-vinnytsia-injuring-three.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-28T09:59:00Z",
+   "first_seen": "2026-12-28T09:59:00Z",
+   "desk": "politics",
+   "score": 4.9,
+   "rank": 3.96,
+   "lang": "en",
+   "teaser": "An enemy drone struck a residential building near Vinnytsia on Monday morning, injuring three people, including a 15-year-old girl.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-ato/4199519-russian-drone-hits-residential-building-near-vinnytsia-injuring-three.html"
+   ],
+   "tokens": [
+    "building",
+    "drone",
+    "hit",
+    "injuring",
+    "near",
+    "residential",
+    "russia",
+    "three",
+    "vinnytsia"
+   ]
+  },
+  {
+   "id": "s62",
+   "headline": "Russian strike on Zaporizhzhia house kills woman; people may be trapped under rubble",
+   "url": "https://www.ukrinform.net/rubric-ato/4199447-russian-strike-on-zaporizhzhia-house-kills-woman-people-may-be-trapped-under-rubble.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-28T05:36:00Z",
+   "first_seen": "2026-12-28T05:36:00Z",
+   "desk": "politics",
+   "score": 5.9,
+   "rank": 3.95,
+   "lang": "en",
+   "teaser": "As a result of a Russian strike on the Dniprovskyi district of Zaporizhzhia, a woman has been killed; people may still be trapped under the rubble of the destroyed building.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-ato/4199447-russian-strike-on-zaporizhzhia-house-kills-woman-people-may-be-trapped-under-rubble.html"
+   ],
+   "tokens": [
+    "house",
+    "kill",
+    "people",
+    "rubble",
+    "russia",
+    "strike",
+    "trapped",
+    "under",
+    "woman",
+    "zaporizhzhia"
+   ]
+  },
+  {
+   "id": "s94",
+   "headline": "Iraq Shifts the Risks of Hormuz Oil Shipments to Buyers",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Shifts-the-Risks-of-Hormuz-Oil-Shipments-to-Buyers.html",
+   "source": "OilPrice.com",
+   "sources": [
+    "OilPrice.com"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-28T08:50:25Z",
+   "first_seen": "2026-12-28T08:50:25Z",
+   "desk": "blacksea",
+   "score": 4.87,
+   "rank": 3.75,
+   "lang": "en",
+   "teaser": "Iraq has changed its oil marketing approach to get its oil to buyers, adopting a port-delivery approach that places more responsibility for the transportation of the fuel on the buyer. Under the new policy, Iraq’s SOMO, the state oil marketing company, will shift the…",
+   "urls": [
+    "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Shifts-the-Risks-of-Hormuz-Oil-Shipments-to-Buyers.html"
+   ],
+   "tokens": [
+    "buyer",
+    "hormuz",
+    "iraq",
+    "oil",
+    "risk",
+    "shift",
+    "shipment"
+   ]
+  },
+  {
+   "id": "s10",
    "headline": "Kremlin’s war against Ukraine spills across borders",
    "url": "https://www.ft.com/content/7ed8961c-0c36-46de-b256-9e3c67005e42?syn-25a6b1a6=1",
    "source": "Financial Times",
@@ -266,7 +1802,7 @@
    "first_seen": "2026-12-27T17:03:44Z",
    "desk": "politics",
    "score": 9.46,
-   "rank": 6.15,
+   "rank": 3.68,
    "lang": "en",
    "teaser": "Poland and Moldova report drone crashes in their territory after Finland shoots down suspected Russian cruise missile",
    "urls": [
@@ -282,6 +1818,104 @@
    ]
   },
   {
+   "id": "s95",
+   "headline": "80 Oil Could Be the New Normal in 2027",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/80-Oil-Could-Be-the-New-Normal-in-2027.html",
+   "source": "OilPrice.com",
+   "sources": [
+    "OilPrice.com"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-28T10:00:00Z",
+   "first_seen": "2026-12-28T10:00:00Z",
+   "desk": "markets",
+   "score": 4.47,
+   "rank": 3.62,
+   "lang": "en",
+   "teaser": "Brent Crude prices could remain in the $80 to $90 per barrel range in 2027 if the tense stalemate in the Iran war continues through most of next year, Vandana Hari, founder of Vanda Insights, told CNBC on Monday. If flows normalize, Brent would not dip much lower than current…",
+   "urls": [
+    "https://oilprice.com/Latest-Energy-News/World-News/80-Oil-Could-Be-the-New-Normal-in-2027.html"
+   ],
+   "tokens": [
+    "normal",
+    "oil"
+   ]
+  },
+  {
+   "id": "s51",
+   "headline": "Iran says four oil tankers hit sea mines and caught fire in Strait of Hormuz",
+   "url": "https://www.hellenicshippingnews.com/iran-says-four-oil-tankers-hit-sea-mines-and-caught-fire-in-strait-of-hormuz/",
+   "source": "Hellenic Shipping News",
+   "sources": [
+    "Hellenic Shipping News"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-27T18:00:56Z",
+   "first_seen": "2026-12-27T18:00:56Z",
+   "desk": "blacksea",
+   "score": 8.9,
+   "rank": 3.6,
+   "lang": "en",
+   "teaser": "Iran’s Revolutionary Guards also announced in the early hours of Thursday the “destruction of the fourth unmanned US vessel” in the Strait of Hormuz. Four more oil tankers in the eastern waters of the Strait of Hormuz caught fire due to “collisions with sea mines” between…",
+   "urls": [
+    "https://www.hellenicshippingnews.com/iran-says-four-oil-tankers-hit-sea-mines-and-caught-fire-in-strait-of-hormuz/"
+   ],
+   "tokens": [
+    "caught",
+    "fire",
+    "four",
+    "hit",
+    "hormuz",
+    "iran",
+    "mine",
+    "oil",
+    "sea",
+    "strait",
+    "tanker"
+   ]
+  },
+  {
+   "id": "s50",
+   "headline": "Russian drone attack kills one, injures another in Kovel; several trucks set ablaze",
+   "url": "https://www.ukrinform.net/rubric-ato/4199434-russian-drone-attack-kills-one-injures-another-in-kovel-several-trucks-set-ablaze.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-27T20:36:00Z",
+   "first_seen": "2026-12-27T17:50:00Z",
+   "desk": "politics",
+   "score": 7.9,
+   "rank": 3.58,
+   "lang": "en",
+   "teaser": "Russia has attacked Kovel in the Volyn region with drones, setting several parked trucks on fire. One person was killed and another injured.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-ato/4199410-russian-drone-attack-on-kyiv-kills-one-injures-four-including-13yearold-child.html",
+    "https://www.ukrinform.net/rubric-ato/4199416-russian-drone-attack-on-kremenchuk-kills-one-injures-29.html",
+    "https://www.ukrinform.net/rubric-ato/4199434-russian-drone-attack-kills-one-injures-another-in-kovel-several-trucks-set-ablaze.html"
+   ],
+   "tokens": [
+    "ablaze",
+    "another",
+    "attack",
+    "child",
+    "drone",
+    "four",
+    "including",
+    "injure",
+    "kill",
+    "kovel",
+    "kremenchuk",
+    "old",
+    "one",
+    "russia",
+    "several",
+    "truck",
+    "ukraine"
+   ]
+  },
+  {
    "id": "s3",
    "headline": "Sudan Recalls Its Ambassador to Ethiopia After Border Airstrike",
    "url": "https://www.bloomberg.com/news/articles/2026-12-28/sudan-recalls-its-ambassador-to-ethiopia-after-border-airstrike",
@@ -294,7 +1928,7 @@
    "first_seen": "2026-12-28T00:30:38Z",
    "desk": "politics",
    "score": 6.6,
-   "rank": 5.92,
+   "rank": 3.54,
    "lang": "en",
    "teaser": "Sudan recalled its ambassador to Ethiopia for consultations following an assault on its eastern border, which the North African nation claimed originated from Ethiopian territories.",
    "urls": [
@@ -310,42 +1944,7 @@
    ]
   },
   {
-   "id": "s54",
-   "headline": "Injury toll in Russian attack on Kyiv rises to three, one person killed",
-   "url": "https://www.ukrinform.net/rubric-ato/4199391-injury-toll-in-russian-attack-on-kyiv-rises-to-three-one-person-killed.html",
-   "source": "Ukrinform",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-27T16:40:00Z",
-   "first_seen": "2026-12-27T14:45:00Z",
-   "desk": "politics",
-   "score": 8.9,
-   "rank": 5.69,
-   "lang": "en",
-   "teaser": "The number of people injured in a Russian attack on Kyiv on Sunday has risen to three.",
-   "urls": [
-    "https://www.ukrinform.net/rubric-ato/4199365-injury-toll-from-russian-strike-on-kremenchuk-rises-to-26-one-killed.html",
-    "https://www.ukrinform.net/rubric-ato/4199391-injury-toll-in-russian-attack-on-kyiv-rises-to-three-one-person-killed.html"
-   ],
-   "tokens": [
-    "attack",
-    "injury",
-    "killed",
-    "kremenchuk",
-    "one",
-    "person",
-    "rise",
-    "russia",
-    "strike",
-    "three",
-    "toll",
-    "ukraine"
-   ]
-  },
-  {
-   "id": "s62",
+   "id": "s53",
    "headline": "Fire extinguished in Kyiv high-rise after Russian drone strike",
    "url": "https://www.ukrinform.net/rubric-ato/4199424-fire-extinguished-in-kyiv-highrise-after-russian-drone-strike.html",
    "source": "Ukrinform",
@@ -357,7 +1956,7 @@
    "first_seen": "2026-12-27T19:22:00Z",
    "desk": "politics",
    "score": 7.9,
-   "rank": 5.67,
+   "rank": 3.39,
    "lang": "en",
    "teaser": "Firefighters have extinguished a fire in a high-rise apartment building in Kyiv’s Desnianskyi district following a Russian drone strike on the evening of December 27.",
    "urls": [
@@ -375,7 +1974,7 @@
    ]
   },
   {
-   "id": "s42",
+   "id": "s32",
    "headline": "Projectile strikes tanker off Saudi Arabia’s Al Jubail, UKMTO says",
    "url": "https://www.hellenicshippingnews.com/projectile-strikes-tanker-off-saudi-arabias-al-jubail-ukmto-says/",
    "source": "Hellenic Shipping News",
@@ -388,7 +1987,7 @@
    "first_seen": "2026-12-27T08:02:17Z",
    "desk": "blacksea",
    "score": 8.3,
-   "rank": 5.62,
+   "rank": 3.36,
    "lang": "en",
    "teaser": "A projectile struck a tanker 66 nautical miles off Al Jubail, Saudi Arabia, on Friday, causing a fire that was later extinguished, the United Kingdom Maritime Trade Operations (UKMTO) said. The incident adds to maritime security concerns in the region, with vessels operating in…",
    "urls": [
@@ -422,7 +2021,7 @@
    "first_seen": "2026-12-27T21:30:43Z",
    "desk": "politics",
    "score": 7.04,
-   "rank": 5.55,
+   "rank": 3.32,
    "lang": "en",
    "teaser": "",
    "urls": [
@@ -441,7 +2040,7 @@
    ]
   },
   {
-   "id": "s69",
+   "id": "s59",
    "headline": "Too few Russian troops in Belarus to form even a small strike force",
    "url": "https://www.ukrinform.net/rubric-ato/4199325-too-few-russian-troops-in-belarus-to-form-even-a-small-strike-force-border-guard-spokesperson.html",
    "source": "Ukrinform",
@@ -453,7 +2052,7 @@
    "first_seen": "2026-12-28T01:33:00Z",
    "desk": "politics",
    "score": 5.9,
-   "rank": 5.54,
+   "rank": 3.31,
    "lang": "en",
    "teaser": "There are currently too few Russian troops in Belarus to form even a small strike force, according to Andrii Demchenko, spokesperson for Ukraine’s State Border Guard Service.",
    "urls": [
@@ -473,7 +2072,38 @@
    ]
   },
   {
-   "id": "s68",
+   "id": "s93",
+   "headline": "Oil Prices Hold Steady as US Pushes for Direct Talks With Iran",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Hold-Steady-as-US-Pushes-for-Direct-Talks-With-Iran.html",
+   "source": "OilPrice.com",
+   "sources": [
+    "OilPrice.com"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-28T05:55:00Z",
+   "first_seen": "2026-12-28T05:55:00Z",
+   "desk": "markets",
+   "score": 4.82,
+   "rank": 3.27,
+   "lang": "en",
+   "teaser": "Crude oil prices were little changed on Monday following a Reuters report citing an Iranian government official as saying U.S. Vice President JD Vance had proposed restarting direct peace talks. At the time of writing, Brent crude was trading at $90.75 per barrel, down 0.06%…",
+   "urls": [
+    "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Hold-Steady-as-US-Pushes-for-Direct-Talks-With-Iran.html"
+   ],
+   "tokens": [
+    "direct",
+    "hold",
+    "iran",
+    "oil",
+    "price",
+    "pushe",
+    "steady",
+    "talk",
+    "us"
+   ]
+  },
+  {
+   "id": "s58",
    "headline": "Oil slips below $90 as Iran rules out talks, Hormuz attacks persist",
    "url": "https://www.investing.com/news/commodities-news/oil-slips-below-90-as-iran-rules-out-talks-hormuz-attacks-persist-5104226",
    "source": "Investing.com",
@@ -485,7 +2115,7 @@
    "first_seen": "2026-12-28T01:10:53Z",
    "desk": "politics",
    "score": 5.9,
-   "rank": 5.45,
+   "rank": 3.26,
    "lang": "en",
    "teaser": "",
    "urls": [
@@ -504,7 +2134,7 @@
    ]
   },
   {
-   "id": "s60",
+   "id": "s52",
    "headline": "Deadly Christmas Attacks on Shipping Push Gulf Maritime Crisis Past 250 Incidents",
    "url": "https://gcaptain.com/deadly-christmas-attacks-on-shipping-push-gulf-maritime-crisis-past-250-incidents/",
    "source": "gCaptain",
@@ -516,7 +2146,7 @@
    "first_seen": "2026-12-27T18:17:16Z",
    "desk": "blacksea",
    "score": 7.9,
-   "rank": 5.41,
+   "rank": 3.24,
    "lang": "en",
    "teaser": "Attacks on commercial shipping continued unabated over the Christmas holiday, leaving two seafarers dead and three injured aboard a tanker off Oman as fresh strikes across the Persian Gulf and...",
    "urls": [
@@ -537,75 +2167,6 @@
    ]
   },
   {
-   "id": "s76",
-   "headline": "Sissala farmers demand grains board after GH¢3m losses and price crash",
-   "url": "https://www.ghanamma.com/2026/12/27/sissala-farmers-demand-grains-board-after-gh%C2%A23m-losses-and-price-crash/",
-   "source": "ghanamma.com",
-   "sources": [
-    "ghanamma.com"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-27T13:30:00Z",
-   "first_seen": "2026-12-27T06:45:00Z",
-   "desk": "markets",
-   "score": 9.68,
-   "rank": 5.39,
-   "lang": "en",
-   "teaser": "",
-   "urls": [
-    "https://www.ghanamma.com/2026/12/27/maize-price-crashes-from-gh%C2%A2600-to-gh%C2%A2180-as-sissala-farmers-demand-grains-board-5/",
-    "https://www.ghanamma.com/2026/12/27/maize-price-crashes-from-gh%C2%A2600-to-gh%C2%A2180-as-sissala-farmers-demand-grains-board-6/",
-    "https://www.ghanamma.com/2026/12/27/sissala-farmers-demand-grains-board-after-gh%C2%A23m-losses-and-price-crash/"
-   ],
-   "tokens": [
-    "180",
-    "600",
-    "board",
-    "corn",
-    "crash",
-    "crashe",
-    "demand",
-    "farmer",
-    "grain",
-    "losse",
-    "price",
-    "sissala"
-   ]
-  },
-  {
-   "id": "s59",
-   "headline": "Russian drone attack on Kyiv kills one, injures four, including 13-year-old child",
-   "url": "https://www.ukrinform.net/rubric-ato/4199410-russian-drone-attack-on-kyiv-kills-one-injures-four-including-13yearold-child.html",
-   "source": "Ukrinform",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-27T17:50:00Z",
-   "first_seen": "2026-12-27T17:50:00Z",
-   "desk": "politics",
-   "score": 7.9,
-   "rank": 5.31,
-   "lang": "en",
-   "teaser": "The number of people injured in Russia’s drone attack on Kyiv on Sunday, December 27, has risen to four, including a 13-year-old child. One person was killed.",
-   "urls": [
-    "https://www.ukrinform.net/rubric-ato/4199410-russian-drone-attack-on-kyiv-kills-one-injures-four-including-13yearold-child.html"
-   ],
-   "tokens": [
-    "attack",
-    "child",
-    "drone",
-    "four",
-    "including",
-    "injure",
-    "kill",
-    "old",
-    "one",
-    "russia",
-    "ukraine"
-   ]
-  },
-  {
    "id": "s2",
    "headline": "12 Defining Market Trades of 2026: Iran War Bets, AI Riches, Polymarket Profit",
    "url": "https://www.bloomberg.com/news/features/2026-12-27/12-defining-market-trades-of-2026-iran-war-bets-ai-riches-polymarket-profit",
@@ -618,7 +2179,7 @@
    "first_seen": "2026-12-27T21:00:27Z",
    "desk": "politics",
    "score": 6.6,
-   "rank": 5.09,
+   "rank": 3.04,
    "lang": "en",
    "teaser": "The story of a tumultuous year in global markets, from record-breaking IPOs and the capitulation of longtime Treasury bulls to a soldier’s prediction-market windfall.",
    "urls": [
@@ -637,70 +2198,7 @@
    ]
   },
   {
-   "id": "s79",
-   "headline": "Russia says it struck cargo vessel near Ukraine Odesa",
-   "url": "https://www.freemalaysiatoday.com/category/world/2026/12/27/russia-says-it-struck-cargo-vessel-near-ukraine-s-odesa",
-   "source": "freemalaysiatoday.com",
-   "sources": [
-    "freemalaysiatoday.com"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-27T14:30:00Z",
-   "first_seen": "2026-12-27T14:30:00Z",
-   "desk": "blacksea",
-   "score": 8.48,
-   "rank": 4.93,
-   "lang": "en",
-   "teaser": "",
-   "urls": [
-    "https://www.freemalaysiatoday.com/category/world/2026/12/27/russia-says-it-struck-cargo-vessel-near-ukraine-s-odesa"
-   ],
-   "tokens": [
-    "cargo",
-    "near",
-    "odesa",
-    "russia",
-    "struck",
-    "ukraine",
-    "vessel"
-   ]
-  },
-  {
-   "id": "s28",
-   "headline": "Ukraine’s air defenses neutralize 127 of 161 Russian drones over Ukraine",
-   "url": "https://www.ukrinform.net/rubric-ato/4199423-ukraines-air-defenses-neutralize-127-of-161-russian-drones-over-ukraine.html",
-   "source": "Ukrinform",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-27T19:04:00Z",
-   "first_seen": "2026-12-26T17:23:00Z",
-   "desk": "politics",
-   "score": 6.9,
-   "rank": 4.89,
-   "lang": "en",
-   "teaser": "Air defense forces neutralized 127 of the 161 drones launched at Ukraine on December 27.",
-   "urls": [
-    "https://www.ukrinform.net/rubric-ato/4199180-air-defenses-neutralize-146-russian-shahed-drones-over-ukraine-during-the-day.html",
-    "https://www.ukrinform.net/rubric-ato/4199423-ukraines-air-defenses-neutralize-127-of-161-russian-drones-over-ukraine.html"
-   ],
-   "tokens": [
-    "127",
-    "146",
-    "161",
-    "air",
-    "defense",
-    "drone",
-    "during",
-    "neutralize",
-    "russia",
-    "shahed",
-    "ukraine"
-   ]
-  },
-  {
-   "id": "s86",
+   "id": "s108",
    "headline": "Joni Ernst Links GOP Midterm Losses to Iran War and Diesel Costs",
    "url": "https://radaronline.com/p/joni-ernst-blames-donald-trumps-iran-war-fuel-costs-crushing-midterm-defeat/",
    "source": "radaronline.com",
@@ -712,7 +2210,7 @@
    "first_seen": "2026-12-28T00:00:00Z",
    "desk": "politics",
    "score": 5.48,
-   "rank": 4.81,
+   "rank": 2.88,
    "lang": "en",
    "teaser": "",
    "urls": [
@@ -732,7 +2230,7 @@
    ]
   },
   {
-   "id": "s56",
+   "id": "s46",
    "headline": "Recovery from Russian strikes most challenging in Kyiv, Zaporizhzhia and Dnipropetrovsk region",
    "url": "https://www.ukrinform.net/rubric-ato/4199376-recovery-from-russian-strikes-most-challenging-in-kyiv-zaporizhzhia-and-dnipropetrovsk-region-zelensky.html",
    "source": "Ukrinform",
@@ -744,7 +2242,7 @@
    "first_seen": "2026-12-27T15:25:00Z",
    "desk": "politics",
    "score": 7.9,
-   "rank": 4.78,
+   "rank": 2.86,
    "lang": "en",
    "teaser": "Efforts to restore electricity, water and heating supplies to Ukrainian cities and communities are continuing following Russian ballistic missile strikes. The situation remains most difficult in Kyiv, the Dnipropetrovsk region, and Zaporizhzhia.",
    "urls": [
@@ -762,7 +2260,7 @@
    ]
   },
   {
-   "id": "s21",
+   "id": "s18",
    "headline": "How Trump’s fuel embargo is devastating healthcare in Cuba",
    "url": "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba?traffic_source=rss",
    "source": "Al Jazeera",
@@ -774,7 +2272,7 @@
    "first_seen": "2026-12-28T00:17:14Z",
    "desk": "politics",
    "score": 5.32,
-   "rank": 4.73,
+   "rank": 2.83,
    "lang": "en",
    "teaser": "UN warns a deepening healthcare crisis under US sanctions has pushed Cuba into most difficult year in recent history.",
    "urls": [
@@ -790,7 +2288,7 @@
    ]
   },
   {
-   "id": "s55",
+   "id": "s45",
    "headline": "Russian attack damages apartment building in Kyiv, leaving one dead, one injured",
    "url": "https://www.ukrinform.net/rubric-ato/4199369-russian-attack-damages-apartment-building-in-kyiv-leaving-one-dead-one-injured.html",
    "source": "Ukrinform",
@@ -802,7 +2300,7 @@
    "first_seen": "2026-12-27T15:05:00Z",
    "desk": "politics",
    "score": 7.9,
-   "rank": 4.71,
+   "rank": 2.82,
    "lang": "en",
    "teaser": "A residential building was damaged in a Russian attack in Kyiv’s Dniprovskyi district in the afternoon of December 27, leaving one person dead and another injured.",
    "urls": [
@@ -822,7 +2320,7 @@
    ]
   },
   {
-   "id": "s18",
+   "id": "s15",
    "headline": "Sudan declares Ethiopia an aggressor state over alleged attacks",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-attacks?traffic_source=rss",
    "source": "Al Jazeera",
@@ -834,7 +2332,7 @@
    "first_seen": "2026-12-27T19:27:35Z",
    "desk": "politics",
    "score": 6.32,
-   "rank": 4.56,
+   "rank": 2.72,
    "lang": "en",
    "teaser": "Sudan’s has declared Ethiopia an aggressor state, accusing it of launching attacks from its territory on December 25.",
    "urls": [
@@ -851,47 +2349,7 @@
    ]
   },
   {
-   "id": "s7",
-   "headline": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
-   "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "sources": [
-    "BBC",
-    "Al Jazeera",
-    "The National"
-   ],
-   "n_sources": 3,
-   "time": "2026-12-27T12:01:12Z",
-   "first_seen": "2026-12-26T16:50:20Z",
-   "desk": "politics",
-   "score": 8.68,
-   "rank": 4.53,
-   "lang": "en",
-   "teaser": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
-   "urls": [
-    "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
-    "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
-    "https://www.thenationalnews.com/news/mena/2026/12/26/two-women-killed-by-debris-of-houthi-cruise-missile-in-riyadh/"
-   ],
-   "tokens": [
-    "cruise",
-    "debri",
-    "fighting",
-    "houthi",
-    "intensifie",
-    "intercepted",
-    "kill",
-    "killed",
-    "missile",
-    "official",
-    "riyadh",
-    "two",
-    "women",
-    "yemen"
-   ]
-  },
-  {
-   "id": "s16",
+   "id": "s13",
    "headline": "Sailors killed and oil spills mount as Iran war engulfs Hormuz",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss",
    "source": "Al Jazeera",
@@ -903,7 +2361,7 @@
    "first_seen": "2026-12-27T15:06:02Z",
    "desk": "blacksea",
    "score": 7.57,
-   "rank": 4.52,
+   "rank": 2.7,
    "lang": "en",
    "teaser": "Al Jazeera’s Malik Traina reports from a boat in the Strait of Hormuz as vessels come under attack.",
    "urls": [
@@ -922,40 +2380,7 @@
    ]
   },
   {
-   "id": "s65",
-   "headline": "Russian drone attack kills one, injures another in Kovel; several trucks set ablaze",
-   "url": "https://www.ukrinform.net/rubric-ato/4199434-russian-drone-attack-kills-one-injures-another-in-kovel-several-trucks-set-ablaze.html",
-   "source": "Ukrinform",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-27T20:36:00Z",
-   "first_seen": "2026-12-27T20:36:00Z",
-   "desk": "politics",
-   "score": 5.9,
-   "rank": 4.47,
-   "lang": "en",
-   "teaser": "Russia has attacked Kovel in the Volyn region with drones, setting several parked trucks on fire. One person was killed and another injured.",
-   "urls": [
-    "https://www.ukrinform.net/rubric-ato/4199434-russian-drone-attack-kills-one-injures-another-in-kovel-several-trucks-set-ablaze.html"
-   ],
-   "tokens": [
-    "ablaze",
-    "another",
-    "attack",
-    "drone",
-    "injure",
-    "kill",
-    "kovel",
-    "one",
-    "russia",
-    "several",
-    "truck"
-   ]
-  },
-  {
-   "id": "s66",
+   "id": "s56",
    "headline": "Bulkers: Vessel Values Climb, Led by Capesize and Panamax Sectors",
    "url": "https://www.hellenicshippingnews.com/bulkers-vessel-values-climb-led-by-capesize-and-panamax-sectors/",
    "source": "Hellenic Shipping News",
@@ -967,7 +2392,7 @@
    "first_seen": "2026-12-27T22:00:58Z",
    "desk": "blacksea",
    "score": 5.4,
-   "rank": 4.35,
+   "rank": 2.6,
    "lang": "en",
    "teaser": "The Bulker market in 2026 has been shaped by heightened geopolitical disruption, with the crisis at the Strait of Hormuz the dominant theme of the year. Conflict in the Middle East left Bulkers trapped in the Gulf, pushed up bunker costs, and disrupted Gulf commodity flows…",
    "urls": [
@@ -985,7 +2410,7 @@
    ]
   },
   {
-   "id": "s70",
+   "id": "s60",
    "headline": "Oil falls as US push for direct talks with Iran reduces Middle East tensions",
    "url": "https://www.investing.com/news/commodities-news/oil-falls-as-us-push-for-direct-talks-with-iran-reduces-middle-east-tensions-5104234",
    "source": "Investing.com",
@@ -997,7 +2422,7 @@
    "first_seen": "2026-12-28T02:24:21Z",
    "desk": "markets",
    "score": 4.4,
-   "rank": 4.29,
+   "rank": 2.56,
    "lang": "en",
    "teaser": "",
    "urls": [
@@ -1018,7 +2443,7 @@
    ]
   },
   {
-   "id": "s64",
+   "id": "s55",
    "headline": "Saudi Forces Hit Four More Tankers at Ras Isa",
    "url": "https://maritime-executive.com/article/saudi-forces-hit-four-more-tankers-at-ras-isa",
    "source": "The Maritime Executive",
@@ -1030,7 +2455,7 @@
    "first_seen": "2026-12-27T20:35:00Z",
    "desk": "blacksea",
    "score": 5.4,
-   "rank": 4.09,
+   "rank": 2.44,
    "lang": "en",
    "teaser": "Saudi forces have struck and damaged four more product tankers at Ras Isa, a strategic fuel port in Houthi-controlled northwestern Yemen. Two seafarer...",
    "urls": [
@@ -1047,69 +2472,7 @@
    ]
   },
   {
-   "id": "s61",
-   "headline": "Russian drone attack on Kremenchuk kills one, injures 29",
-   "url": "https://www.ukrinform.net/rubric-ato/4199416-russian-drone-attack-on-kremenchuk-kills-one-injures-29.html",
-   "source": "Ukrinform",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-27T18:19:00Z",
-   "first_seen": "2026-12-27T18:19:00Z",
-   "desk": "politics",
-   "score": 5.9,
-   "rank": 4.05,
-   "lang": "en",
-   "teaser": "The number of people injured in a Russian drone attack on Kremenchuk, Poltava region, has risen to 29, including a child. Eight of the injured have been hospitalized.",
-   "urls": [
-    "https://www.ukrinform.net/rubric-ato/4199416-russian-drone-attack-on-kremenchuk-kills-one-injures-29.html"
-   ],
-   "tokens": [
-    "attack",
-    "drone",
-    "injure",
-    "kill",
-    "kremenchuk",
-    "one",
-    "russia"
-   ]
-  },
-  {
-   "id": "s48",
-   "headline": "Russian drone strikes spark fires at warehouses and truck parking lot in Odesa region",
-   "url": "https://www.ukrinform.net/rubric-ato/4199293-russian-drone-strikes-spark-fires-at-warehouses-and-truck-parking-lot-in-odesa-region.html",
-   "source": "Ukrinform",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-27T10:07:00Z",
-   "first_seen": "2026-12-27T10:07:00Z",
-   "desk": "blacksea",
-   "score": 8.4,
-   "rank": 4.04,
-   "lang": "en",
-   "teaser": "Russian forces attacked civilian infrastructure in the Odesa region overnight, setting fire to warehouses and trucks at a parking lot.",
-   "urls": [
-    "https://www.ukrinform.net/rubric-ato/4199293-russian-drone-strikes-spark-fires-at-warehouses-and-truck-parking-lot-in-odesa-region.html"
-   ],
-   "tokens": [
-    "drone",
-    "fire",
-    "lot",
-    "odesa",
-    "parking",
-    "region",
-    "russia",
-    "spark",
-    "strike",
-    "truck",
-    "warehouse"
-   ]
-  },
-  {
-   "id": "s19",
+   "id": "s16",
    "headline": "Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz",
    "url": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss",
    "source": "Al Jazeera",
@@ -1121,7 +2484,7 @@
    "first_seen": "2026-12-27T20:37:26Z",
    "desk": "politics",
    "score": 5.32,
-   "rank": 4.03,
+   "rank": 2.41,
    "lang": "en",
    "teaser": "Fighting has continued to intensify in the besieged city, as officials call for stricter protection.",
    "urls": [
@@ -1139,7 +2502,7 @@
    ]
   },
   {
-   "id": "s57",
+   "id": "s47",
    "headline": "Russian attack on Mykolaiv kills pregnant woman, damages tram and homes",
    "url": "https://www.ukrinform.net/rubric-ato/4199381-russian-attack-on-mykolaiv-kills-pregnant-woman-damages-tram-and-homes.html",
    "source": "Ukrinform",
@@ -1151,7 +2514,7 @@
    "first_seen": "2026-12-27T16:01:00Z",
    "desk": "blacksea",
    "score": 6.4,
-   "rank": 3.98,
+   "rank": 2.38,
    "lang": "en",
    "teaser": "Russian forces attacked a residential building and a tram in Mykolaiv, killing a pregnant woman and injuring several people.",
    "urls": [
@@ -1170,7 +2533,7 @@
    ]
   },
   {
-   "id": "s29",
+   "id": "s49",
    "headline": "Russian attack on Zaporizhzhia injures thee, damages buildings and six cars",
    "url": "https://www.ukrinform.net/rubric-ato/4199408-russian-attack-on-zaporizhzhia-injures-two-damages-buildings-and-six-cars.html",
    "source": "Ukrinform",
@@ -1179,15 +2542,13 @@
    ],
    "n_sources": 1,
    "time": "2026-12-27T17:34:00Z",
-   "first_seen": "2026-12-26T17:33:00Z",
+   "first_seen": "2026-12-27T17:34:00Z",
    "desk": "politics",
    "score": 5.9,
-   "rank": 3.92,
+   "rank": 2.34,
    "lang": "en",
    "teaser": "Three men were injured and nearby buildings and six cars were damaged in a Russian attack on Zaporizhzhia.",
    "urls": [
-    "https://www.ukrinform.net/rubric-ato/4199182-russian-attacks-injure-six-in-dnipropetrovsk-region.html",
-    "https://www.ukrinform.net/rubric-ato/4199195-russian-attack-triggers-largescale-power-outage-in-dnipropetrovsk-region.html",
     "https://www.ukrinform.net/rubric-ato/4199408-russian-attack-on-zaporizhzhia-injures-two-damages-buildings-and-six-cars.html"
    ],
    "tokens": [
@@ -1195,22 +2556,15 @@
     "building",
     "car",
     "damage",
-    "dnipropetrovsk",
     "injure",
-    "large",
-    "outage",
-    "power",
-    "region",
     "russia",
-    "scale",
     "six",
     "thee",
-    "trigger",
     "zaporizhzhia"
    ]
   },
   {
-   "id": "s84",
+   "id": "s106",
    "headline": "Australian grain markets in 2026 : costs rise , prices lag",
    "url": "https://www.stockandland.com.au/story/9404339/australian-grain-markets-in-2026-costs-rise-prices-lag/",
    "source": "stockandland.com.au",
@@ -1222,7 +2576,7 @@
    "first_seen": "2026-12-27T22:45:00Z",
    "desk": "markets",
    "score": 4.68,
-   "rank": 3.89,
+   "rank": 2.33,
    "lang": "en",
    "teaser": "",
    "urls": [
@@ -1239,7 +2593,7 @@
    ]
   },
   {
-   "id": "s85",
+   "id": "s107",
    "headline": "Australian grain export revenue falls $717m as volumes rise",
    "url": "https://www.stockandland.com.au/story/9405501/australian-grain-export-revenue-falls-717m-as-volumes-rise/",
    "source": "stockandland.com.au",
@@ -1251,7 +2605,7 @@
    "first_seen": "2026-12-27T22:45:00Z",
    "desk": "markets",
    "score": 4.68,
-   "rank": 3.89,
+   "rank": 2.33,
    "lang": "en",
    "teaser": "",
    "urls": [
@@ -1269,42 +2623,7 @@
    ]
   },
   {
-   "id": "s45",
-   "headline": "Russian drones damage apartment building in Kyiv region’s Brovary district",
-   "url": "https://www.ukrinform.net/rubric-ato/4199299-russian-drones-damage-apartment-building-in-kyiv-regions-brovary-district.html",
-   "source": "Ukrinform",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-27T10:25:00Z",
-   "first_seen": "2026-12-27T08:59:00Z",
-   "desk": "politics",
-   "score": 7.9,
-   "rank": 3.85,
-   "lang": "en",
-   "teaser": "A Russian drone strike has damaged the facade of a residential high-rise in the Kyiv region’s Brovary district.",
-   "urls": [
-    "https://www.ukrinform.net/rubric-ato/4199259-russian-drone-attacks-damage-property-in-four-districts-of-kyiv-region.html",
-    "https://www.ukrinform.net/rubric-ato/4199299-russian-drones-damage-apartment-building-in-kyiv-regions-brovary-district.html"
-   ],
-   "tokens": [
-    "apartment",
-    "attack",
-    "brovary",
-    "building",
-    "damage",
-    "district",
-    "drone",
-    "four",
-    "property",
-    "region",
-    "russia",
-    "ukraine"
-   ]
-  },
-  {
-   "id": "s58",
+   "id": "s48",
    "headline": "Search and rescue operation completed at site of Russian airstrike on Kramatorsk, two killed",
    "url": "https://www.ukrinform.net/rubric-ato/4199388-search-and-rescue-operation-completed-at-site-of-russian-airstrike-on-kramatorsk-two-killed.html",
    "source": "Ukrinform",
@@ -1316,7 +2635,7 @@
    "first_seen": "2026-12-27T16:20:00Z",
    "desk": "politics",
    "score": 5.9,
-   "rank": 3.72,
+   "rank": 2.22,
    "lang": "en",
    "teaser": "Rescuers have completed search and rescue operation at the site of a Russian airstrike on a five-storey residential building in Kramatorsk, Donetsk region, on December 6. The bodies of two people killed in the attack were recovered.",
    "urls": [
@@ -1336,7 +2655,7 @@
    ]
   },
   {
-   "id": "s63",
+   "id": "s54",
    "headline": "Russian shelling leaves Kherson and part of district without power",
    "url": "https://www.ukrinform.net/rubric-ato/4199432-russian-shelling-leaves-kherson-and-part-of-district-without-power.html",
    "source": "Ukrinform",
@@ -1348,7 +2667,7 @@
    "first_seen": "2026-12-27T20:18:41Z",
    "desk": "politics",
    "score": 4.9,
-   "rank": 3.67,
+   "rank": 2.19,
    "lang": "en",
    "teaser": "Part of Kherson district, including the regional capital, Kherson, has been left without electricity following Russian shelling of a critical facility in a neighboring region.",
    "urls": [
@@ -1366,460 +2685,7 @@
    ]
   },
   {
-   "id": "s37",
-   "headline": "Russian attacks leave consumers without power in Kyiv and five regions",
-   "url": "https://www.ukrinform.net/rubric-economy/4199273-russian-attacks-leave-consumers-without-power-in-kyiv-and-five-regions.html",
-   "source": "Ukrinform",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-27T09:11:00Z",
-   "first_seen": "2026-12-27T05:23:00Z",
-   "desk": "politics",
-   "score": 7.9,
-   "rank": 3.65,
-   "lang": "en",
-   "teaser": "Russian forces continued targeting Ukraine’s energy infrastructure overnight and into the morning, causing power outages in Kyiv city and five regions.",
-   "urls": [
-    "https://www.ukrinform.net/rubric-ato/4199226-russian-attack-leaves-over-50000-households-without-power-in-zaporizhzhia-region.html",
-    "https://www.ukrinform.net/rubric-economy/4199273-russian-attacks-leave-consumers-without-power-in-kyiv-and-five-regions.html"
-   ],
-   "tokens": [
-    "000",
-    "attack",
-    "consumer",
-    "five",
-    "household",
-    "leave",
-    "power",
-    "region",
-    "russia",
-    "ukraine",
-    "without",
-    "zaporizhzhia"
-   ]
-  },
-  {
-   "id": "s83",
-   "headline": "Flour prices rise sharply in Karachi as Lahore wheat hits Rs",
-   "url": "https://www.pakistantoday.com.pk/2026/12/28/flour-prices-surge-in-karachi-as-wheat-shortage-drives-up-lahore-rates",
-   "source": "pakistantoday.com.pk",
-   "sources": [
-    "pakistantoday.com.pk"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-27T21:15:00Z",
-   "first_seen": "2026-12-27T21:15:00Z",
-   "desk": "markets",
-   "score": 4.68,
-   "rank": 3.65,
-   "lang": "en",
-   "teaser": "",
-   "urls": [
-    "https://www.pakistantoday.com.pk/2026/12/28/flour-prices-surge-in-karachi-as-wheat-shortage-drives-up-lahore-rates"
-   ],
-   "tokens": [
-    "flour",
-    "hit",
-    "karachi",
-    "lahore",
-    "price",
-    "rise",
-    "sharply",
-    "wheat"
-   ]
-  },
-  {
-   "id": "s49",
-   "headline": "Russia launches 87 missiles, more than 1,750 drones and nearly 1,000 guided bombs at Ukraine in a week",
-   "url": "https://www.ukrinform.net/rubric-ato/4199316-russia-launches-87-missiles-more-than-1750-drones-and-nearly-1000-guided-bombs-at-ukraine-in-a-week-zelensky.html",
-   "source": "Ukrinform",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-27T11:44:00Z",
-   "first_seen": "2026-12-27T11:44:00Z",
-   "desk": "politics",
-   "score": 6.9,
-   "rank": 3.56,
-   "lang": "en",
-   "teaser": "Russian forces launched 87 missiles, more than 1,750 attack drones and nearly 1,000 guided glide bombs against Ukraine over the past week.",
-   "urls": [
-    "https://www.ukrinform.net/rubric-ato/4199316-russia-launches-87-missiles-more-than-1750-drones-and-nearly-1000-guided-bombs-at-ukraine-in-a-week-zelensky.html"
-   ],
-   "tokens": [
-    "000",
-    "750",
-    "bomb",
-    "drone",
-    "guided",
-    "launche",
-    "missile",
-    "nearly",
-    "russia",
-    "ukraine"
-   ]
-  },
-  {
-   "id": "s53",
-   "headline": "Russian attacks damage half of Zaporizhzhia’s apartment buildings, city authorities say",
-   "url": "https://www.ukrinform.net/rubric-ato/4199361-russian-attacks-damage-half-of-zaporizhzhias-apartment-buildings-city-authorities-say.html",
-   "source": "Ukrinform",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-27T14:26:00Z",
-   "first_seen": "2026-12-27T14:26:00Z",
-   "desk": "politics",
-   "score": 5.9,
-   "rank": 3.42,
-   "lang": "en",
-   "teaser": "Russian attacks have damaged 50% of apartment buildings and around 30% of private homes in Zaporizhzhia.",
-   "urls": [
-    "https://www.ukrinform.net/rubric-ato/4199361-russian-attacks-damage-half-of-zaporizhzhias-apartment-buildings-city-authorities-say.html"
-   ],
-   "tokens": [
-    "apartment",
-    "attack",
-    "authoritie",
-    "building",
-    "city",
-    "damage",
-    "half",
-    "russia",
-    "zaporizhzhia"
-   ]
-  },
-  {
-   "id": "s52",
-   "headline": "Russian forces strike truck parking lot in Lutsk, injuring two",
-   "url": "https://www.ukrinform.net/rubric-ato/4199356-russian-forces-strike-truck-parking-lot-in-lutsk-injuring-two.html",
-   "source": "Ukrinform",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-27T14:07:00Z",
-   "first_seen": "2026-12-27T14:07:00Z",
-   "desk": "politics",
-   "score": 5.9,
-   "rank": 3.38,
-   "lang": "en",
-   "teaser": "Russian forces struck a parking area for trucks in Lutsk, Volyn region, injuring two people.",
-   "urls": [
-    "https://www.ukrinform.net/rubric-ato/4199356-russian-forces-strike-truck-parking-lot-in-lutsk-injuring-two.html"
-   ],
-   "tokens": [
-    "force",
-    "injuring",
-    "lot",
-    "lutsk",
-    "parking",
-    "russia",
-    "strike",
-    "truck",
-    "two"
-   ]
-  },
-  {
-   "id": "s39",
-   "headline": "Air defenses down 192 drones in Russian overnight attack on Ukraine",
-   "url": "https://www.ukrinform.net/rubric-ato/4199235-air-defenses-down-192-drones-in-russian-overnight-attack-on-ukraine.html",
-   "source": "Ukrinform",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-27T06:55:00Z",
-   "first_seen": "2026-12-27T06:55:00Z",
-   "desk": "politics",
-   "score": 7.9,
-   "rank": 3.31,
-   "lang": "en",
-   "teaser": "Ukraine's air defense forces neutralized 192 drones used by Russian forces to attack the country since the evening of December 26.",
-   "urls": [
-    "https://www.ukrinform.net/rubric-ato/4199235-air-defenses-down-192-drones-in-russian-overnight-attack-on-ukraine.html"
-   ],
-   "tokens": [
-    "192",
-    "air",
-    "attack",
-    "defense",
-    "drone",
-    "overnight",
-    "russia",
-    "ukraine"
-   ]
-  },
-  {
-   "id": "s38",
-   "headline": "Russia’s war casualty toll in Ukraine up by 2,110 over past day",
-   "url": "https://www.ukrinform.net/rubric-ato/4199231-russias-war-casualty-toll-in-ukraine-up-by-2110-over-past-day.html",
-   "source": "Ukrinform",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-27T06:10:00Z",
-   "first_seen": "2026-12-27T06:10:00Z",
-   "desk": "politics",
-   "score": 7.9,
-   "rank": 3.2,
-   "lang": "en",
-   "teaser": "Russia's total combat losses since launching its full-scale invasion of Ukraine on February 24, 2022, have reached approximately 1,707,751 personnel as of December 27, 2026, including 2,110 over the past 24 hours.",
-   "urls": [
-    "https://www.ukrinform.net/rubric-ato/4199231-russias-war-casualty-toll-in-ukraine-up-by-2110-over-past-day.html"
-   ],
-   "tokens": [
-    "110",
-    "casualty",
-    "past",
-    "russia",
-    "toll",
-    "ukraine",
-    "war"
-   ]
-  },
-  {
-   "id": "s51",
-   "headline": "Russian airstrike on Sloviansk kills one, injures five",
-   "url": "https://www.ukrinform.net/rubric-ato/4199341-russian-airstrike-on-sloviansk-kills-one-injures-five.html",
-   "source": "Ukrinform",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-27T12:54:00Z",
-   "first_seen": "2026-12-27T12:54:00Z",
-   "desk": "politics",
-   "score": 5.9,
-   "rank": 3.2,
-   "lang": "en",
-   "teaser": "Russia has launched a massive airstrike on Sloviansk, hitting four locations, killing one person and injuring five others.",
-   "urls": [
-    "https://www.ukrinform.net/rubric-ato/4199341-russian-airstrike-on-sloviansk-kills-one-injures-five.html"
-   ],
-   "tokens": [
-    "airstrike",
-    "five",
-    "injure",
-    "kill",
-    "one",
-    "russia",
-    "sloviansk"
-   ]
-  },
-  {
-   "id": "s1",
-   "headline": "China Completes Its US Trade-Barrier Investigations",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-completes-us-trade-barrier-probes-set-to-release-findings",
-   "source": "Bloomberg",
-   "sources": [
-    "Bloomberg"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-27T09:31:17Z",
-   "first_seen": "2026-12-27T09:31:17Z",
-   "desk": "politics",
-   "score": 6.6,
-   "rank": 3.09,
-   "lang": "en",
-   "teaser": "China said it has completed two sets of investigations into alleged US trade barriers and has reached final conclusions on them.",
-   "urls": [
-    "https://www.bloomberg.com/news/articles/2026-12-27/china-completes-us-trade-barrier-probes-set-to-release-findings"
-   ],
-   "tokens": [
-    "barrier",
-    "china",
-    "complete",
-    "investigation",
-    "trade",
-    "us"
-   ]
-  },
-  {
-   "id": "s5",
-   "headline": "Top trader raises alarm on ‘Balkanisation’ of food supply",
-   "url": "https://www.ft.com/content/c33093f5-6156-467f-97ab-842d99cb154c?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "sources": [
-    "Financial Times"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-27T05:00:11Z",
-   "first_seen": "2026-12-27T05:00:11Z",
-   "desk": "food",
-   "score": 7.46,
-   "rank": 2.88,
-   "lang": "en",
-   "teaser": "New American and Chinese trading blocs reshape global food market, says Olam Agri boss",
-   "urls": [
-    "https://www.ft.com/content/c33093f5-6156-467f-97ab-842d99cb154c?syn-25a6b1a6=1"
-   ],
-   "tokens": [
-    "alarm",
-    "balkanisation",
-    "food",
-    "raise",
-    "supply",
-    "top",
-    "trader"
-   ]
-  },
-  {
-   "id": "s50",
-   "headline": "‘My baby cries day and night’: Mothers go hungry as famine threatens South Sudan",
-   "url": "https://news.un.org/feed/view/en/story/2026/12/1169072",
-   "source": "UN News",
-   "sources": [
-    "UN News"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-27T12:00:00Z",
-   "first_seen": "2026-12-27T12:00:00Z",
-   "desk": "food",
-   "score": 5.4,
-   "rank": 2.82,
-   "lang": "en",
-   "teaser": "As conflict, extreme weather, shrinking humanitarian assistance and challenges reaching people, deepen hunger across South Sudan, three women reveal the human cost of a crisis pushing families towards catastrophe.",
-   "urls": [
-    "https://news.un.org/feed/view/en/story/2026/12/1169072"
-   ],
-   "tokens": [
-    "baby",
-    "crie",
-    "famine",
-    "hungry",
-    "mother",
-    "night",
-    "south",
-    "sudan",
-    "threaten"
-   ]
-  },
-  {
-   "id": "s0",
-   "headline": "Houthi Attack Kills Two People, Injures Dozens in Riyadh",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-27/houthi-missile-attack-kills-two-people-injures-dozens-in-riyadh",
-   "source": "Bloomberg",
-   "sources": [
-    "Bloomberg"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-27T07:09:09Z",
-   "first_seen": "2026-12-27T07:09:09Z",
-   "desk": "politics",
-   "score": 6.6,
-   "rank": 2.79,
-   "lang": "en",
-   "teaser": "A Houthi attack on the Saudi capital of Riyadh killed two women and injured two dozen other people on Saturday as tit-for-tat strikes between the militant group and the kingdom showed little sign of abating.",
-   "urls": [
-    "https://www.bloomberg.com/news/articles/2026-12-27/houthi-missile-attack-kills-two-people-injures-dozens-in-riyadh"
-   ],
-   "tokens": [
-    "attack",
-    "dozen",
-    "houthi",
-    "injure",
-    "kill",
-    "people",
-    "riyadh",
-    "two"
-   ]
-  },
-  {
-   "id": "s46",
-   "headline": "Russian drone attack kills man in Ivano-Frankivsk region",
-   "url": "https://www.ukrinform.net/rubric-ato/4199276-russian-drone-attack-kills-man-in-ivanofrankivsk-region.html",
-   "source": "Ukrinform",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-27T09:21:00Z",
-   "first_seen": "2026-12-27T09:21:00Z",
-   "desk": "politics",
-   "score": 5.9,
-   "rank": 2.75,
-   "lang": "en",
-   "teaser": "A 65-year-old man, was killed in a Russian drone attack on the Ivano-Frankivsk region this morning.",
-   "urls": [
-    "https://www.ukrinform.net/rubric-ato/4199276-russian-drone-attack-kills-man-in-ivanofrankivsk-region.html"
-   ],
-   "tokens": [
-    "attack",
-    "drone",
-    "frankivsk",
-    "ivano",
-    "kill",
-    "man",
-    "region",
-    "russia"
-   ]
-  },
-  {
-   "id": "s77",
-   "headline": "How have global agri-food systems changed in the last 25 years?",
-   "url": "https://www.agriland.ie/farming-news/how-have-global-agri-food-systems-changed-in-the-last-25-years/",
-   "source": "Agriland",
-   "sources": [
-    "Agriland"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-27T07:00:00Z",
-   "first_seen": "2026-12-27T07:00:00Z",
-   "desk": "food",
-   "score": 6.48,
-   "rank": 2.72,
-   "lang": "en",
-   "teaser": "More food, longer supply chains, and new “vulnerabilities” have reshaped global agri-food systems, according to an end-of-year report. The State of Food and Agriculture 2026 report from the Food and Agriculture Organization (FAO) of the United Nations (UN) reviewed “25 years of…",
-   "urls": [
-    "https://www.agriland.ie/farming-news/how-have-global-agri-food-systems-changed-in-the-last-25-years/"
-   ],
-   "tokens": [
-    "agri",
-    "changed",
-    "food",
-    "global",
-    "system"
-   ]
-  },
-  {
-   "id": "s44",
-   "headline": "Four killed, three injured as Russian forces attack Kharkiv region",
-   "url": "https://www.ukrinform.net/rubric-ato/4199257-four-killed-three-injured-as-russian-forces-attack-kharkiv-region.html",
-   "source": "Ukrinform",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-27T08:40:00Z",
-   "first_seen": "2026-12-27T08:40:00Z",
-   "desk": "politics",
-   "score": 5.9,
-   "rank": 2.67,
-   "lang": "en",
-   "teaser": "Four people were killed and three others injured in Russian attacks on the Kharkiv region. Civilian infrastructure facilities were damaged or destroyed.",
-   "urls": [
-    "https://www.ukrinform.net/rubric-ato/4199257-four-killed-three-injured-as-russian-forces-attack-kharkiv-region.html"
-   ],
-   "tokens": [
-    "attack",
-    "force",
-    "four",
-    "injured",
-    "kharkiv",
-    "killed",
-    "region",
-    "russia",
-    "three"
-   ]
-  },
-  {
-   "id": "s82",
+   "id": "s105",
    "headline": "Deep rooted devotion : North Philly community - first venue Sunflower Hill belongs to the neighborhood",
    "url": "http://philadelphiaweekly.com/phillys-finest/deep-rooted-devotion-north-philly-community-first-venue-sunflower-hill-belongs-to-the-neighborhood-2/",
    "source": "philadelphiaweekly.com",
@@ -1831,7 +2697,7 @@
    "first_seen": "2026-12-27T17:45:00Z",
    "desk": "markets",
    "score": 3.98,
-   "rank": 2.66,
+   "rank": 1.59,
    "lang": "en",
    "teaser": "",
    "urls": [
@@ -1852,97 +2718,7 @@
    ]
   },
   {
-   "id": "s43",
-   "headline": "Two people injured, civilian infrastructure damaged in Russian attacks on Cherkasy region",
-   "url": "https://www.ukrinform.net/rubric-ato/4199255-two-people-injured-civilian-infrastructure-damaged-in-russian-attacks-on-cherkasy-region.html",
-   "source": "Ukrinform",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-27T08:20:00Z",
-   "first_seen": "2026-12-27T08:20:00Z",
-   "desk": "politics",
-   "score": 5.9,
-   "rank": 2.63,
-   "lang": "en",
-   "teaser": "Two people were injured due to Russian attacks in the Cherkasy region over the past day. A power line, two businesses and three houses were damaged.",
-   "urls": [
-    "https://www.ukrinform.net/rubric-ato/4199255-two-people-injured-civilian-infrastructure-damaged-in-russian-attacks-on-cherkasy-region.html"
-   ],
-   "tokens": [
-    "attack",
-    "cherkasy",
-    "civilian",
-    "damaged",
-    "infrastructure",
-    "injured",
-    "people",
-    "region",
-    "russia",
-    "two"
-   ]
-  },
-  {
-   "id": "s41",
-   "headline": "Russian forces strike energy infrastructure facility in Kryvyi Rih",
-   "url": "https://www.ukrinform.net/rubric-ato/4199251-russian-forces-strike-energy-infrastructure-facility-in-kryvyi-rih.html",
-   "source": "Ukrinform",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-27T08:00:00Z",
-   "first_seen": "2026-12-27T08:00:00Z",
-   "desk": "politics",
-   "score": 5.9,
-   "rank": 2.59,
-   "lang": "en",
-   "teaser": "An energy infrastructure facility in Kryvyi Rih was hit in a Russian drone attack.",
-   "urls": [
-    "https://www.ukrinform.net/rubric-ato/4199251-russian-forces-strike-energy-infrastructure-facility-in-kryvyi-rih.html"
-   ],
-   "tokens": [
-    "energy",
-    "facility",
-    "force",
-    "infrastructure",
-    "kryvyi",
-    "rih",
-    "russia",
-    "strike"
-   ]
-  },
-  {
-   "id": "s6",
-   "headline": "Hormuz attacks cause ‘catastrophic’ oil spills",
-   "url": "https://www.ft.com/content/ffeec70b-fe7a-4521-8ae0-766c4924646f",
-   "source": "Financial Times",
-   "sources": [
-    "Financial Times"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-27T05:00:11Z",
-   "first_seen": "2026-12-27T05:00:11Z",
-   "desk": "politics",
-   "score": 6.46,
-   "rank": 2.49,
-   "lang": "en",
-   "teaser": "Seabed pollution threatens food chain and commercial fish stocks",
-   "urls": [
-    "https://www.ft.com/content/ffeec70b-fe7a-4521-8ae0-766c4924646f"
-   ],
-   "tokens": [
-    "attack",
-    "catastrophic",
-    "cause",
-    "hormuz",
-    "oil",
-    "spill"
-   ]
-  },
-  {
-   "id": "s81",
+   "id": "s104",
    "headline": "Govt trims wheat auction quota for processors amid tepid demand , opens sales to traders via rakes",
    "url": "https://www.thehindubusinessline.com/economy/agri-business/govt-trims-wheat-auction-quota-for-processors-amid-tepid-demand-opens-sales-to-traders-via-rakes/article71861848.ece",
    "source": "thehindubusinessline.com",
@@ -1954,7 +2730,7 @@
    "first_seen": "2026-12-27T16:00:00Z",
    "desk": "markets",
    "score": 3.98,
-   "rank": 2.47,
+   "rank": 1.48,
    "lang": "en",
    "teaser": "",
    "urls": [
@@ -1974,158 +2750,8 @@
     "trim",
     "wheat"
    ]
-  },
-  {
-   "id": "s47",
-   "headline": "Russian drone hits five-story apartment block in Kremenchuk",
-   "url": "https://www.ukrinform.net/rubric-ato/4199287-russian-drone-hits-fivestory-apartment-block-in-kremenchuk.html",
-   "source": "Ukrinform",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-27T09:50:00Z",
-   "first_seen": "2026-12-27T09:50:00Z",
-   "desk": "politics",
-   "score": 4.9,
-   "rank": 2.33,
-   "lang": "en",
-   "teaser": "A Russian drone struck a five-story apartment building in Kremenchuk, Poltava region, destroying its upper floors, sparking a fire, and injuring one person.",
-   "urls": [
-    "https://www.ukrinform.net/rubric-ato/4199287-russian-drone-hits-fivestory-apartment-block-in-kremenchuk.html"
-   ],
-   "tokens": [
-    "apartment",
-    "block",
-    "drone",
-    "five",
-    "hit",
-    "kremenchuk",
-    "russia",
-    "story"
-   ]
-  },
-  {
-   "id": "s80",
-   "headline": "USDA sees sharp drop in Philippine palay , corn output",
-   "url": "https://bworldonline.com/economy/2026/12/27/803356/usda-sees-sharp-drop-in-philippine-palay-corn-output/",
-   "source": "bworldonline.com",
-   "sources": [
-    "bworldonline.com"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-27T14:30:00Z",
-   "first_seen": "2026-12-27T14:30:00Z",
-   "desk": "markets",
-   "score": 3.98,
-   "rank": 2.31,
-   "lang": "en",
-   "teaser": "",
-   "urls": [
-    "https://bworldonline.com/economy/2026/12/27/803356/usda-sees-sharp-drop-in-philippine-palay-corn-output/"
-   ],
-   "tokens": [
-    "corn",
-    "drop",
-    "output",
-    "palay",
-    "philippine",
-    "see",
-    "sharp",
-    "usda"
-   ]
-  },
-  {
-   "id": "s15",
-   "headline": "Yemen gov’t forces launch air raids on Houthi targets in several provinces",
-   "url": "https://www.aljazeera.com/news/2026/12/27/yemen-govt-forces-launch-air-raids-on-houthi-targets-in-several-provinces?traffic_source=rss",
-   "source": "Al Jazeera",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-27T09:41:08Z",
-   "first_seen": "2026-12-27T09:41:08Z",
-   "desk": "blacksea",
-   "score": 4.82,
-   "rank": 2.28,
-   "lang": "en",
-   "teaser": "Yemeni forces, backed by the Saudi coalition, claim a series of attacks on Houthi targets.",
-   "urls": [
-    "https://www.aljazeera.com/news/2026/12/27/yemen-govt-forces-launch-air-raids-on-houthi-targets-in-several-provinces?traffic_source=rss"
-   ],
-   "tokens": [
-    "air",
-    "force",
-    "gov't",
-    "houthi",
-    "launch",
-    "province",
-    "raid",
-    "several",
-    "target",
-    "yemen"
-   ]
-  },
-  {
-   "id": "s40",
-   "headline": "Defense plant in Russia’s Bryansk region hit by missiles of various types",
-   "url": "https://www.ukrinform.net/rubric-ato/4199245-defense-plant-in-russias-bryansk-region-hit-by-missiles-of-various-types-media.html",
-   "source": "Ukrinform",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-27T07:38:00Z",
-   "first_seen": "2026-12-27T07:38:00Z",
-   "desk": "politics",
-   "score": 4.9,
-   "rank": 2.12,
-   "lang": "en",
-   "teaser": "The Elektrodеtal plant in Russia’s Bryansk region, which manufactures components for Iskander missiles and nuclear submarines, was hit by missiles of various types overnight into Sunday, December 27.",
-   "urls": [
-    "https://www.ukrinform.net/rubric-ato/4199245-defense-plant-in-russias-bryansk-region-hit-by-missiles-of-various-types-media.html"
-   ],
-   "tokens": [
-    "bryansk",
-    "defense",
-    "hit",
-    "missile",
-    "plant",
-    "region",
-    "russia",
-    "type",
-    "variou"
-   ]
-  },
-  {
-   "id": "s78",
-   "headline": "Govt plans wheat imports amid protest",
-   "url": "https://tribune.com.pk/story/2647554/govt-plans-wheat-imports-amid-protest",
-   "source": "tribune.com.pk",
-   "sources": [
-    "tribune.com.pk"
-   ],
-   "n_sources": 1,
-   "time": "2026-12-27T07:00:00Z",
-   "first_seen": "2026-12-27T07:00:00Z",
-   "desk": "markets",
-   "score": 4.68,
-   "rank": 1.97,
-   "lang": "en",
-   "teaser": "",
-   "urls": [
-    "https://tribune.com.pk/story/2647554/govt-plans-wheat-imports-amid-protest"
-   ],
-   "tokens": [
-    "govt",
-    "import",
-    "plan",
-    "protest",
-    "wheat"
-   ]
   }
  ],
- "feeds_ok": 44,
+ "feeds_ok": 43,
  "feeds_total": 46
 }
