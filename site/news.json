@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "updated": "2026-12-29T03:05:51Z",
+ "updated": "2026-12-29T13:59:54Z",
  "lead": [],
  "top": [
   {
@@ -11,98 +11,114 @@
    "sources": [
     "Bloomberg",
     "Financial Times",
+    "BBC",
     "Sky News",
-    "Ukrinform",
-    "Interfax-Ukraine"
+    "NPR"
    ],
-   "n_sources": 5,
+   "n_sources": 7,
    "desk": "politics",
-   "time": "2026-12-28T19:56:48Z",
+   "time": "2026-12-29T06:29:50Z",
    "countries": [
     "RUS",
     "FIN"
    ]
   },
   {
-   "headline": "Russian attacks kill at least 13 across Ukraine",
+   "headline": "Head of Rada’s Foreign Policy Committee: Strengthening sanctions against Russia could compel Kremlin to engage in substantive negotiations in 2027",
    "what": "",
    "why": "",
-   "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss",
+   "url": "https://en.interfax.com.ua/news/general/1259342.html",
    "sources": [
-    "Al Jazeera",
-    "France 24"
-   ],
-   "n_sources": 2,
-   "desk": "politics",
-   "time": "2026-12-28T17:07:01Z",
-   "countries": [
-    "RUS",
-    "UKR"
-   ]
-  },
-  {
-   "headline": "Middle East war: More vessels come under attack in the Persian Gulf",
-   "what": "",
-   "why": "",
-   "url": "https://www.hellenicshippingnews.com/middle-east-war-more-vessels-come-under-attack-in-the-persian-gulf/",
-   "sources": [
-    "Hellenic Shipping News"
+    "Interfax-Ukraine"
    ],
    "n_sources": 1,
-   "desk": "blacksea",
-   "time": "2026-12-28T22:00:43Z",
+   "desk": "politics",
+   "time": "2026-12-29T13:15:41Z",
    "countries": [
-    "OMN",
-    "GBR"
+    "RUS"
    ]
   },
   {
-   "headline": "Soybeans, Grains Tumble as US Chip Curbs Risk China Retaliation",
+   "headline": "Inflation outlook : Food prices , weak winter sowing and West Asia risks cloud 2027 outlook",
    "what": "",
    "why": "",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-28/soybeans-grains-tumble-as-us-chip-curbs-risk-china-retaliation",
+   "url": "https://retail.economictimes.indiatimes.com/news/industry/inflation-outlook-food-prices-weak-winter-sowing-and-west-asia-risks-cloud-2027-outlook/137129259",
    "sources": [
-    "Bloomberg"
+    "thehindubusinessline.com",
+    "business-standard.com",
+    "retail.economictimes.indiatimes.com"
+   ],
+   "n_sources": 3,
+   "desk": "food",
+   "time": "2026-12-29T09:30:00Z",
+   "countries": []
+  },
+  {
+   "headline": "Iraq Tests Hormuz Workaround With Second Oil Cargo Through Syria",
+   "what": "",
+   "why": "",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-29/iraq-tests-hormuz-workaround-with-second-oil-cargo-through-syria",
+   "sources": [
+    "Bloomberg",
+    "gCaptain"
+   ],
+   "n_sources": 2,
+   "desk": "blacksea",
+   "time": "2026-12-29T08:56:22Z",
+   "countries": [
+    "IRQ",
+    "SYR"
+   ]
+  },
+  {
+   "headline": "El Niño threat puts wheat, mustard and lentil crops at risk this rabi",
+   "what": "",
+   "why": "",
+   "url": "https://economictimes.indiatimes.com/news/economy/agriculture/el-nio-threat-puts-wheat-mustard-and-lentil-crops-at-risk-this-rabi/articleshow/137140756.cms",
+   "sources": [
+    "The Economic Times"
    ],
    "n_sources": 1,
    "desk": "markets",
-   "time": "2026-12-28T16:47:16Z",
-   "countries": [
-    "USA",
-    "CHN",
-    "CUB"
-   ]
-  },
-  {
-   "headline": "Iran Continues Harassing Vessel Traffic With Three More Strikes",
-   "what": "",
-   "why": "",
-   "url": "https://maritime-executive.com/article/iran-continues-harassing-tanker-traffic-with-three-more-strikes",
-   "sources": [
-    "The Maritime Executive"
-   ],
-   "n_sources": 1,
-   "desk": "blacksea",
-   "time": "2026-12-29T01:32:00Z",
-   "countries": [
-    "IRN"
-   ]
+   "time": "2026-12-29T12:42:20Z",
+   "countries": []
   }
  ],
  "desks": {
   "markets": [
    {
-    "headline": "Winter wheat sinks; biofuels buoy corn, soy",
+    "headline": "Wheat Hits Over 10-Month Low",
     "what": "",
     "why": "",
-    "url": "https://www.farmprogress.com/markets-and-quotes/morning-market-review",
+    "url": "https://www.hellenicshippingnews.com/wheat-hits-over-10-month-low/",
     "sources": [
-     "Farm Progress"
+     "Hellenic Shipping News",
+     "riotimesonline.com"
+    ],
+    "n_sources": 2,
+    "desk": "markets",
+    "time": "2026-12-29T04:00:00Z",
+    "countries": [
+     "USA",
+     "CAN"
+    ]
+   },
+   {
+    "headline": "Soybeans, Grains Tumble as US Chip Curbs Risk China Retaliation",
+    "what": "",
+    "why": "",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-28/soybeans-grains-tumble-as-us-chip-curbs-risk-china-retaliation",
+    "sources": [
+     "Bloomberg"
     ],
     "n_sources": 1,
     "desk": "markets",
-    "time": "2026-12-28T13:39:10Z",
-    "countries": []
+    "time": "2026-12-28T16:47:16Z",
+    "countries": [
+     "USA",
+     "CHN",
+     "CUB"
+    ]
    },
    {
     "headline": "Grain markets take hit as customers condemn Cuban strike",
@@ -151,244 +167,288 @@
      "USA",
      "CHN"
     ]
-   },
-   {
-    "headline": "What domestic demand means for corn, soybeans and wheat prices",
-    "what": "",
-    "why": "",
-    "url": "https://www.farmprogress.com/marketing/what-domestic-demand-means-for-corn-soybeans-and-wheat-prices",
-    "sources": [
-     "Farm Progress"
-    ],
-    "n_sources": 1,
-    "desk": "markets",
-    "time": "2026-12-28T08:00:00Z",
-    "countries": []
-   },
-   {
-    "headline": "Could cereal crops fix nitrogen ? Research suggests it possible",
-    "what": "",
-    "why": "",
-    "url": "https://www.agweek.com/crops/could-cereal-crops-fix-nitrogen-research-suggests-its-possible",
-    "sources": [
-     "agweek.com"
-    ],
-    "n_sources": 1,
-    "desk": "markets",
-    "time": "2026-12-28T12:15:00Z",
-    "countries": []
    }
   ],
   "blacksea": [
    {
-    "headline": "At least 3,459 Russian troops from Crimea-based units killed in Ukraine war",
+    "headline": "Iran claims three oil tankers struck mines in Strait of Hormuz",
     "what": "",
     "why": "",
-    "url": "https://www.ukrinform.net/rubric-ato/4199735-at-least-3459-russian-troops-from-crimeabased-units-killed-in-ukraine-war.html",
+    "url": "https://www.hellenicshippingnews.com/iran-claims-three-oil-tankers-struck-mines-in-strait-of-hormuz/",
     "sources": [
-     "Ukrinform"
+     "Hellenic Shipping News"
     ],
     "n_sources": 1,
     "desk": "blacksea",
-    "time": "2026-12-28T19:21:00Z",
+    "time": "2026-12-29T11:00:53Z",
     "countries": [
-     "RUS",
-     "UKR"
-    ]
-   },
-   {
-    "headline": "Top Ships cashes in on sole suezmax",
-    "what": "",
-    "why": "",
-    "url": "https://splash247.com/top-ships-cashes-in-on-sole-suezmax/",
-    "sources": [
-     "Splash247"
-    ],
-    "n_sources": 1,
-    "desk": "blacksea",
-    "time": "2026-12-28T17:15:12Z",
-    "countries": [
+     "IRN",
      "USA"
     ]
    },
    {
-    "headline": "Russian attack damages energy facility in Odesa region",
+    "headline": "Emergency power outages reported in Odesa and surrounding districts, critical infrastructure disruptions possible",
     "what": "",
     "why": "",
-    "url": "https://www.ukrinform.net/rubric-ato/4199494-russian-attack-damages-energy-facility-in-odesa-region.html",
+    "url": "https://en.interfax.com.ua/news/general/1259293.html",
+    "sources": [
+     "Interfax-Ukraine"
+    ],
+    "n_sources": 1,
+    "desk": "blacksea",
+    "time": "2026-12-29T11:59:49Z",
+    "countries": [
+     "UKR"
+    ]
+   },
+   {
+    "headline": "Top Ships Announces Sale of Suezmax Tanker M/T Eco Oceano CA Resulting in Cash Proceeds of Approximately $31 Million",
+    "what": "",
+    "why": "",
+    "url": "https://www.hellenicshippingnews.com/top-ships-announces-sale-of-suezmax-tanker-m-t-eco-oceano-ca-resulting-in-cash-proceeds-of-approximately-31-million/",
+    "sources": [
+     "Splash247",
+     "Hellenic Shipping News"
+    ],
+    "n_sources": 2,
+    "desk": "blacksea",
+    "time": "2026-12-29T11:00:59Z",
+    "countries": []
+   },
+   {
+    "headline": "Russian attack damages warehouses, energy facility in Odesa region",
+    "what": "",
+    "why": "",
+    "url": "https://www.ukrinform.net/rubric-ato/4199864-russian-attack-damages-warehouses-energy-facility-in-odesa-region.html",
     "sources": [
      "Ukrinform"
     ],
     "n_sources": 1,
     "desk": "blacksea",
-    "time": "2026-12-28T08:39:00Z",
+    "time": "2026-12-29T09:33:00Z",
     "countries": [
      "UKR",
      "RUS"
     ]
    },
    {
-    "headline": "Iran Steps Up Attacks on Ships in the Middle East",
+    "headline": "Tanker Giants Rake In $27 Billion as Hormuz Crisis Sends Rates Soaring",
     "what": "",
     "why": "",
-    "url": "https://oilprice.com/Energy/Energy-General/Iran-Steps-Up-Attacks-on-Ships-in-the-Middle-East.html",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Tanker-Giants-Rake-In-27-Billion-as-Hormuz-Crisis-Sends-Rates-Soaring.html",
     "sources": [
      "OilPrice.com"
     ],
     "n_sources": 1,
     "desk": "blacksea",
-    "time": "2026-12-28T10:25:00Z",
+    "time": "2026-12-29T11:00:00Z",
+    "countries": []
+   },
+   {
+    "headline": "Iraq Trucks Crude to Syria as Hormuz Attacks Mount",
+    "what": "",
+    "why": "",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Trucks-Crude-to-Syria-as-Hormuz-Attacks-Mount.html",
+    "sources": [
+     "OilPrice.com"
+    ],
+    "n_sources": 1,
+    "desk": "blacksea",
+    "time": "2026-12-29T12:30:00Z",
     "countries": [
-     "IRN",
-     "OMN"
+     "IRQ",
+     "SYR"
     ]
    }
   ],
   "politics": [
    {
-    "headline": "US attack on Cuba draws criticism from France to Russia",
+    "headline": "China’s Economic Support to Cuba Faces Test After US Strikes",
     "what": "",
     "why": "",
-    "url": "https://asia.nikkei.com/politics/international-relations/us-attack-on-cuba-draws-criticism-from-france-to-russia",
-    "sources": [
-     "Nikkei Asia",
-     "The National"
-    ],
-    "n_sources": 2,
-    "desk": "politics",
-    "time": "2026-12-29T03:05:52Z",
-    "countries": [
-     "USA",
-     "CUB",
-     "FRA",
-     "RUS"
-    ]
-   },
-   {
-    "headline": "Trump to Let China Chip Curbs Become Law, Risking Trade Truce",
-    "what": "",
-    "why": "",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-28/trump-to-let-china-chip-curbs-become-law-video",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-29/china-s-economic-support-to-cuba-faces-test-after-us-strikes",
     "sources": [
      "Bloomberg",
-     "ibtimes.com.au"
+     "Nikkei Asia"
     ],
     "n_sources": 2,
     "desk": "politics",
-    "time": "2026-12-28T14:24:35Z",
+    "time": "2026-12-29T08:42:34Z",
     "countries": [
-     "USA",
-     "CHN"
-    ]
-   },
-   {
-    "headline": "Stocks under pressure from strikes on Cuba , US chip export ban",
-    "what": "",
-    "why": "",
-    "url": "https://www.nzherald.co.nz/business/stocks-under-pressure-from-strikes-on-cuba-us-chip-export-ban/DXMJLUG73ZGDRMTTB57VTQGTJQ/",
-    "sources": [
-     "nzherald.co.nz"
-    ],
-    "n_sources": 1,
-    "desk": "politics",
-    "time": "2026-12-28T22:30:00Z",
-    "countries": [
+     "CHN",
      "CUB",
      "USA"
     ]
    },
    {
-    "headline": "Death toll from Russian drone attacks on Shostka rises to three",
+    "headline": "Russian attacks kill three in Ukraine’s Zaporizhzhia before prisoner swap",
     "what": "",
     "why": "",
-    "url": "https://www.ukrinform.net/rubric-ato/4199753-death-toll-from-russian-drone-attacks-on-shostka-rises-to-three.html",
+    "url": "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap?traffic_source=rss",
     "sources": [
-     "Ukrinform"
+     "Al Jazeera"
     ],
     "n_sources": 1,
     "desk": "politics",
-    "time": "2026-12-28T20:49:20Z",
-    "countries": [
-     "RUS"
-    ]
-   },
-   {
-    "headline": "‘No joy’: Russia steps up attacks on Ukrainians, economy",
-    "what": "",
-    "why": "",
-    "url": "https://www.aljazeera.com/news/2026/12/28/no-joy-russia-steps-up-attacks-on-ukrainians-economy?traffic_source=rss",
-    "sources": [
-     "Al Jazeera",
-     "aljazeera.com"
-    ],
-    "n_sources": 2,
-    "desk": "politics",
-    "time": "2026-12-28T17:00:00Z",
+    "time": "2026-12-29T13:11:16Z",
     "countries": [
      "RUS",
      "UKR"
     ]
    },
    {
-    "headline": "War and Sanctions Are Driving Iran Into the Arms of the Taliban",
+    "headline": "Trump Signs Farm Bill and U . S . and China Extend Trade Truce - AG INFORMATION NETWORK OF THE WEST",
     "what": "",
     "why": "",
-    "url": "https://oilprice.com/Geopolitics/Asia/War-and-Sanctions-Are-Driving-Iran-Into-the-Arms-of-the-Taliban.html",
+    "url": "https://www.aginfo.net/report/66721/The-Agribusiness-Update/Trump-Signs-Farm-Bill-and-U-S-and-China-Extend-Trade-Truce",
     "sources": [
-     "OilPrice.com"
+     "aginfo.net"
     ],
     "n_sources": 1,
     "desk": "politics",
-    "time": "2026-12-28T17:00:00Z",
+    "time": "2026-12-29T08:45:00Z",
     "countries": [
-     "IRN",
-     "AFG"
+     "USA",
+     "CHN"
+    ]
+   },
+   {
+    "headline": "Putin admits 'responsibility' for missile entering Finland",
+    "what": "",
+    "why": "",
+    "url": "https://www.france24.com/en/video/20261229-putin-admits-responsibility-for-missile-entering-finland",
+    "sources": [
+     "France 24",
+     "DW"
+    ],
+    "n_sources": 2,
+    "desk": "politics",
+    "time": "2026-12-29T11:28:48Z",
+    "countries": [
+     "RUS",
+     "FIN"
+    ]
+   },
+   {
+    "headline": "Poland Says Crashed Drone Is Russian, Rejecting Putin’s Claim",
+    "what": "",
+    "why": "",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-29/poland-says-crashed-drone-is-russian-rejecting-putin-s-claim",
+    "sources": [
+     "Bloomberg"
+    ],
+    "n_sources": 1,
+    "desk": "politics",
+    "time": "2026-12-29T12:19:12Z",
+    "countries": [
+     "POL",
+     "RUS"
+    ]
+   },
+   {
+    "headline": "Burundi Complains to Russia Over Recruitment for Ukraine War",
+    "what": "",
+    "why": "",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-29/burundi-complains-to-russia-over-recruitment-for-ukraine-war",
+    "sources": [
+     "Bloomberg"
+    ],
+    "n_sources": 1,
+    "desk": "politics",
+    "time": "2026-12-29T07:12:43Z",
+    "countries": [
+     "BDI",
+     "RUS",
+     "UKR"
     ]
    }
   ],
   "food": [
    {
-    "headline": "Sudan Town - Country Disparities Revealed As Annual Food Inflation Tops 100 %",
+    "headline": "Guy Ritchie £30m estate faces fresh bird flu investigation",
     "what": "",
     "why": "",
-    "url": "https://allafrica.com/stories/202612280016.html",
+    "url": "https://www.stroudnewsandjournal.co.uk/news/26850064.guy-ritchies-30m-estate-faces-fresh-bird-flu-investigation/",
+    "sources": [
+     "wiltshiretimes.co.uk",
+     "wiltsglosstandard.co.uk",
+     "thisiswiltshire.co.uk",
+     "gazetteandherald.co.uk",
+     "swindonadvertiser.co.uk"
+    ],
+    "n_sources": 6,
+    "desk": "food",
+    "time": "2026-12-29T10:00:00Z",
+    "countries": []
+   },
+   {
+    "headline": "Food Prices in NL to Exceed National Average in 2027 : Report",
+    "what": "",
+    "why": "",
+    "url": "https://vocm.com/2026/12/29/food-prices-in-nl-to-increase-more-than-national-average-in-2027-report/",
+    "sources": [
+     "vocm.com"
+    ],
+    "n_sources": 1,
+    "desk": "food",
+    "time": "2026-12-29T13:15:00Z",
+    "countries": []
+   },
+   {
+    "headline": "Central Asia Food Security in 2027 : Navigating Climate Strain and Shifting Supply Routes",
+    "what": "",
+    "why": "",
+    "url": "https://www.newscentralasia.net/2026/12/29/central-asias-food-security-in-2027-navigating-climate-strain-and-shifting-supply-routes/",
+    "sources": [
+     "newscentralasia.net"
+    ],
+    "n_sources": 1,
+    "desk": "food",
+    "time": "2026-12-29T06:00:00Z",
+    "countries": []
+   },
+   {
+    "headline": "DAFM provided €39m to tackle global hunger in 2026",
+    "what": "",
+    "why": "",
+    "url": "https://www.agriland.ie/farming-news/dafm-provided-e39m-to-tackle-global-hunger-in-2026/",
+    "sources": [
+     "Agriland"
+    ],
+    "n_sources": 1,
+    "desk": "food",
+    "time": "2026-12-29T09:00:00Z",
+    "countries": []
+   },
+   {
+    "headline": "Nigeria : Economists Seek Food Import Waiver Sustenance , Local Manufacturing to Curb Inflation",
+    "what": "",
+    "why": "",
+    "url": "https://allafrica.com/stories/202612290163.html",
     "sources": [
      "allafrica.com"
     ],
     "n_sources": 1,
     "desk": "food",
-    "time": "2026-12-28T07:45:00Z",
+    "time": "2026-12-29T08:15:00Z",
     "countries": [
-     "SDN"
+     "NGA"
     ]
    },
    {
-    "headline": "Displaced Darfur mothers sell children’s food paste to cover family needs",
+    "headline": "Cuba Food Prices Climb 50 . 7 % in a Year",
     "what": "",
     "why": "",
-    "url": "https://www.aljazeera.com/features/2026/12/28/displaced-darfur-mothers-sell-childrens-food-paste-to-cover-family-needs?traffic_source=rss",
+    "url": "https://www.riotimesonline.com/cuba-food-prices-50-percent-october-2026-onei/",
     "sources": [
-     "Al Jazeera"
+     "riotimesonline.com"
     ],
     "n_sources": 1,
     "desk": "food",
-    "time": "2026-12-28T16:58:49Z",
+    "time": "2026-12-29T08:00:00Z",
     "countries": [
-     "SDN"
+     "CUB"
     ]
-   },
-   {
-    "headline": "Karnataka Drought : State Says No Canal Water for Crops and No Power for New Borewells",
-    "what": "",
-    "why": "",
-    "url": "https://www.natureworldnews.com/articles/74707/20261228/karnataka-drought-state-says-no-canal-water-crops-no-power-new-borewells.htm",
-    "sources": [
-     "natureworldnews.com"
-    ],
-    "n_sources": 1,
-    "desk": "food",
-    "time": "2026-12-28T14:30:00Z",
-    "countries": []
    }
   ]
  },
@@ -397,7 +457,7 @@
    "headline": "US and China Play Truce or Dare With Chips and Rare Earths",
    "url": "https://www.bloomberg.com/news/videos/2026-12-24/insight-with-haslinda-amin-12-24-2026-video",
    "desk": "politics",
-   "days": 4,
+   "days": 5,
    "sources": [
     "Bloomberg",
     "The Guardian",
@@ -433,16 +493,16 @@
    ]
   },
   {
-   "headline": "Russia Launches Massive Drone Attack on Kyiv",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-23/russia-launches-massive-drone-attack-on-kyiv-video",
+   "headline": "Putin Admits Russian Missile Strayed Into Finland in Stubb Call",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-28/finland-says-putin-admitted-missile-entered-country-due-to-fault",
    "desk": "politics",
    "days": 3,
    "sources": [
     "Bloomberg",
-    "The National",
-    "Ukrinform",
-    "Interfax-Ukraine",
-    "BBC"
+    "Financial Times",
+    "BBC",
+    "Sky News",
+    "NPR"
    ]
   },
   {
@@ -457,15 +517,13 @@
    ]
   },
   {
-   "headline": "Two Indian crew missing after tankers struck off Oman coast",
-   "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
+   "headline": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
    "desk": "blacksea",
-   "days": 2,
+   "days": 3,
    "sources": [
     "Al Jazeera",
-    "DW",
-    "gCaptain",
-    "The National"
+    "Hellenic Shipping News"
    ]
   },
   {
@@ -478,30 +536,35 @@
    ]
   },
   {
-   "headline": "Winter wheat sinks; biofuels buoy corn, soy",
-   "url": "https://www.farmprogress.com/markets-and-quotes/morning-market-review",
-   "desk": "markets",
-   "days": 2,
-   "sources": [
-    "Farm Progress"
-   ]
-  },
-  {
-   "headline": "What domestic demand means for corn, soybeans and wheat prices",
-   "url": "https://www.farmprogress.com/marketing/what-domestic-demand-means-for-corn-soybeans-and-wheat-prices",
-   "desk": "markets",
-   "days": 2,
-   "sources": [
-    "Farm Progress"
-   ]
-  },
-  {
-   "headline": "Food price spikes to stoke inflation",
-   "url": "https://www.philstar.com/business/2026/12/25/2578977/food-price-spikes-stoke-inflation",
+   "headline": "Inflation outlook : Food prices , weak winter sowing and West Asia risks cloud 2027 outlook",
+   "url": "https://retail.economictimes.indiatimes.com/news/industry/inflation-outlook-food-prices-weak-winter-sowing-and-west-asia-risks-cloud-2027-outlook/137129259",
    "desk": "food",
+   "days": 2,
+   "sources": [
+    "thehindubusinessline.com",
+    "business-standard.com",
+    "retail.economictimes.indiatimes.com",
+    "philstar.com"
+   ]
+  },
+  {
+   "headline": "Euronext wheat edges up as Russia extends grain export duty waiver",
+   "url": "https://www.investing.com/news/commodities-news/euronext-wheat-edges-up-as-russia-extends-grain-export-duty-waiver-93CH-5103865",
+   "desk": "markets",
    "days": 1,
    "sources": [
-    "philstar.com"
+    "Investing.com"
+   ]
+  },
+  {
+   "headline": "Wheat Hits Over 10-Month Low",
+   "url": "https://www.hellenicshippingnews.com/wheat-hits-over-10-month-low/",
+   "desk": "markets",
+   "days": 2,
+   "sources": [
+    "Hellenic Shipping News",
+    "riotimesonline.com",
+    "pakistantoday.com.pk"
    ]
   }
  ],
@@ -514,33 +577,671 @@
    "sources": [
     "Bloomberg",
     "Financial Times",
+    "BBC",
     "Sky News",
-    "Ukrinform",
-    "Interfax-Ukraine"
+    "NPR"
    ],
-   "n_sources": 5,
+   "n_sources": 7,
    "desk": "politics",
-   "time": "2026-12-28T19:56:48Z",
+   "time": "2026-12-29T06:29:50Z",
    "countries": [
     "RUS",
     "FIN"
    ]
   },
   {
-   "headline": "Russian attacks kill at least 13 across Ukraine",
+   "headline": "Head of Rada’s Foreign Policy Committee: Strengthening sanctions against Russia could compel Kremlin to engage in substantive negotiations in 2027",
    "what": "",
    "why": "",
-   "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss",
+   "url": "https://en.interfax.com.ua/news/general/1259342.html",
    "sources": [
-    "Al Jazeera",
-    "France 24"
+    "Interfax-Ukraine"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-29T13:15:41Z",
+   "countries": [
+    "RUS"
+   ]
+  },
+  {
+   "headline": "Inflation outlook : Food prices , weak winter sowing and West Asia risks cloud 2027 outlook",
+   "what": "",
+   "why": "",
+   "url": "https://retail.economictimes.indiatimes.com/news/industry/inflation-outlook-food-prices-weak-winter-sowing-and-west-asia-risks-cloud-2027-outlook/137129259",
+   "sources": [
+    "thehindubusinessline.com",
+    "business-standard.com",
+    "retail.economictimes.indiatimes.com"
+   ],
+   "n_sources": 3,
+   "desk": "food",
+   "time": "2026-12-29T09:30:00Z",
+   "countries": []
+  },
+  {
+   "headline": "China’s Economic Support to Cuba Faces Test After US Strikes",
+   "what": "",
+   "why": "",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-29/china-s-economic-support-to-cuba-faces-test-after-us-strikes",
+   "sources": [
+    "Bloomberg",
+    "Nikkei Asia"
    ],
    "n_sources": 2,
    "desk": "politics",
-   "time": "2026-12-28T17:07:01Z",
+   "time": "2026-12-29T08:42:34Z",
+   "countries": [
+    "CHN",
+    "CUB",
+    "USA"
+   ]
+  },
+  {
+   "headline": "Iraq Tests Hormuz Workaround With Second Oil Cargo Through Syria",
+   "what": "",
+   "why": "",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-29/iraq-tests-hormuz-workaround-with-second-oil-cargo-through-syria",
+   "sources": [
+    "Bloomberg",
+    "gCaptain"
+   ],
+   "n_sources": 2,
+   "desk": "blacksea",
+   "time": "2026-12-29T08:56:22Z",
+   "countries": [
+    "IRQ",
+    "SYR"
+   ]
+  },
+  {
+   "headline": "Russian attacks kill three in Ukraine’s Zaporizhzhia before prisoner swap",
+   "what": "",
+   "why": "",
+   "url": "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap?traffic_source=rss",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-29T13:11:16Z",
    "countries": [
     "RUS",
     "UKR"
+   ]
+  },
+  {
+   "headline": "Trump Signs Farm Bill and U . S . and China Extend Trade Truce - AG INFORMATION NETWORK OF THE WEST",
+   "what": "",
+   "why": "",
+   "url": "https://www.aginfo.net/report/66721/The-Agribusiness-Update/Trump-Signs-Farm-Bill-and-U-S-and-China-Extend-Trade-Truce",
+   "sources": [
+    "aginfo.net"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-29T08:45:00Z",
+   "countries": [
+    "USA",
+    "CHN"
+   ]
+  },
+  {
+   "headline": "Putin admits 'responsibility' for missile entering Finland",
+   "what": "",
+   "why": "",
+   "url": "https://www.france24.com/en/video/20261229-putin-admits-responsibility-for-missile-entering-finland",
+   "sources": [
+    "France 24",
+    "DW"
+   ],
+   "n_sources": 2,
+   "desk": "politics",
+   "time": "2026-12-29T11:28:48Z",
+   "countries": [
+    "RUS",
+    "FIN"
+   ]
+  },
+  {
+   "headline": "El Niño threat puts wheat, mustard and lentil crops at risk this rabi",
+   "what": "",
+   "why": "",
+   "url": "https://economictimes.indiatimes.com/news/economy/agriculture/el-nio-threat-puts-wheat-mustard-and-lentil-crops-at-risk-this-rabi/articleshow/137140756.cms",
+   "sources": [
+    "The Economic Times"
+   ],
+   "n_sources": 1,
+   "desk": "markets",
+   "time": "2026-12-29T12:42:20Z",
+   "countries": []
+  },
+  {
+   "headline": "Iran claims three oil tankers struck mines in Strait of Hormuz",
+   "what": "",
+   "why": "",
+   "url": "https://www.hellenicshippingnews.com/iran-claims-three-oil-tankers-struck-mines-in-strait-of-hormuz/",
+   "sources": [
+    "Hellenic Shipping News"
+   ],
+   "n_sources": 1,
+   "desk": "blacksea",
+   "time": "2026-12-29T11:00:53Z",
+   "countries": [
+    "IRN",
+    "USA"
+   ]
+  },
+  {
+   "headline": "Emergency power outages reported in Odesa and surrounding districts, critical infrastructure disruptions possible",
+   "what": "",
+   "why": "",
+   "url": "https://en.interfax.com.ua/news/general/1259293.html",
+   "sources": [
+    "Interfax-Ukraine"
+   ],
+   "n_sources": 1,
+   "desk": "blacksea",
+   "time": "2026-12-29T11:59:49Z",
+   "countries": [
+    "UKR"
+   ]
+  },
+  {
+   "headline": "Guy Ritchie £30m estate faces fresh bird flu investigation",
+   "what": "",
+   "why": "",
+   "url": "https://www.stroudnewsandjournal.co.uk/news/26850064.guy-ritchies-30m-estate-faces-fresh-bird-flu-investigation/",
+   "sources": [
+    "wiltshiretimes.co.uk",
+    "wiltsglosstandard.co.uk",
+    "thisiswiltshire.co.uk",
+    "gazetteandherald.co.uk",
+    "swindonadvertiser.co.uk"
+   ],
+   "n_sources": 6,
+   "desk": "food",
+   "time": "2026-12-29T10:00:00Z",
+   "countries": []
+  },
+  {
+   "headline": "Top Ships Announces Sale of Suezmax Tanker M/T Eco Oceano CA Resulting in Cash Proceeds of Approximately $31 Million",
+   "what": "",
+   "why": "",
+   "url": "https://www.hellenicshippingnews.com/top-ships-announces-sale-of-suezmax-tanker-m-t-eco-oceano-ca-resulting-in-cash-proceeds-of-approximately-31-million/",
+   "sources": [
+    "Splash247",
+    "Hellenic Shipping News"
+   ],
+   "n_sources": 2,
+   "desk": "blacksea",
+   "time": "2026-12-29T11:00:59Z",
+   "countries": []
+  },
+  {
+   "headline": "Russian attack damages warehouses, energy facility in Odesa region",
+   "what": "",
+   "why": "",
+   "url": "https://www.ukrinform.net/rubric-ato/4199864-russian-attack-damages-warehouses-energy-facility-in-odesa-region.html",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "desk": "blacksea",
+   "time": "2026-12-29T09:33:00Z",
+   "countries": [
+    "UKR",
+    "RUS"
+   ]
+  },
+  {
+   "headline": "Tanker Giants Rake In $27 Billion as Hormuz Crisis Sends Rates Soaring",
+   "what": "",
+   "why": "",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Tanker-Giants-Rake-In-27-Billion-as-Hormuz-Crisis-Sends-Rates-Soaring.html",
+   "sources": [
+    "OilPrice.com"
+   ],
+   "n_sources": 1,
+   "desk": "blacksea",
+   "time": "2026-12-29T11:00:00Z",
+   "countries": []
+  },
+  {
+   "headline": "Poland Says Crashed Drone Is Russian, Rejecting Putin’s Claim",
+   "what": "",
+   "why": "",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-29/poland-says-crashed-drone-is-russian-rejecting-putin-s-claim",
+   "sources": [
+    "Bloomberg"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-29T12:19:12Z",
+   "countries": [
+    "POL",
+    "RUS"
+   ]
+  },
+  {
+   "headline": "Iraq Trucks Crude to Syria as Hormuz Attacks Mount",
+   "what": "",
+   "why": "",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Trucks-Crude-to-Syria-as-Hormuz-Attacks-Mount.html",
+   "sources": [
+    "OilPrice.com"
+   ],
+   "n_sources": 1,
+   "desk": "blacksea",
+   "time": "2026-12-29T12:30:00Z",
+   "countries": [
+    "IRQ",
+    "SYR"
+   ]
+  },
+  {
+   "headline": "Burundi Complains to Russia Over Recruitment for Ukraine War",
+   "what": "",
+   "why": "",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-29/burundi-complains-to-russia-over-recruitment-for-ukraine-war",
+   "sources": [
+    "Bloomberg"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-29T07:12:43Z",
+   "countries": [
+    "BDI",
+    "RUS",
+    "UKR"
+   ]
+  },
+  {
+   "headline": "Strait of Hormuz chokepoint to shut in Middle East chemicals and plastics exports. Can the US help close the gap?",
+   "what": "",
+   "why": "",
+   "url": "https://www.hellenicshippingnews.com/strait-of-hormuz-chokepoint-to-shut-in-middle-east-chemicals-and-plastics-exports-can-the-us-help-close-the-gap/",
+   "sources": [
+    "Hellenic Shipping News"
+   ],
+   "n_sources": 1,
+   "desk": "blacksea",
+   "time": "2026-12-29T11:00:57Z",
+   "countries": [
+    "USA"
+   ]
+  },
+  {
+   "headline": "Food Prices in NL to Exceed National Average in 2027 : Report",
+   "what": "",
+   "why": "",
+   "url": "https://vocm.com/2026/12/29/food-prices-in-nl-to-increase-more-than-national-average-in-2027-report/",
+   "sources": [
+    "vocm.com"
+   ],
+   "n_sources": 1,
+   "desk": "food",
+   "time": "2026-12-29T13:15:00Z",
+   "countries": []
+  },
+  {
+   "headline": "Oil Prices Rise as Fresh Tanker Attacks Rock the Strait of Hormuz",
+   "what": "",
+   "why": "",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rise-as-Fresh-Tanker-Attacks-Rock-the-Strait-of-Hormuz.html",
+   "sources": [
+    "OilPrice.com"
+   ],
+   "n_sources": 1,
+   "desk": "blacksea",
+   "time": "2026-12-29T06:30:00Z",
+   "countries": [
+    "IRN",
+    "USA"
+   ]
+  },
+  {
+   "headline": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
+   "what": "",
+   "why": "",
+   "url": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
+   "sources": [
+    "CNBC"
+   ],
+   "n_sources": 1,
+   "desk": "blacksea",
+   "time": "2026-12-29T13:00:11Z",
+   "countries": [
+    "USA",
+    "IRN"
+   ]
+  },
+  {
+   "headline": "Russia denounces US strike on Cuba as  act of unprovoked aggression",
+   "what": "",
+   "why": "",
+   "url": "https://www.spokesman.com/stories/2026/dec/28/russia-denounces-us-strike-on-cuba-as-act-of-unpro/",
+   "sources": [
+    "themoscowtimes.com",
+    "bdnews24.com",
+    "ugandaonline.net",
+    "spokesman.com"
+   ],
+   "n_sources": 4,
+   "desk": "politics",
+   "time": "2026-12-29T06:15:00Z",
+   "countries": [
+    "RUS",
+    "USA",
+    "CUB"
+   ]
+  },
+  {
+   "headline": "Central Asia Food Security in 2027 : Navigating Climate Strain and Shifting Supply Routes",
+   "what": "",
+   "why": "",
+   "url": "https://www.newscentralasia.net/2026/12/29/central-asias-food-security-in-2027-navigating-climate-strain-and-shifting-supply-routes/",
+   "sources": [
+    "newscentralasia.net"
+   ],
+   "n_sources": 1,
+   "desk": "food",
+   "time": "2026-12-29T06:00:00Z",
+   "countries": []
+  },
+  {
+   "headline": "How exposed are China’s trade, energy and mineral ties in Cuba after US strikes?",
+   "what": "",
+   "why": "",
+   "url": "https://www.scmp.com/economy/global-economy/article/3379650/how-exposed-are-chinas-trade-energy-and-mineral-ties-cuba-after-us-strikes",
+   "sources": [
+    "South China Morning Post"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-29T07:00:10Z",
+   "countries": [
+    "CHN",
+    "CUB",
+    "USA"
+   ]
+  },
+  {
+   "headline": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test",
+   "what": "",
+   "why": "",
+   "url": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
+   "sources": [
+    "CNBC"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-29T04:42:42Z",
+   "countries": [
+    "USA",
+    "CHN"
+   ]
+  },
+  {
+   "headline": "Ukraine’s air defenses shoot down or jam 130 Russian drones overnight",
+   "what": "",
+   "why": "",
+   "url": "https://www.ukrinform.net/rubric-ato/4199796-ukraines-air-defenses-shoot-down-or-jam-130-russian-drones-overnight.html",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-29T06:40:00Z",
+   "countries": [
+    "UKR",
+    "RUS"
+   ]
+  },
+  {
+   "headline": "Unique plant collections at Uman’s Sofiyivka Arboretum threatened by Russian attacks",
+   "what": "",
+   "why": "",
+   "url": "https://www.ukrinform.net/rubric-society/4199950-unique-plant-collections-at-umans-sofiyivka-arboretum-threatened-by-russian-attacks.html",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-29T13:22:00Z",
+   "countries": [
+    "RUS"
+   ]
+  },
+  {
+   "headline": "Russia’s war casualty toll in Ukraine up by 1,614 over past day",
+   "what": "",
+   "why": "",
+   "url": "https://www.ukrinform.net/rubric-ato/4199790-russias-war-casualty-toll-in-ukraine-up-by-1614-over-past-day.html",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-29T06:20:00Z",
+   "countries": [
+    "RUS",
+    "UKR"
+   ]
+  },
+  {
+   "headline": "Russia Sends LNG Tanker on Risky Midwinter Arctic Crossing as EU Import Ban Looms",
+   "what": "",
+   "why": "",
+   "url": "https://gcaptain.com/russia-sends-lng-tanker-on-risky-midwinter-arctic-crossing-as-eu-import-ban-looms/",
+   "sources": [
+    "gCaptain"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-29T09:07:05Z",
+   "countries": [
+    "RUS"
+   ]
+  },
+  {
+   "headline": "Wheat Hits Over 10-Month Low",
+   "what": "",
+   "why": "",
+   "url": "https://www.hellenicshippingnews.com/wheat-hits-over-10-month-low/",
+   "sources": [
+    "Hellenic Shipping News",
+    "riotimesonline.com"
+   ],
+   "n_sources": 2,
+   "desk": "markets",
+   "time": "2026-12-29T04:00:00Z",
+   "countries": [
+    "USA",
+    "CAN"
+   ]
+  },
+  {
+   "headline": "DAFM provided €39m to tackle global hunger in 2026",
+   "what": "",
+   "why": "",
+   "url": "https://www.agriland.ie/farming-news/dafm-provided-e39m-to-tackle-global-hunger-in-2026/",
+   "sources": [
+    "Agriland"
+   ],
+   "n_sources": 1,
+   "desk": "food",
+   "time": "2026-12-29T09:00:00Z",
+   "countries": []
+  },
+  {
+   "headline": "Russian attack sets cars and fuel tanker ablaze at central Zaporizhzhia gas station",
+   "what": "",
+   "why": "",
+   "url": "https://www.ukrinform.net/rubric-ato/4199923-russian-attack-sets-cars-and-fuel-tanker-ablaze-at-central-zaporizhzhia-gas-station.html",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "desk": "blacksea",
+   "time": "2026-12-29T11:59:00Z",
+   "countries": [
+    "RUS"
+   ]
+  },
+  {
+   "headline": "Russian attack on infrastructure facility in Dnipropetrovsk region injures three",
+   "what": "",
+   "why": "",
+   "url": "https://www.ukrinform.net/rubric-ato/4199914-russian-attack-on-infrastructure-facility-in-dnipropetrovsk-region-injures-three.html",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-29T11:33:00Z",
+   "countries": [
+    "RUS"
+   ]
+  },
+  {
+   "headline": "Iran officials denounce US attack on Cuba, warn of ‘urgent threat’ to peace",
+   "what": "",
+   "why": "",
+   "url": "https://www.aljazeera.com/news/2026/12/29/iran-officials-denounce-us-attack-on-cuba-warn-of-urgent-threat-to-peace?traffic_source=rss",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-29T09:43:25Z",
+   "countries": [
+    "IRN",
+    "USA",
+    "CUB"
+   ]
+  },
+  {
+   "headline": "UTIA awarded $465 , 000 grant to study fertilizer efficiency in row crop production",
+   "what": "",
+   "why": "",
+   "url": "https://biomassmagazine.com/articles/utia-awarded-465000-grant-to-study-fertilizer-efficiency-in-row-crop-production",
+   "sources": [
+    "ethanolproducer.com",
+    "biomassmagazine.com"
+   ],
+   "n_sources": 2,
+   "desk": "markets",
+   "time": "2026-12-29T11:00:00Z",
+   "countries": []
+  },
+  {
+   "headline": "Russian attack on Zaporizhzhia student dormitory causes casualties",
+   "what": "",
+   "why": "",
+   "url": "https://www.ukrinform.net/rubric-ato/4199909-russian-attack-on-zaporizhzhia-student-dormitory-causes-casualties.html",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-29T11:02:00Z",
+   "countries": [
+    "RUS"
+   ]
+  },
+  {
+   "headline": "Ukraine reports 179 clashes with Russian forces along front line",
+   "what": "",
+   "why": "",
+   "url": "https://www.ukrinform.net/rubric-ato/4199812-ukraine-reports-179-clashes-with-russian-forces-along-front-line.html",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-29T07:02:00Z",
+   "countries": [
+    "UKR",
+    "RUS"
+   ]
+  },
+  {
+   "headline": "Air China’s Cuba flight remains on track despite US strikes. Will it take off?",
+   "what": "",
+   "why": "",
+   "url": "https://www.scmp.com/economy/policy/article/3379663/air-chinas-cuba-flight-remains-track-despite-us-strikes-will-it-take",
+   "sources": [
+    "South China Morning Post"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-29T10:00:47Z",
+   "countries": [
+    "CHN",
+    "CUB",
+    "USA"
+   ]
+  },
+  {
+   "headline": "Nigeria : Economists Seek Food Import Waiver Sustenance , Local Manufacturing to Curb Inflation",
+   "what": "",
+   "why": "",
+   "url": "https://allafrica.com/stories/202612290163.html",
+   "sources": [
+    "allafrica.com"
+   ],
+   "n_sources": 1,
+   "desk": "food",
+   "time": "2026-12-29T08:15:00Z",
+   "countries": [
+    "NGA"
+   ]
+  },
+  {
+   "headline": "Cuba Food Prices Climb 50 . 7 % in a Year",
+   "what": "",
+   "why": "",
+   "url": "https://www.riotimesonline.com/cuba-food-prices-50-percent-october-2026-onei/",
+   "sources": [
+    "riotimesonline.com"
+   ],
+   "n_sources": 1,
+   "desk": "food",
+   "time": "2026-12-29T08:00:00Z",
+   "countries": [
+    "CUB"
+   ]
+  },
+  {
+   "headline": "Russia strikes energy infrastructure in Khmelnytskyi region",
+   "what": "",
+   "why": "",
+   "url": "https://www.ukrinform.net/rubric-ato/4199870-russia-strikes-energy-infrastructure-in-khmelnytskyi-region.html",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-29T09:50:00Z",
+   "countries": [
+    "RUS"
+   ]
+  },
+  {
+   "headline": "Dubai consulate pledges support after Indian sailor killed in drone strike on ship near UAE",
+   "what": "",
+   "why": "",
+   "url": "https://www.thenationalnews.com/news/uae/2026/12/29/dubai-consulate-pledges-support-after-indian-sailor-killed-in-drone-strike-on-ship-near-uae/",
+   "sources": [
+    "The National"
+   ],
+   "n_sources": 1,
+   "desk": "blacksea",
+   "time": "2026-12-29T09:06:13Z",
+   "countries": [
+    "IND",
+    "ARE"
    ]
   },
   {
@@ -577,6 +1278,21 @@
    ]
   },
   {
+   "headline": "Russia strikes industrial facility and homes in Zaporizhzhia, killing one and injuring four",
+   "what": "",
+   "why": "",
+   "url": "https://www.ukrinform.net/rubric-ato/4199845-russian-strike-on-industrial-facility-in-zaporizhzhia-injures-four.html",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-29T08:35:00Z",
+   "countries": [
+    "RUS"
+   ]
+  },
+  {
    "headline": "US attack on Cuba draws criticism from France to Russia",
    "what": "",
    "why": "",
@@ -593,6 +1309,54 @@
     "CUB",
     "FRA",
     "RUS"
+   ]
+  },
+  {
+   "headline": "Ukraine’s drones inflict over 400,000 Russian casualties in 2026",
+   "what": "",
+   "why": "",
+   "url": "https://www.ukrinform.net/rubric-ato/4199783-ukraines-drones-inflict-over-400000-russian-casualties-in-2026.html",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-29T04:50:00Z",
+   "countries": [
+    "UKR",
+    "RUS"
+   ]
+  },
+  {
+   "headline": "India's sugar mills find a sweeter deal overseas as crop outlook sours",
+   "what": "",
+   "why": "",
+   "url": "https://economictimes.indiatimes.com/news/economy/agriculture/india-sugar-mills-find-a-sweeter-deal-overseas-as-crop-outlook-sours-import-global-prices/articleshow/137127549.cms",
+   "sources": [
+    "The Economic Times"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-29T04:45:24Z",
+   "countries": [
+    "IND",
+    "BRA"
+   ]
+  },
+  {
+   "headline": "Argentina Set to Resume Oil Imports Despite Record Production",
+   "what": "",
+   "why": "",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Argentina-Set-to-Resume-Oil-Imports-Despite-Record-Production.html",
+   "sources": [
+    "OilPrice.com"
+   ],
+   "n_sources": 1,
+   "desk": "markets",
+   "time": "2026-12-29T08:30:00Z",
+   "countries": [
+    "ARG",
+    "BRA"
    ]
   },
   {
@@ -613,6 +1377,84 @@
    ]
   },
   {
+   "headline": "Türkiye adds Tayfun Block-3 missile to military inventory",
+   "what": "",
+   "why": "",
+   "url": "https://www.dailysabah.com/business/defense/turkiye-adds-tayfun-block-3-missile-to-military-inventory",
+   "sources": [
+    "Daily Sabah"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-29T12:50:00Z",
+   "countries": [
+    "TUR"
+   ]
+  },
+  {
+   "headline": "Uman hospital damaged in Russian attack",
+   "what": "",
+   "why": "",
+   "url": "https://www.ukrinform.net/rubric-ato/4199828-uman-hospital-damaged-in-russian-attack.html",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-29T07:49:00Z",
+   "countries": [
+    "RUS"
+   ]
+  },
+  {
+   "headline": "China has a trade advantage — but not because of subsidies",
+   "what": "",
+   "why": "",
+   "url": "https://www.ft.com/content/784413d1-e8fd-468d-b311-1e4c989b4384?syn-25a6b1a6=1",
+   "sources": [
+    "Financial Times"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-29T05:00:12Z",
+   "countries": [
+    "CHN"
+   ]
+  },
+  {
+   "headline": "Four people rescued, three bodies recovered following Russian attack in Shostka community",
+   "what": "",
+   "why": "",
+   "url": "https://en.interfax.com.ua/news/general/1259068.html",
+   "sources": [
+    "Interfax-Ukraine"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-29T07:08:42Z",
+   "countries": [
+    "RUS"
+   ]
+  },
+  {
+   "headline": "Semiconductors , soybeans and Taiwan : inside Trump U",
+   "what": "",
+   "why": "",
+   "url": "https://www.watoday.com.au/technology/semiconductors-soybeans-and-taiwan-inside-trump-s-u-turn-on-chip-exports-20261229-p61p4o.html",
+   "sources": [
+    "smh.com.au",
+    "theage.com.au",
+    "watoday.com.au"
+   ],
+   "n_sources": 3,
+   "desk": "markets",
+   "time": "2026-12-29T06:45:00Z",
+   "countries": [
+    "TWN",
+    "USA"
+   ]
+  },
+  {
    "headline": "Stocks under pressure from strikes on Cuba , US chip export ban",
    "what": "",
    "why": "",
@@ -629,18 +1471,124 @@
    ]
   },
   {
-   "headline": "Death toll from Russian drone attacks on Shostka rises to three",
+   "headline": "Iran war latest: Two seafarers confirmed dead after tanker struck off Oman",
    "what": "",
    "why": "",
-   "url": "https://www.ukrinform.net/rubric-ato/4199753-death-toll-from-russian-drone-attacks-on-shostka-rises-to-three.html",
+   "url": "https://www.thenationalnews.com/news/mena/2026/12/29/live-indian-sailor-killed-ship-iran-war/",
+   "sources": [
+    "The National"
+   ],
+   "n_sources": 1,
+   "desk": "blacksea",
+   "time": "2026-12-29T06:49:24Z",
+   "countries": [
+    "IRN",
+    "OMN"
+   ]
+  },
+  {
+   "headline": "China 2027 Tariff Adjustments and What They Mean for Inudustry",
+   "what": "",
+   "why": "",
+   "url": "https://www.china-briefing.com/news/china-adjusts-2027-tariff-schedule/",
+   "sources": [
+    "china-briefing.com"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-29T04:30:00Z",
+   "countries": [
+    "CHN"
+   ]
+  },
+  {
+   "headline": "Dar Orders Action Against Hoarding And Profiteering As Wheat Imports Are Planned",
+   "what": "",
+   "why": "",
+   "url": "https://newsmakers.pk/dar-orders-action-against-hoarding-and-profiteering-as-wheat-imports-are-planned/",
+   "sources": [
+    "newsmakers.pk"
+   ],
+   "n_sources": 1,
+   "desk": "markets",
+   "time": "2026-12-29T12:00:00Z",
+   "countries": []
+  },
+  {
+   "headline": "Exclusive-China scoops up US soybeans, nears 25-million-ton purchase target",
+   "what": "",
+   "why": "",
+   "url": "https://www.investing.com/news/commodities-news/exclusivechinese-state-buyers-snap-up-us-soybeans-despite-concerns-about-ai-chip-bill-5105760",
+   "sources": [
+    "Investing.com"
+   ],
+   "n_sources": 1,
+   "desk": "markets",
+   "time": "2026-12-29T08:30:24Z",
+   "countries": [
+    "CHN",
+    "USA"
+   ]
+  },
+  {
+   "headline": "Russian drone strikes kill three, injure eight in Sumy region",
+   "what": "",
+   "why": "",
+   "url": "https://www.ukrinform.net/rubric-ato/4199795-russian-drone-strikes-kill-three-injure-eight-in-sumy-region.html",
    "sources": [
     "Ukrinform"
    ],
    "n_sources": 1,
    "desk": "politics",
-   "time": "2026-12-28T20:49:20Z",
+   "time": "2026-12-29T06:00:00Z",
    "countries": [
     "RUS"
+   ]
+  },
+  {
+   "headline": "Govt extends sugar stock limits for bulk consumers till March 31, 2027",
+   "what": "",
+   "why": "",
+   "url": "https://economictimes.indiatimes.com/news/economy/agriculture/govt-extends-sugar-stock-limits-for-bulk-consumers-till-march-31-2027/articleshow/137140555.cms",
+   "sources": [
+    "The Economic Times"
+   ],
+   "n_sources": 1,
+   "desk": "markets",
+   "time": "2026-12-29T12:37:36Z",
+   "countries": []
+  },
+  {
+   "headline": "Armenia wheat self - sufficiency at 23 . 2 %: What happened after the loss of Artsakh agricultural potential ?",
+   "what": "",
+   "why": "",
+   "url": "https://www.aysor.am/en/news/2026/12/29/potential/2438091",
+   "sources": [
+    "aysor.am"
+   ],
+   "n_sources": 1,
+   "desk": "markets",
+   "time": "2026-12-29T09:30:00Z",
+   "countries": [
+    "ARM"
+   ]
+  },
+  {
+   "headline": "US strikes Cuba, Iraq urged to take control of Kurdish airports and UAE approves breast cancer pill",
+   "what": "",
+   "why": "",
+   "url": "https://www.thenationalnews.com/podcasts/trending-middle-east/2026/12/29/us-strikes-cuba-iraq-urged-to-take-control-of-kurdish-airports-and-uae-approves-breast-cancer-pill/",
+   "sources": [
+    "The National"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-29T05:33:16Z",
+   "countries": [
+    "USA",
+    "CUB",
+    "IRQ",
+    "ARE"
    ]
   },
   {
@@ -677,6 +1625,19 @@
    ]
   },
   {
+   "headline": "Africa’s cocoa farmers should not foot Europe’s green bill",
+   "what": "",
+   "why": "",
+   "url": "https://www.aljazeera.com/opinions/2026/12/29/africas-cocoa-farmers-should-not-foot-europes-green-bill?traffic_source=rss",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "desk": "markets",
+   "time": "2026-12-29T10:03:12Z",
+   "countries": []
+  },
+  {
    "headline": "Iran Continues Harassing Vessel Traffic With Three More Strikes",
    "what": "",
    "why": "",
@@ -692,40 +1653,49 @@
    ]
   },
   {
-   "headline": "Putin 'apologizes' to Finland for Russian missile incursion",
+   "headline": "Russian strikes on Ukraine kill at least 4, cut power in Kyiv ahead of planned holiday ceasefire",
    "what": "",
    "why": "",
-   "url": "https://www.dw.com/en/putin-apologizes-to-finland-for-russian-missile-incursion/a-80309654?maca=en-rss-en-all-1573-rdf",
+   "url": "https://www.france24.com/en/europe/20261228-russian-strikes-ukraine-kill-at-least-4-cut-power-kyiv-ahead-planned-holiday-ceasefire",
    "sources": [
-    "France 24",
-    "DW"
-   ],
-   "n_sources": 2,
-   "desk": "politics",
-   "time": "2026-12-28T19:26:00Z",
-   "countries": [
-    "RUS",
-    "FIN",
-    "SVK"
-   ]
-  },
-  {
-   "headline": "US strike on Cuba tests China's support, raises Taiwan questions",
-   "what": "",
-   "why": "",
-   "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-strike-on-cuba-tests-china-s-support-raises-taiwan-questions",
-   "sources": [
-    "Nikkei Asia"
+    "France 24"
    ],
    "n_sources": 1,
    "desk": "politics",
-   "time": "2026-12-29T03:05:52Z",
+   "time": "2026-12-28T17:07:01Z",
    "countries": [
-    "USA",
-    "CUB",
-    "CHN",
-    "TWN"
+    "RUS",
+    "UKR"
    ]
+  },
+  {
+   "headline": "Cuba severs diplomatic ties with U . S . after military strikes -- China Economic Net",
+   "what": "",
+   "why": "",
+   "url": "http://en.ce.cn/main/latest/202612/t20261229_3345877.shtml",
+   "sources": [
+    "en.ce.cn"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-29T06:15:00Z",
+   "countries": [
+    "CUB",
+    "CHN"
+   ]
+  },
+  {
+   "headline": "More grain storage means less time harvesting",
+   "what": "",
+   "why": "",
+   "url": "https://www.farmprogress.com/farm-operations/more-grain-storage-means-less-time-harvesting",
+   "sources": [
+    "Farm Progress"
+   ],
+   "n_sources": 1,
+   "desk": "markets",
+   "time": "2026-12-29T08:00:00Z",
+   "countries": []
   },
   {
    "headline": "Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland",
@@ -758,6 +1728,67 @@
    "countries": [
     "RUS",
     "UKR"
+   ]
+  },
+  {
+   "headline": "Russian drone hits inactive industrial facility in Poltava region",
+   "what": "",
+   "why": "",
+   "url": "https://www.ukrinform.net/rubric-ato/4199821-russian-drone-hits-inactive-industrial-facility-in-poltava-region.html",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-29T07:30:00Z",
+   "countries": [
+    "RUS"
+   ]
+  },
+  {
+   "headline": "Another Qatari LNG Carrier Hit in the Strait of Hormuz",
+   "what": "",
+   "why": "",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Another-Qatari-LNG-Carrier-Hit-in-the-Strait-of-Hormuz.html",
+   "sources": [
+    "OilPrice.com"
+   ],
+   "n_sources": 1,
+   "desk": "blacksea",
+   "time": "2026-12-29T07:30:00Z",
+   "countries": [
+    "QAT"
+   ]
+  },
+  {
+   "headline": "Soybeans Edge Up on Strong US Exports and Brazil Weather Worries",
+   "what": "",
+   "why": "",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-29/soybeans-edge-up-on-strong-us-exports-and-brazil-weather-woes",
+   "sources": [
+    "Bloomberg"
+   ],
+   "n_sources": 1,
+   "desk": "markets",
+   "time": "2026-12-29T03:19:56Z",
+   "countries": [
+    "USA",
+    "BRA"
+   ]
+  },
+  {
+   "headline": "China takes advantage of soybean price drop - Shafaqna English | International Shia News & Fatwas",
+   "what": "",
+   "why": "",
+   "url": "https://en.shafaqna.com/503377/china-takes-advantage-of-soybean-price-drop/",
+   "sources": [
+    "en.shafaqna.com"
+   ],
+   "n_sources": 1,
+   "desk": "markets",
+   "time": "2026-12-29T08:15:00Z",
+   "countries": [
+    "CHN"
    ]
   },
   {
@@ -869,17 +1900,33 @@
    ]
   },
   {
-   "headline": "Winter wheat sinks; biofuels buoy corn, soy",
+   "headline": "Chicago Soybean Futures Drop 2 . 23 % During Monday Trading",
    "what": "",
    "why": "",
-   "url": "https://www.farmprogress.com/markets-and-quotes/morning-market-review",
+   "url": "https://econotimes.com/Chicago-Soybean-Futures-Drop-2-23-During-Monday-Trading-1790319",
    "sources": [
-    "Farm Progress"
+    "econotimes.com"
    ],
    "n_sources": 1,
    "desk": "markets",
-   "time": "2026-12-28T13:39:10Z",
+   "time": "2026-12-29T03:15:00Z",
    "countries": []
+  },
+  {
+   "headline": "Experts Question Trump’s Claim That Cuba Threatened U.S. Oil Refineries",
+   "what": "",
+   "why": "",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Experts-Question-Trumps-Claim-That-Cuba-Threatened-US-Oil-Refineries.html",
+   "sources": [
+    "OilPrice.com"
+   ],
+   "n_sources": 1,
+   "desk": "markets",
+   "time": "2026-12-29T09:45:00Z",
+   "countries": [
+    "USA",
+    "CUB"
+   ]
   },
   {
    "headline": "Ukraine strikes Russian Pantsir-S2 system near Adler, drone hub in Donetsk",
@@ -895,6 +1942,21 @@
    "countries": [
     "UKR",
     "RUS"
+   ]
+  },
+  {
+   "headline": "Sissala Farmer Call for a Grains Board Will Save Ghana Farmers ; an Agri - Levy Will Secure Their Future",
+   "what": "",
+   "why": "",
+   "url": "https://www.ghanamma.com/2026/12/29/sissala-farmers-call-for-a-grains-board-will-save-ghanas-farmers-an-agri-levy-will-secure-their-future-30/",
+   "sources": [
+    "ghanamma.com"
+   ],
+   "n_sources": 1,
+   "desk": "markets",
+   "time": "2026-12-29T05:15:00Z",
+   "countries": [
+    "GHA"
    ]
   },
   {
@@ -961,6 +2023,21 @@
    ]
   },
   {
+   "headline": "Sissala Farmer Call for a Grains Board Will Save Ghana Farmers ; an Agri - Levy Will Secure Their Future",
+   "what": "",
+   "why": "",
+   "url": "https://www.ghanamma.com/2026/12/29/sissala-farmers-call-for-a-grains-board-will-save-ghanas-farmers-an-agri-levy-will-secure-their-future-28/",
+   "sources": [
+    "ghanamma.com"
+   ],
+   "n_sources": 1,
+   "desk": "markets",
+   "time": "2026-12-29T04:30:00Z",
+   "countries": [
+    "GHA"
+   ]
+  },
+  {
    "headline": "Grain markets take hit as customers condemn Cuban strike",
    "what": "",
    "why": "",
@@ -974,6 +2051,21 @@
    "time": "2026-12-28T21:38:37Z",
    "countries": [
     "USA"
+   ]
+  },
+  {
+   "headline": "Death toll from Russian drone attacks on Shostka rises to three",
+   "what": "",
+   "why": "",
+   "url": "https://www.ukrinform.net/rubric-ato/4199753-death-toll-from-russian-drone-attacks-on-shostka-rises-to-three.html",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-28T20:49:20Z",
+   "countries": [
+    "RUS"
    ]
   },
   {
@@ -992,6 +2084,21 @@
    ]
   },
   {
+   "headline": "Sissala Farmer Call for a Grains Board Will Save Ghana Farmers ; an Agri - Levy Will Secure Their Future",
+   "what": "",
+   "why": "",
+   "url": "https://www.ghanamma.com/2026/12/29/sissala-farmers-call-for-a-grains-board-will-save-ghanas-farmers-an-agri-levy-will-secure-their-future-26/",
+   "sources": [
+    "ghanamma.com"
+   ],
+   "n_sources": 1,
+   "desk": "markets",
+   "time": "2026-12-29T04:00:00Z",
+   "countries": [
+    "GHA"
+   ]
+  },
+  {
    "headline": "Rare earth stocks jump on China threat of an export ban . History has a 2027 warning .",
    "what": "",
    "why": "",
@@ -1007,38 +2114,46 @@
    ]
   },
   {
-   "headline": "Russia Slams US Strike on Cuba as  Unprovoked Aggression",
+   "headline": "Minnesota agriculture is stronger than ever",
    "what": "",
    "why": "",
-   "url": "https://www.ugandaonline.net/news/2026-12-28--russia-slams-us-strike-on-cuba-as-unprovoked-aggression--48b4d7c265c0/",
+   "url": "https://www.farmprogress.com/farm-policy/minnesota-agriculture-is-stronger-than-ever",
    "sources": [
-    "themoscowtimes.com",
-    "bdnews24.com",
-    "ugandaonline.net"
+    "Farm Progress"
    ],
-   "n_sources": 3,
-   "desk": "politics",
-   "time": "2026-12-28T18:00:00Z",
-   "countries": [
-    "RUS",
-    "USA",
-    "CUB"
-   ]
+   "n_sources": 1,
+   "desk": "food",
+   "time": "2026-12-29T08:00:00Z",
+   "countries": []
   },
   {
-   "headline": "Zelenskyy: electricity shortage in Kyiv and region grows after Shahed strikes on transmission lines",
+   "headline": "One Year After Protests Erupted In Iran : Government Promises Wage Increases And Boosts Defense Spending",
    "what": "",
    "why": "",
-   "url": "https://en.interfax.com.ua/news/general/1258679.html",
+   "url": "https://www.eurasiareview.com/29122026-one-year-after-protests-erupted-in-iran-government-promises-wage-increases-and-boosts-defense-spending-analysis/",
    "sources": [
-    "Interfax-Ukraine"
+    "eurasiareview.com"
    ],
    "n_sources": 1,
    "desk": "politics",
-   "time": "2026-12-28T12:20:03Z",
+   "time": "2026-12-29T03:15:00Z",
    "countries": [
-    "UKR",
-    "RUS"
+    "IRN"
+   ]
+  },
+  {
+   "headline": "Sissala Farmer Call for a Grains Board Will Save Ghana Farmers ; an Agri - Levy Will Secure Their Future",
+   "what": "",
+   "why": "",
+   "url": "https://www.ghanamma.com/2026/12/29/sissala-farmers-call-for-a-grains-board-will-save-ghanas-farmers-an-agri-levy-will-secure-their-future-23/",
+   "sources": [
+    "ghanamma.com"
+   ],
+   "n_sources": 1,
+   "desk": "markets",
+   "time": "2026-12-29T03:15:00Z",
+   "countries": [
+    "GHA"
    ]
   },
   {
@@ -1088,21 +2203,17 @@
    ]
   },
   {
-   "headline": "Semiconductors , soybeans and Taiwan : inside Trump U",
+   "headline": "Get ahead of weeds in corn with these strategies",
    "what": "",
    "why": "",
-   "url": "https://www.smh.com.au/technology/semiconductors-soybeans-and-taiwan-inside-trump-s-u-turn-on-chip-exports-20261229-p61p4o.html",
+   "url": "https://www.farmprogress.com/corn/get-ahead-of-weeds-in-corn-with-these-strategies",
    "sources": [
-    "smh.com.au",
-    "theage.com.au"
+    "Farm Progress"
    ],
-   "n_sources": 2,
+   "n_sources": 1,
    "desk": "markets",
-   "time": "2026-12-29T02:00:00Z",
-   "countries": [
-    "TWN",
-    "USA"
-   ]
+   "time": "2026-12-29T08:00:00Z",
+   "countries": []
   },
   {
    "headline": "U.S. Destroys Another Iranian Mine-Laying Drone Days After Trump Administration Dismisses Hormuz Mine Threat",
@@ -1138,6 +2249,21 @@
    ]
   },
   {
+   "headline": "Sissala Farmer Call for a Grains Board Will Save Ghana Farmers ; an Agri - Levy Will Secure Their Future",
+   "what": "",
+   "why": "",
+   "url": "https://www.ghanamma.com/2026/12/29/sissala-farmers-call-for-a-grains-board-will-save-ghanas-farmers-an-agri-levy-will-secure-their-future-16/",
+   "sources": [
+    "ghanamma.com"
+   ],
+   "n_sources": 1,
+   "desk": "markets",
+   "time": "2026-12-29T01:30:00Z",
+   "countries": [
+    "GHA"
+   ]
+  },
+  {
    "headline": "Russia attacks Vinnytsia, damaging railway infrastructure and civilian business premises",
    "what": "",
    "why": "",
@@ -1153,35 +2279,18 @@
    ]
   },
   {
-   "headline": "Russia preparing massive missile strike on Ukraine in next 48 hours",
+   "headline": "Sissala Farmer Call for a Grains Board Will Save Ghana Farmers ; an Agri - Levy Will Secure Their Future",
    "what": "",
    "why": "",
-   "url": "https://en.interfax.com.ua/news/general/1258714.html",
+   "url": "https://www.ghanamma.com/2026/12/29/sissala-farmers-call-for-a-grains-board-will-save-ghanas-farmers-an-agri-levy-will-secure-their-future-15/",
    "sources": [
-    "Interfax-Ukraine"
+    "ghanamma.com"
    ],
    "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-28T13:07:39Z",
+   "desk": "markets",
+   "time": "2026-12-29T01:15:00Z",
    "countries": [
-    "RUS",
-    "UKR"
-   ]
-  },
-  {
-   "headline": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
-   "what": "",
-   "why": "",
-   "url": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html",
-   "sources": [
-    "CNBC"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-28T13:00:41Z",
-   "countries": [
-    "USA",
-    "CAN"
+    "GHA"
    ]
   },
   {
@@ -1201,35 +2310,18 @@
    ]
   },
   {
-   "headline": "Top Ships cashes in on sole suezmax",
+   "headline": "Sissala Farmer Call for a Grains Board Will Save Ghana Farmers ; an Agri - Levy Will Secure Their Future",
    "what": "",
    "why": "",
-   "url": "https://splash247.com/top-ships-cashes-in-on-sole-suezmax/",
+   "url": "https://www.ghanamma.com/2026/12/29/sissala-farmers-call-for-a-grains-board-will-save-ghanas-farmers-an-agri-levy-will-secure-their-future-14/",
    "sources": [
-    "Splash247"
+    "ghanamma.com"
    ],
    "n_sources": 1,
-   "desk": "blacksea",
-   "time": "2026-12-28T17:15:12Z",
+   "desk": "markets",
+   "time": "2026-12-29T01:00:00Z",
    "countries": [
-    "USA"
-   ]
-  },
-  {
-   "headline": "Ukraine’s MFA expresses solidarity with Cuban people after US strikes",
-   "what": "",
-   "why": "",
-   "url": "https://www.ukrinform.net/rubric-polytics/4199625-ukraines-mfa-expresses-solidarity-with-cuban-people-after-us-strikes.html",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-28T13:59:00Z",
-   "countries": [
-    "UKR",
-    "USA",
-    "RUS"
+    "GHA"
    ]
   },
   {
@@ -1267,63 +2359,34 @@
    ]
   },
   {
-   "headline": "What domestic demand means for corn, soybeans and wheat prices",
+   "headline": "Sissala Farmer Call for a Grains Board Will Save Ghana Farmers ; an Agri - Levy Will Secure Their Future",
    "what": "",
    "why": "",
-   "url": "https://www.farmprogress.com/marketing/what-domestic-demand-means-for-corn-soybeans-and-wheat-prices",
+   "url": "https://www.ghanamma.com/2026/12/28/sissala-farmers-call-for-a-grains-board-will-save-ghanas-farmers-an-agri-levy-will-secure-their-future-9/",
    "sources": [
-    "Farm Progress"
+    "ghanamma.com"
    ],
    "n_sources": 1,
    "desk": "markets",
-   "time": "2026-12-28T08:00:00Z",
-   "countries": []
-  },
-  {
-   "headline": "Ukrainian Navy strikes Russian Pantsir-S1 air defense system in Sevastopol",
-   "what": "",
-   "why": "",
-   "url": "https://www.ukrinform.net/rubric-ato/4199607-ukrainian-navy-strikes-russian-pantsirs1-air-defense-system-in-sevastopol.html",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-28T12:50:00Z",
+   "time": "2026-12-28T23:45:00Z",
    "countries": [
-    "UKR",
-    "RUS"
+    "GHA"
    ]
   },
   {
-   "headline": "MFA: About 300 Ukrainians in Cuba, and we remind Diaz-Canel of his wish of 'success' for Russia in war against Ukraine",
+   "headline": "Sissala Farmer Call for a Grains Board Will Save Ghana Farmers ; an Agri - Levy Will Secure Their Future",
    "what": "",
    "why": "",
-   "url": "https://en.interfax.com.ua/news/general/1258702.html",
+   "url": "https://www.ghanamma.com/2026/12/28/sissala-farmers-call-for-a-grains-board-will-save-ghanas-farmers-an-agri-levy-will-secure-their-future-8/",
    "sources": [
-    "Interfax-Ukraine"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-28T12:41:37Z",
-   "countries": [
-    "UKR",
-    "CUB",
-    "RUS"
-   ]
-  },
-  {
-   "headline": "Could cereal crops fix nitrogen ? Research suggests it possible",
-   "what": "",
-   "why": "",
-   "url": "https://www.agweek.com/crops/could-cereal-crops-fix-nitrogen-research-suggests-its-possible",
-   "sources": [
-    "agweek.com"
+    "ghanamma.com"
    ],
    "n_sources": 1,
    "desk": "markets",
-   "time": "2026-12-28T12:15:00Z",
-   "countries": []
+   "time": "2026-12-28T23:30:00Z",
+   "countries": [
+    "GHA"
+   ]
   },
   {
    "headline": "Trump Administration Cites U.S. LNG Export Security in Justifying Cuba Strikes",
@@ -1342,18 +2405,18 @@
    ]
   },
   {
-   "headline": "Russian attacks kill two, injure five in Dnipropetrovsk region",
+   "headline": "Sissala Farmer Call for a Grains Board Will Save Ghana Farmers ; an Agri - Levy Will Secure Their Future",
    "what": "",
    "why": "",
-   "url": "https://www.ukrinform.net/rubric-ato/4199707-russian-attacks-kill-two-injure-five-in-dnipropetrovsk-region.html",
+   "url": "https://www.ghanamma.com/2026/12/28/sissala-farmers-call-for-a-grains-board-will-save-ghanas-farmers-an-agri-levy-will-secure-their-future-6/",
    "sources": [
-    "Ukrinform"
+    "ghanamma.com"
    ],
    "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-28T18:59:00Z",
+   "desk": "markets",
+   "time": "2026-12-28T23:00:00Z",
    "countries": [
-    "RUS"
+    "GHA"
    ]
   },
   {
@@ -1371,985 +2434,6 @@
     "CHN",
     "USA"
    ]
-  },
-  {
-   "headline": "Bulgaria Ranks Fifth in EU Soft Wheat Exports",
-   "what": "",
-   "why": "",
-   "url": "https://www.novinite.com/view_news.php?id=242220",
-   "sources": [
-    "novinite.com"
-   ],
-   "n_sources": 1,
-   "desk": "markets",
-   "time": "2026-12-28T23:30:00Z",
-   "countries": [
-    "BGR"
-   ]
-  },
-  {
-   "headline": "Russia accuses U.S. of breaking international law with Cuba strike",
-   "what": "",
-   "why": "",
-   "url": "https://www.hellenicshippingnews.com/russia-accuses-u-s-of-breaking-international-law-with-cuba-strike/",
-   "sources": [
-    "Hellenic Shipping News"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-28T18:00:53Z",
-   "countries": [
-    "RUS",
-    "USA",
-    "CUB"
-   ]
-  },
-  {
-   "headline": "Red Cross volunteers help victims of Russian strikes in Kyiv",
-   "what": "",
-   "why": "",
-   "url": "https://en.interfax.com.ua/news/general/1258617.html",
-   "sources": [
-    "Interfax-Ukraine"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-28T11:09:05Z",
-   "countries": [
-    "RUS",
-    "UKR"
-   ]
-  },
-  {
-   "headline": "Cambridge Corn Exchange to close for major refurbishment",
-   "what": "",
-   "why": "",
-   "url": "https://www.wisbechstandard.co.uk/news/26849201.cambridge-corn-exchange-close-major-refurbishment/",
-   "sources": [
-    "royston-crow.co.uk",
-    "huntspost.co.uk",
-    "wisbechstandard.co.uk"
-   ],
-   "n_sources": 3,
-   "desk": "markets",
-   "time": "2026-12-28T14:00:00Z",
-   "countries": []
-  },
-  {
-   "headline": "Iran says no talks with US unless sanctions lifted, naval blockade ended",
-   "what": "",
-   "why": "",
-   "url": "https://www.investing.com/news/commodities-news/iran-says-no-talks-with-us-unless-sanctions-lifted-naval-blockade-ended-5104322",
-   "sources": [
-    "Investing.com"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-28T10:42:42Z",
-   "countries": [
-    "IRN",
-    "USA"
-   ]
-  },
-  {
-   "headline": "Former Minister Avakov acquires 11 MW solar power plant in Mykolaiv region via Italian company",
-   "what": "",
-   "why": "",
-   "url": "https://en.interfax.com.ua/news/general/1258956.html",
-   "sources": [
-    "Interfax-Ukraine"
-   ],
-   "n_sources": 1,
-   "desk": "blacksea",
-   "time": "2026-12-28T19:29:06Z",
-   "countries": [
-    "UKR"
-   ]
-  },
-  {
-   "headline": "Four people killed in Russian strike on Kharkiv region",
-   "what": "",
-   "why": "",
-   "url": "https://www.ukrinform.net/rubric-ato/4199679-four-people-killed-in-russian-strike-on-kharkiv-region.html",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-28T16:58:00Z",
-   "countries": [
-    "RUS"
-   ]
-  },
-  {
-   "headline": "Russian attack damages energy facility in Odesa region",
-   "what": "",
-   "why": "",
-   "url": "https://www.ukrinform.net/rubric-ato/4199494-russian-attack-damages-energy-facility-in-odesa-region.html",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "desk": "blacksea",
-   "time": "2026-12-28T08:39:00Z",
-   "countries": [
-    "UKR",
-    "RUS"
-   ]
-  },
-  {
-   "headline": "Ukraine’s SOF show strikes on Russian bridges and crossings",
-   "what": "",
-   "why": "",
-   "url": "https://www.ukrinform.net/rubric-ato/4199514-ukraines-sof-show-strikes-on-russian-bridges-and-crossings.html",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-28T09:38:00Z",
-   "countries": [
-    "UKR",
-    "RUS"
-   ]
-  },
-  {
-   "headline": "Can Sudan’s war finally end in 2027?",
-   "what": "",
-   "why": "",
-   "url": "https://www.aljazeera.com/news/2026/12/28/can-sudans-war-finally-end-in-2027?traffic_source=rss",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-28T14:37:38Z",
-   "countries": [
-    "SDN"
-   ]
-  },
-  {
-   "headline": "China Slams US for Violating Cuba’s Sovereignty With Airstrikes",
-   "what": "",
-   "why": "",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-28/china-slams-us-for-violating-cuba-s-sovereignty-with-airstrikes",
-   "sources": [
-    "Bloomberg"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-28T11:53:00Z",
-   "countries": [
-    "CHN",
-    "USA",
-    "CUB"
-   ]
-  },
-  {
-   "headline": "Kremlin condemns US strike on Cuba, calling it ‘unprovoked’",
-   "what": "",
-   "why": "",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/kremlin-condemns-us-strike-on-cuba-calling-it?traffic_source=rss",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-28T11:00:17Z",
-   "countries": [
-    "RUS",
-    "USA",
-    "CUB"
-   ]
-  },
-  {
-   "headline": "Russia to redirect LNG exports as EU import ban takes effect : Deputy premier",
-   "what": "",
-   "why": "",
-   "url": "https://aa.com.tr/en/eurasia/russia-to-redirect-lng-exports-as-eu-import-ban-takes-effect-deputy-premier/4173583",
-   "sources": [
-    "aa.com.tr"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-28T13:30:00Z",
-   "countries": [
-    "RUS"
-   ]
-  },
-  {
-   "headline": "Iran dismisses US proposal of direct talks as propaganda to ‘prepare ground for another attack’",
-   "what": "",
-   "why": "",
-   "url": "https://www.theguardian.com/world/2026/dec/28/iran-dismisses-us-proposal-of-direct-talks",
-   "sources": [
-    "The Guardian"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-28T12:06:48Z",
-   "countries": [
-    "IRN",
-    "USA",
-    "CUB"
-   ]
-  },
-  {
-   "headline": "South America Grain Freight Ends The Year Well Above Expectations",
-   "what": "",
-   "why": "",
-   "url": "https://www.hellenicshippingnews.com/south-america-grain-freight-ends-the-year-well-above-expectations/",
-   "sources": [
-    "Hellenic Shipping News"
-   ],
-   "n_sources": 1,
-   "desk": "markets",
-   "time": "2026-12-28T22:00:55Z",
-   "countries": [
-    "EGY"
-   ]
-  },
-  {
-   "headline": "Iran Steps Up Attacks on Ships in the Middle East",
-   "what": "",
-   "why": "",
-   "url": "https://oilprice.com/Energy/Energy-General/Iran-Steps-Up-Attacks-on-Ships-in-the-Middle-East.html",
-   "sources": [
-    "OilPrice.com"
-   ],
-   "n_sources": 1,
-   "desk": "blacksea",
-   "time": "2026-12-28T10:25:00Z",
-   "countries": [
-    "IRN",
-    "OMN"
-   ]
-  },
-  {
-   "headline": "Why Iraq Won't Leave OPEC in 2027",
-   "what": "",
-   "why": "",
-   "url": "https://oilprice.com/Energy/Crude-Oil/Why-Iraq-Wont-Leave-OPEC-in-2027.html",
-   "sources": [
-    "OilPrice.com"
-   ],
-   "n_sources": 1,
-   "desk": "markets",
-   "time": "2026-12-28T23:00:00Z",
-   "countries": [
-    "IRQ",
-    "SAU"
-   ]
-  },
-  {
-   "headline": "Stubb, Zelenskyy discuss Russian missile downed by Finland",
-   "what": "",
-   "why": "",
-   "url": "https://en.interfax.com.ua/news/general/1258560.html",
-   "sources": [
-    "Interfax-Ukraine"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-28T09:25:33Z",
-   "countries": [
-    "RUS",
-    "FIN",
-    "UKR"
-   ]
-  },
-  {
-   "headline": "Sanctioned Tankers Loiter Among North Sea Oil Fields East of Shetland",
-   "what": "",
-   "why": "",
-   "url": "https://www.hellenicshippingnews.com/sanctioned-tankers-loiter-among-north-sea-oil-fields-east-of-shetland/",
-   "sources": [
-    "Hellenic Shipping News"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-28T11:00:59Z",
-   "countries": [
-    "RUS",
-    "GBR"
-   ]
-  },
-  {
-   "headline": "Ukraine shoots down 165 Russian drones in overnight attack",
-   "what": "",
-   "why": "",
-   "url": "https://www.ukrinform.net/rubric-ato/4199465-ukraine-shoots-down-165-russian-drones-in-overnight-attack.html",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-28T07:18:00Z",
-   "countries": [
-    "UKR",
-    "RUS"
-   ]
-  },
-  {
-   "headline": "War-weary Americans grow less willing to defend Taiwan against a possible Chinese attack",
-   "what": "",
-   "why": "",
-   "url": "https://www.npr.org/2026/12/28/nx-s1-6085695/poll-americans-support-for-u-s-involvement-in-china-taiwan-conflict-has-dropped",
-   "sources": [
-    "NPR"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-28T09:49:18Z",
-   "countries": [
-    "USA",
-    "TWN",
-    "CHN"
-   ]
-  },
-  {
-   "headline": "Bangladesh Bank rate cut | Why Bangladesh Bank rate cuts wont make your rice cheaper",
-   "what": "",
-   "why": "",
-   "url": "https://www.thedailystar.net/slow-reads/big-picture/news/why-bangladesh-banks-rate-cuts-wont-make-your-rice-cheaper-4372031",
-   "sources": [
-    "thedailystar.net"
-   ],
-   "n_sources": 1,
-   "desk": "markets",
-   "time": "2026-12-28T23:00:00Z",
-   "countries": [
-    "BGD"
-   ]
-  },
-  {
-   "headline": "Russia loses another 1,635 troops in war against Ukraine",
-   "what": "",
-   "why": "",
-   "url": "https://www.ukrinform.net/rubric-ato/4199459-russia-loses-another-1635-troops-in-war-against-ukraine.html",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-28T06:58:00Z",
-   "countries": [
-    "RUS",
-    "UKR"
-   ]
-  },
-  {
-   "headline": "U.S. Strikes Cuban Naval Shipyard in Major Escalation Against Havana",
-   "what": "",
-   "why": "",
-   "url": "https://gcaptain.com/u-s-strikes-cuban-naval-shipyard-in-major-escalation-against-havana/",
-   "sources": [
-    "gCaptain"
-   ],
-   "n_sources": 1,
-   "desk": "blacksea",
-   "time": "2026-12-28T15:42:46Z",
-   "countries": [
-    "USA",
-    "CUB"
-   ]
-  },
-  {
-   "headline": "Sudan's military-backed government claims major RSF offensive thwarted",
-   "what": "",
-   "why": "",
-   "url": "https://www.thenationalnews.com/news/mena/2026/12/28/sudans-military-backed-government-claims-major-rsf-offensive-thwarted/",
-   "sources": [
-    "The National"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-28T13:18:34Z",
-   "countries": [
-    "SDN"
-   ]
-  },
-  {
-   "headline": "Wisconsin Corn Congratulates Lassa on Appointment as DATCP Secretary , Recognizes Romanski Service | 94 . 3 Jack FM",
-   "what": "",
-   "why": "",
-   "url": "https://943jackfm.com/2026/12/28/wisconsin-corn-congratulates-lassa-on-appointment-as-datcp-secretary-recognizes-romanskis-service/",
-   "sources": [
-    "wtaq.com",
-    "943jackfm.com"
-   ],
-   "n_sources": 2,
-   "desk": "markets",
-   "time": "2026-12-28T17:15:00Z",
-   "countries": []
-  },
-  {
-   "headline": "Ukraine’s defence forces neutralise 6,500 Russian attack drones in week",
-   "what": "",
-   "why": "",
-   "url": "https://www.ukrinform.net/rubric-ato/4199458-ukraines-defence-forces-neutralise-6500-russian-attack-drones-in-a-week.html",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-28T06:29:00Z",
-   "countries": [
-    "UKR",
-    "RUS"
-   ]
-  },
-  {
-   "headline": "Russians trim New Year feasts as war drives up costs",
-   "what": "",
-   "why": "",
-   "url": "https://www.dailysabah.com/business/economy/russians-trim-new-year-feasts-as-war-drives-up-costs",
-   "sources": [
-    "Daily Sabah"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-28T12:58:00Z",
-   "countries": [
-    "RUS",
-    "UKR"
-   ]
-  },
-  {
-   "headline": "Displaced Darfur mothers sell children’s food paste to cover family needs",
-   "what": "",
-   "why": "",
-   "url": "https://www.aljazeera.com/features/2026/12/28/displaced-darfur-mothers-sell-childrens-food-paste-to-cover-family-needs?traffic_source=rss",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "desk": "food",
-   "time": "2026-12-28T16:58:49Z",
-   "countries": [
-    "SDN"
-   ]
-  },
-  {
-   "headline": "Smart Soil Moisture Management Boosts Cereal Crops",
-   "what": "",
-   "why": "",
-   "url": "https://wisconsinagconnection.com/news/smart-soil-moisture-management-boosts-cereal-crops",
-   "sources": [
-    "wisconsinagconnection.com"
-   ],
-   "n_sources": 1,
-   "desk": "markets",
-   "time": "2026-12-28T16:15:00Z",
-   "countries": []
-  },
-  {
-   "headline": "Wheat Hits Over 10-Month Low",
-   "what": "",
-   "why": "",
-   "url": "https://www.hellenicshippingnews.com/wheat-hits-over-10-month-low/",
-   "sources": [
-    "Hellenic Shipping News",
-    "pakistantoday.com.pk"
-   ],
-   "n_sources": 2,
-   "desk": "markets",
-   "time": "2026-12-28T11:00:35Z",
-   "countries": [
-    "USA",
-    "CAN"
-   ]
-  },
-  {
-   "headline": "Cuba’s ambassador to Qatar strongly condemns US attack on Cuba",
-   "what": "",
-   "why": "",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/cubas-ambassador-to-qatar-strongly-condemns-us-attack-on-cuba?traffic_source=rss",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-28T10:29:32Z",
-   "countries": [
-    "CUB",
-    "QAT",
-    "USA"
-   ]
-  },
-  {
-   "headline": "Al Jazeera visits a cafe overlooking the battle for Hormuz",
-   "what": "",
-   "why": "",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/al-jazeera-visits-a-cafe-overlooking-the-battle-for-hormuz?traffic_source=rss",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "desk": "blacksea",
-   "time": "2026-12-28T16:45:53Z",
-   "countries": []
-  },
-  {
-   "headline": "As Yemen’s war escalates, consumers cut spending and businesses suffer",
-   "what": "",
-   "why": "",
-   "url": "https://www.aljazeera.com/features/2026/12/28/as-yemens-war-escalates-consumers-cut-spending-and-businesses-suffer?traffic_source=rss",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-28T10:15:52Z",
-   "countries": [
-    "YEM"
-   ]
-  },
-  {
-   "headline": "Russia unlikely to come to Cuba’s aid; no repeat of Cuban missile crisis expected",
-   "what": "",
-   "why": "",
-   "url": "https://www.ukrinform.net/rubric-polytics/4199583-russia-unlikely-to-come-to-cubas-aid-no-repeat-of-cuban-missile-crisis-expected-analyst.html",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-28T11:41:00Z",
-   "countries": [
-    "RUS",
-    "CUB",
-    "USA"
-   ]
-  },
-  {
-   "headline": "Soybeans Slip on US-China Trade Concerns",
-   "what": "",
-   "why": "",
-   "url": "https://www.hellenicshippingnews.com/soybeans-slip-on-us-china-trade-concerns/",
-   "sources": [
-    "Hellenic Shipping News"
-   ],
-   "n_sources": 1,
-   "desk": "markets",
-   "time": "2026-12-28T11:00:33Z",
-   "countries": [
-    "USA",
-    "CHN"
-   ]
-  },
-  {
-   "headline": "Trump Attacks Cuba After Nearly a Year of Oil Blockade",
-   "what": "",
-   "why": "",
-   "url": "https://oilprice.com/Latest-Energy-News/World-News/Trump-Attacks-Cuba-After-Nearly-a-Year-of-Oil-Blockade.html",
-   "sources": [
-    "OilPrice.com"
-   ],
-   "n_sources": 1,
-   "desk": "markets",
-   "time": "2026-12-28T10:31:00Z",
-   "countries": [
-    "USA",
-    "CUB"
-   ]
-  },
-  {
-   "headline": "Karnataka Drought : State Says No Canal Water for Crops and No Power for New Borewells",
-   "what": "",
-   "why": "",
-   "url": "https://www.natureworldnews.com/articles/74707/20261228/karnataka-drought-state-says-no-canal-water-crops-no-power-new-borewells.htm",
-   "sources": [
-    "natureworldnews.com"
-   ],
-   "n_sources": 1,
-   "desk": "food",
-   "time": "2026-12-28T14:30:00Z",
-   "countries": []
-  },
-  {
-   "headline": "17,000 consumers without power in Zaporizhzhia region following Russian attacks",
-   "what": "",
-   "why": "",
-   "url": "https://www.ukrinform.net/rubric-ato/4199549-17000-consumers-without-power-in-zaporizhzhia-region-following-russian-attacks.html",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-28T10:21:00Z",
-   "countries": [
-    "RUS"
-   ]
-  },
-  {
-   "headline": "Sudan accuses Ethiopia of civil war involvement, threatening regional stability",
-   "what": "",
-   "why": "",
-   "url": "https://www.npr.org/2026/12/28/nx-s1-6093261/sudan-accuses-ethiopia-of-civil-war-involvement-threatening-regional-stability",
-   "sources": [
-    "NPR"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-28T09:46:18Z",
-   "countries": [
-    "SDN",
-    "ETH"
-   ]
-  },
-  {
-   "headline": "Türkiye clears 2 ballistic missiles to boost long-range strike capacity",
-   "what": "",
-   "why": "",
-   "url": "https://www.dailysabah.com/business/economy/turkiye-clears-2-ballistic-missiles-to-boost-long-range-strike-capacity",
-   "sources": [
-    "Daily Sabah"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-28T10:41:00Z",
-   "countries": [
-    "TUR"
-   ]
-  },
-  {
-   "headline": "Oil slips as global surplus fears outweigh renewed Middle East tensions",
-   "what": "",
-   "why": "",
-   "url": "https://www.hellenicshippingnews.com/oil-slips-as-global-surplus-fears-outweigh-renewed-middle-east-tensions/",
-   "sources": [
-    "Hellenic Shipping News"
-   ],
-   "n_sources": 1,
-   "desk": "blacksea",
-   "time": "2026-12-28T11:00:31Z",
-   "countries": [
-    "USA",
-    "IRN"
-   ]
-  },
-  {
-   "headline": "Sudan Town - Country Disparities Revealed As Annual Food Inflation Tops 100 %",
-   "what": "",
-   "why": "",
-   "url": "https://allafrica.com/stories/202612280016.html",
-   "sources": [
-    "allafrica.com"
-   ],
-   "n_sources": 1,
-   "desk": "food",
-   "time": "2026-12-28T07:45:00Z",
-   "countries": [
-    "SDN"
-   ]
-  },
-  {
-   "headline": "Jet-powered drones account for more than two-thirds of Russia’s aerial attacks",
-   "what": "",
-   "why": "",
-   "url": "https://www.ukrinform.net/rubric-ato/4199511-jetpowered-drones-account-for-more-than-twothirds-of-russias-aerial-attacks-air-force.html",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-28T09:18:00Z",
-   "countries": [
-    "RUS",
-    "UKR"
-   ]
-  },
-  {
-   "headline": "Morocco Overtakes China as Japan Top Fertilizer Supplier",
-   "what": "",
-   "why": "",
-   "url": "https://northafricapost.com/102542-morocco-overtakes-china-as-japans-top-fertilizer-supplier.html",
-   "sources": [
-    "northafricapost.com"
-   ],
-   "n_sources": 1,
-   "desk": "markets",
-   "time": "2026-12-28T18:00:00Z",
-   "countries": [
-    "MAR",
-    "CHN",
-    "JPN"
-   ]
-  },
-  {
-   "headline": "Bountiful trio : Pomegranate , wheat and lentils",
-   "what": "",
-   "why": "",
-   "url": "https://www.hurriyetdailynews.com/opinion/aylin-oney-tan/bountiful-trio-pomegranate-wheat-and-lentils-231076",
-   "sources": [
-    "hurriyetdailynews.com"
-   ],
-   "n_sources": 1,
-   "desk": "markets",
-   "time": "2026-12-28T08:00:00Z",
-   "countries": []
-  },
-  {
-   "headline": "Russia reports attack on Smolensk Aviation Plant",
-   "what": "",
-   "why": "",
-   "url": "https://www.ukrinform.net/rubric-ato/4199479-russia-reports-attack-on-smolensk-aviation-plant.html",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-28T08:00:00Z",
-   "countries": [
-    "RUS",
-    "UKR"
-   ]
-  },
-  {
-   "headline": "3M federal grant to test no - till organic corn grown in living alfalfa",
-   "what": "",
-   "why": "",
-   "url": "https://www.thefencepost.com/news/3m-federal-grant-to-test-no-till-organic-corn-grown-in-living-alfalfa/",
-   "sources": [
-    "thefencepost.com"
-   ],
-   "n_sources": 1,
-   "desk": "markets",
-   "time": "2026-12-28T17:00:00Z",
-   "countries": []
-  },
-  {
-   "headline": "Trump says chip curbs on China could spark third world war",
-   "what": "",
-   "why": "",
-   "url": "https://www.thenationalnews.com/news/us/2026/12/28/trump-says-chip-curbs-on-china-could-spark-third-world-war/",
-   "sources": [
-    "The National"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-28T07:50:26Z",
-   "countries": [
-    "USA",
-    "CHN"
-   ]
-  },
-  {
-   "headline": "Russian drone damages homes, power lines in Poltava region",
-   "what": "",
-   "why": "",
-   "url": "https://www.ukrinform.net/rubric-ato/4199588-russian-drone-damages-homes-power-lines-in-poltava-region.html",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-28T12:00:00Z",
-   "countries": [
-    "RUS"
-   ]
-  },
-  {
-   "headline": "Quality was top of mind at USA Rice Outlook Conference",
-   "what": "",
-   "why": "",
-   "url": "https://www.farmprogress.com/rice/quality-was-top-of-mind-at-usa-rice-outlook-conference",
-   "sources": [
-    "Farm Progress"
-   ],
-   "n_sources": 1,
-   "desk": "markets",
-   "time": "2026-12-28T08:00:00Z",
-   "countries": [
-    "USA"
-   ]
-  },
-  {
-   "headline": "Tofu , soybeans linked to lower chronic kidney disease risk",
-   "what": "",
-   "why": "",
-   "url": "https://www.aol.com/articles/tofu-soybeans-linked-lower-chronic-061243163.html",
-   "sources": [
-    "irishdentist.ie",
-    "aol.com"
-   ],
-   "n_sources": 2,
-   "desk": "markets",
-   "time": "2026-12-28T11:15:00Z",
-   "countries": []
-  },
-  {
-   "headline": "U.S. Oil Reserve Sinks to 255.7 Million Barrels, Lowest Since 1982",
-   "what": "",
-   "why": "",
-   "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Oil-Reserve-Sinks-to-2557-Million-Barrels-Lowest-Since-1982.html",
-   "sources": [
-    "OilPrice.com"
-   ],
-   "n_sources": 1,
-   "desk": "markets",
-   "time": "2026-12-28T15:30:00Z",
-   "countries": [
-    "USA"
-   ]
-  },
-  {
-   "headline": "Smart Upgrades Help Older Grain Equipment Stay Reliable",
-   "what": "",
-   "why": "",
-   "url": "https://wisconsinagconnection.com/news/smart-upgrades-help-older-grain-equipment-stay-reliable",
-   "sources": [
-    "wisconsinagconnection.com"
-   ],
-   "n_sources": 1,
-   "desk": "markets",
-   "time": "2026-12-28T16:15:00Z",
-   "countries": []
-  },
-  {
-   "headline": "Asia Bargains for Better Term Oil Supply Deals for 2027",
-   "what": "",
-   "why": "",
-   "url": "https://oilprice.com/Latest-Energy-News/World-News/Asia-Bargains-for-Better-Term-Oil-Supply-Deals-for-2027.html",
-   "sources": [
-    "OilPrice.com"
-   ],
-   "n_sources": 1,
-   "desk": "markets",
-   "time": "2026-12-28T14:00:00Z",
-   "countries": []
-  },
-  {
-   "headline": "Iran war latest: US 'sought direct talks in letter ignored by Tehran'",
-   "what": "",
-   "why": "",
-   "url": "https://www.thenationalnews.com/news/mena/2026/12/28/live-iran-war-us-letter-whatsapp-number/",
-   "sources": [
-    "The National"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-28T05:40:26Z",
-   "countries": [
-    "IRN",
-    "USA"
-   ]
-  },
-  {
-   "headline": "Russian drone hits residential building near Vinnytsia, injuring three",
-   "what": "",
-   "why": "",
-   "url": "https://www.ukrinform.net/rubric-ato/4199519-russian-drone-hits-residential-building-near-vinnytsia-injuring-three.html",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-28T09:59:00Z",
-   "countries": [
-    "RUS"
-   ]
-  },
-  {
-   "headline": "Russian strike on Zaporizhzhia house kills woman; people may be trapped under rubble",
-   "what": "",
-   "why": "",
-   "url": "https://www.ukrinform.net/rubric-ato/4199447-russian-strike-on-zaporizhzhia-house-kills-woman-people-may-be-trapped-under-rubble.html",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-28T05:36:00Z",
-   "countries": [
-    "RUS"
-   ]
-  },
-  {
-   "headline": "Iraq Shifts the Risks of Hormuz Oil Shipments to Buyers",
-   "what": "",
-   "why": "",
-   "url": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Shifts-the-Risks-of-Hormuz-Oil-Shipments-to-Buyers.html",
-   "sources": [
-    "OilPrice.com"
-   ],
-   "n_sources": 1,
-   "desk": "blacksea",
-   "time": "2026-12-28T08:50:25Z",
-   "countries": [
-    "IRQ"
-   ]
-  },
-  {
-   "headline": "80 Oil Could Be the New Normal in 2027",
-   "what": "",
-   "why": "",
-   "url": "https://oilprice.com/Latest-Energy-News/World-News/80-Oil-Could-Be-the-New-Normal-in-2027.html",
-   "sources": [
-    "OilPrice.com"
-   ],
-   "n_sources": 1,
-   "desk": "markets",
-   "time": "2026-12-28T10:00:00Z",
-   "countries": [
-    "IRN"
-   ]
-  },
-  {
-   "headline": "Jal Shakti Ministry identifies Adilabad 26 . 4 % fall in fertilizer sales as a  replicable model",
-   "what": "",
-   "why": "",
-   "url": "https://www.thehindu.com/news/national/telangana/jal-shakti-ministry-identifies-adilabads-264-fall-in-fertilizer-sales-as-a-replicable-model/article71864508.ece",
-   "sources": [
-    "thehindu.com"
-   ],
-   "n_sources": 1,
-   "desk": "markets",
-   "time": "2026-12-28T10:30:00Z",
-   "countries": []
-  },
-  {
-   "headline": "Oil Prices Hold Steady as US Pushes for Direct Talks With Iran",
-   "what": "",
-   "why": "",
-   "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Hold-Steady-as-US-Pushes-for-Direct-Talks-With-Iran.html",
-   "sources": [
-    "OilPrice.com"
-   ],
-   "n_sources": 1,
-   "desk": "markets",
-   "time": "2026-12-28T05:55:00Z",
-   "countries": [
-    "USA",
-    "IRN"
-   ]
-  },
-  {
-   "headline": "Arab News | Houthi siege cuts off Mount Sabir produce from Taiz markets",
-   "what": "",
-   "why": "",
-   "url": "https://www.arabnews.com/middle-east/houthi-siege-cuts-off-mount-sabir-produce-from-taiz-markets-3018007",
-   "sources": [
-    "arabnews.com"
-   ],
-   "n_sources": 1,
-   "desk": "blacksea",
-   "time": "2026-12-28T08:00:00Z",
-   "countries": []
-  },
-  {
-   "headline": "White or Wheat",
-   "what": "",
-   "why": "",
-   "url": "https://journalstar.com/image_77283bfe-91b2-4579-8d0e-7246413a7064.html",
-   "sources": [
-    "journalstar.com"
-   ],
-   "n_sources": 1,
-   "desk": "markets",
-   "time": "2026-12-28T07:45:00Z",
-   "countries": []
   }
  ],
  "page": "https://sand4313.github.io/grain-hunger-radar/news.html"
