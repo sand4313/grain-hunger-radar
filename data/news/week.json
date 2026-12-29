@@ -1,6 +1,6 @@
 {
- "from": "2026-12-22",
- "to": "2026-12-28",
+ "from": "2026-12-23",
+ "to": "2026-12-29",
  "top": [
   {
    "id": "s5",
@@ -30,13 +30,12 @@
    ],
    "n_sources": 14,
    "days": [
-    "2026-12-22",
     "2026-12-23",
     "2026-12-24",
     "2026-12-25",
     "2026-12-26"
    ],
-   "weight": 29.54
+   "weight": 27.54
   },
   {
    "id": "s9",
@@ -64,13 +63,12 @@
    ],
    "n_sources": 12,
    "days": [
-    "2026-12-22",
     "2026-12-23",
     "2026-12-24",
     "2026-12-25",
     "2026-12-26"
    ],
-   "weight": 29.42
+   "weight": 27.42
   },
   {
    "id": "s14",
@@ -94,12 +92,11 @@
    ],
    "n_sources": 8,
    "days": [
-    "2026-12-22",
     "2026-12-23",
     "2026-12-24",
     "2026-12-28"
    ],
-   "weight": 24.7
+   "weight": 22.7
   },
   {
    "id": "s1",
@@ -122,12 +119,11 @@
    ],
    "n_sources": 7,
    "days": [
-    "2026-12-22",
     "2026-12-23",
     "2026-12-24",
     "2026-12-26"
    ],
-   "weight": 21.3
+   "weight": 19.3
   },
   {
    "id": "s15",
@@ -151,30 +147,30 @@
    "weight": 15.12
   },
   {
-   "id": "s13",
-   "headline": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
+   "id": "s32",
+   "headline": "Two Indian crew missing after tankers struck off Oman coast",
+   "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
    "source": "Al Jazeera",
    "desk": "blacksea",
    "ai_headline": null,
    "what": null,
    "why": null,
-   "time": "2026-12-27T18:00:56Z",
+   "time": "2026-12-25T05:52:42Z",
    "sources": [
     "Al Jazeera",
-    "Hellenic Shipping News",
-    "OilPrice.com"
+    "DW",
+    "gCaptain",
+    "The National"
    ],
-   "n_sources": 3,
+   "n_sources": 4,
    "days": [
-    "2026-12-22",
-    "2026-12-26",
-    "2026-12-27"
+    "2026-12-24",
+    "2026-12-25"
    ],
-   "weight": 14.72
+   "weight": 14.3
   },
   {
-   "id": "s3",
+   "id": "s2",
    "headline": "Soybeans, Grains Tumble as US Chip Curbs Risk China Retaliation",
    "url": "https://www.bloomberg.com/news/articles/2026-12-28/soybeans-grains-tumble-as-us-chip-curbs-risk-china-retaliation",
    "source": "Bloomberg",
@@ -188,31 +184,13 @@
    ],
    "n_sources": 1,
    "days": [
-    "2026-12-28"
+    "2026-12-28",
+    "2026-12-29"
    ],
-   "weight": 11.7
+   "weight": 13.7
   },
   {
-   "id": "s134",
-   "headline": "Euronext wheat edges up as Russia extends grain export duty waiver",
-   "url": "https://www.investing.com/news/commodities-news/euronext-wheat-edges-up-as-russia-extends-grain-export-duty-waiver-93CH-5103865",
-   "source": "Investing.com",
-   "desk": "markets",
-   "ai_headline": null,
-   "what": null,
-   "why": null,
-   "time": "2026-12-24T13:38:54Z",
-   "sources": [
-    "Investing.com"
-   ],
-   "n_sources": 1,
-   "days": [
-    "2026-12-24"
-   ],
-   "weight": 10.4
-  },
-  {
-   "id": "s141",
+   "id": "s149",
    "headline": "Winter wheat sinks; biofuels buoy corn, soy",
    "url": "https://www.farmprogress.com/markets-and-quotes/morning-market-review",
    "source": "Farm Progress",
@@ -226,9 +204,30 @@
    ],
    "n_sources": 1,
    "days": [
-    "2026-12-28"
+    "2026-12-28",
+    "2026-12-29"
    ],
-   "weight": 9.84
+   "weight": 11.84
+  },
+  {
+   "id": "s148",
+   "headline": "What domestic demand means for corn, soybeans and wheat prices",
+   "url": "https://www.farmprogress.com/marketing/what-domestic-demand-means-for-corn-soybeans-and-wheat-prices",
+   "source": "Farm Progress",
+   "desk": "markets",
+   "ai_headline": null,
+   "what": null,
+   "why": null,
+   "time": "2026-12-28T08:00:00Z",
+   "sources": [
+    "Farm Progress"
+   ],
+   "n_sources": 1,
+   "days": [
+    "2026-12-28",
+    "2026-12-29"
+   ],
+   "weight": 11.84
   },
   {
    "id": "s162",
@@ -253,23 +252,43 @@
  "desks": {
   "markets": [
    {
-    "id": "s140",
-    "headline": "What domestic demand means for corn, soybeans and wheat prices",
-    "url": "https://www.farmprogress.com/marketing/what-domestic-demand-means-for-corn-soybeans-and-wheat-prices",
-    "source": "Farm Progress",
+    "id": "s134",
+    "headline": "Euronext wheat edges up as Russia extends grain export duty waiver",
+    "url": "https://www.investing.com/news/commodities-news/euronext-wheat-edges-up-as-russia-extends-grain-export-duty-waiver-93CH-5103865",
+    "source": "Investing.com",
     "desk": "markets",
     "ai_headline": null,
     "what": null,
     "why": null,
-    "time": "2026-12-28T08:00:00Z",
+    "time": "2026-12-24T13:38:54Z",
     "sources": [
-     "Farm Progress"
+     "Investing.com"
     ],
     "n_sources": 1,
     "days": [
-     "2026-12-28"
+     "2026-12-24"
     ],
-    "weight": 9.84
+    "weight": 10.4
+   },
+   {
+    "id": "s130",
+    "headline": "Could cereal crops fix nitrogen ? Research suggests it possible",
+    "url": "https://www.agweek.com/crops/could-cereal-crops-fix-nitrogen-research-suggests-its-possible",
+    "source": "agweek.com",
+    "desk": "markets",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-28T12:15:00Z",
+    "sources": [
+     "agweek.com"
+    ],
+    "n_sources": 1,
+    "days": [
+     "2026-12-28",
+     "2026-12-29"
+    ],
+    "weight": 9.98
    },
    {
     "id": "s86",
@@ -291,108 +310,49 @@
     "weight": 9.68
    },
    {
-    "id": "s128",
-    "headline": "Could cereal crops fix nitrogen ? Research suggests it possible",
-    "url": "https://www.agweek.com/crops/could-cereal-crops-fix-nitrogen-research-suggests-its-possible",
-    "source": "agweek.com",
+    "id": "s129",
+    "headline": "Cambridge Corn Exchange to close for major refurbishment",
+    "url": "https://www.wisbechstandard.co.uk/news/26849201.cambridge-corn-exchange-close-major-refurbishment/",
+    "source": "wisbechstandard.co.uk",
     "desk": "markets",
     "ai_headline": null,
     "what": null,
     "why": null,
-    "time": "2026-12-28T12:15:00Z",
+    "time": "2026-12-28T14:00:00Z",
     "sources": [
-     "agweek.com"
+     "royston-crow.co.uk",
+     "huntspost.co.uk",
+     "wisbechstandard.co.uk"
     ],
-    "n_sources": 1,
+    "n_sources": 3,
     "days": [
-     "2026-12-28"
+     "2026-12-28",
+     "2026-12-29"
     ],
-    "weight": 7.98
-   },
-   {
-    "id": "s174",
-    "headline": "El Niño cuts Brazil's corn forecast, threatens soy crop",
-    "url": "https://www.farmprogress.com/tv-and-radio/el-ni-o-cuts-brazil-s-corn-forecast-threatens-soy-crop",
-    "source": "Farm Progress",
-    "desk": "markets",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-24T12:44:38Z",
-    "sources": [
-     "Farm Progress"
-    ],
-    "n_sources": 1,
-    "days": [
-     "2026-12-24"
-    ],
-    "weight": 7.84
+    "weight": 8.94
    }
   ],
   "blacksea": [
    {
-    "id": "s32",
-    "headline": "Two Indian crew missing after tankers struck off Oman coast",
-    "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
+    "id": "s13",
+    "headline": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
     "source": "Al Jazeera",
     "desk": "blacksea",
     "ai_headline": null,
     "what": null,
     "why": null,
-    "time": "2026-12-25T05:52:42Z",
+    "time": "2026-12-27T18:00:56Z",
     "sources": [
      "Al Jazeera",
-     "DW",
-     "gCaptain",
-     "The National"
+     "Hellenic Shipping News"
     ],
-    "n_sources": 4,
+    "n_sources": 2,
     "days": [
-     "2026-12-24",
-     "2026-12-25"
+     "2026-12-26",
+     "2026-12-27"
     ],
-    "weight": 14.3
-   },
-   {
-    "id": "s76",
-    "headline": "Houthi Strike Kills One Worker at Saudi Port of Jazan",
-    "url": "https://maritime-executive.com/article/houthi-strike-kills-one-worker-at-saudi-port-of-jazan",
-    "source": "The Maritime Executive",
-    "desk": "blacksea",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-21T21:43:00Z",
-    "sources": [
-     "The National",
-     "The Maritime Executive",
-     "Ukrinform"
-    ],
-    "n_sources": 3,
-    "days": [
-     "2026-12-22",
-     "2026-12-26"
-    ],
-    "weight": 13.3
-   },
-   {
-    "id": "s117",
-    "headline": "Romania Says It Has Proof of Russian Attacks on Black Sea Shipping",
-    "url": "https://maritime-executive.com/article/romania-says-it-has-proof-of-russian-attacks-on-black-sea-shipping",
-    "source": "The Maritime Executive",
-    "desk": "blacksea",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-22T00:26:10Z",
-    "sources": [
-     "The Maritime Executive"
-    ],
-    "n_sources": 1,
-    "days": [
-     "2026-12-22"
-    ],
-    "weight": 12.9
+    "weight": 12.72
    },
    {
     "id": "s44",
@@ -414,9 +374,71 @@
      "2026-12-27"
     ],
     "weight": 12.4
+   },
+   {
+    "id": "s28",
+    "headline": "Deadly Russian strike on Kyiv damages residential buildings and a school",
+    "url": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "desk": "blacksea",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-23T14:08:12Z",
+    "sources": [
+     "BBC",
+     "Ukrinform"
+    ],
+    "n_sources": 2,
+    "days": [
+     "2026-12-23"
+    ],
+    "weight": 11.36
+   },
+   {
+    "id": "s108",
+    "headline": "Hormuz ship attacks reach new weekly record",
+    "url": "https://www.hellenicshippingnews.com/hormuz-ship-attacks-reach-new-weekly-record/",
+    "source": "Hellenic Shipping News",
+    "desk": "blacksea",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-22T22:00:47Z",
+    "sources": [
+     "Hellenic Shipping News"
+    ],
+    "n_sources": 1,
+    "days": [
+     "2026-12-23"
+    ],
+    "weight": 10.9
    }
   ],
   "politics": [
+   {
+    "id": "s10",
+    "headline": "Russian attacks kill at least 13 across Ukraine",
+    "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss",
+    "source": "Al Jazeera",
+    "desk": "politics",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-28T17:07:01Z",
+    "sources": [
+     "Al Jazeera",
+     "France 24"
+    ],
+    "n_sources": 2,
+    "days": [
+     "2026-12-26",
+     "2026-12-27",
+     "2026-12-28",
+     "2026-12-29"
+    ],
+    "weight": 18.5
+   },
    {
     "id": "s27",
     "headline": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
@@ -443,51 +465,28 @@
     "weight": 17.86
    },
    {
-    "id": "s121",
-    "headline": "Russian drone attacks on Dnipro and surrounding region kill one and injure several, including child",
-    "url": "https://www.ukrinform.net/rubric-ato/4198301-russian-drone-attacks-on-dnipro-and-surrounding-region-kill-one-and-injure-several-including-a-child.html",
-    "source": "Ukrinform",
+    "id": "s25",
+    "headline": "Ukraine strikes Russia with domestic ballistic missiles for first time",
+    "url": "https://www.dw.com/en/ukraine-strikes-russia-with-domestic-ballistic-missiles-for-first-time/a-80301714?maca=en-rss-en-all-1573-rdf",
+    "source": "DW",
     "desk": "politics",
     "ai_headline": null,
     "what": null,
     "why": null,
-    "time": "2026-12-23T15:34:00Z",
+    "time": "2026-12-27T17:38:00Z",
     "sources": [
+     "DW",
      "Ukrinform",
      "Interfax-Ukraine",
-     "Investing.com"
+     "BBC"
     ],
-    "n_sources": 3,
+    "n_sources": 4,
     "days": [
-     "2026-12-22",
-     "2026-12-23",
-     "2026-12-25",
-     "2026-12-26",
-     "2026-12-27"
-    ],
-    "weight": 17.3
-   },
-   {
-    "id": "s12",
-    "headline": "Russian attacks kill at least 13 across Ukraine",
-    "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss",
-    "source": "Al Jazeera",
-    "desk": "politics",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-28T17:07:01Z",
-    "sources": [
-     "Al Jazeera",
-     "France 24"
-    ],
-    "n_sources": 2,
-    "days": [
-     "2026-12-26",
      "2026-12-27",
-     "2026-12-28"
+     "2026-12-28",
+     "2026-12-29"
     ],
-    "weight": 16.5
+    "weight": 17.48
    },
    {
     "id": "s25",
@@ -535,25 +534,6 @@
     "weight": 7.46
    },
    {
-    "id": "s63",
-    "headline": "As famine looms, the people of the world's youngest nation are losing hope",
-    "url": "https://www.npr.org/2026/12/22/g-s1-159952/famine-healthcare-south-sudan",
-    "source": "NPR",
-    "desk": "food",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-22T14:43:21Z",
-    "sources": [
-     "NPR"
-    ],
-    "n_sources": 1,
-    "days": [
-     "2026-12-22"
-    ],
-    "weight": 7.29
-   },
-   {
     "id": "s87",
     "headline": "How have global agri-food systems changed in the last 25 years?",
     "url": "https://www.agriland.ie/farming-news/how-have-global-agri-food-systems-changed-in-the-last-25-years/",
@@ -590,6 +570,25 @@
      "2026-12-24"
     ],
     "weight": 6.48
+   },
+   {
+    "id": "s18",
+    "headline": "Brazil Inflation Tops 5% on Food Even as Rates Weigh on Growth",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-23/brazil-inflation-breaches-5-despite-hefty-borrowing-costs",
+    "source": "Bloomberg",
+    "desk": "food",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-23T12:11:22Z",
+    "sources": [
+     "Bloomberg"
+    ],
+    "n_sources": 1,
+    "days": [
+     "2026-12-23"
+    ],
+    "weight": 5.6
    }
   ]
  },
