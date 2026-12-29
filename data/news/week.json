@@ -33,10 +33,9 @@
     "2026-12-23",
     "2026-12-24",
     "2026-12-25",
-    "2026-12-26",
-    "2026-12-29"
+    "2026-12-26"
    ],
-   "weight": 29.54
+   "weight": 27.54
   },
   {
    "id": "s9",
@@ -100,7 +99,7 @@
    "weight": 22.7
   },
   {
-   "id": "s3",
+   "id": "s2",
    "headline": "Putin Admits Russian Missile Strayed Into Finland in Stubb Call",
    "url": "https://www.bloomberg.com/news/articles/2026-12-28/finland-says-putin-admitted-missile-entered-country-due-to-fault",
    "source": "Bloomberg",
@@ -126,7 +125,7 @@
     "2026-12-28",
     "2026-12-29"
    ],
-   "weight": 21.9
+   "weight": 19.9
   },
   {
    "id": "s15",
@@ -172,27 +171,31 @@
    "weight": 14.72
   },
   {
-   "id": "s0",
-   "headline": "Soybeans, Grains Tumble as US Chip Curbs Risk China Retaliation",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-28/soybeans-grains-tumble-as-us-chip-curbs-risk-china-retaliation",
-   "source": "Bloomberg",
+   "id": "s45",
+   "headline": "Euronext wheat rises as euro hits 21-month low vs dollar",
+   "url": "https://www.investing.com/news/commodities-news/euronext-wheat-rises-as-euro-hits-21month-low-vs-dollar-93CH-5106395",
+   "source": "Investing.com",
    "desk": "markets",
    "ai_headline": null,
    "what": null,
    "why": null,
-   "time": "2026-12-28T16:47:16Z",
+   "time": "2026-12-29T20:00:00Z",
    "sources": [
-    "Bloomberg"
+    "Hellenic Shipping News",
+    "Investing.com",
+    "riotimesonline.com",
+    "hellenicshippingnews.com",
+    "pakistantoday.com.pk"
    ],
-   "n_sources": 1,
+   "n_sources": 5,
    "days": [
     "2026-12-28",
     "2026-12-29"
    ],
-   "weight": 13.7
+   "weight": 12.76
   },
   {
-   "id": "s188",
+   "id": "s174",
    "headline": "Inflation outlook : Food prices , weak winter sowing and West Asia risks cloud 2027 outlook",
    "url": "https://retail.economictimes.indiatimes.com/news/industry/inflation-outlook-food-prices-weak-winter-sowing-and-west-asia-risks-cloud-2027-outlook/137129259",
    "source": "retail.economictimes.indiatimes.com",
@@ -215,49 +218,67 @@
    "weight": 12.44
   },
   {
-   "id": "s134",
-   "headline": "Euronext wheat edges up as Russia extends grain export duty waiver",
-   "url": "https://www.investing.com/news/commodities-news/euronext-wheat-edges-up-as-russia-extends-grain-export-duty-waiver-93CH-5103865",
-   "source": "Investing.com",
+   "id": "s3",
+   "headline": "Soybeans, Grains Tumble as US Chip Curbs Risk China Retaliation",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-28/soybeans-grains-tumble-as-us-chip-curbs-risk-china-retaliation",
+   "source": "Bloomberg",
    "desk": "markets",
    "ai_headline": null,
    "what": null,
    "why": null,
-   "time": "2026-12-24T13:38:54Z",
+   "time": "2026-12-28T16:47:16Z",
    "sources": [
-    "Investing.com"
+    "Bloomberg"
    ],
    "n_sources": 1,
    "days": [
-    "2026-12-24"
+    "2026-12-28"
    ],
-   "weight": 10.4
+   "weight": 11.7
   },
   {
-   "id": "s60",
-   "headline": "Wheat Hits Over 10-Month Low",
-   "url": "https://www.hellenicshippingnews.com/wheat-hits-over-10-month-low/",
-   "source": "Hellenic Shipping News",
+   "id": "s189",
+   "headline": "Brazil Projects Record Soybean & Corn Crops For 2026",
+   "url": "https://klem1410.com/2026/12/29/brazil-projects-record-soybean-corn-crops-for-2026-2027/",
+   "source": "klem1410.com",
    "desk": "markets",
    "ai_headline": null,
    "what": null,
    "why": null,
-   "time": "2026-12-29T04:00:00Z",
+   "time": "2026-12-29T18:30:00Z",
    "sources": [
-    "Hellenic Shipping News",
-    "riotimesonline.com",
-    "pakistantoday.com.pk"
+    "klem1410.com",
+    "Farm Progress"
    ],
-   "n_sources": 3,
+   "n_sources": 2,
    "days": [
-    "2026-12-28",
+    "2026-12-24",
     "2026-12-29"
    ],
-   "weight": 10.38
+   "weight": 10.98
   }
  ],
  "desks": {
   "markets": [
+   {
+    "id": "s134",
+    "headline": "Euronext wheat edges up as Russia extends grain export duty waiver",
+    "url": "https://www.investing.com/news/commodities-news/euronext-wheat-edges-up-as-russia-extends-grain-export-duty-waiver-93CH-5103865",
+    "source": "Investing.com",
+    "desk": "markets",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-24T13:38:54Z",
+    "sources": [
+     "Investing.com"
+    ],
+    "n_sources": 1,
+    "days": [
+     "2026-12-24"
+    ],
+    "weight": 10.4
+   },
    {
     "id": "s141",
     "headline": "Winter wheat sinks; biofuels buoy corn, soy",
@@ -314,25 +335,6 @@
      "2026-12-27"
     ],
     "weight": 9.68
-   },
-   {
-    "id": "s119",
-    "headline": "El Niño threat puts wheat, mustard and lentil crops at risk this rabi",
-    "url": "https://economictimes.indiatimes.com/news/economy/agriculture/el-nio-threat-puts-wheat-mustard-and-lentil-crops-at-risk-this-rabi/articleshow/137140756.cms",
-    "source": "The Economic Times",
-    "desk": "markets",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-29T12:42:20Z",
-    "sources": [
-     "The Economic Times"
-    ],
-    "n_sources": 1,
-    "days": [
-     "2026-12-29"
-    ],
-    "weight": 8.4
    }
   ],
   "blacksea": [
@@ -358,27 +360,6 @@
      "2026-12-25"
     ],
     "weight": 14.3
-   },
-   {
-    "id": "s51",
-    "headline": "Russian attack damages warehouses, energy facility in Odesa region",
-    "url": "https://www.ukrinform.net/rubric-ato/4199864-russian-attack-damages-warehouses-energy-facility-in-odesa-region.html",
-    "source": "Ukrinform",
-    "desk": "blacksea",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-29T09:33:00Z",
-    "sources": [
-     "Ukrinform"
-    ],
-    "n_sources": 1,
-    "days": [
-     "2026-12-27",
-     "2026-12-28",
-     "2026-12-29"
-    ],
-    "weight": 12.4
    },
    {
     "id": "s44",
@@ -420,6 +401,25 @@
      "2026-12-23"
     ],
     "weight": 11.36
+   },
+   {
+    "id": "s112",
+    "headline": "Qatar’s LNG Fleet Comes Under Mounting Attack as Hormuz Shipping Crisis Deepens",
+    "url": "https://gcaptain.com/qatars-lng-fleet-comes-under-mounting-attack-as-hormuz-shipping-crisis-deepens/",
+    "source": "gCaptain",
+    "desk": "blacksea",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-29T16:08:35Z",
+    "sources": [
+     "gCaptain"
+    ],
+    "n_sources": 1,
+    "days": [
+     "2026-12-29"
+    ],
+    "weight": 10.9
    }
   ],
   "politics": [
@@ -525,7 +525,7 @@
   ],
   "food": [
    {
-    "id": "s189",
+    "id": "s175",
     "headline": "Guy Ritchie £30m estate faces fresh bird flu investigation",
     "url": "https://www.stroudnewsandjournal.co.uk/news/26850064.guy-ritchies-30m-estate-faces-fresh-bird-flu-investigation/",
     "source": "stroudnewsandjournal.co.uk",
@@ -549,25 +549,6 @@
     "weight": 8.88
    },
    {
-    "id": "s187",
-    "headline": "Central Asia Food Security in 2027 : Navigating Climate Strain and Shifting Supply Routes",
-    "url": "https://www.newscentralasia.net/2026/12/29/central-asias-food-security-in-2027-navigating-climate-strain-and-shifting-supply-routes/",
-    "source": "newscentralasia.net",
-    "desk": "food",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-29T06:00:00Z",
-    "sources": [
-     "newscentralasia.net"
-    ],
-    "n_sources": 1,
-    "days": [
-     "2026-12-29"
-    ],
-    "weight": 8.48
-   },
-   {
     "id": "s6",
     "headline": "Top trader raises alarm on ‘Balkanisation’ of food supply",
     "url": "https://www.ft.com/content/c33093f5-6156-467f-97ab-842d99cb154c?syn-25a6b1a6=1",
@@ -587,23 +568,42 @@
     "weight": 7.46
    },
    {
-    "id": "s196",
-    "headline": "DAFM provided €39m to tackle global hunger in 2026",
-    "url": "https://www.agriland.ie/farming-news/dafm-provided-e39m-to-tackle-global-hunger-in-2026/",
-    "source": "Agriland",
+    "id": "s201",
+    "headline": "India Inflation Outlook 2027 : Food Prices and RBI Rate Hike Expectations",
+    "url": "https://www.rediff.com/business/report/india-inflation-outlook-2027-food-prices-and-rbi-rate-hike-expectations/20261229.htm",
+    "source": "rediff.com",
     "desk": "food",
     "ai_headline": null,
     "what": null,
     "why": null,
-    "time": "2026-12-29T09:00:00Z",
+    "time": "2026-12-29T21:45:00Z",
     "sources": [
-     "Agriland"
+     "rediff.com"
     ],
     "n_sources": 1,
     "days": [
      "2026-12-29"
     ],
-    "weight": 6.73
+    "weight": 6.48
+   },
+   {
+    "id": "s87",
+    "headline": "How have global agri-food systems changed in the last 25 years?",
+    "url": "https://www.agriland.ie/farming-news/how-have-global-agri-food-systems-changed-in-the-last-25-years/",
+    "source": "Agriland",
+    "desk": "food",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-27T07:00:00Z",
+    "sources": [
+     "Agriland"
+    ],
+    "n_sources": 1,
+    "days": [
+     "2026-12-27"
+    ],
+    "weight": 6.48
    }
   ]
  },
