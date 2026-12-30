@@ -1,42 +1,7 @@
 {
- "from": "2026-12-23",
- "to": "2026-12-29",
+ "from": "2026-12-24",
+ "to": "2026-12-30",
  "top": [
-  {
-   "id": "s5",
-   "headline": "US and China Play Truce or Dare With Chips and Rare Earths",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-24/insight-with-haslinda-amin-12-24-2026-video",
-   "source": "Bloomberg",
-   "desk": "politics",
-   "ai_headline": null,
-   "what": null,
-   "why": null,
-   "time": "2026-12-24T12:49:21Z",
-   "sources": [
-    "Bloomberg",
-    "The Guardian",
-    "CNBC",
-    "DW",
-    "Nikkei Asia",
-    "Daily Sabah",
-    "OilPrice.com",
-    "Farm Progress",
-    "NPR",
-    "France 24",
-    "inquisitr.com",
-    "Feedstuffs",
-    "BBC",
-    "The National"
-   ],
-   "n_sources": 14,
-   "days": [
-    "2026-12-23",
-    "2026-12-24",
-    "2026-12-25",
-    "2026-12-26"
-   ],
-   "weight": 27.54
-  },
   {
    "id": "s9",
    "headline": "Russia and Ukraine Begin Rare Holiday Truce as Peace Remains Elusive",
@@ -63,40 +28,45 @@
    ],
    "n_sources": 12,
    "days": [
-    "2026-12-23",
     "2026-12-24",
     "2026-12-25",
-    "2026-12-26"
+    "2026-12-26",
+    "2026-12-30"
    ],
    "weight": 27.42
   },
   {
-   "id": "s14",
-   "headline": "Trump Says No Immediate Iran Strike Plan as Tanker Attacks Push Oil Higher",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-23/horizons-middle-east-africa-12-23-2026-video",
+   "id": "s5",
+   "headline": "US and China Play Truce or Dare With Chips and Rare Earths",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-24/insight-with-haslinda-amin-12-24-2026-video",
    "source": "Bloomberg",
-   "desk": "blacksea",
+   "desk": "politics",
    "ai_headline": null,
    "what": null,
    "why": null,
-   "time": "2026-12-23T14:22:17Z",
+   "time": "2026-12-24T12:49:21Z",
    "sources": [
     "Bloomberg",
     "The Guardian",
+    "CNBC",
     "DW",
-    "France 24",
-    "Hellenic Shipping News",
-    "Investing.com",
+    "Nikkei Asia",
+    "Daily Sabah",
     "OilPrice.com",
-    "Al Jazeera"
+    "Farm Progress",
+    "NPR",
+    "France 24",
+    "inquisitr.com",
+    "BBC",
+    "The National"
    ],
-   "n_sources": 8,
+   "n_sources": 13,
    "days": [
-    "2026-12-23",
     "2026-12-24",
-    "2026-12-28"
+    "2026-12-25",
+    "2026-12-26"
    ],
-   "weight": 22.7
+   "weight": 25.54
   },
   {
    "id": "s2",
@@ -116,37 +86,18 @@
     "NPR",
     "Ukrinform",
     "Interfax-Ukraine",
-    "Al Jazeera",
-    "DW"
+    "France 24",
+    "DW",
+    "Al Jazeera"
    ],
-   "n_sources": 9,
+   "n_sources": 10,
    "days": [
     "2026-12-25",
     "2026-12-28",
-    "2026-12-29"
+    "2026-12-29",
+    "2026-12-30"
    ],
-   "weight": 19.9
-  },
-  {
-   "id": "s15",
-   "headline": "European Gas Fluctuates",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-23/european-gas-fluctuates-video",
-   "source": "Bloomberg",
-   "desk": "blacksea",
-   "ai_headline": null,
-   "what": null,
-   "why": null,
-   "time": "2026-12-23T12:00:00Z",
-   "sources": [
-    "Bloomberg",
-    "gCaptain",
-    "OilPrice.com"
-   ],
-   "n_sources": 3,
-   "days": [
-    "2026-12-23"
-   ],
-   "weight": 15.12
+   "weight": 21.9
   },
   {
    "id": "s13",
@@ -166,9 +117,10 @@
    "days": [
     "2026-12-26",
     "2026-12-27",
-    "2026-12-29"
+    "2026-12-29",
+    "2026-12-30"
    ],
-   "weight": 14.72
+   "weight": 16.72
   },
   {
    "id": "s45",
@@ -190,12 +142,80 @@
    "n_sources": 5,
    "days": [
     "2026-12-28",
-    "2026-12-29"
+    "2026-12-29",
+    "2026-12-30"
    ],
-   "weight": 12.76
+   "weight": 14.76
   },
   {
-   "id": "s174",
+   "id": "s44",
+   "headline": "Russian forces attack civilian infrastructure in Odesa region",
+   "url": "https://www.ukrinform.net/rubric-ato/4199048-russian-forces-attack-civilian-infrastructure-in-odesa-region.html",
+   "source": "Ukrinform",
+   "desk": "blacksea",
+   "ai_headline": null,
+   "what": null,
+   "why": null,
+   "time": "2026-12-26T08:19:00Z",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "days": [
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28"
+   ],
+   "weight": 14.4
+  },
+  {
+   "id": "s32",
+   "headline": "Two Indian crew missing after tankers struck off Oman coast",
+   "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
+   "source": "Al Jazeera",
+   "desk": "blacksea",
+   "ai_headline": null,
+   "what": null,
+   "why": null,
+   "time": "2026-12-25T05:52:42Z",
+   "sources": [
+    "Al Jazeera",
+    "DW",
+    "gCaptain",
+    "The National"
+   ],
+   "n_sources": 4,
+   "days": [
+    "2026-12-24",
+    "2026-12-25"
+   ],
+   "weight": 14.3
+  },
+  {
+   "id": "s173",
+   "headline": "Brazil Projects Record Soybean & Corn Crops For 2026",
+   "url": "https://klem1410.com/2026/12/29/brazil-projects-record-soybean-corn-crops-for-2026-2027/",
+   "source": "klem1410.com",
+   "desk": "markets",
+   "ai_headline": null,
+   "what": null,
+   "why": null,
+   "time": "2026-12-29T18:30:00Z",
+   "sources": [
+    "klem1410.com",
+    "Farm Progress"
+   ],
+   "n_sources": 2,
+   "days": [
+    "2026-12-24",
+    "2026-12-29",
+    "2026-12-30"
+   ],
+   "weight": 12.98
+  },
+  {
+   "id": "s158",
    "headline": "Inflation outlook : Food prices , weak winter sowing and West Asia risks cloud 2027 outlook",
    "url": "https://retail.economictimes.indiatimes.com/news/industry/inflation-outlook-food-prices-weak-winter-sowing-and-west-asia-risks-cloud-2027-outlook/137129259",
    "source": "retail.economictimes.indiatimes.com",
@@ -207,13 +227,12 @@
    "sources": [
     "thehindubusinessline.com",
     "business-standard.com",
-    "retail.economictimes.indiatimes.com",
-    "philstar.com"
+    "retail.economictimes.indiatimes.com"
    ],
-   "n_sources": 4,
+   "n_sources": 3,
    "days": [
-    "2026-12-24",
-    "2026-12-29"
+    "2026-12-29",
+    "2026-12-30"
    ],
    "weight": 12.44
   },
@@ -235,31 +254,54 @@
     "2026-12-28"
    ],
    "weight": 11.7
-  },
-  {
-   "id": "s189",
-   "headline": "Brazil Projects Record Soybean & Corn Crops For 2026",
-   "url": "https://klem1410.com/2026/12/29/brazil-projects-record-soybean-corn-crops-for-2026-2027/",
-   "source": "klem1410.com",
-   "desk": "markets",
-   "ai_headline": null,
-   "what": null,
-   "why": null,
-   "time": "2026-12-29T18:30:00Z",
-   "sources": [
-    "klem1410.com",
-    "Farm Progress"
-   ],
-   "n_sources": 2,
-   "days": [
-    "2026-12-24",
-    "2026-12-29"
-   ],
-   "weight": 10.98
   }
  ],
  "desks": {
   "markets": [
+   {
+    "id": "s179",
+    "headline": "Australian grain outlook for 2027 : fertiliser and trade",
+    "url": "https://www.stockandland.com.au/story/9404464/australian-grain-outlook-for-2027-fertiliser-and-trade/",
+    "source": "stockandland.com.au",
+    "desk": "markets",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-29T21:30:00Z",
+    "sources": [
+     "farmweekly.com.au",
+     "stockjournal.com.au",
+     "stockandland.com.au"
+    ],
+    "n_sources": 3,
+    "days": [
+     "2026-12-29",
+     "2026-12-30"
+    ],
+    "weight": 10.94
+   },
+   {
+    "id": "s11",
+    "headline": "Soybeans Climb After China Scoops Up Cargoes to Near US Pledge",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-29/soybeans-climb-after-china-scoops-up-cargoes-to-near-us-pledge",
+    "source": "Bloomberg",
+    "desk": "markets",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-29T21:30:00Z",
+    "sources": [
+     "Bloomberg",
+     "Investing.com",
+     "agweek.com"
+    ],
+    "n_sources": 3,
+    "days": [
+     "2026-12-29",
+     "2026-12-30"
+    ],
+    "weight": 10.48
+   },
    {
     "id": "s134",
     "headline": "Euronext wheat edges up as Russia extends grain export duty waiver",
@@ -280,130 +322,29 @@
     "weight": 10.4
    },
    {
-    "id": "s141",
-    "headline": "Winter wheat sinks; biofuels buoy corn, soy",
-    "url": "https://www.farmprogress.com/markets-and-quotes/morning-market-review",
-    "source": "Farm Progress",
+    "id": "s87",
+    "headline": "El Niño threat puts wheat, mustard and lentil crops at risk this rabi",
+    "url": "https://economictimes.indiatimes.com/news/economy/agriculture/el-nio-threat-puts-wheat-mustard-and-lentil-crops-at-risk-this-rabi/articleshow/137140756.cms",
+    "source": "The Economic Times",
     "desk": "markets",
     "ai_headline": null,
     "what": null,
     "why": null,
-    "time": "2026-12-28T13:39:10Z",
+    "time": "2026-12-29T12:42:20Z",
     "sources": [
-     "Farm Progress"
+     "The Economic Times"
     ],
     "n_sources": 1,
     "days": [
-     "2026-12-28"
+     "2026-12-29",
+     "2026-12-30"
     ],
-    "weight": 9.84
-   },
-   {
-    "id": "s140",
-    "headline": "What domestic demand means for corn, soybeans and wheat prices",
-    "url": "https://www.farmprogress.com/marketing/what-domestic-demand-means-for-corn-soybeans-and-wheat-prices",
-    "source": "Farm Progress",
-    "desk": "markets",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-28T08:00:00Z",
-    "sources": [
-     "Farm Progress"
-    ],
-    "n_sources": 1,
-    "days": [
-     "2026-12-28"
-    ],
-    "weight": 9.84
-   },
-   {
-    "id": "s86",
-    "headline": "Sissala farmers demand grains board after GH¢3m losses and price crash",
-    "url": "https://www.ghanamma.com/2026/12/27/sissala-farmers-demand-grains-board-after-gh%C2%A23m-losses-and-price-crash/",
-    "source": "ghanamma.com",
-    "desk": "markets",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-27T13:30:00Z",
-    "sources": [
-     "ghanamma.com"
-    ],
-    "n_sources": 1,
-    "days": [
-     "2026-12-27"
-    ],
-    "weight": 9.68
+    "weight": 10.4
    }
   ],
   "blacksea": [
    {
-    "id": "s32",
-    "headline": "Two Indian crew missing after tankers struck off Oman coast",
-    "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
-    "source": "Al Jazeera",
-    "desk": "blacksea",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-25T05:52:42Z",
-    "sources": [
-     "Al Jazeera",
-     "DW",
-     "gCaptain",
-     "The National"
-    ],
-    "n_sources": 4,
-    "days": [
-     "2026-12-24",
-     "2026-12-25"
-    ],
-    "weight": 14.3
-   },
-   {
-    "id": "s44",
-    "headline": "Russian forces attack civilian infrastructure in Odesa region",
-    "url": "https://www.ukrinform.net/rubric-ato/4199048-russian-forces-attack-civilian-infrastructure-in-odesa-region.html",
-    "source": "Ukrinform",
-    "desk": "blacksea",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-26T08:19:00Z",
-    "sources": [
-     "Ukrinform"
-    ],
-    "n_sources": 1,
-    "days": [
-     "2026-12-25",
-     "2026-12-26",
-     "2026-12-27"
-    ],
-    "weight": 12.4
-   },
-   {
-    "id": "s28",
-    "headline": "Deadly Russian strike on Kyiv damages residential buildings and a school",
-    "url": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC",
-    "desk": "blacksea",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-23T14:08:12Z",
-    "sources": [
-     "BBC",
-     "Ukrinform"
-    ],
-    "n_sources": 2,
-    "days": [
-     "2026-12-23"
-    ],
-    "weight": 11.36
-   },
-   {
-    "id": "s112",
+    "id": "s95",
     "headline": "Qatar’s LNG Fleet Comes Under Mounting Attack as Hormuz Shipping Crisis Deepens",
     "url": "https://gcaptain.com/qatars-lng-fleet-comes-under-mounting-attack-as-hormuz-shipping-crisis-deepens/",
     "source": "gCaptain",
@@ -417,39 +358,75 @@
     ],
     "n_sources": 1,
     "days": [
-     "2026-12-29"
+     "2026-12-29",
+     "2026-12-30"
+    ],
+    "weight": 12.9
+   },
+   {
+    "id": "s4",
+    "headline": "Iraq Tests Hormuz Workaround With Second Oil Cargo Through Syria",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-29/iraq-tests-hormuz-workaround-with-second-oil-cargo-through-syria",
+    "source": "Bloomberg",
+    "desk": "blacksea",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-29T08:56:22Z",
+    "sources": [
+     "Bloomberg",
+     "gCaptain"
+    ],
+    "n_sources": 2,
+    "days": [
+     "2026-12-29",
+     "2026-12-30"
+    ],
+    "weight": 12.0
+   },
+   {
+    "id": "s29",
+    "headline": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
+    "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss",
+    "source": "Al Jazeera",
+    "desk": "blacksea",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-30T02:30:36Z",
+    "sources": [
+     "Al Jazeera",
+     "OilPrice.com"
+    ],
+    "n_sources": 2,
+    "days": [
+     "2026-12-29",
+     "2026-12-30"
+    ],
+    "weight": 11.44
+   },
+   {
+    "id": "s105",
+    "headline": "Concession tender launched for Chornomorsk port multimodal terminal",
+    "url": "https://en.interfax.com.ua/news/economic/1259528.html",
+    "source": "Interfax-Ukraine",
+    "desk": "blacksea",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-29T18:55:06Z",
+    "sources": [
+     "Interfax-Ukraine"
+    ],
+    "n_sources": 1,
+    "days": [
+     "2026-12-29",
+     "2026-12-30"
     ],
     "weight": 10.9
    }
   ],
   "politics": [
-   {
-    "id": "s1",
-    "headline": "Russia Launches Massive Drone Attack on Kyiv",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-23/russia-launches-massive-drone-attack-on-kyiv-video",
-    "source": "Bloomberg",
-    "desk": "politics",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-24T15:40:00Z",
-    "sources": [
-     "Bloomberg",
-     "The National",
-     "Ukrinform",
-     "Interfax-Ukraine",
-     "BBC",
-     "Politico Europe",
-     "DW"
-    ],
-    "n_sources": 7,
-    "days": [
-     "2026-12-23",
-     "2026-12-24",
-     "2026-12-26"
-    ],
-    "weight": 19.3
-   },
    {
     "id": "s12",
     "headline": "Russian attacks kill at least 13 across Ukraine",
@@ -469,9 +446,10 @@
      "2026-12-26",
      "2026-12-27",
      "2026-12-28",
-     "2026-12-29"
+     "2026-12-29",
+     "2026-12-30"
     ],
-    "weight": 18.5
+    "weight": 20.5
    },
    {
     "id": "s27",
@@ -499,28 +477,52 @@
     "weight": 17.86
    },
    {
-    "id": "s25",
-    "headline": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-    "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC",
+    "id": "s15",
+    "headline": "FirstFT: Russia, China condemn Trump’s Cuba strikes in emergency UN meeting",
+    "url": "https://www.ft.com/content/8d3110ff-66ea-49d2-a164-73afe7776481?syn-25a6b1a6=1",
+    "source": "Financial Times",
     "desk": "politics",
     "ai_headline": null,
     "what": null,
     "why": null,
-    "time": "2026-12-24T11:08:00Z",
+    "time": "2026-12-29T22:00:17Z",
     "sources": [
      "BBC",
-     "The Guardian",
+     "Financial Times",
      "Al Jazeera",
-     "CNBC",
-     "France 24"
+     "Nikkei Asia",
+     "The National"
     ],
     "n_sources": 5,
     "days": [
-     "2026-12-23",
-     "2026-12-24"
+     "2026-12-28",
+     "2026-12-29",
+     "2026-12-30"
     ],
-    "weight": 16.46
+    "weight": 17.78
+   },
+   {
+    "id": "s32",
+    "headline": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
+    "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss",
+    "source": "Al Jazeera",
+    "desk": "politics",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-24T11:03:44Z",
+    "sources": [
+     "Al Jazeera",
+     "DW",
+     "France 24",
+     "Ukrinform"
+    ],
+    "n_sources": 4,
+    "days": [
+     "2026-12-24",
+     "2026-12-25"
+    ],
+    "weight": 17.58
    }
   ],
   "food": [
@@ -549,26 +551,7 @@
     "weight": 8.88
    },
    {
-    "id": "s6",
-    "headline": "Top trader raises alarm on ‘Balkanisation’ of food supply",
-    "url": "https://www.ft.com/content/c33093f5-6156-467f-97ab-842d99cb154c?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "desk": "food",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-27T05:00:11Z",
-    "sources": [
-     "Financial Times"
-    ],
-    "n_sources": 1,
-    "days": [
-     "2026-12-27"
-    ],
-    "weight": 7.46
-   },
-   {
-    "id": "s201",
+    "id": "s185",
     "headline": "India Inflation Outlook 2027 : Food Prices and RBI Rate Hike Expectations",
     "url": "https://www.rediff.com/business/report/india-inflation-outlook-2027-food-prices-and-rbi-rate-hike-expectations/20261229.htm",
     "source": "rediff.com",
@@ -582,28 +565,49 @@
     ],
     "n_sources": 1,
     "days": [
-     "2026-12-29"
+     "2026-12-29",
+     "2026-12-30"
     ],
-    "weight": 6.48
+    "weight": 8.48
    },
    {
-    "id": "s87",
-    "headline": "How have global agri-food systems changed in the last 25 years?",
-    "url": "https://www.agriland.ie/farming-news/how-have-global-agri-food-systems-changed-in-the-last-25-years/",
-    "source": "Agriland",
+    "id": "s107",
+    "headline": "ET Graphics: Rabi sowing dip adds to inflation worry",
+    "url": "https://economictimes.indiatimes.com/news/economy/agriculture/et-graphics-rabi-sowing-dip-adds-to-inflation-worry/articleshow/137151015.cms",
+    "source": "The Economic Times",
     "desk": "food",
     "ai_headline": null,
     "what": null,
     "why": null,
-    "time": "2026-12-27T07:00:00Z",
+    "time": "2026-12-29T19:10:14Z",
     "sources": [
-     "Agriland"
+     "The Economic Times"
     ],
     "n_sources": 1,
     "days": [
-     "2026-12-27"
+     "2026-12-29",
+     "2026-12-30"
     ],
-    "weight": 6.48
+    "weight": 8.15
+   },
+   {
+    "id": "s162",
+    "headline": "Food price spikes to stoke inflation",
+    "url": "https://www.philstar.com/business/2026/12/25/2578977/food-price-spikes-stoke-inflation",
+    "source": "philstar.com",
+    "desk": "food",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-24T16:45:00Z",
+    "sources": [
+     "philstar.com"
+    ],
+    "n_sources": 1,
+    "days": [
+     "2026-12-24"
+    ],
+    "weight": 7.48
    }
   ]
  },
