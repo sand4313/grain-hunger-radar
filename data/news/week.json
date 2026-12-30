@@ -3,6 +3,39 @@
  "to": "2026-12-30",
  "top": [
   {
+   "id": "s9",
+   "headline": "Russia and Ukraine Begin Rare Holiday Truce as Peace Remains Elusive",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-23/russia-and-ukraine-begin-rare-holiday-truce-as-peace-remains-elusive",
+   "source": "Bloomberg",
+   "desk": "politics",
+   "ai_headline": null,
+   "what": null,
+   "why": null,
+   "time": "2026-12-24T12:53:49Z",
+   "sources": [
+    "Bloomberg",
+    "Financial Times",
+    "BBC",
+    "Al Jazeera",
+    "France 24",
+    "CNBC",
+    "DW",
+    "Sky News",
+    "NPR",
+    "Ukrinform",
+    "Interfax-Ukraine",
+    "The National"
+   ],
+   "n_sources": 12,
+   "days": [
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-30"
+   ],
+   "weight": 27.42
+  },
+  {
    "id": "s5",
    "headline": "US and China Play Truce or Dare With Chips and Rare Earths",
    "url": "https://www.bloomberg.com/news/videos/2026-12-24/insight-with-haslinda-amin-12-24-2026-video",
@@ -36,39 +69,7 @@
    "weight": 25.54
   },
   {
-   "id": "s9",
-   "headline": "Russia and Ukraine Begin Rare Holiday Truce as Peace Remains Elusive",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-23/russia-and-ukraine-begin-rare-holiday-truce-as-peace-remains-elusive",
-   "source": "Bloomberg",
-   "desk": "politics",
-   "ai_headline": null,
-   "what": null,
-   "why": null,
-   "time": "2026-12-24T12:53:49Z",
-   "sources": [
-    "Bloomberg",
-    "Financial Times",
-    "BBC",
-    "Al Jazeera",
-    "France 24",
-    "CNBC",
-    "DW",
-    "Sky News",
-    "NPR",
-    "Ukrinform",
-    "Interfax-Ukraine",
-    "The National"
-   ],
-   "n_sources": 12,
-   "days": [
-    "2026-12-24",
-    "2026-12-25",
-    "2026-12-26"
-   ],
-   "weight": 25.42
-  },
-  {
-   "id": "s23",
+   "id": "s21",
    "headline": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
    "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
@@ -76,44 +77,45 @@
    "ai_headline": null,
    "what": null,
    "why": null,
-   "time": "2026-12-30T15:31:35Z",
+   "time": "2026-12-30T19:14:00Z",
    "sources": [
     "BBC",
     "Al Jazeera",
     "France 24",
     "DW",
     "Sky News",
-    "The National"
+    "The National",
+    "Ukrinform"
    ],
-   "n_sources": 6,
+   "n_sources": 7,
    "days": [
     "2026-12-29",
     "2026-12-30"
    ],
-   "weight": 20.58
+   "weight": 21.98
   },
   {
-   "id": "s35",
-   "headline": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
-   "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss",
-   "source": "Al Jazeera",
+   "id": "s32",
+   "headline": "Yemen’s Houthis attack Saudi ports, airport and power station",
+   "url": "https://www.theguardian.com/world/2026/dec/30/yemens-houthis-attack-saudi-ports-airport-and-power-station",
+   "source": "The Guardian",
    "desk": "blacksea",
    "ai_headline": null,
    "what": null,
    "why": null,
-   "time": "2026-12-30T10:45:00Z",
+   "time": "2026-12-30T22:30:00Z",
    "sources": [
     "Al Jazeera",
+    "The Guardian",
     "Splash247",
-    "OilPrice.com",
-    "France 24"
+    "OilPrice.com"
    ],
    "n_sources": 4,
    "days": [
     "2026-12-29",
     "2026-12-30"
    ],
-   "weight": 14.84
+   "weight": 16.66
   },
   {
    "id": "s13",
@@ -138,27 +140,26 @@
    "weight": 14.72
   },
   {
-   "id": "s32",
-   "headline": "Two Indian crew missing after tankers struck off Oman coast",
-   "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
-   "source": "Al Jazeera",
+   "id": "s44",
+   "headline": "Russian forces attack civilian infrastructure in Odesa region",
+   "url": "https://www.ukrinform.net/rubric-ato/4199048-russian-forces-attack-civilian-infrastructure-in-odesa-region.html",
+   "source": "Ukrinform",
    "desk": "blacksea",
    "ai_headline": null,
    "what": null,
    "why": null,
-   "time": "2026-12-25T05:52:42Z",
+   "time": "2026-12-26T08:19:00Z",
    "sources": [
-    "Al Jazeera",
-    "DW",
-    "gCaptain",
-    "The National"
+    "Ukrinform"
    ],
-   "n_sources": 4,
+   "n_sources": 1,
    "days": [
-    "2026-12-24",
-    "2026-12-25"
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28"
    ],
-   "weight": 14.3
+   "weight": 14.4
   },
   {
    "id": "s45",
@@ -270,6 +271,25 @@
     "weight": 10.4
    },
    {
+    "id": "s272",
+    "headline": "Corn and soybean futures dip as dollar firms , crude sags",
+    "url": "https://www.livemint.com/market/corn-and-soybean-futures-dip-as-dollar-firms-crude-sags-11798658445210.html",
+    "source": "livemint.com",
+    "desk": "markets",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-30T21:30:00Z",
+    "sources": [
+     "livemint.com"
+    ],
+    "n_sources": 1,
+    "days": [
+     "2026-12-30"
+    ],
+    "weight": 9.98
+   },
+   {
     "id": "s141",
     "headline": "Winter wheat sinks; biofuels buoy corn, soy",
     "url": "https://www.farmprogress.com/markets-and-quotes/morning-market-review",
@@ -306,30 +326,34 @@
      "2026-12-28"
     ],
     "weight": 9.84
-   },
-   {
-    "id": "s86",
-    "headline": "Sissala farmers demand grains board after GH¢3m losses and price crash",
-    "url": "https://www.ghanamma.com/2026/12/27/sissala-farmers-demand-grains-board-after-gh%C2%A23m-losses-and-price-crash/",
-    "source": "ghanamma.com",
-    "desk": "markets",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-27T13:30:00Z",
-    "sources": [
-     "ghanamma.com"
-    ],
-    "n_sources": 1,
-    "days": [
-     "2026-12-27"
-    ],
-    "weight": 9.68
    }
   ],
   "blacksea": [
    {
-    "id": "s12",
+    "id": "s32",
+    "headline": "Two Indian crew missing after tankers struck off Oman coast",
+    "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
+    "source": "Al Jazeera",
+    "desk": "blacksea",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-25T05:52:42Z",
+    "sources": [
+     "Al Jazeera",
+     "DW",
+     "gCaptain",
+     "The National"
+    ],
+    "n_sources": 4,
+    "days": [
+     "2026-12-24",
+     "2026-12-25"
+    ],
+    "weight": 14.3
+   },
+   {
+    "id": "s9",
     "headline": "LNG Tankers Avoid Florida Straits After US Strikes Cuba",
     "url": "https://www.bloomberg.com/news/videos/2026-12-30/lng-tankers-avoid-florida-straits-after-us-strikes-cuba-video",
     "source": "Bloomberg",
@@ -350,7 +374,7 @@
     "weight": 12.0
    },
    {
-    "id": "s0",
+    "id": "s7",
     "headline": "Iraq Tests Hormuz Workaround With Second Oil Cargo Through Syria",
     "url": "https://www.bloomberg.com/news/articles/2026-12-29/iraq-tests-hormuz-workaround-with-second-oil-cargo-through-syria",
     "source": "Bloomberg",
@@ -358,7 +382,7 @@
     "ai_headline": null,
     "what": null,
     "why": null,
-    "time": "2026-12-30T09:59:04Z",
+    "time": "2026-12-29T08:56:22Z",
     "sources": [
      "Bloomberg",
      "gCaptain"
@@ -388,27 +412,6 @@
      "2026-12-29"
     ],
     "weight": 10.9
-   },
-   {
-    "id": "s110",
-    "headline": "Private houses, infrastructure damaged in Russian attack on Odesa region, two people injured",
-    "url": "https://en.interfax.com.ua/news/general/1259692.html",
-    "source": "Interfax-Ukraine",
-    "desk": "blacksea",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-30T08:20:35Z",
-    "sources": [
-     "Interfax-Ukraine",
-     "Ukrinform"
-    ],
-    "n_sources": 2,
-    "days": [
-     "2026-12-27",
-     "2026-12-30"
-    ],
-    "weight": 10.4
    }
   ],
   "politics": [
@@ -442,30 +445,29 @@
     "weight": 19.9
    },
    {
-    "id": "s29",
-    "headline": "Russian attacks on Ukraine kill at least one person, trap miners underground",
-    "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss",
+    "id": "s32",
+    "headline": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
+    "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss",
     "source": "Al Jazeera",
     "desk": "politics",
     "ai_headline": null,
     "what": null,
     "why": null,
-    "time": "2026-12-30T13:33:00Z",
+    "time": "2026-12-24T11:03:44Z",
     "sources": [
      "Al Jazeera",
+     "DW",
      "France 24",
      "Ukrinform",
-     "Interfax-Ukraine",
-     "Bloomberg"
+     "NPR"
     ],
     "n_sources": 5,
     "days": [
-     "2026-12-27",
-     "2026-12-28",
-     "2026-12-29",
-     "2026-12-30"
+     "2026-12-24",
+     "2026-12-25",
+     "2026-12-26"
     ],
-    "weight": 19.8
+    "weight": 19.58
    },
    {
     "id": "s1",
@@ -493,29 +495,30 @@
     "weight": 19.3
    },
    {
-    "id": "s27",
-    "headline": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
-    "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
-    "source": "BBC",
+    "id": "s26",
+    "headline": "Russian attacks on Ukraine kill at least one person, trap miners underground",
+    "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss",
+    "source": "Al Jazeera",
     "desk": "politics",
     "ai_headline": null,
     "what": null,
     "why": null,
-    "time": "2026-12-24T15:27:23Z",
+    "time": "2026-12-30T20:48:00Z",
     "sources": [
-     "BBC",
-     "The Guardian",
+     "Al Jazeera",
      "France 24",
      "Ukrinform",
-     "DW",
-     "Interfax-Ukraine"
+     "Interfax-Ukraine",
+     "Bloomberg"
     ],
-    "n_sources": 6,
+    "n_sources": 5,
     "days": [
-     "2026-12-24",
-     "2026-12-25"
+     "2026-12-25",
+     "2026-12-27",
+     "2026-12-29",
+     "2026-12-30"
     ],
-    "weight": 17.86
+    "weight": 18.4
    }
   ],
   "food": [
@@ -544,6 +547,45 @@
     "weight": 8.88
    },
    {
+    "id": "s264",
+    "headline": "WFP cuts food aid to 900 000 people in Sudan as funding crisis deepens",
+    "url": "https://www.channelafrica.co.za/channelafrica/news/wfp-cuts-food-aid-to-900-000-people-in-sudan-as-funding-crisis-deepens/",
+    "source": "channelafrica.co.za",
+    "desk": "food",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-30T19:00:00Z",
+    "sources": [
+     "channelafrica.co.za"
+    ],
+    "n_sources": 1,
+    "days": [
+     "2026-12-30"
+    ],
+    "weight": 7.48
+   },
+   {
+    "id": "s259",
+    "headline": "November report : Food prices continued to climb",
+    "url": "https://www.guardian.co.tt/news/november-report-food-prices-continued-to-climb-6.2.2739935.bee502a86d",
+    "source": "guardian.co.tt",
+    "desk": "food",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-30T18:15:00Z",
+    "sources": [
+     "cnc3.co.tt",
+     "guardian.co.tt"
+    ],
+    "n_sources": 2,
+    "days": [
+     "2026-12-30"
+    ],
+    "weight": 7.46
+   },
+   {
     "id": "s6",
     "headline": "Top trader raises alarm on ‘Balkanisation’ of food supply",
     "url": "https://www.ft.com/content/c33093f5-6156-467f-97ab-842d99cb154c?syn-25a6b1a6=1",
@@ -561,44 +603,6 @@
      "2026-12-27"
     ],
     "weight": 7.46
-   },
-   {
-    "id": "s47",
-    "headline": "Record sightings, fatal attacks, brutal culls: why 2026 was the year of the bear",
-    "url": "https://www.theguardian.com/environment/2026/dec/30/attacks-culls-sightings-2026-year-of-the-bear-aoe",
-    "source": "The Guardian",
-    "desk": "food",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-30T13:00:21Z",
-    "sources": [
-     "The Guardian"
-    ],
-    "n_sources": 1,
-    "days": [
-     "2026-12-30"
-    ],
-    "weight": 7.43
-   },
-   {
-    "id": "s266",
-    "headline": "University of Sharjah , IFFCO join forces to boost research on food security",
-    "url": "http://www.bignewsnetwork.com/news/279533873/university-of-sharjah-iffco-join-forces-to-boost-research-on-food-security",
-    "source": "bignewsnetwork.com",
-    "desk": "food",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-30T15:15:00Z",
-    "sources": [
-     "bignewsnetwork.com"
-    ],
-    "n_sources": 1,
-    "days": [
-     "2026-12-30"
-    ],
-    "weight": 6.48
    }
   ]
  },
