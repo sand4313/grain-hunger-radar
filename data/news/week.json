@@ -68,36 +68,32 @@
    "weight": 25.42
   },
   {
-   "id": "s2",
-   "headline": "Putin Admits Russian Missile Strayed Into Finland in Stubb Call",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-28/finland-says-putin-admitted-missile-entered-country-due-to-fault",
-   "source": "Bloomberg",
+   "id": "s23",
+   "headline": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
    "desk": "politics",
    "ai_headline": null,
    "what": null,
    "why": null,
-   "time": "2026-12-29T06:29:50Z",
+   "time": "2026-12-30T15:31:35Z",
    "sources": [
-    "Bloomberg",
-    "Financial Times",
     "BBC",
-    "Sky News",
-    "NPR",
-    "Ukrinform",
-    "Interfax-Ukraine",
     "Al Jazeera",
-    "DW"
+    "France 24",
+    "DW",
+    "Sky News",
+    "The National"
    ],
-   "n_sources": 9,
+   "n_sources": 6,
    "days": [
-    "2026-12-25",
-    "2026-12-28",
-    "2026-12-29"
+    "2026-12-29",
+    "2026-12-30"
    ],
-   "weight": 19.9
+   "weight": 20.58
   },
   {
-   "id": "s32",
+   "id": "s35",
    "headline": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
    "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss",
    "source": "Al Jazeera",
@@ -142,27 +138,27 @@
    "weight": 14.72
   },
   {
-   "id": "s107",
-   "headline": "Private houses, infrastructure damaged in Russian attack on Odesa region, two people injured",
-   "url": "https://en.interfax.com.ua/news/general/1259692.html",
-   "source": "Interfax-Ukraine",
+   "id": "s32",
+   "headline": "Two Indian crew missing after tankers struck off Oman coast",
+   "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
+   "source": "Al Jazeera",
    "desk": "blacksea",
    "ai_headline": null,
    "what": null,
    "why": null,
-   "time": "2026-12-30T08:20:35Z",
+   "time": "2026-12-25T05:52:42Z",
    "sources": [
-    "Interfax-Ukraine",
-    "Ukrinform"
+    "Al Jazeera",
+    "DW",
+    "gCaptain",
+    "The National"
    ],
-   "n_sources": 2,
+   "n_sources": 4,
    "days": [
-    "2026-12-25",
-    "2026-12-26",
-    "2026-12-27",
-    "2026-12-30"
+    "2026-12-24",
+    "2026-12-25"
    ],
-   "weight": 14.4
+   "weight": 14.3
   },
   {
    "id": "s45",
@@ -255,83 +251,6 @@
  "desks": {
   "markets": [
    {
-    "id": "s179",
-    "headline": "Australian grain outlook for 2027 : fertiliser and trade",
-    "url": "https://www.stockandland.com.au/story/9404464/australian-grain-outlook-for-2027-fertiliser-and-trade/",
-    "source": "stockandland.com.au",
-    "desk": "markets",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-29T21:30:00Z",
-    "sources": [
-     "farmweekly.com.au",
-     "stockjournal.com.au",
-     "stockandland.com.au"
-    ],
-    "n_sources": 3,
-    "days": [
-     "2026-12-29",
-     "2026-12-30"
-    ],
-    "weight": 10.94
-   },
-   {
-    "id": "s230",
-    "headline": "Fish , post offices and DIY fertilizer are part of the solution in 2026",
-    "url": "https://www.wuwf.org/2026-12-30/fish-post-offices-and-diy-fertilizer-are-part-of-the-solution-in-2026",
-    "source": "wuwf.org",
-    "desk": "markets",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-30T12:45:00Z",
-    "sources": [
-     "kwbu.org",
-     "wcbe.org",
-     "wknofm.org",
-     "ktep.org",
-     "wcsufm.org",
-     "ualrpublicradio.org",
-     "kunr.org",
-     "wyso.org",
-     "wuft.org",
-     "delawarepublic.org",
-     "wutc.org",
-     "ghanamma.com",
-     "publicradiotulsa.org",
-     "wuwf.org",
-     "klcc.org"
-    ],
-    "n_sources": 15,
-    "days": [
-     "2026-12-30"
-    ],
-    "weight": 10.84
-   },
-   {
-    "id": "s9",
-    "headline": "Soybeans Climb After China Scoops Up Cargoes to Near US Pledge",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-29/soybeans-climb-after-china-scoops-up-cargoes-to-near-us-pledge",
-    "source": "Bloomberg",
-    "desk": "markets",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-29T21:30:00Z",
-    "sources": [
-     "Bloomberg",
-     "Investing.com",
-     "agweek.com"
-    ],
-    "n_sources": 3,
-    "days": [
-     "2026-12-29",
-     "2026-12-30"
-    ],
-    "weight": 10.48
-   },
-   {
     "id": "s134",
     "headline": "Euronext wheat edges up as Russia extends grain export duty waiver",
     "url": "https://www.investing.com/news/commodities-news/euronext-wheat-edges-up-as-russia-extends-grain-export-duty-waiver-93CH-5103865",
@@ -349,75 +268,89 @@
      "2026-12-24"
     ],
     "weight": 10.4
+   },
+   {
+    "id": "s141",
+    "headline": "Winter wheat sinks; biofuels buoy corn, soy",
+    "url": "https://www.farmprogress.com/markets-and-quotes/morning-market-review",
+    "source": "Farm Progress",
+    "desk": "markets",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-28T13:39:10Z",
+    "sources": [
+     "Farm Progress"
+    ],
+    "n_sources": 1,
+    "days": [
+     "2026-12-28"
+    ],
+    "weight": 9.84
+   },
+   {
+    "id": "s140",
+    "headline": "What domestic demand means for corn, soybeans and wheat prices",
+    "url": "https://www.farmprogress.com/marketing/what-domestic-demand-means-for-corn-soybeans-and-wheat-prices",
+    "source": "Farm Progress",
+    "desk": "markets",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-28T08:00:00Z",
+    "sources": [
+     "Farm Progress"
+    ],
+    "n_sources": 1,
+    "days": [
+     "2026-12-28"
+    ],
+    "weight": 9.84
+   },
+   {
+    "id": "s86",
+    "headline": "Sissala farmers demand grains board after GH¢3m losses and price crash",
+    "url": "https://www.ghanamma.com/2026/12/27/sissala-farmers-demand-grains-board-after-gh%C2%A23m-losses-and-price-crash/",
+    "source": "ghanamma.com",
+    "desk": "markets",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-27T13:30:00Z",
+    "sources": [
+     "ghanamma.com"
+    ],
+    "n_sources": 1,
+    "days": [
+     "2026-12-27"
+    ],
+    "weight": 9.68
    }
   ],
   "blacksea": [
    {
-    "id": "s32",
-    "headline": "Two Indian crew missing after tankers struck off Oman coast",
-    "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
-    "source": "Al Jazeera",
+    "id": "s12",
+    "headline": "LNG Tankers Avoid Florida Straits After US Strikes Cuba",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-30/lng-tankers-avoid-florida-straits-after-us-strikes-cuba-video",
+    "source": "Bloomberg",
     "desk": "blacksea",
     "ai_headline": null,
     "what": null,
     "why": null,
-    "time": "2026-12-25T05:52:42Z",
+    "time": "2026-12-30T13:12:30Z",
     "sources": [
-     "Al Jazeera",
-     "DW",
-     "gCaptain",
-     "The National"
-    ],
-    "n_sources": 4,
-    "days": [
-     "2026-12-24",
-     "2026-12-25"
-    ],
-    "weight": 14.3
-   },
-   {
-    "id": "s78",
-    "headline": "Qatar’s LNG Fleet Comes Under Mounting Attack as Hormuz Shipping Crisis Deepens",
-    "url": "https://gcaptain.com/qatars-lng-fleet-comes-under-mounting-attack-as-hormuz-shipping-crisis-deepens/",
-    "source": "gCaptain",
-    "desk": "blacksea",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-29T16:08:35Z",
-    "sources": [
+     "Bloomberg",
      "gCaptain"
     ],
-    "n_sources": 1,
+    "n_sources": 2,
     "days": [
      "2026-12-29",
      "2026-12-30"
     ],
-    "weight": 12.9
+    "weight": 12.0
    },
    {
-    "id": "s97",
-    "headline": "Russian attack damages warehouses, energy facility in Odesa region",
-    "url": "https://www.ukrinform.net/rubric-ato/4199864-russian-attack-damages-warehouses-energy-facility-in-odesa-region.html",
-    "source": "Ukrinform",
-    "desk": "blacksea",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-29T09:33:00Z",
-    "sources": [
-     "Ukrinform"
-    ],
-    "n_sources": 1,
-    "days": [
-     "2026-12-27",
-     "2026-12-28",
-     "2026-12-29"
-    ],
-    "weight": 12.4
-   },
-   {
-    "id": "s2",
+    "id": "s0",
     "headline": "Iraq Tests Hormuz Workaround With Second Oil Cargo Through Syria",
     "url": "https://www.bloomberg.com/news/articles/2026-12-29/iraq-tests-hormuz-workaround-with-second-oil-cargo-through-syria",
     "source": "Bloomberg",
@@ -436,36 +369,80 @@
      "2026-12-30"
     ],
     "weight": 12.0
+   },
+   {
+    "id": "s112",
+    "headline": "Qatar’s LNG Fleet Comes Under Mounting Attack as Hormuz Shipping Crisis Deepens",
+    "url": "https://gcaptain.com/qatars-lng-fleet-comes-under-mounting-attack-as-hormuz-shipping-crisis-deepens/",
+    "source": "gCaptain",
+    "desk": "blacksea",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-29T16:08:35Z",
+    "sources": [
+     "gCaptain"
+    ],
+    "n_sources": 1,
+    "days": [
+     "2026-12-29"
+    ],
+    "weight": 10.9
+   },
+   {
+    "id": "s110",
+    "headline": "Private houses, infrastructure damaged in Russian attack on Odesa region, two people injured",
+    "url": "https://en.interfax.com.ua/news/general/1259692.html",
+    "source": "Interfax-Ukraine",
+    "desk": "blacksea",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-30T08:20:35Z",
+    "sources": [
+     "Interfax-Ukraine",
+     "Ukrinform"
+    ],
+    "n_sources": 2,
+    "days": [
+     "2026-12-27",
+     "2026-12-30"
+    ],
+    "weight": 10.4
    }
   ],
   "politics": [
    {
-    "id": "s22",
-    "headline": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-    "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC",
+    "id": "s2",
+    "headline": "Putin Admits Russian Missile Strayed Into Finland in Stubb Call",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-28/finland-says-putin-admitted-missile-entered-country-due-to-fault",
+    "source": "Bloomberg",
     "desk": "politics",
     "ai_headline": null,
     "what": null,
     "why": null,
-    "time": "2026-12-30T11:29:11Z",
+    "time": "2026-12-29T06:29:50Z",
     "sources": [
+     "Bloomberg",
+     "Financial Times",
      "BBC",
-     "France 24",
-     "DW",
-     "Al Jazeera"
+     "Sky News",
+     "NPR",
+     "Ukrinform",
+     "Interfax-Ukraine",
+     "Al Jazeera",
+     "DW"
     ],
-    "n_sources": 4,
+    "n_sources": 9,
     "days": [
-     "2026-12-27",
+     "2026-12-25",
      "2026-12-28",
-     "2026-12-29",
-     "2026-12-30"
+     "2026-12-29"
     ],
-    "weight": 19.82
+    "weight": 19.9
    },
    {
-    "id": "s26",
+    "id": "s29",
     "headline": "Russian attacks on Ukraine kill at least one person, trap miners underground",
     "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss",
     "source": "Al Jazeera",
@@ -473,14 +450,15 @@
     "ai_headline": null,
     "what": null,
     "why": null,
-    "time": "2026-12-30T09:10:03Z",
+    "time": "2026-12-30T13:33:00Z",
     "sources": [
      "Al Jazeera",
      "France 24",
      "Ukrinform",
-     "Interfax-Ukraine"
+     "Interfax-Ukraine",
+     "Bloomberg"
     ],
-    "n_sources": 4,
+    "n_sources": 5,
     "days": [
      "2026-12-27",
      "2026-12-28",
@@ -585,40 +563,40 @@
     "weight": 7.46
    },
    {
-    "id": "s217",
-    "headline": "Fake fertilisers threaten food security",
-    "url": "https://mwnation.com/fake-fertilisers-threaten-food-security/",
-    "source": "mwnation.com",
+    "id": "s47",
+    "headline": "Record sightings, fatal attacks, brutal culls: why 2026 was the year of the bear",
+    "url": "https://www.theguardian.com/environment/2026/dec/30/attacks-culls-sightings-2026-year-of-the-bear-aoe",
+    "source": "The Guardian",
     "desk": "food",
     "ai_headline": null,
     "what": null,
     "why": null,
-    "time": "2026-12-30T08:15:00Z",
+    "time": "2026-12-30T13:00:21Z",
     "sources": [
-     "mwnation.com"
+     "The Guardian"
     ],
     "n_sources": 1,
     "days": [
      "2026-12-30"
     ],
-    "weight": 6.48
+    "weight": 7.43
    },
    {
-    "id": "s201",
-    "headline": "India Inflation Outlook 2027 : Food Prices and RBI Rate Hike Expectations",
-    "url": "https://www.rediff.com/business/report/india-inflation-outlook-2027-food-prices-and-rbi-rate-hike-expectations/20261229.htm",
-    "source": "rediff.com",
+    "id": "s266",
+    "headline": "University of Sharjah , IFFCO join forces to boost research on food security",
+    "url": "http://www.bignewsnetwork.com/news/279533873/university-of-sharjah-iffco-join-forces-to-boost-research-on-food-security",
+    "source": "bignewsnetwork.com",
     "desk": "food",
     "ai_headline": null,
     "what": null,
     "why": null,
-    "time": "2026-12-29T21:45:00Z",
+    "time": "2026-12-30T15:15:00Z",
     "sources": [
-     "rediff.com"
+     "bignewsnetwork.com"
     ],
     "n_sources": 1,
     "days": [
-     "2026-12-29"
+     "2026-12-30"
     ],
     "weight": 6.48
    }

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "updated": "2026-12-30T13:12:20Z",
+ "updated": "2026-12-30T16:20:55Z",
  "lead": [],
  "top": [
   {
@@ -10,12 +10,14 @@
    "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
    "sources": [
     "BBC",
+    "Al Jazeera",
     "France 24",
-    "DW"
+    "DW",
+    "Sky News"
    ],
-   "n_sources": 3,
+   "n_sources": 6,
    "desk": "politics",
-   "time": "2026-12-30T11:29:11Z",
+   "time": "2026-12-30T15:31:35Z",
    "countries": [
     "RUS",
     "UKR"
@@ -34,7 +36,7 @@
    ],
    "n_sources": 4,
    "desk": "politics",
-   "time": "2026-12-30T09:10:03Z",
+   "time": "2026-12-30T13:33:00Z",
    "countries": [
     "RUS",
     "UKR"
@@ -59,38 +61,35 @@
    ]
   },
   {
-   "headline": "Fish , post offices and DIY fertilizer are part of the solution in 2026",
+   "headline": "Widespread power cuts as Russia strikes ahead of truce",
    "what": "",
    "why": "",
-   "url": "https://www.wuwf.org/2026-12-30/fish-post-offices-and-diy-fertilizer-are-part-of-the-solution-in-2026",
+   "url": "https://www.france24.com/en/widespread-power-cuts-as-russia-strikes-ahead-of-truce",
    "sources": [
-    "kwbu.org",
-    "wcbe.org",
-    "wknofm.org",
-    "ktep.org",
-    "wcsufm.org"
-   ],
-   "n_sources": 15,
-   "desk": "markets",
-   "time": "2026-12-30T12:45:00Z",
-   "countries": []
-  },
-  {
-   "headline": "Iraq Tests Hormuz Workaround With Second Oil Cargo Through Syria",
-   "what": "",
-   "why": "",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-29/iraq-tests-hormuz-workaround-with-second-oil-cargo-through-syria",
-   "sources": [
-    "Bloomberg",
-    "gCaptain"
+    "France 24",
+    "Ukrinform"
    ],
    "n_sources": 2,
    "desk": "blacksea",
-   "time": "2026-12-30T09:59:04Z",
+   "time": "2026-12-30T14:27:00Z",
    "countries": [
-    "IRQ",
-    "SYR"
+    "RUS",
+    "UKR",
+    "FRA"
    ]
+  },
+  {
+   "headline": "Record sightings, fatal attacks, brutal culls: why 2026 was the year of the bear",
+   "what": "",
+   "why": "",
+   "url": "https://www.theguardian.com/environment/2026/dec/30/attacks-culls-sightings-2026-year-of-the-bear-aoe",
+   "sources": [
+    "The Guardian"
+   ],
+   "n_sources": 1,
+   "desk": "food",
+   "time": "2026-12-30T13:00:21Z",
+   "countries": []
   }
  ],
  "desks": {
@@ -159,20 +158,6 @@
     ]
    },
    {
-    "headline": "Wheat Hovers at 10 - Month Low",
-    "what": "",
-    "why": "",
-    "url": "https://www.hellenicshippingnews.com/wheat-hovers-at-10-month-low/",
-    "sources": [
-     "riotimesonline.com",
-     "hellenicshippingnews.com"
-    ],
-    "n_sources": 2,
-    "desk": "markets",
-    "time": "2026-12-29T20:00:00Z",
-    "countries": []
-   },
-   {
     "headline": "Oil prices dip despite fresh Houthi strikes on Saudi energy facilities",
     "what": "",
     "why": "",
@@ -186,25 +171,55 @@
     "countries": [
      "SAU"
     ]
+   },
+   {
+    "headline": "Euronext wheat rises as euro hits 21-month low vs dollar",
+    "what": "",
+    "why": "",
+    "url": "https://www.investing.com/news/commodities-news/euronext-wheat-rises-as-euro-hits-21month-low-vs-dollar-93CH-5106395",
+    "sources": [
+     "Investing.com",
+     "hellenicshippingnews.com"
+    ],
+    "n_sources": 2,
+    "desk": "markets",
+    "time": "2026-12-29T20:00:00Z",
+    "countries": []
    }
   ],
   "blacksea": [
    {
-    "headline": "Widespread power cuts as Russia strikes ahead of truce",
+    "headline": "LNG Tankers Avoid Florida Straits After US Strikes Cuba",
     "what": "",
     "why": "",
-    "url": "https://www.france24.com/en/widespread-power-cuts-as-russia-strikes-ahead-of-truce",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-30/lng-tankers-avoid-florida-straits-after-us-strikes-cuba-video",
     "sources": [
-     "France 24",
-     "Ukrinform"
+     "Bloomberg",
+     "gCaptain"
     ],
     "n_sources": 2,
     "desk": "blacksea",
-    "time": "2026-12-30T09:31:58Z",
+    "time": "2026-12-30T13:12:30Z",
     "countries": [
-     "RUS",
-     "UKR",
-     "FRA"
+     "USA",
+     "CUB"
+    ]
+   },
+   {
+    "headline": "Iraq Tests Hormuz Workaround With Second Oil Cargo Through Syria",
+    "what": "",
+    "why": "",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-29/iraq-tests-hormuz-workaround-with-second-oil-cargo-through-syria",
+    "sources": [
+     "Bloomberg",
+     "gCaptain"
+    ],
+    "n_sources": 2,
+    "desk": "blacksea",
+    "time": "2026-12-30T09:59:04Z",
+    "countries": [
+     "IRQ",
+     "SYR"
     ]
    },
    {
@@ -241,6 +256,22 @@
     ]
    },
    {
+    "headline": "‘Houthis of the Caribbean’: Could Cuba threaten shipping as the US claims?",
+    "what": "",
+    "why": "",
+    "url": "https://www.aljazeera.com/news/2026/12/30/houthis-of-the-caribbean-could-cuba-threaten-shipping-as-the-us-claims?traffic_source=rss",
+    "sources": [
+     "Al Jazeera"
+    ],
+    "n_sources": 1,
+    "desk": "blacksea",
+    "time": "2026-12-30T13:51:50Z",
+    "countries": [
+     "CUB",
+     "USA"
+    ]
+   },
+   {
     "headline": "Tanker hit at Saudi Arabian port",
     "what": "",
     "why": "",
@@ -254,37 +285,6 @@
     "countries": [
      "SAU",
      "YEM"
-    ]
-   },
-   {
-    "headline": "Tanker hit by projectile at Saudi Aramco refinery, UKMTO says",
-    "what": "",
-    "why": "",
-    "url": "https://www.investing.com/news/commodities-news/saudi-arabia-lifts-jazan-alert-ukmto-says-tanker-hit-at-refinery-5107086",
-    "sources": [
-     "The National",
-     "Investing.com"
-    ],
-    "n_sources": 2,
-    "desk": "blacksea",
-    "time": "2026-12-30T09:48:19Z",
-    "countries": [
-     "SAU"
-    ]
-   },
-   {
-    "headline": "Oil Prices Slip as Massive U.S. Crude Build Overshadows Houthi Attacks",
-    "what": "",
-    "why": "",
-    "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slip-as-Massive-US-Crude-Build-Overshadows-Houthi-Attacks.html",
-    "sources": [
-     "OilPrice.com"
-    ],
-    "n_sources": 1,
-    "desk": "blacksea",
-    "time": "2026-12-30T06:00:00Z",
-    "countries": [
-     "USA"
     ]
    }
   ],
@@ -307,24 +307,36 @@
     ]
    },
    {
-    "headline": "Putin pledges support for Cuba and condemns Trump strikes as  breach of law  in blow to US",
+    "headline": "Trump tracker: the latest data on US tariffs, trade and economy",
     "what": "",
     "why": "",
-    "url": "https://www.lbc.co.uk/article/russia-pledges-support-for-cuba-and-condemns-strikes-5Hjdq2t_2/",
+    "url": "https://www.ft.com/content/2c473393-35fb-479d-8bba-236a1a98087c?syn-25a6b1a6=1",
     "sources": [
-     "cyprus-mail.com",
-     "theadvocate.com.au",
-     "illawarramercury.com.au",
-     "examiner.com.au",
-     "dailyadvertiser.com.au"
+     "Financial Times"
     ],
-    "n_sources": 10,
+    "n_sources": 1,
     "desk": "politics",
-    "time": "2026-12-30T06:45:00Z",
+    "time": "2026-12-30T13:50:52Z",
     "countries": [
-     "RUS",
-     "CUB",
      "USA"
+    ]
+   },
+   {
+    "headline": "Jet drone again strays into Moldova during Russian attacks on Ukraine",
+    "what": "",
+    "why": "",
+    "url": "https://www.ukrinform.net/rubric-ato/4200352-jet-drone-again-strays-into-moldova-during-russian-attacks-on-ukraine.html",
+    "sources": [
+     "Interfax-Ukraine",
+     "Ukrinform"
+    ],
+    "n_sources": 2,
+    "desk": "politics",
+    "time": "2026-12-30T13:58:00Z",
+    "countries": [
+     "MDA",
+     "RUS",
+     "UKR"
     ]
    },
    {
@@ -345,56 +357,53 @@
     ]
    },
    {
-    "headline": "Ukraine hit by huge missile and drone attack on eve of new year ceasefire",
+    "headline": "Russian LNG exports rise 12.5% in 2026 days before EU ban",
     "what": "",
     "why": "",
-    "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
+    "url": "https://www.thenationalnews.com/business/energy/2026/12/30/russian-lng-exports-rise-125-in-2026-days-before-eu-ban/",
     "sources": [
-     "The Guardian"
+     "gCaptain",
+     "The National"
     ],
-    "n_sources": 1,
+    "n_sources": 2,
     "desk": "politics",
-    "time": "2026-12-30T12:12:35Z",
+    "time": "2026-12-30T16:06:20Z",
     "countries": [
-     "UKR",
      "RUS"
     ]
    },
    {
-    "headline": "Zelenskyy to Macron: strikes on transmission lines forced reduction of, among other things, nuclear plant generation",
+    "headline": "Trump has 'strong feeling' Putin wants to end war in Ukraine",
     "what": "",
     "why": "",
-    "url": "https://en.interfax.com.ua/news/general/1259838.html",
+    "url": "https://www.dw.com/en/trump-has-strong-feeling-putin-wants-to-end-war-in-ukraine/live-80321708?maca=en-rss-en-all-1573-rdf",
     "sources": [
-     "Interfax-Ukraine"
+     "DW"
     ],
     "n_sources": 1,
     "desk": "politics",
-    "time": "2026-12-30T11:42:50Z",
+    "time": "2026-12-30T14:33:00Z",
     "countries": [
-     "UKR",
-     "FRA",
-     "RUS"
-    ]
-   },
-   {
-    "headline": "Seven injured as overnight Russian attack on Kyiv damages homes, stores, school, and day care center",
-    "what": "",
-    "why": "",
-    "url": "https://www.ukrinform.net/rubric-ato/4200312-seven-injured-as-overnight-russian-attack-on-kyiv-damages-homes-stores-school-and-day-care-center.html",
-    "sources": [
-     "Ukrinform"
-    ],
-    "n_sources": 1,
-    "desk": "politics",
-    "time": "2026-12-30T12:15:00Z",
-    "countries": [
+     "USA",
      "RUS",
      "UKR"
     ]
    }
   ],
   "food": [
+   {
+    "headline": "University of Sharjah , IFFCO join forces to boost research on food security",
+    "what": "",
+    "why": "",
+    "url": "http://www.bignewsnetwork.com/news/279533873/university-of-sharjah-iffco-join-forces-to-boost-research-on-food-security",
+    "sources": [
+     "bignewsnetwork.com"
+    ],
+    "n_sources": 1,
+    "desk": "food",
+    "time": "2026-12-30T15:15:00Z",
+    "countries": []
+   },
    {
     "headline": "El Nino drought hits kharif and rabi crops, but India unlikely to face foodgrain shortage: Shivraj Chouhan",
     "what": "",
@@ -422,21 +431,6 @@
     "desk": "food",
     "time": "2026-12-30T08:15:00Z",
     "countries": []
-   },
-   {
-    "headline": "India Inflation Outlook 2027 : Food Prices and RBI Rate Hike Expectations",
-    "what": "",
-    "why": "",
-    "url": "https://www.rediff.com/business/report/india-inflation-outlook-2027-food-prices-and-rbi-rate-hike-expectations/20261229.htm",
-    "sources": [
-     "rediff.com"
-    ],
-    "n_sources": 1,
-    "desk": "food",
-    "time": "2026-12-29T21:45:00Z",
-    "countries": [
-     "IND"
-    ]
    }
   ]
  },
@@ -468,16 +462,16 @@
    ]
   },
   {
-   "headline": "Putin Admits Russian Missile Strayed Into Finland in Stubb Call",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-28/finland-says-putin-admitted-missile-entered-country-due-to-fault",
+   "headline": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
    "desk": "politics",
-   "days": 3,
+   "days": 2,
    "sources": [
-    "Bloomberg",
-    "Financial Times",
     "BBC",
-    "Sky News",
-    "NPR"
+    "Al Jazeera",
+    "France 24",
+    "DW",
+    "Sky News"
    ]
   },
   {
@@ -503,13 +497,15 @@
    ]
   },
   {
-   "headline": "Private houses, infrastructure damaged in Russian attack on Odesa region, two people injured",
-   "url": "https://en.interfax.com.ua/news/general/1259692.html",
+   "headline": "Two Indian crew missing after tankers struck off Oman coast",
+   "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
    "desk": "blacksea",
-   "days": 4,
+   "days": 2,
    "sources": [
-    "Interfax-Ukraine",
-    "Ukrinform"
+    "Al Jazeera",
+    "DW",
+    "gCaptain",
+    "The National"
    ]
   },
   {
@@ -565,12 +561,14 @@
    "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
    "sources": [
     "BBC",
+    "Al Jazeera",
     "France 24",
-    "DW"
+    "DW",
+    "Sky News"
    ],
-   "n_sources": 3,
+   "n_sources": 6,
    "desk": "politics",
-   "time": "2026-12-30T11:29:11Z",
+   "time": "2026-12-30T15:31:35Z",
    "countries": [
     "RUS",
     "UKR"
@@ -589,7 +587,7 @@
    ],
    "n_sources": 4,
    "desk": "politics",
-   "time": "2026-12-30T09:10:03Z",
+   "time": "2026-12-30T13:33:00Z",
    "countries": [
     "RUS",
     "UKR"
@@ -631,41 +629,71 @@
    ]
   },
   {
-   "headline": "Fish , post offices and DIY fertilizer are part of the solution in 2026",
+   "headline": "Trump tracker: the latest data on US tariffs, trade and economy",
    "what": "",
    "why": "",
-   "url": "https://www.wuwf.org/2026-12-30/fish-post-offices-and-diy-fertilizer-are-part-of-the-solution-in-2026",
+   "url": "https://www.ft.com/content/2c473393-35fb-479d-8bba-236a1a98087c?syn-25a6b1a6=1",
    "sources": [
-    "kwbu.org",
-    "wcbe.org",
-    "wknofm.org",
-    "ktep.org",
-    "wcsufm.org"
+    "Financial Times"
    ],
-   "n_sources": 15,
-   "desk": "markets",
-   "time": "2026-12-30T12:45:00Z",
-   "countries": []
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-30T13:50:52Z",
+   "countries": [
+    "USA"
+   ]
   },
   {
-   "headline": "Putin pledges support for Cuba and condemns Trump strikes as  breach of law  in blow to US",
+   "headline": "Widespread power cuts as Russia strikes ahead of truce",
    "what": "",
    "why": "",
-   "url": "https://www.lbc.co.uk/article/russia-pledges-support-for-cuba-and-condemns-strikes-5Hjdq2t_2/",
+   "url": "https://www.france24.com/en/widespread-power-cuts-as-russia-strikes-ahead-of-truce",
    "sources": [
-    "cyprus-mail.com",
-    "theadvocate.com.au",
-    "illawarramercury.com.au",
-    "examiner.com.au",
-    "dailyadvertiser.com.au"
+    "France 24",
+    "Ukrinform"
    ],
-   "n_sources": 10,
-   "desk": "politics",
-   "time": "2026-12-30T06:45:00Z",
+   "n_sources": 2,
+   "desk": "blacksea",
+   "time": "2026-12-30T14:27:00Z",
    "countries": [
     "RUS",
-    "CUB",
-    "USA"
+    "UKR",
+    "FRA"
+   ]
+  },
+  {
+   "headline": "LNG Tankers Avoid Florida Straits After US Strikes Cuba",
+   "what": "",
+   "why": "",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-30/lng-tankers-avoid-florida-straits-after-us-strikes-cuba-video",
+   "sources": [
+    "Bloomberg",
+    "gCaptain"
+   ],
+   "n_sources": 2,
+   "desk": "blacksea",
+   "time": "2026-12-30T13:12:30Z",
+   "countries": [
+    "USA",
+    "CUB"
+   ]
+  },
+  {
+   "headline": "Jet drone again strays into Moldova during Russian attacks on Ukraine",
+   "what": "",
+   "why": "",
+   "url": "https://www.ukrinform.net/rubric-ato/4200352-jet-drone-again-strays-into-moldova-during-russian-attacks-on-ukraine.html",
+   "sources": [
+    "Interfax-Ukraine",
+    "Ukrinform"
+   ],
+   "n_sources": 2,
+   "desk": "politics",
+   "time": "2026-12-30T13:58:00Z",
+   "countries": [
+    "MDA",
+    "RUS",
+    "UKR"
    ]
   },
   {
@@ -680,6 +708,71 @@
    "n_sources": 2,
    "desk": "politics",
    "time": "2026-12-30T10:56:38Z",
+   "countries": [
+    "UKR",
+    "RUS"
+   ]
+  },
+  {
+   "headline": "Russian LNG exports rise 12.5% in 2026 days before EU ban",
+   "what": "",
+   "why": "",
+   "url": "https://www.thenationalnews.com/business/energy/2026/12/30/russian-lng-exports-rise-125-in-2026-days-before-eu-ban/",
+   "sources": [
+    "gCaptain",
+    "The National"
+   ],
+   "n_sources": 2,
+   "desk": "politics",
+   "time": "2026-12-30T16:06:20Z",
+   "countries": [
+    "RUS"
+   ]
+  },
+  {
+   "headline": "Trump has 'strong feeling' Putin wants to end war in Ukraine",
+   "what": "",
+   "why": "",
+   "url": "https://www.dw.com/en/trump-has-strong-feeling-putin-wants-to-end-war-in-ukraine/live-80321708?maca=en-rss-en-all-1573-rdf",
+   "sources": [
+    "DW"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-30T14:33:00Z",
+   "countries": [
+    "USA",
+    "RUS",
+    "UKR"
+   ]
+  },
+  {
+   "headline": "Russian attack halts gas transportation along one of Ukraine's interconnector routes",
+   "what": "",
+   "why": "",
+   "url": "https://en.interfax.com.ua/news/economic/1259936.html",
+   "sources": [
+    "Interfax-Ukraine"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-30T13:39:09Z",
+   "countries": [
+    "RUS",
+    "UKR"
+   ]
+  },
+  {
+   "headline": "Zelensky says Russian attack aimed to disrupt electricity transmission between regions",
+   "what": "",
+   "why": "",
+   "url": "https://www.ukrinform.net/rubric-ato/4200358-zelensky-says-russian-attack-aimed-to-disrupt-electricity-transmission-between-regions.html",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-30T14:57:00Z",
    "countries": [
     "UKR",
     "RUS"
@@ -719,24 +812,6 @@
    ]
   },
   {
-   "headline": "Widespread power cuts as Russia strikes ahead of truce",
-   "what": "",
-   "why": "",
-   "url": "https://www.france24.com/en/widespread-power-cuts-as-russia-strikes-ahead-of-truce",
-   "sources": [
-    "France 24",
-    "Ukrinform"
-   ],
-   "n_sources": 2,
-   "desk": "blacksea",
-   "time": "2026-12-30T09:31:58Z",
-   "countries": [
-    "RUS",
-    "UKR",
-    "FRA"
-   ]
-  },
-  {
    "headline": "Iran claims three oil tankers struck mines in Strait of Hormuz",
    "what": "",
    "why": "",
@@ -751,6 +826,25 @@
    "countries": [
     "IRN",
     "USA"
+   ]
+  },
+  {
+   "headline": "How Cuba Fallout Can Impact US-Canada Tariff Negotiations",
+   "what": "",
+   "why": "",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-30/how-cuba-fallout-can-impact-us-canada-tariff-talks-video",
+   "sources": [
+    "Bloomberg"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-30T14:19:10Z",
+   "countries": [
+    "CUB",
+    "USA",
+    "CAN",
+    "BRA",
+    "MEX"
    ]
   },
   {
@@ -771,6 +865,21 @@
    ]
   },
   {
+   "headline": "Trump’s tariffs have been ‘abject failure’ in achieving any goals: Experts",
+   "what": "",
+   "why": "",
+   "url": "https://www.aljazeera.com/economy/2026/12/30/trumps-tariffs-have-been-abject-failure-in-achieving-any-goals-experts?traffic_source=rss",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-30T14:26:40Z",
+   "countries": [
+    "USA"
+   ]
+  },
+  {
    "headline": "Seven injured as overnight Russian attack on Kyiv damages homes, stores, school, and day care center",
    "what": "",
    "why": "",
@@ -787,21 +896,32 @@
    ]
   },
   {
-   "headline": "Jet-powered drone violates Moldovan airspace during massive Russian attack on Ukraine",
+   "headline": "Vast Network of Gulf Oil Transfers Shifts to Evade Iran Attacks",
    "what": "",
    "why": "",
-   "url": "https://en.interfax.com.ua/news/general/1259837.html",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-30/vast-network-of-gulf-oil-transfers-shifts-to-evade-iran-attacks",
    "sources": [
-    "Interfax-Ukraine"
+    "Bloomberg"
    ],
    "n_sources": 1,
    "desk": "politics",
-   "time": "2026-12-30T11:42:58Z",
+   "time": "2026-12-30T16:05:06Z",
    "countries": [
-    "MDA",
-    "RUS",
-    "UKR"
+    "IRN"
    ]
+  },
+  {
+   "headline": "Record sightings, fatal attacks, brutal culls: why 2026 was the year of the bear",
+   "what": "",
+   "why": "",
+   "url": "https://www.theguardian.com/environment/2026/dec/30/attacks-culls-sightings-2026-year-of-the-bear-aoe",
+   "sources": [
+    "The Guardian"
+   ],
+   "n_sources": 1,
+   "desk": "food",
+   "time": "2026-12-30T13:00:21Z",
+   "countries": []
   },
   {
    "headline": "Ukraine’s nuclear power plants scale back generation following massive Russian attack",
@@ -820,25 +940,17 @@
    ]
   },
   {
-   "headline": "FirstFT: Russia, China condemn Trump’s Cuba strikes in emergency UN meeting",
+   "headline": "University of Sharjah , IFFCO join forces to boost research on food security",
    "what": "",
    "why": "",
-   "url": "https://www.ft.com/content/8d3110ff-66ea-49d2-a164-73afe7776481?syn-25a6b1a6=1",
+   "url": "http://www.bignewsnetwork.com/news/279533873/university-of-sharjah-iffco-join-forces-to-boost-research-on-food-security",
    "sources": [
-    "BBC",
-    "Financial Times",
-    "Al Jazeera",
-    "Nikkei Asia"
+    "bignewsnetwork.com"
    ],
-   "n_sources": 4,
-   "desk": "politics",
-   "time": "2026-12-29T22:00:17Z",
-   "countries": [
-    "RUS",
-    "CHN",
-    "USA",
-    "CUB"
-   ]
+   "n_sources": 1,
+   "desk": "food",
+   "time": "2026-12-30T15:15:00Z",
+   "countries": []
   },
   {
    "headline": "Ukrainian anti-drone active protection system passes first combat test",
@@ -872,21 +984,6 @@
    ]
   },
   {
-   "headline": "Air defenses destroy four more cruise missiles and three Filin missiles over Ukraine",
-   "what": "",
-   "why": "",
-   "url": "https://www.ukrinform.net/rubric-ato/4200322-air-defenses-destroy-four-more-cruise-missiles-and-three-filin-missiles-over-ukraine.html",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-30T12:31:00Z",
-   "countries": [
-    "UKR"
-   ]
-  },
-  {
    "headline": "Russia fires 7 more missiles at Ukraine after noon, all downed",
    "what": "",
    "why": "",
@@ -899,6 +996,21 @@
    "time": "2026-12-30T12:28:51Z",
    "countries": [
     "RUS",
+    "UKR"
+   ]
+  },
+  {
+   "headline": "Air defenses destroy four more cruise missiles and three Filin missiles over Ukraine",
+   "what": "",
+   "why": "",
+   "url": "https://www.ukrinform.net/rubric-ato/4200322-air-defenses-destroy-four-more-cruise-missiles-and-three-filin-missiles-over-ukraine.html",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-30T12:31:00Z",
+   "countries": [
     "UKR"
    ]
   },
@@ -916,6 +1028,38 @@
    "countries": [
     "UKR",
     "RUS"
+   ]
+  },
+  {
+   "headline": "Ukrainian integrated unmanned complex featuring F-Drones and the Sargan-3000 wins defense technology competition in the US",
+   "what": "",
+   "why": "",
+   "url": "https://en.interfax.com.ua/news/press-release/1259951.html",
+   "sources": [
+    "Interfax-Ukraine"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-30T12:00:00Z",
+   "countries": [
+    "UKR",
+    "USA"
+   ]
+  },
+  {
+   "headline": "‘Houthis of the Caribbean’: Could Cuba threaten shipping as the US claims?",
+   "what": "",
+   "why": "",
+   "url": "https://www.aljazeera.com/news/2026/12/30/houthis-of-the-caribbean-could-cuba-threaten-shipping-as-the-us-claims?traffic_source=rss",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "desk": "blacksea",
+   "time": "2026-12-30T13:51:50Z",
+   "countries": [
+    "CUB",
+    "USA"
    ]
   },
   {
@@ -966,6 +1110,26 @@
    ]
   },
   {
+   "headline": "FirstFT: Russia, China condemn Trump’s Cuba strikes in emergency UN meeting",
+   "what": "",
+   "why": "",
+   "url": "https://www.ft.com/content/8d3110ff-66ea-49d2-a164-73afe7776481?syn-25a6b1a6=1",
+   "sources": [
+    "BBC",
+    "Financial Times",
+    "Al Jazeera"
+   ],
+   "n_sources": 3,
+   "desk": "politics",
+   "time": "2026-12-29T22:00:17Z",
+   "countries": [
+    "RUS",
+    "CHN",
+    "USA",
+    "CUB"
+   ]
+  },
+  {
    "headline": "Russian attack again damages Comfort Town complex in Kyiv",
    "what": "",
    "why": "",
@@ -982,6 +1146,21 @@
    ]
   },
   {
+   "headline": "RSF steps up offensive with drone attacks in eastern and southern Sudan",
+   "what": "",
+   "why": "",
+   "url": "https://www.thenationalnews.com/news/mena/2026/12/30/rsf-steps-up-offensive-with-drone-attacks-in-eastern-and-southern-sudan/",
+   "sources": [
+    "The National"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-30T14:21:44Z",
+   "countries": [
+    "SDN"
+   ]
+  },
+  {
    "headline": "Corn , cotton offer a bright spot in a tough year for Arkansas farmers",
    "what": "",
    "why": "",
@@ -993,6 +1172,26 @@
    "desk": "markets",
    "time": "2026-12-30T10:15:00Z",
    "countries": []
+  },
+  {
+   "headline": "Putin pledges Cuban solidarity over  illegal  US strike",
+   "what": "",
+   "why": "",
+   "url": "https://www.northerndailyleader.com.au/story/9415107/putin-pledges-cuban-solidarity-over-illegal-us-strike/",
+   "sources": [
+    "cyprus-mail.com",
+    "theadvocate.com.au",
+    "illawarramercury.com.au",
+    "examiner.com.au",
+    "dailyadvertiser.com.au"
+   ],
+   "n_sources": 9,
+   "desk": "politics",
+   "time": "2026-12-29T19:15:00Z",
+   "countries": [
+    "RUS",
+    "USA"
+   ]
   },
   {
    "headline": "Germany blames Russia for foiled arson attack on key defence supplier",
@@ -1044,19 +1243,18 @@
    ]
   },
   {
-   "headline": "Europe struggles to secure place at talks on Russia-Ukraine war",
+   "headline": "Tunisia Purchases Soft Wheat , Feed Barley , Durum",
    "what": "",
    "why": "",
-   "url": "https://www.ft.com/content/d119bced-b325-4cf8-be99-5f53151d0abd?syn-25a6b1a6=1",
+   "url": "http://www.maritimeprofessional.com/news/tunisia-purchases-soft-wheat-feed-425344",
    "sources": [
-    "Financial Times"
+    "maritimeprofessional.com"
    ],
    "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-30T05:00:04Z",
+   "desk": "markets",
+   "time": "2026-12-30T13:15:00Z",
    "countries": [
-    "RUS",
-    "UKR"
+    "TUN"
    ]
   },
   {
@@ -1072,6 +1270,22 @@
    "time": "2026-12-30T05:00:13Z",
    "countries": [
     "USA"
+   ]
+  },
+  {
+   "headline": "Europe struggles to secure place at talks on Russia-Ukraine war",
+   "what": "",
+   "why": "",
+   "url": "https://www.ft.com/content/d119bced-b325-4cf8-be99-5f53151d0abd?syn-25a6b1a6=1",
+   "sources": [
+    "Financial Times"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-30T05:00:04Z",
+   "countries": [
+    "RUS",
+    "UKR"
    ]
   },
   {
@@ -1156,6 +1370,22 @@
    ]
   },
   {
+   "headline": "Turkey removes Russian missiles in bid to secure US F-35 jets",
+   "what": "",
+   "why": "",
+   "url": "https://www.ft.com/content/dbfcb8c8-cc6e-4e2b-8559-e4dfa7d7841e?syn-25a6b1a6=1",
+   "sources": [
+    "Financial Times"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-30T12:36:22Z",
+   "countries": [
+    "RUS",
+    "USA"
+   ]
+  },
+  {
    "headline": "Fake fertilisers threaten food security",
    "what": "",
    "why": "",
@@ -1183,6 +1413,34 @@
     "RUS",
     "MDA"
    ]
+  },
+  {
+   "headline": "Explainer : The grain import levy is set to fix 2 , 700ha of irrigation , about 1 % of what Zimbabwe still needs",
+   "what": "",
+   "why": "",
+   "url": "https://newsday.co.zw/article/the-grain-import-levy-is-set-to-fix-2700ha-of-irrigation-about-1-of-what-zimbabwe-still-needs",
+   "sources": [
+    "newsday.co.zw"
+   ],
+   "n_sources": 1,
+   "desk": "markets",
+   "time": "2026-12-30T15:15:00Z",
+   "countries": [
+    "ZWE"
+   ]
+  },
+  {
+   "headline": "Thane Rationing Inspectors Threaten To Halt Grain Distribution Over Pending Demand For Pay Scale Revision",
+   "what": "",
+   "why": "",
+   "url": "https://www.freepressjournal.in/mumbai/thane-rationing-inspectors-threaten-to-halt-grain-distribution-over-pending-demand-for-pay-scale-revision",
+   "sources": [
+    "freepressjournal.in"
+   ],
+   "n_sources": 1,
+   "desk": "markets",
+   "time": "2026-12-30T13:45:00Z",
+   "countries": []
   },
   {
    "headline": "Oil Prices Slip as Massive U.S. Crude Build Overshadows Houthi Attacks",
@@ -1214,6 +1472,19 @@
     "IRN",
     "KOR"
    ]
+  },
+  {
+   "headline": "Sindh approves 100 , 000 tonnes of wheat imports",
+   "what": "",
+   "why": "",
+   "url": "https://arynews.tv/sindh-approves-100000-tonnes-of-wheat-imports",
+   "sources": [
+    "arynews.tv"
+   ],
+   "n_sources": 1,
+   "desk": "markets",
+   "time": "2026-12-30T14:15:00Z",
+   "countries": []
   },
   {
    "headline": "A7’s route to becoming the Kremlin’s favourite money launderer",
@@ -1327,6 +1598,21 @@
    ]
   },
   {
+   "headline": "Nigeria Boosts Oil Production as It Targets 2 Million Bpd Next Year",
+   "what": "",
+   "why": "",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Nigeria-Boosts-Oil-Production-as-It-Targets-2-Million-Bpd-Next-Year.html",
+   "sources": [
+    "OilPrice.com"
+   ],
+   "n_sources": 1,
+   "desk": "markets",
+   "time": "2026-12-30T15:30:00Z",
+   "countries": [
+    "NGA"
+   ]
+  },
+  {
    "headline": "China Buys U . S . Corn and Florida Grapefruit Exports Sluggish - AG INFORMATION NETWORK OF THE WEST",
    "what": "",
    "why": "",
@@ -1373,6 +1659,19 @@
    "countries": [
     "AUS"
    ]
+  },
+  {
+   "headline": "CRISPR Breakthrough Opens New Future for Corn Breeding",
+   "what": "",
+   "why": "",
+   "url": "https://wisconsinagconnection.com/news/crispr-breakthrough-opens-new-future-for-corn-breeding",
+   "sources": [
+    "wisconsinagconnection.com"
+   ],
+   "n_sources": 1,
+   "desk": "markets",
+   "time": "2026-12-30T16:00:00Z",
+   "countries": []
   },
   {
    "headline": "Malawi : Minister Mbilizi Faces Concerns Over Fertiliser Shortages As Fake Products Spread",
@@ -1433,20 +1732,30 @@
    ]
   },
   {
-   "headline": "Qatar’s LNG Fleet Comes Under Mounting Attack as Hormuz Shipping Crisis Deepens",
+   "headline": "Punjab raises daily subsidised wheat quota to 13 , 000 tonnes",
    "what": "",
    "why": "",
-   "url": "https://gcaptain.com/qatars-lng-fleet-comes-under-mounting-attack-as-hormuz-shipping-crisis-deepens/",
+   "url": "https://www.samaa.tv/2087363122-punjab-raises-daily-subsidised-wheat-quota-to-13-000-tonnes-pakistan-news",
    "sources": [
-    "gCaptain"
+    "samaa.tv"
    ],
    "n_sources": 1,
-   "desk": "blacksea",
-   "time": "2026-12-29T16:08:35Z",
-   "countries": [
-    "QAT",
-    "IRN"
-   ]
+   "desk": "markets",
+   "time": "2026-12-30T15:15:00Z",
+   "countries": []
+  },
+  {
+   "headline": "Fish , post offices and DIY fertilizer are part of the solution in 2026",
+   "what": "",
+   "why": "",
+   "url": "https://www.wnmufm.org/2026-12-30/fish-post-offices-and-diy-fertilizer-are-part-of-the-solution-in-2026",
+   "sources": [
+    "wnmufm.org"
+   ],
+   "n_sources": 1,
+   "desk": "markets",
+   "time": "2026-12-30T15:15:00Z",
+   "countries": []
   },
   {
    "headline": "Soybeans Climb After China Scoops Up Cargoes to Near US Pledge",
@@ -1467,6 +1776,19 @@
    ]
   },
   {
+   "headline": "Fish , post offices and DIY fertilizer are part of the solution in 2026",
+   "what": "",
+   "why": "",
+   "url": "https://www.wrvo.org/2026-12-30/fish-post-offices-and-diy-fertilizer-are-part-of-the-solution-in-2026",
+   "sources": [
+    "wrvo.org"
+   ],
+   "n_sources": 1,
+   "desk": "markets",
+   "time": "2026-12-30T15:00:00Z",
+   "countries": []
+  },
+  {
    "headline": "Turkiye says Russian-made S-400 missile systems have left the country",
    "what": "",
    "why": "",
@@ -1484,6 +1806,19 @@
    ]
   },
   {
+   "headline": "Fish , post offices and DIY fertilizer are part of the solution in 2026",
+   "what": "",
+   "why": "",
+   "url": "https://www.wfae.org/health/2026-12-30/fish-post-offices-and-diy-fertilizer-are-part-of-the-solution-in-2026",
+   "sources": [
+    "wfae.org"
+   ],
+   "n_sources": 1,
+   "desk": "markets",
+   "time": "2026-12-30T14:30:00Z",
+   "countries": []
+  },
+  {
    "headline": "China Set to Meet US Soybean Pledge in 2026 Despite New Curbs",
    "what": "",
    "why": "",
@@ -1496,6 +1831,23 @@
    "time": "2026-12-30T05:14:41Z",
    "countries": [
     "CHN",
+    "USA"
+   ]
+  },
+  {
+   "headline": "Putin pledges support for Cuba and condemns Trump strikes as  breach of law  in blow to US",
+   "what": "",
+   "why": "",
+   "url": "https://www.lbc.co.uk/article/russia-pledges-support-for-cuba-and-condemns-strikes-5Hjdq2t_2/",
+   "sources": [
+    "lbc.co.uk"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-30T06:45:00Z",
+   "countries": [
+    "RUS",
+    "CUB",
     "USA"
    ]
   },
@@ -1526,6 +1878,45 @@
    "n_sources": 1,
    "desk": "blacksea",
    "time": "2026-12-29T22:00:58Z",
+   "countries": []
+  },
+  {
+   "headline": "Fish , post offices and DIY fertilizer are part of the solution in 2026",
+   "what": "",
+   "why": "",
+   "url": "https://www.wbaa.org/npr-news/2026-12-30/fish-post-offices-and-diy-fertilizer-are-part-of-the-solution-in-2026",
+   "sources": [
+    "wbaa.org"
+   ],
+   "n_sources": 1,
+   "desk": "markets",
+   "time": "2026-12-30T13:45:00Z",
+   "countries": []
+  },
+  {
+   "headline": "How Will Year - Round E15 Legislation Affect Fuel & Corn ?",
+   "what": "",
+   "why": "",
+   "url": "https://www.industrialinfo.com/news/article/how-will-year-round-e15-legislation-affect-fuel-and-corn--366037",
+   "sources": [
+    "industrialinfo.com"
+   ],
+   "n_sources": 1,
+   "desk": "markets",
+   "time": "2026-12-30T13:45:00Z",
+   "countries": []
+  },
+  {
+   "headline": "Two Cheetahs Stray Out Of Kuno National Park , Spotted Relaxing In Wheat Fields Near MP Sheopur Village",
+   "what": "",
+   "why": "",
+   "url": "https://www.freepressjournal.in/bhopal/two-cheetahs-stray-out-of-kuno-national-park-spotted-relaxing-in-wheat-fields-near-mps-sheopur-village",
+   "sources": [
+    "freepressjournal.in"
+   ],
+   "n_sources": 1,
+   "desk": "markets",
+   "time": "2026-12-30T13:45:00Z",
    "countries": []
   },
   {
@@ -1603,6 +1994,32 @@
    ]
   },
   {
+   "headline": "Fish , post offices and DIY fertilizer are part of the solution in 2026",
+   "what": "",
+   "why": "",
+   "url": "https://www.wuwf.org/2026-12-30/fish-post-offices-and-diy-fertilizer-are-part-of-the-solution-in-2026",
+   "sources": [
+    "wuwf.org"
+   ],
+   "n_sources": 1,
+   "desk": "markets",
+   "time": "2026-12-30T12:45:00Z",
+   "countries": []
+  },
+  {
+   "headline": "Fish , post offices and DIY fertilizer are part of the solution in 2026",
+   "what": "",
+   "why": "",
+   "url": "https://www.klcc.org/npr-news/2026-12-30/fish-post-offices-and-diy-fertilizer-are-part-of-the-solution-in-2026",
+   "sources": [
+    "klcc.org"
+   ],
+   "n_sources": 1,
+   "desk": "markets",
+   "time": "2026-12-30T12:45:00Z",
+   "countries": []
+  },
+  {
    "headline": "Argentina cuts soybean export tax - Shafaqna English | International Shia News & Fatwas",
    "what": "",
    "why": "",
@@ -1650,22 +2067,6 @@
    ]
   },
   {
-   "headline": "Two LNG Tankers Divert Away From Florida Straits After U.S. Strikes on Cuba",
-   "what": "",
-   "why": "",
-   "url": "https://gcaptain.com/two-lng-tankers-divert-away-from-florida-straits-after-u-s-strikes-on-cuba/",
-   "sources": [
-    "gCaptain"
-   ],
-   "n_sources": 1,
-   "desk": "blacksea",
-   "time": "2026-12-29T20:36:10Z",
-   "countries": [
-    "USA",
-    "CUB"
-   ]
-  },
-  {
    "headline": "Ukraine launches ‘First Line’ initiative to help Russian troops surrender amid drone warfare",
    "what": "",
    "why": "",
@@ -1697,17 +2098,29 @@
    ]
   },
   {
-   "headline": "Wheat Hovers at 10 - Month Low",
+   "headline": "Fish , post offices and DIY fertilizer are part of the solution in 2026",
    "what": "",
    "why": "",
-   "url": "https://www.hellenicshippingnews.com/wheat-hovers-at-10-month-low/",
+   "url": "https://www.publicradiotulsa.org/npr-national-news/2026-12-30/fish-post-offices-and-diy-fertilizer-are-part-of-the-solution-in-2026",
    "sources": [
-    "riotimesonline.com",
-    "hellenicshippingnews.com"
+    "publicradiotulsa.org"
    ],
-   "n_sources": 2,
+   "n_sources": 1,
    "desk": "markets",
-   "time": "2026-12-29T20:00:00Z",
+   "time": "2026-12-30T12:15:00Z",
+   "countries": []
+  },
+  {
+   "headline": "Fish , post offices and DIY fertilizer are part of the solution in 2026",
+   "what": "",
+   "why": "",
+   "url": "https://www.ghanamma.com/2026/12/30/fish-post-offices-and-diy-fertilizer-are-part-of-the-solution-in-2026-4/",
+   "sources": [
+    "ghanamma.com"
+   ],
+   "n_sources": 1,
+   "desk": "markets",
+   "time": "2026-12-30T12:00:00Z",
    "countries": []
   },
   {
@@ -1743,6 +2156,59 @@
    ]
   },
   {
+   "headline": "Euronext wheat rises as euro hits 21-month low vs dollar",
+   "what": "",
+   "why": "",
+   "url": "https://www.investing.com/news/commodities-news/euronext-wheat-rises-as-euro-hits-21month-low-vs-dollar-93CH-5106395",
+   "sources": [
+    "Investing.com",
+    "hellenicshippingnews.com"
+   ],
+   "n_sources": 2,
+   "desk": "markets",
+   "time": "2026-12-29T20:00:00Z",
+   "countries": []
+  },
+  {
+   "headline": "Fish , post offices and DIY fertilizer are part of the solution in 2026",
+   "what": "",
+   "why": "",
+   "url": "https://www.wuft.org/2026-12-30/fish-post-offices-and-diy-fertilizer-are-part-of-the-solution-in-2026",
+   "sources": [
+    "wuft.org"
+   ],
+   "n_sources": 1,
+   "desk": "markets",
+   "time": "2026-12-30T11:45:00Z",
+   "countries": []
+  },
+  {
+   "headline": "Fish , post offices and DIY fertilizer are part of the solution in 2026",
+   "what": "",
+   "why": "",
+   "url": "https://www.delawarepublic.org/npr-headlines/2026-12-30/fish-post-offices-and-diy-fertilizer-are-part-of-the-solution-in-2026",
+   "sources": [
+    "delawarepublic.org"
+   ],
+   "n_sources": 1,
+   "desk": "markets",
+   "time": "2026-12-30T11:45:00Z",
+   "countries": []
+  },
+  {
+   "headline": "Fish , post offices and DIY fertilizer are part of the solution in 2026",
+   "what": "",
+   "why": "",
+   "url": "https://www.wutc.org/2026-12-30/fish-post-offices-and-diy-fertilizer-are-part-of-the-solution-in-2026",
+   "sources": [
+    "wutc.org"
+   ],
+   "n_sources": 1,
+   "desk": "markets",
+   "time": "2026-12-30T11:45:00Z",
+   "countries": []
+  },
+  {
    "headline": "CityWatch LA - After the Beer , a Second Use for the Grain at a Desert Hot Springs Ranch",
    "what": "",
    "why": "",
@@ -1756,12 +2222,38 @@
    "countries": []
   },
   {
+   "headline": "Fish , post offices and DIY fertilizer are part of the solution in 2026",
+   "what": "",
+   "why": "",
+   "url": "https://www.kunr.org/npr-news/2026-12-30/fish-post-offices-and-diy-fertilizer-are-part-of-the-solution-in-2026",
+   "sources": [
+    "kunr.org"
+   ],
+   "n_sources": 1,
+   "desk": "markets",
+   "time": "2026-12-30T11:30:00Z",
+   "countries": []
+  },
+  {
    "headline": "Why is maize priced at GH¢300 per bag in Tumu and up to GH¢1 , 400 for same bag in Accra – TUC Deputy Secretary - General",
    "what": "",
    "why": "",
    "url": "https://www.ghanamma.com/2026/12/30/why-is-maize-priced-at-gh%C2%A2300-per-bag-in-tumu-and-up-to-gh%C2%A21400-for-same-bag-in-accra-tuc-deputy-secretary-general-90/",
    "sources": [
     "ghanamma.com"
+   ],
+   "n_sources": 1,
+   "desk": "markets",
+   "time": "2026-12-30T11:30:00Z",
+   "countries": []
+  },
+  {
+   "headline": "Fish , post offices and DIY fertilizer are part of the solution in 2026",
+   "what": "",
+   "why": "",
+   "url": "https://www.wyso.org/2026-12-30/fish-post-offices-and-diy-fertilizer-are-part-of-the-solution-in-2026",
+   "sources": [
+    "wyso.org"
    ],
    "n_sources": 1,
    "desk": "markets",
@@ -1811,6 +2303,32 @@
    "countries": []
   },
   {
+   "headline": "Fish , post offices and DIY fertilizer are part of the solution in 2026",
+   "what": "",
+   "why": "",
+   "url": "https://www.ualrpublicradio.org/npr-news/2026-12-30/fish-post-offices-and-diy-fertilizer-are-part-of-the-solution-in-2026",
+   "sources": [
+    "ualrpublicradio.org"
+   ],
+   "n_sources": 1,
+   "desk": "markets",
+   "time": "2026-12-30T11:15:00Z",
+   "countries": []
+  },
+  {
+   "headline": "Fish , post offices and DIY fertilizer are part of the solution in 2026",
+   "what": "",
+   "why": "",
+   "url": "https://www.wknofm.org/news-from-npr/2026-12-30/fish-post-offices-and-diy-fertilizer-are-part-of-the-solution-in-2026",
+   "sources": [
+    "wknofm.org"
+   ],
+   "n_sources": 1,
+   "desk": "markets",
+   "time": "2026-12-30T11:00:00Z",
+   "countries": []
+  },
+  {
    "headline": "Why is maize priced at GH¢300 per bag in Tumu and up to GH¢1 , 400 for same bag in Accra – TUC Deputy Secretary - General",
    "what": "",
    "why": "",
@@ -1824,581 +2342,42 @@
    "countries": []
   },
   {
-   "headline": "Poland Says Crashed Drone Is Russian, Rejecting Putin’s Claim",
+   "headline": "Fish , post offices and DIY fertilizer are part of the solution in 2026",
    "what": "",
    "why": "",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-29/poland-says-crashed-drone-is-russian-rejecting-putin-s-claim",
+   "url": "https://www.ktep.org/2026-12-30/fish-post-offices-and-diy-fertilizer-are-part-of-the-solution-in-2026",
    "sources": [
-    "Bloomberg",
-    "Interfax-Ukraine"
-   ],
-   "n_sources": 2,
-   "desk": "politics",
-   "time": "2026-12-29T17:06:12Z",
-   "countries": [
-    "POL",
-    "RUS"
-   ]
-  },
-  {
-   "headline": "Ukraine Drone Commander Warns AI Could Make Weapons Uncontrollable in War",
-   "what": "",
-   "why": "",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-29/ukraine-drone-commander-warns-ai-could-make-weapons-uncontrollable-in-war",
-   "sources": [
-    "Bloomberg"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-29T16:46:36Z",
-   "countries": [
-    "UKR"
-   ]
-  },
-  {
-   "headline": "Why is maize priced at GH¢300 per bag in Tumu and up to GH¢1 , 400 for same bag in Accra – TUC Deputy Secretary - General",
-   "what": "",
-   "why": "",
-   "url": "https://www.ghanamma.com/2026/12/30/why-is-maize-priced-at-gh%C2%A2300-per-bag-in-tumu-and-up-to-gh%C2%A21400-for-same-bag-in-accra-tuc-deputy-secretary-general-86/",
-   "sources": [
-    "ghanamma.com"
+    "ktep.org"
    ],
    "n_sources": 1,
    "desk": "markets",
-   "time": "2026-12-30T10:30:00Z",
+   "time": "2026-12-30T11:00:00Z",
    "countries": []
   },
   {
-   "headline": "Why is maize priced at GH¢300 per bag in Tumu and up to GH¢1 , 400 for same bag in Accra – TUC Deputy Secretary - General",
+   "headline": "Fish , post offices and DIY fertilizer are part of the solution in 2026",
    "what": "",
    "why": "",
-   "url": "https://www.ghanamma.com/2026/12/30/why-is-maize-priced-at-gh%C2%A2300-per-bag-in-tumu-and-up-to-gh%C2%A21400-for-same-bag-in-accra-tuc-deputy-secretary-general-85/",
+   "url": "https://www.wcsufm.org/latest-from-npr/2026-12-30/fish-post-offices-and-diy-fertilizer-are-part-of-the-solution-in-2026",
    "sources": [
-    "ghanamma.com"
+    "wcsufm.org"
    ],
    "n_sources": 1,
    "desk": "markets",
-   "time": "2026-12-30T10:15:00Z",
+   "time": "2026-12-30T11:00:00Z",
    "countries": []
   },
   {
-   "headline": "Ukraine downs 96 of 130 drones, 17 sites hit",
+   "headline": "Fish , post offices and DIY fertilizer are part of the solution in 2026",
    "what": "",
    "why": "",
-   "url": "https://en.interfax.com.ua/news/general/1259492.html",
+   "url": "https://www.kwbu.org/latest-from-npr/2026-12-30/fish-post-offices-and-diy-fertilizer-are-part-of-the-solution-in-2026",
    "sources": [
-    "Ukrinform",
-    "Interfax-Ukraine"
-   ],
-   "n_sources": 2,
-   "desk": "politics",
-   "time": "2026-12-29T17:12:46Z",
-   "countries": [
-    "UKR"
-   ]
-  },
-  {
-   "headline": "MSF suspends South Sudan clinics after staff attacks",
-   "what": "",
-   "why": "",
-   "url": "https://www.aljazeera.com/news/2026/12/29/msf-suspends-south-sudan-clinics-after-staff-attacks?traffic_source=rss",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-29T20:01:23Z",
-   "countries": [
-    "SSD"
-   ]
-  },
-  {
-   "headline": "Want a free Cuba ? Trade with it , dont attack it",
-   "what": "",
-   "why": "",
-   "url": "https://www.ocregister.com/2026/12/29/want-a-free-cuba-trade-with-it-dont-attack-it/",
-   "sources": [
-    "ocregister.com"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-30T02:45:00Z",
-   "countries": [
-    "CUB"
-   ]
-  },
-  {
-   "headline": "Why is maize priced at GH¢300 per bag in Tumu and up to GH¢1 , 400 for same bag in Accra – TUC Deputy Secretary - General",
-   "what": "",
-   "why": "",
-   "url": "https://www.ghanamma.com/2026/12/30/why-is-maize-priced-at-gh%C2%A2300-per-bag-in-tumu-and-up-to-gh%C2%A21400-for-same-bag-in-accra-tuc-deputy-secretary-general-84/",
-   "sources": [
-    "ghanamma.com"
+    "kwbu.org"
    ],
    "n_sources": 1,
    "desk": "markets",
-   "time": "2026-12-30T10:00:00Z",
-   "countries": []
-  },
-  {
-   "headline": "New Enhanced Efficiency Nitrogen Products from Presidion Ag .",
-   "what": "",
-   "why": "",
-   "url": "https://agwired.com/2020/08/24/new-enhanced-efficiency-nitrogen-products-from-presidion-ag/",
-   "sources": [
-    "agwired.com"
-   ],
-   "n_sources": 1,
-   "desk": "markets",
-   "time": "2026-12-30T10:00:00Z",
-   "countries": []
-  },
-  {
-   "headline": "Trump Jokes About Panama Canal. Panama’s Leader Begs to Differ",
-   "what": "",
-   "why": "",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-30/trump-jokes-about-panama-canal-panama-s-leader-begs-to-differ",
-   "sources": [
-    "Bloomberg"
-   ],
-   "n_sources": 1,
-   "desk": "blacksea",
-   "time": "2026-12-30T04:05:47Z",
-   "countries": [
-    "PAN",
-    "USA",
-    "CUB"
-   ]
-  },
-  {
-   "headline": "Congress MP Manickam Tagore moves Adjournment Motion over Tamil Nadu rice procurement target , seeks urgent revision to 29 . 80 LMT",
-   "what": "",
-   "why": "",
-   "url": "http://www.calcuttanews.net/news/279532778/congress-mp-manickam-tagore-moves-adjournment-motion-over-tamil-nadu-rice-procurement-target-seeks-urgent-revision-to-2980-lmt",
-   "sources": [
-    "bignewsnetwork.com",
-    "calcuttanews.net"
-   ],
-   "n_sources": 2,
-   "desk": "markets",
-   "time": "2026-12-30T04:45:00Z",
-   "countries": []
-  },
-  {
-   "headline": "EU wheat higher as Chicago bounces and euro slips",
-   "what": "",
-   "why": "",
-   "url": "https://www.thecattlesite.com/news/eu-wheat-higher-as-chicago-bounces-and-euro-slips",
-   "sources": [
-    "thecattlesite.com"
-   ],
-   "n_sources": 1,
-   "desk": "markets",
-   "time": "2026-12-30T09:45:00Z",
-   "countries": []
-  },
-  {
-   "headline": "US soybeans rally as Chinese demand tempers fears of trade tensions",
-   "what": "",
-   "why": "",
-   "url": "https://www.thecattlesite.com/news/us-soybeans-rally-as-chinese-demand-tempers-fears-of-trade-tensions",
-   "sources": [
-    "thecattlesite.com"
-   ],
-   "n_sources": 1,
-   "desk": "markets",
-   "time": "2026-12-30T09:45:00Z",
-   "countries": [
-    "USA",
-    "CHN"
-   ]
-  },
-  {
-   "headline": "Why is maize priced at GH¢300 per bag in Tumu and up to GH¢1 , 400 for same bag in Accra – TUC Deputy Secretary - General",
-   "what": "",
-   "why": "",
-   "url": "https://www.ghanamma.com/2026/12/30/why-is-maize-priced-at-gh%C2%A2300-per-bag-in-tumu-and-up-to-gh%C2%A21400-for-same-bag-in-accra-tuc-deputy-secretary-general-83/",
-   "sources": [
-    "ghanamma.com"
-   ],
-   "n_sources": 1,
-   "desk": "markets",
-   "time": "2026-12-30T09:45:00Z",
-   "countries": []
-  },
-  {
-   "headline": "Why is maize priced at GH¢300 per bag in Tumu and up to GH¢1 , 400 for same bag in Accra – TUC Deputy Secretary - General",
-   "what": "",
-   "why": "",
-   "url": "https://www.ghanamma.com/2026/12/30/why-is-maize-priced-at-gh%C2%A2300-per-bag-in-tumu-and-up-to-gh%C2%A21400-for-same-bag-in-accra-tuc-deputy-secretary-general-81/",
-   "sources": [
-    "ghanamma.com"
-   ],
-   "n_sources": 1,
-   "desk": "markets",
-   "time": "2026-12-30T09:15:00Z",
-   "countries": []
-  },
-  {
-   "headline": "India Inflation Outlook 2027 : Food Prices and RBI Rate Hike Expectations",
-   "what": "",
-   "why": "",
-   "url": "https://www.rediff.com/business/report/india-inflation-outlook-2027-food-prices-and-rbi-rate-hike-expectations/20261229.htm",
-   "sources": [
-    "rediff.com"
-   ],
-   "n_sources": 1,
-   "desk": "food",
-   "time": "2026-12-29T21:45:00Z",
-   "countries": [
-    "IND"
-   ]
-  },
-  {
-   "headline": "Why is maize priced at GH¢300 per bag in Tumu and up to GH¢1 , 400 for same bag in Accra – TUC Deputy Secretary - General",
-   "what": "",
-   "why": "",
-   "url": "https://www.ghanamma.com/2026/12/30/why-is-maize-priced-at-gh%C2%A2300-per-bag-in-tumu-and-up-to-gh%C2%A21400-for-same-bag-in-accra-tuc-deputy-secretary-general-80/",
-   "sources": [
-    "ghanamma.com"
-   ],
-   "n_sources": 1,
-   "desk": "markets",
-   "time": "2026-12-30T09:00:00Z",
-   "countries": []
-  },
-  {
-   "headline": "Prosecutors urge reporting Ukraine war crimes to UN panel",
-   "what": "",
-   "why": "",
-   "url": "https://en.interfax.com.ua/news/general/1259486.html",
-   "sources": [
-    "Interfax-Ukraine"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-29T17:07:12Z",
-   "countries": [
-    "UKR"
-   ]
-  },
-  {
-   "headline": "UANI: At least 53 tankers carrying Iranian oil remain off Iran’s coast",
-   "what": "",
-   "why": "",
-   "url": "https://www.hellenicshippingnews.com/uani-at-least-53-tankers-carrying-iranian-oil-remain-off-irans-coast/",
-   "sources": [
-    "Hellenic Shipping News"
-   ],
-   "n_sources": 1,
-   "desk": "blacksea",
-   "time": "2026-12-29T22:00:55Z",
-   "countries": [
-    "IRN",
-    "USA"
-   ]
-  },
-  {
-   "headline": "Oregon Corn celebrates wheat grower resilience",
-   "what": "",
-   "why": "",
-   "url": "https://capitalpress.com/2026/12/29/oregons-corn-celebrates-wheat-growers-resilience/",
-   "sources": [
-    "capitalpress.com"
-   ],
-   "n_sources": 1,
-   "desk": "markets",
-   "time": "2026-12-29T20:00:00Z",
-   "countries": []
-  },
-  {
-   "headline": "Turkey is Ukraine’s key partner in restoring freedom of navigation in the Black Sea",
-   "what": "",
-   "why": "",
-   "url": "https://www.ukrinform.net/rubric-polytics/4200078-turkey-is-ukraines-key-partner-in-restoring-freedom-of-navigation-in-the-black-sea-sybiha.html",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "desk": "blacksea",
-   "time": "2026-12-29T18:20:00Z",
-   "countries": [
-    "UKR",
-    "TUR"
-   ]
-  },
-  {
-   "headline": "Why is maize priced at GH¢300 per bag in Tumu and up to GH¢1 , 400 for same bag in Accra – TUC Deputy Secretary - General",
-   "what": "",
-   "why": "",
-   "url": "https://www.ghanamma.com/2026/12/30/why-is-maize-priced-at-gh%C2%A2300-per-bag-in-tumu-and-up-to-gh%C2%A21400-for-same-bag-in-accra-tuc-deputy-secretary-general-77/",
-   "sources": [
-    "ghanamma.com"
-   ],
-   "n_sources": 1,
-   "desk": "markets",
-   "time": "2026-12-30T08:15:00Z",
-   "countries": []
-  },
-  {
-   "headline": "Thousands flock to The Corn Hall in Diss for panto fun - with all",
-   "what": "",
-   "why": "",
-   "url": "https://www.dissexpress.co.uk/news/thousands-flock-to-theatre-for-panto-fun-9497389/",
-   "sources": [
-    "dissexpress.co.uk"
-   ],
-   "n_sources": 1,
-   "desk": "markets",
-   "time": "2026-12-30T08:15:00Z",
-   "countries": []
-  },
-  {
-   "headline": "Diaplous: Florida Straits & Cuban Waters – Potential US–Cuba Escalation",
-   "what": "",
-   "why": "",
-   "url": "https://www.hellenicshippingnews.com/diaplous-florida-straits-cuban-waters-potential-us-cuba-escalation/",
-   "sources": [
-    "Hellenic Shipping News"
-   ],
-   "n_sources": 1,
-   "desk": "blacksea",
-   "time": "2026-12-29T22:00:57Z",
-   "countries": [
-    "USA",
-    "CUB"
-   ]
-  },
-  {
-   "headline": "India’s Oil Refiners Could Derail the Rupee’s Recovery",
-   "what": "",
-   "why": "",
-   "url": "https://oilprice.com/Latest-Energy-News/World-News/Indias-Oil-Refiners-Could-Derail-the-Rupees-Recovery.html",
-   "sources": [
-    "OilPrice.com"
-   ],
-   "n_sources": 1,
-   "desk": "markets",
-   "time": "2026-12-30T07:15:00Z",
-   "countries": [
-    "IND",
-    "USA"
-   ]
-  },
-  {
-   "headline": "Why is maize priced at GH¢300 per bag in Tumu and up to GH¢1 , 400 for same bag in Accra – TUC Deputy Secretary - General",
-   "what": "",
-   "why": "",
-   "url": "https://www.ghanamma.com/2026/12/30/why-is-maize-priced-at-gh%C2%A2300-per-bag-in-tumu-and-up-to-gh%C2%A21400-for-same-bag-in-accra-tuc-deputy-secretary-general-76/",
-   "sources": [
-    "ghanamma.com"
-   ],
-   "n_sources": 1,
-   "desk": "markets",
-   "time": "2026-12-30T08:00:00Z",
-   "countries": []
-  },
-  {
-   "headline": "Head of Rada’s Foreign Policy Committee: Strengthening sanctions against Russia could compel Kremlin to engage in substantive negotiations in 2027",
-   "what": "",
-   "why": "",
-   "url": "https://en.interfax.com.ua/news/general/1259342.html",
-   "sources": [
-    "Interfax-Ukraine"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-29T13:15:41Z",
-   "countries": [
-    "RUS"
-   ]
-  },
-  {
-   "headline": "Higher grain shipments push railways over revenue caps",
-   "what": "",
-   "why": "",
-   "url": "https://www.gx94radio.com/2026/12/29/higher-grain-shipments-push-railways-over-revenue-caps/",
-   "sources": [
-    "620ckrm.com",
-    "gx94radio.com"
-   ],
-   "n_sources": 2,
-   "desk": "markets",
-   "time": "2026-12-30T02:45:00Z",
-   "countries": []
-  },
-  {
-   "headline": "Kyiv, Odesa, Chernihiv regions have highest share of unapproved 2027 local budgets",
-   "what": "",
-   "why": "",
-   "url": "https://en.interfax.com.ua/news/economic/1259496.html",
-   "sources": [
-    "Interfax-Ukraine"
-   ],
-   "n_sources": 1,
-   "desk": "blacksea",
-   "time": "2026-12-29T17:26:56Z",
-   "countries": [
-    "UKR"
-   ]
-  },
-  {
-   "headline": "Euronext wheat rises as euro hits 21-month low vs dollar",
-   "what": "",
-   "why": "",
-   "url": "https://www.investing.com/news/commodities-news/euronext-wheat-rises-as-euro-hits-21month-low-vs-dollar-93CH-5106395",
-   "sources": [
-    "Investing.com"
-   ],
-   "n_sources": 1,
-   "desk": "markets",
-   "time": "2026-12-29T19:03:10Z",
-   "countries": []
-  },
-  {
-   "headline": "What Trump’s Cuba strike could mean for China’s Taiwan plans",
-   "what": "",
-   "why": "",
-   "url": "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html",
-   "sources": [
-    "CNBC"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-29T21:31:47Z",
-   "countries": [
-    "USA",
-    "CUB",
-    "CHN",
-    "TWN"
-   ]
-  },
-  {
-   "headline": "US strikes on Cuba raise risks for Gulf Coast energy shipping",
-   "what": "",
-   "why": "",
-   "url": "https://www.hellenicshippingnews.com/us-strikes-on-cuba-raise-risks-for-gulf-coast-energy-shipping/",
-   "sources": [
-    "Hellenic Shipping News"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-29T22:00:59Z",
-   "countries": [
-    "USA",
-    "CUB"
-   ]
-  },
-  {
-   "headline": "South Texas cotton yields ‘mixed bag’",
-   "what": "",
-   "why": "",
-   "url": "https://www.farmprogress.com/cotton/south-texas-cotton-yields-mixed-bag-",
-   "sources": [
-    "Farm Progress"
-   ],
-   "n_sources": 1,
-   "desk": "food",
-   "time": "2026-12-30T08:00:00Z",
-   "countries": []
-  },
-  {
-   "headline": "Ukraine hits 491 Crimea air defense targets",
-   "what": "",
-   "why": "",
-   "url": "https://en.interfax.com.ua/news/general/1259472.html",
-   "sources": [
-    "Interfax-Ukraine"
-   ],
-   "n_sources": 1,
-   "desk": "blacksea",
-   "time": "2026-12-29T16:41:04Z",
-   "countries": [
-    "UKR"
-   ]
-  },
-  {
-   "headline": "Why is maize priced at GH¢300 per bag in Tumu and up to GH¢1 , 400 for same bag in Accra – TUC Deputy Secretary - General",
-   "what": "",
-   "why": "",
-   "url": "https://www.ghanamma.com/2026/12/30/why-is-maize-priced-at-gh%C2%A2300-per-bag-in-tumu-and-up-to-gh%C2%A21400-for-same-bag-in-accra-tuc-deputy-secretary-general-72/",
-   "sources": [
-    "ghanamma.com"
-   ],
-   "n_sources": 1,
-   "desk": "markets",
-   "time": "2026-12-30T07:00:00Z",
-   "countries": []
-  },
-  {
-   "headline": "Young operators: Set the stage for weed control in soybeans",
-   "what": "",
-   "why": "",
-   "url": "https://www.farmprogress.com/soybean/young-operators-set-the-stage-for-weed-control-in-soybeans",
-   "sources": [
-    "Farm Progress"
-   ],
-   "n_sources": 1,
-   "desk": "markets",
-   "time": "2026-12-30T07:40:00Z",
-   "countries": []
-  },
-  {
-   "headline": "Russia preparing large-scale missile strike on Ukraine in coming days",
-   "what": "",
-   "why": "",
-   "url": "https://www.ukrinform.net/rubric-ato/4199979-russia-preparing-largescale-missile-strike-on-ukraine-in-coming-days-military.html",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-29T14:55:00Z",
-   "countries": [
-    "RUS",
-    "UKR"
-   ]
-  },
-  {
-   "headline": "Analysts Question Cuba's Threat to U.S. Oil and LNG Exports",
-   "what": "",
-   "why": "",
-   "url": "https://oilprice.com/Energy/Crude-Oil/Analysts-Question-Cubas-Threat-to-US-Oil-and-LNG-Exports.html",
-   "sources": [
-    "OilPrice.com"
-   ],
-   "n_sources": 1,
-   "desk": "markets",
-   "time": "2026-12-29T22:00:00Z",
-   "countries": [
-    "CUB",
-    "USA"
-   ]
-  },
-  {
-   "headline": "Soybean Protein Limits Seed Growth and Oil Storage",
-   "what": "",
-   "why": "",
-   "url": "https://www.miragenews.com/soybean-protein-limits-seed-growth-and-oil-1800861/",
-   "sources": [
-    "miragenews.com"
-   ],
-   "n_sources": 1,
-   "desk": "markets",
-   "time": "2026-12-29T21:15:00Z",
-   "countries": []
-  },
-  {
-   "headline": "Wet South , dry North : El Niño tests South America record soybean crop",
-   "what": "",
-   "why": "",
-   "url": "https://ocj.com/2026/12/wet-south-dry-north-el-nino-tests-south-americas-record-soybean-crop/",
-   "sources": [
-    "ocj.com"
-   ],
-   "n_sources": 1,
-   "desk": "markets",
-   "time": "2026-12-29T21:15:00Z",
+   "time": "2026-12-30T10:45:00Z",
    "countries": []
   }
  ],
