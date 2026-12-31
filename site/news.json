@@ -1,25 +1,55 @@
 {
  "date": "2026-12-31",
- "updated": "2026-12-31T03:46:45Z",
+ "updated": "2026-12-31T13:30:19Z",
  "lead": [],
  "top": [
   {
-   "headline": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+   "headline": "Trump Said to Weigh Fresh Round of Major Iran Strikes",
    "what": "",
    "why": "",
-   "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-31/trump-said-to-weigh-fresh-round-of-major-iran-strikes-video",
    "sources": [
+    "Bloomberg",
     "BBC",
-    "Al Jazeera",
-    "DW",
-    "France 24",
-    "Sky News"
+    "The Guardian"
    ],
-   "n_sources": 7,
+   "n_sources": 3,
    "desk": "politics",
-   "time": "2026-12-30T19:14:00Z",
+   "time": "2026-12-31T12:33:17Z",
    "countries": [
-    "RUS",
+    "USA",
+    "IRN"
+   ]
+  },
+  {
+   "headline": "Oil prices spike after reports Trump considering new strikes on Iran",
+   "what": "",
+   "why": "",
+   "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss",
+   "sources": [
+    "Al Jazeera",
+    "CNBC"
+   ],
+   "n_sources": 2,
+   "desk": "politics",
+   "time": "2026-12-31T13:02:21Z",
+   "countries": [
+    "USA",
+    "IRN"
+   ]
+  },
+  {
+   "headline": "New Year ceasefire to cover all of Ukraine and Black Sea",
+   "what": "",
+   "why": "",
+   "url": "https://www.ukrinform.net/rubric-ato/4200525-new-year-ceasefire-to-cover-all-of-ukraine-and-black-sea.html",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "desk": "blacksea",
+   "time": "2026-12-31T05:22:00Z",
+   "countries": [
     "UKR"
    ]
   },
@@ -45,55 +75,35 @@
    ]
   },
   {
-   "headline": "Russia hits Ukraine’s power and water supply hours before two-day ceasefire",
+   "headline": "Wheat Set for First Annual Gain Since 2022 on War Disruptions",
    "what": "",
    "why": "",
-   "url": "https://www.ft.com/content/dbae4c55-6e23-4605-9f81-a8155e555f5e",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-31/wheat-set-for-first-annual-gain-since-2022-on-war-disruptions",
    "sources": [
-    "Financial Times",
-    "France 24",
-    "lhrtimes.com"
+    "Bloomberg",
+    "Investing.com"
    ],
-   "n_sources": 3,
-   "desk": "politics",
-   "time": "2026-12-30T20:00:00Z",
-   "countries": [
-    "RUS",
-    "UKR"
-   ]
-  },
-  {
-   "headline": "Iran war live: More tankers catch fire after hitting Strait of Hormuz mines",
-   "what": "",
-   "why": "",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "desk": "blacksea",
-   "time": "2026-12-31T00:00:00Z",
-   "countries": [
-    "IRN",
-    "USA"
-   ]
-  },
-  {
-   "headline": "Corn and soybean futures dip as dollar firms , crude sags",
-   "what": "",
-   "why": "",
-   "url": "https://www.livemint.com/market/corn-and-soybean-futures-dip-as-dollar-firms-crude-sags-11798658445210.html",
-   "sources": [
-    "livemint.com"
-   ],
-   "n_sources": 1,
+   "n_sources": 2,
    "desk": "markets",
-   "time": "2026-12-30T21:30:00Z",
+   "time": "2026-12-31T05:06:41Z",
    "countries": []
   }
  ],
  "desks": {
   "markets": [
+   {
+    "headline": "Corn and soybean futures dip as dollar firms , crude sags",
+    "what": "",
+    "why": "",
+    "url": "https://www.livemint.com/market/corn-and-soybean-futures-dip-as-dollar-firms-crude-sags-11798658445210.html",
+    "sources": [
+     "livemint.com"
+    ],
+    "n_sources": 1,
+    "desk": "markets",
+    "time": "2026-12-30T21:30:00Z",
+    "countries": []
+   },
    {
     "headline": "Holiday blahs: Grains about to end year with whimper",
     "what": "",
@@ -152,22 +162,57 @@
     "countries": [
      "SAU"
     ]
-   },
-   {
-    "headline": "Corn , cotton offer a bright spot in a tough year for Arkansas farmers",
-    "what": "",
-    "why": "",
-    "url": "https://www.magnoliareporter.com/news_and_business/regional_news/article_41d76200-25af-4b2e-8072-ca575a6b378f.html",
-    "sources": [
-     "magnoliareporter.com"
-    ],
-    "n_sources": 1,
-    "desk": "markets",
-    "time": "2026-12-30T10:15:00Z",
-    "countries": []
    }
   ],
   "blacksea": [
+   {
+    "headline": "Iran war live: More tankers catch fire after hitting Strait of Hormuz mines",
+    "what": "",
+    "why": "",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss",
+    "sources": [
+     "Al Jazeera"
+    ],
+    "n_sources": 1,
+    "desk": "blacksea",
+    "time": "2026-12-31T00:00:00Z",
+    "countries": [
+     "IRN",
+     "USA"
+    ]
+   },
+   {
+    "headline": "Mykolaiv CHPP restores heat supply after power outage caused by Russian attacks",
+    "what": "",
+    "why": "",
+    "url": "https://www.ukrinform.net/rubric-economy/4200562-mykolaiv-chpp-restores-heat-supply-after-power-outage-caused-by-russian-attacks.html",
+    "sources": [
+     "Ukrinform"
+    ],
+    "n_sources": 1,
+    "desk": "blacksea",
+    "time": "2026-12-31T08:10:00Z",
+    "countries": [
+     "UKR",
+     "RUS"
+    ]
+   },
+   {
+    "headline": "Russian drone attacks damage school and house in Mykolaiv region",
+    "what": "",
+    "why": "",
+    "url": "https://www.ukrinform.net/rubric-ato/4200547-russian-drone-attacks-damage-school-and-house-in-mykolaiv-region.html",
+    "sources": [
+     "Ukrinform"
+    ],
+    "n_sources": 1,
+    "desk": "blacksea",
+    "time": "2026-12-31T07:20:00Z",
+    "countries": [
+     "UKR",
+     "RUS"
+    ]
+   },
    {
     "headline": "Tanker hit at Saudi Arabian port",
     "what": "",
@@ -203,24 +248,6 @@
     ]
    },
    {
-    "headline": "Widespread power cuts as Russia strikes ahead of truce",
-    "what": "",
-    "why": "",
-    "url": "https://www.france24.com/en/widespread-power-cuts-as-russia-strikes-ahead-of-truce",
-    "sources": [
-     "France 24",
-     "Ukrinform"
-    ],
-    "n_sources": 2,
-    "desk": "blacksea",
-    "time": "2026-12-30T14:27:00Z",
-    "countries": [
-     "RUS",
-     "UKR",
-     "FRA"
-    ]
-   },
-   {
     "headline": "Panama Canal to cap ship transits due to El Nino drought",
     "what": "",
     "why": "",
@@ -234,76 +261,78 @@
     "countries": [
      "PAN"
     ]
-   },
-   {
-    "headline": "From Hormuz To Houston, Embedded Volatility Shapes Dirty Tanker Freight",
-    "what": "",
-    "why": "",
-    "url": "https://www.hellenicshippingnews.com/from-hormuz-to-houston-embedded-volatility-shapes-dirty-tanker-freight/",
-    "sources": [
-     "Hellenic Shipping News"
-    ],
-    "n_sources": 1,
-    "desk": "blacksea",
-    "time": "2026-12-30T22:00:55Z",
-    "countries": []
-   },
-   {
-    "headline": "LNG Tankers Avoid Florida Straits After US Strikes Cuba",
-    "what": "",
-    "why": "",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-30/lng-tankers-avoid-florida-straits-after-us-strikes-cuba-video",
-    "sources": [
-     "Bloomberg",
-     "gCaptain"
-    ],
-    "n_sources": 2,
-    "desk": "blacksea",
-    "time": "2026-12-30T13:12:30Z",
-    "countries": [
-     "USA",
-     "CUB"
-    ]
    }
   ],
   "politics": [
    {
-    "headline": "New Ukraine peace talks possible in January, Kremlin says",
+    "headline": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
     "what": "",
     "why": "",
-    "url": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says?traffic_source=rss",
+    "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
     "sources": [
+     "BBC",
      "Al Jazeera",
-     "thehindu.com",
-     "english.aawsat.com",
-     "asia.nikkei.com"
+     "The National"
     ],
-    "n_sources": 4,
+    "n_sources": 3,
     "desk": "politics",
-    "time": "2026-12-30T21:45:00Z",
+    "time": "2026-12-31T10:52:37Z",
     "countries": [
-     "UKR",
-     "RUS",
-     "USA"
+     "SDN"
     ]
    },
    {
-    "headline": "Will the US strike on Cuba bolster China’s claim on Taiwan?",
+    "headline": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
     "what": "",
     "why": "",
-    "url": "https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan?traffic_source=rss",
+    "url": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends",
     "sources": [
+     "The Guardian"
+    ],
+    "n_sources": 1,
+    "desk": "politics",
+    "time": "2026-12-31T13:13:28Z",
+    "countries": [
+     "UKR",
+     "USA",
+     "RUS"
+    ]
+   },
+   {
+    "headline": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+    "what": "",
+    "why": "",
+    "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+    "sources": [
+     "BBC",
      "Al Jazeera",
-     "Nikkei Asia"
+     "DW",
+     "France 24",
+     "Sky News"
+    ],
+    "n_sources": 7,
+    "desk": "politics",
+    "time": "2026-12-30T19:14:00Z",
+    "countries": [
+     "RUS",
+     "UKR"
+    ]
+   },
+   {
+    "headline": "Oil rises as Trump considers new strikes on Iran",
+    "what": "",
+    "why": "",
+    "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
+    "sources": [
+     "Financial Times",
+     "The National"
     ],
     "n_sources": 2,
     "desk": "politics",
-    "time": "2026-12-31T03:46:46Z",
+    "time": "2026-12-31T12:02:30Z",
     "countries": [
      "USA",
-     "CUB",
-     "CHN",
-     "TWN"
+     "IRN"
     ]
    },
    {
@@ -312,63 +341,33 @@
     "why": "",
     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/russia-ukraine-brief-ceasefire-takes-effect-after-prisoner-swap?traffic_source=rss",
     "sources": [
-     "Al Jazeera"
-    ],
-    "n_sources": 1,
-    "desk": "politics",
-    "time": "2026-12-31T02:25:41Z",
-    "countries": [
-     "RUS",
-     "UKR"
-    ]
-   },
-   {
-    "headline": "Russian attacks on Ukraine kill at least one person, trap miners underground",
-    "what": "",
-    "why": "",
-    "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss",
-    "sources": [
      "Al Jazeera",
-     "Ukrinform"
+     "NPR"
     ],
     "n_sources": 2,
     "desk": "politics",
-    "time": "2026-12-30T20:48:00Z",
+    "time": "2026-12-31T09:56:52Z",
     "countries": [
      "RUS",
      "UKR"
     ]
    },
    {
-    "headline": "Ukrainian Defense Forces strike railway bridge, depots, MESH network repeaters in TOT",
+    "headline": "China’s LNG Imports Set For Eight-Year Low as War Curbs Demand",
     "what": "",
     "why": "",
-    "url": "https://en.interfax.com.ua/news/general/1260193.html",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-31/china-s-lng-imports-set-for-eight-year-low-as-war-curbs-demand",
     "sources": [
-     "Ukrinform",
-     "Interfax-Ukraine"
+     "Bloomberg",
+     "gCaptain"
     ],
     "n_sources": 2,
     "desk": "politics",
-    "time": "2026-12-30T19:55:58Z",
+    "time": "2026-12-31T12:48:12Z",
     "countries": [
-     "UKR"
-    ]
-   },
-   {
-    "headline": "Zelenskyy: Darkness in Ukraine’s northern, eastern, and central regions following Russian strikes is best evidence of Putin’s ‘desire’ to end the war",
-    "what": "",
-    "why": "",
-    "url": "https://en.interfax.com.ua/news/general/1260196.html",
-    "sources": [
-     "Interfax-Ukraine"
-    ],
-    "n_sources": 1,
-    "desk": "politics",
-    "time": "2026-12-30T20:04:08Z",
-    "countries": [
-     "UKR",
-     "RUS"
+     "CHN",
+     "USA",
+     "IRN"
     ]
    }
   ],
@@ -416,19 +415,6 @@
     "countries": []
    },
    {
-    "headline": "Record sightings, fatal attacks, brutal culls: why 2026 was the year of the bear",
-    "what": "",
-    "why": "",
-    "url": "https://www.theguardian.com/environment/2026/dec/30/attacks-culls-sightings-2026-year-of-the-bear-aoe",
-    "sources": [
-     "The Guardian"
-    ],
-    "n_sources": 1,
-    "desk": "food",
-    "time": "2026-12-30T13:00:21Z",
-    "countries": []
-   },
-   {
     "headline": "University of Sharjah , IFFCO join forces to boost research on food security",
     "what": "",
     "why": "",
@@ -440,21 +426,6 @@
     "desk": "food",
     "time": "2026-12-30T15:15:00Z",
     "countries": []
-   },
-   {
-    "headline": "El Nino drought hits kharif and rabi crops, but India unlikely to face foodgrain shortage: Shivraj Chouhan",
-    "what": "",
-    "why": "",
-    "url": "https://economictimes.indiatimes.com/news/economy/agriculture/el-nino-drought-hits-kharif-and-rabi-crops-but-india-unlikely-to-face-foodgrain-shortage-shivraj-chouhan/articleshow/137171711.cms",
-    "sources": [
-     "The Economic Times"
-    ],
-    "n_sources": 1,
-    "desk": "food",
-    "time": "2026-12-30T13:01:31Z",
-    "countries": [
-     "IND"
-    ]
    }
   ]
  },
@@ -476,12 +447,13 @@
    "headline": "Russian attacks on Ukraine kill at least one person, trap miners underground",
    "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss",
    "desk": "politics",
-   "days": 5,
+   "days": 6,
    "sources": [
     "Al Jazeera",
     "France 24",
     "Ukrinform",
-    "Interfax-Ukraine"
+    "Interfax-Ukraine",
+    "Bloomberg"
    ]
   },
   {
@@ -519,15 +491,6 @@
    ]
   },
   {
-   "headline": "Russian forces attack civilian infrastructure in Odesa region",
-   "url": "https://www.ukrinform.net/rubric-ato/4199048-russian-forces-attack-civilian-infrastructure-in-odesa-region.html",
-   "desk": "blacksea",
-   "days": 4,
-   "sources": [
-    "Ukrinform"
-   ]
-  },
-  {
    "headline": "Euronext wheat rises as euro hits 21-month low vs dollar",
    "url": "https://www.investing.com/news/commodities-news/euronext-wheat-rises-as-euro-hits-21month-low-vs-dollar-93CH-5106395",
    "desk": "markets",
@@ -538,6 +501,15 @@
     "riotimesonline.com",
     "hellenicshippingnews.com",
     "pakistantoday.com.pk"
+   ]
+  },
+  {
+   "headline": "Russian forces attack civilian infrastructure in Odesa region",
+   "url": "https://www.ukrinform.net/rubric-ato/4199048-russian-forces-attack-civilian-infrastructure-in-odesa-region.html",
+   "desk": "blacksea",
+   "days": 3,
+   "sources": [
+    "Ukrinform"
    ]
   },
   {
@@ -573,6 +545,75 @@
  ],
  "stories": [
   {
+   "headline": "Trump Said to Weigh Fresh Round of Major Iran Strikes",
+   "what": "",
+   "why": "",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-31/trump-said-to-weigh-fresh-round-of-major-iran-strikes-video",
+   "sources": [
+    "Bloomberg",
+    "BBC",
+    "The Guardian"
+   ],
+   "n_sources": 3,
+   "desk": "politics",
+   "time": "2026-12-31T12:33:17Z",
+   "countries": [
+    "USA",
+    "IRN"
+   ]
+  },
+  {
+   "headline": "Oil prices spike after reports Trump considering new strikes on Iran",
+   "what": "",
+   "why": "",
+   "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss",
+   "sources": [
+    "Al Jazeera",
+    "CNBC"
+   ],
+   "n_sources": 2,
+   "desk": "politics",
+   "time": "2026-12-31T13:02:21Z",
+   "countries": [
+    "USA",
+    "IRN"
+   ]
+  },
+  {
+   "headline": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+   "what": "",
+   "why": "",
+   "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    "BBC",
+    "Al Jazeera",
+    "The National"
+   ],
+   "n_sources": 3,
+   "desk": "politics",
+   "time": "2026-12-31T10:52:37Z",
+   "countries": [
+    "SDN"
+   ]
+  },
+  {
+   "headline": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
+   "what": "",
+   "why": "",
+   "url": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends",
+   "sources": [
+    "The Guardian"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-31T13:13:28Z",
+   "countries": [
+    "UKR",
+    "USA",
+    "RUS"
+   ]
+  },
+  {
    "headline": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
    "what": "",
    "why": "",
@@ -590,6 +631,123 @@
    "countries": [
     "RUS",
     "UKR"
+   ]
+  },
+  {
+   "headline": "Oil rises as Trump considers new strikes on Iran",
+   "what": "",
+   "why": "",
+   "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
+   "sources": [
+    "Financial Times",
+    "The National"
+   ],
+   "n_sources": 2,
+   "desk": "politics",
+   "time": "2026-12-31T12:02:30Z",
+   "countries": [
+    "USA",
+    "IRN"
+   ]
+  },
+  {
+   "headline": "Russia-Ukraine brief ceasefire takes effect after prisoner swap",
+   "what": "",
+   "why": "",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/russia-ukraine-brief-ceasefire-takes-effect-after-prisoner-swap?traffic_source=rss",
+   "sources": [
+    "Al Jazeera",
+    "NPR"
+   ],
+   "n_sources": 2,
+   "desk": "politics",
+   "time": "2026-12-31T09:56:52Z",
+   "countries": [
+    "RUS",
+    "UKR"
+   ]
+  },
+  {
+   "headline": "New Year ceasefire to cover all of Ukraine and Black Sea",
+   "what": "",
+   "why": "",
+   "url": "https://www.ukrinform.net/rubric-ato/4200525-new-year-ceasefire-to-cover-all-of-ukraine-and-black-sea.html",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "desk": "blacksea",
+   "time": "2026-12-31T05:22:00Z",
+   "countries": [
+    "UKR"
+   ]
+  },
+  {
+   "headline": "China’s LNG Imports Set For Eight-Year Low as War Curbs Demand",
+   "what": "",
+   "why": "",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-31/china-s-lng-imports-set-for-eight-year-low-as-war-curbs-demand",
+   "sources": [
+    "Bloomberg",
+    "gCaptain"
+   ],
+   "n_sources": 2,
+   "desk": "politics",
+   "time": "2026-12-31T12:48:12Z",
+   "countries": [
+    "CHN",
+    "USA",
+    "IRN"
+   ]
+  },
+  {
+   "headline": "Russian attacks on Ukraine kill at least one person, trap miners underground",
+   "what": "",
+   "why": "",
+   "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss",
+   "sources": [
+    "Al Jazeera",
+    "Ukrinform"
+   ],
+   "n_sources": 2,
+   "desk": "politics",
+   "time": "2026-12-31T06:33:00Z",
+   "countries": [
+    "RUS",
+    "UKR"
+   ]
+  },
+  {
+   "headline": "Iran Warns It Is Ready for Return to War as Trump Said to Mull Resuming Strikes",
+   "what": "",
+   "why": "",
+   "url": "https://gcaptain.com/iran-warns-it-is-ready-for-return-to-war-as-trump-said-to-mull-resuming-strikes/",
+   "sources": [
+    "gCaptain"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-31T12:50:41Z",
+   "countries": [
+    "IRN",
+    "USA"
+   ]
+  },
+  {
+   "headline": "Oil jumps more than 5% on final trading day of 2026 as Trump weighs new Iran strikes",
+   "what": "",
+   "why": "",
+   "url": "https://www.thenationalnews.com/business/energy/2026/12/31/oil-rises-2-after-houthi-threat-to-riyadh-tower-on-final-trading-day-of-2026/",
+   "sources": [
+    "The National",
+    "OilPrice.com"
+   ],
+   "n_sources": 2,
+   "desk": "politics",
+   "time": "2026-12-31T09:28:00Z",
+   "countries": [
+    "USA",
+    "IRN"
    ]
   },
   {
@@ -614,21 +772,277 @@
    ]
   },
   {
-   "headline": "Russia hits Ukraine’s power and water supply hours before two-day ceasefire",
+   "headline": "Ombudsman: Ukraine has brought home nearly 11,700 people from Russian captivity since full-scale invasion",
    "what": "",
    "why": "",
-   "url": "https://www.ft.com/content/dbae4c55-6e23-4605-9f81-a8155e555f5e",
+   "url": "https://en.interfax.com.ua/news/general/1260543.html",
    "sources": [
-    "Financial Times",
-    "France 24",
-    "lhrtimes.com"
+    "Interfax-Ukraine"
    ],
-   "n_sources": 3,
+   "n_sources": 1,
    "desk": "politics",
-   "time": "2026-12-30T20:00:00Z",
+   "time": "2026-12-31T12:36:33Z",
+   "countries": [
+    "UKR",
+    "RUS"
+   ]
+  },
+  {
+   "headline": "Blocked GPS, arrests and cancelled dives: how the Russia-Ukraine war is interfering with scientific work at sea",
+   "what": "",
+   "why": "",
+   "url": "https://www.theguardian.com/environment/2026/dec/31/russia-scientists-baltic-sea-chemical-munitions-gps-interference",
+   "sources": [
+    "The Guardian"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-31T10:00:48Z",
    "countries": [
     "RUS",
     "UKR"
+   ]
+  },
+  {
+   "headline": "China Extends Tariff Relief on Canada Under Deal With Carney",
+   "what": "",
+   "why": "",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-31/china-extends-tariff-relief-on-canada-under-deal-with-carney",
+   "sources": [
+    "Bloomberg"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-31T04:52:25Z",
+   "countries": [
+    "CHN",
+    "CAN"
+   ]
+  },
+  {
+   "headline": "Ten events that defined 2026: War in Iran, French student protests and the US midterms 'blunami'",
+   "what": "",
+   "why": "",
+   "url": "https://www.france24.com/en/americas/20261231-ten-events-that-defined-2026-war-in-iran-french-student-protests-and-the-us-midterms-blunami",
+   "sources": [
+    "France 24"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-31T09:39:46Z",
+   "countries": [
+    "IRN",
+    "FRA",
+    "USA",
+    "VEN"
+   ]
+  },
+  {
+   "headline": "Kyiv to provide up to UAH 30,000 in aid to civilians injured in Russian attacks",
+   "what": "",
+   "why": "",
+   "url": "https://www.ukrinform.net/rubric-society/4200625-kyiv-to-provide-up-to-uah-30000-in-aid-to-civilians-injured-in-russian-attacks.html",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-31T10:24:00Z",
+   "countries": [
+    "UKR",
+    "RUS"
+   ]
+  },
+  {
+   "headline": "Wheat Set for First Annual Gain Since 2022 on War Disruptions",
+   "what": "",
+   "why": "",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-31/wheat-set-for-first-annual-gain-since-2022-on-war-disruptions",
+   "sources": [
+    "Bloomberg",
+    "Investing.com"
+   ],
+   "n_sources": 2,
+   "desk": "markets",
+   "time": "2026-12-31T05:06:41Z",
+   "countries": []
+  },
+  {
+   "headline": "Europe gas jumps on fresh Iran strike reports, capping 130% annual surge",
+   "what": "",
+   "why": "",
+   "url": "https://www.investing.com/news/commodities-news/europe-gas-jumps-on-fresh-iran-strike-reports-capping-130-annual-surge-5108537",
+   "sources": [
+    "Investing.com"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-31T09:54:47Z",
+   "countries": [
+    "IRN"
+   ]
+  },
+  {
+   "headline": "Ukrainians welcome 48-hour New Year truce but fear what comes next",
+   "what": "",
+   "why": "",
+   "url": "https://www.france24.com/en/video/20261231-ukrainians-welcome-48-hour-new-year-truce-but-fear-what-comes-next",
+   "sources": [
+    "France 24"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-31T12:03:23Z",
+   "countries": [
+    "UKR",
+    "USA"
+   ]
+  },
+  {
+   "headline": "Russia-Ukraine New Year's truce appears to hold",
+   "what": "",
+   "why": "",
+   "url": "https://www.france24.com/en/video/20261231-russia-ukraine-new-year-s-truce-appears-to-hold",
+   "sources": [
+    "France 24"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-31T11:51:23Z",
+   "countries": [
+    "RUS",
+    "UKR",
+    "USA"
+   ]
+  },
+  {
+   "headline": "Balaklava TPP in Sevastopol resumes operations on trial basis after Ukrainian strikes",
+   "what": "",
+   "why": "",
+   "url": "https://www.ukrinform.net/rubric-society/4200607-balaklava-tpp-in-sevastopol-resumes-operations-on-trial-basis-after-ukrainian-strikes.html",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-31T09:36:00Z",
+   "countries": [
+    "UKR"
+   ]
+  },
+  {
+   "headline": "Ukraine frees 350 more troops in 4th POW swap",
+   "what": "",
+   "why": "",
+   "url": "https://en.interfax.com.ua/news/general/1260451.html",
+   "sources": [
+    "Interfax-Ukraine"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-31T10:40:55Z",
+   "countries": [
+    "UKR",
+    "RUS"
+   ]
+  },
+  {
+   "headline": "Treasuries Drop as Oil Jumps on Report US May Strike Iran",
+   "what": "",
+   "why": "",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-31/us-bonds-drop-as-oil-jumps-on-report-trump-may-strike-iran-again",
+   "sources": [
+    "Bloomberg"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-31T07:50:16Z",
+   "countries": [
+    "USA",
+    "IRN"
+   ]
+  },
+  {
+   "headline": "Iran 'loaded, locked' against any renewed US strikes: foreign minister",
+   "what": "",
+   "why": "",
+   "url": "https://www.dw.com/en/iran-loaded-locked-against-any-renewed-us-strikes-foreign-minister/a-80324554?maca=en-rss-en-all-1573-rdf",
+   "sources": [
+    "DW"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-31T10:23:00Z",
+   "countries": [
+    "IRN",
+    "USA"
+   ]
+  },
+  {
+   "headline": "Yemeni parties demand UN action after Houthi attack kills two in Taiz",
+   "what": "",
+   "why": "",
+   "url": "https://www.aljazeera.com/news/2026/12/31/yemeni-parties-demand-un-action-after-houthi-attack-kills-two-in-taiz?traffic_source=rss",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-31T12:59:41Z",
+   "countries": [
+    "YEM"
+   ]
+  },
+  {
+   "headline": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+   "what": "",
+   "why": "",
+   "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    "BBC",
+    "Sky News"
+   ],
+   "n_sources": 2,
+   "desk": "politics",
+   "time": "2026-12-31T02:02:00Z",
+   "countries": [
+    "UKR",
+    "RUS"
+   ]
+  },
+  {
+   "headline": "New Year ceasefire begins: General Staff warns Ukrainians not to ignore air raid alerts",
+   "what": "",
+   "why": "",
+   "url": "https://en.interfax.com.ua/news/general/1260288.html",
+   "sources": [
+    "Interfax-Ukraine"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-31T07:17:21Z",
+   "countries": [
+    "UKR"
+   ]
+  },
+  {
+   "headline": "Europe’s New Russia Sanctions Reveal a Deeper Security Fear",
+   "what": "",
+   "why": "",
+   "url": "https://oilprice.com/Geopolitics/Europe/Europes-New-Russia-Sanctions-Reveal-a-Deeper-Security-Fear.html",
+   "sources": [
+    "OilPrice.com"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-31T10:36:51Z",
+   "countries": [
+    "RUS",
+    "USA",
+    "GBR",
+    "CAN",
+    "AUS",
+    "NZL"
    ]
   },
   {
@@ -649,6 +1063,85 @@
     "UKR",
     "RUS",
     "USA"
+   ]
+  },
+  {
+   "headline": "Russia’s war casualty toll in Ukraine up by 1,933 over past day",
+   "what": "",
+   "why": "",
+   "url": "https://www.ukrinform.net/rubric-ato/4200530-russias-war-casualty-toll-in-ukraine-up-by-1933-over-past-day.html",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-31T06:10:00Z",
+   "countries": [
+    "RUS",
+    "UKR"
+   ]
+  },
+  {
+   "headline": "Israel Convenes Security Cabinet Amid Fresh Iran Strike Risk",
+   "what": "",
+   "why": "",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-31/israel-convenes-security-cabinet-amid-risk-of-fresh-iran-strikes",
+   "sources": [
+    "Bloomberg"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-31T09:21:00Z",
+   "countries": [
+    "ISR",
+    "IRN"
+   ]
+  },
+  {
+   "headline": "Shipping sees chokepoint straits as profitable and challenging",
+   "what": "",
+   "why": "",
+   "url": "https://www.thenationalnews.com/business/2026/12/31/shipping-sees-chokepoint-straits-as-profitable-and-challenging/",
+   "sources": [
+    "The National"
+   ],
+   "n_sources": 1,
+   "desk": "blacksea",
+   "time": "2026-12-31T11:56:37Z",
+   "countries": []
+  },
+  {
+   "headline": "Russia hits Ukraine’s power and water supply hours before two-day ceasefire",
+   "what": "",
+   "why": "",
+   "url": "https://www.ft.com/content/dbae4c55-6e23-4605-9f81-a8155e555f5e",
+   "sources": [
+    "Financial Times",
+    "France 24",
+    "lhrtimes.com"
+   ],
+   "n_sources": 3,
+   "desk": "politics",
+   "time": "2026-12-30T20:00:00Z",
+   "countries": [
+    "RUS",
+    "UKR"
+   ]
+  },
+  {
+   "headline": "Trump Signs Chinese Car Ban Bill in Fresh Risk to Trade Ties",
+   "what": "",
+   "why": "",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-31/trump-signs-chinese-car-ban-bill-in-fresh-threat-to-trade-ties",
+   "sources": [
+    "Bloomberg"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-31T04:01:50Z",
+   "countries": [
+    "USA",
+    "CHN"
    ]
   },
   {
@@ -687,19 +1180,52 @@
    ]
   },
   {
-   "headline": "Russia-Ukraine brief ceasefire takes effect after prisoner swap",
+   "headline": "Trump Cuts Rwanda, South Africa From Duty-Free Trade Pact",
    "what": "",
    "why": "",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/russia-ukraine-brief-ceasefire-takes-effect-after-prisoner-swap?traffic_source=rss",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-31/trump-cuts-rwanda-south-africa-from-duty-free-trade-pact",
    "sources": [
-    "Al Jazeera"
+    "Bloomberg"
    ],
    "n_sources": 1,
    "desk": "politics",
-   "time": "2026-12-31T02:25:41Z",
+   "time": "2026-12-31T04:32:03Z",
    "countries": [
-    "RUS",
-    "UKR"
+    "USA",
+    "RWA",
+    "ZAF"
+   ]
+  },
+  {
+   "headline": "Mykolaiv CHPP restores heat supply after power outage caused by Russian attacks",
+   "what": "",
+   "why": "",
+   "url": "https://www.ukrinform.net/rubric-economy/4200562-mykolaiv-chpp-restores-heat-supply-after-power-outage-caused-by-russian-attacks.html",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "desk": "blacksea",
+   "time": "2026-12-31T08:10:00Z",
+   "countries": [
+    "UKR",
+    "RUS"
+   ]
+  },
+  {
+   "headline": "Staycations a 'pillar of support' for UAE hotels hoping for New Year's boost after Iran war challenges",
+   "what": "",
+   "why": "",
+   "url": "https://www.thenationalnews.com/news/uae/2026/12/31/staycations-a-pillar-of-support-for-uae-hotels-after-iran-war-challenges/",
+   "sources": [
+    "The National"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-31T09:52:42Z",
+   "countries": [
+    "ARE",
+    "IRN"
    ]
   },
   {
@@ -730,6 +1256,54 @@
    "countries": []
   },
   {
+   "headline": "Russian drone attacks damage school and house in Mykolaiv region",
+   "what": "",
+   "why": "",
+   "url": "https://www.ukrinform.net/rubric-ato/4200547-russian-drone-attacks-damage-school-and-house-in-mykolaiv-region.html",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "desk": "blacksea",
+   "time": "2026-12-31T07:20:00Z",
+   "countries": [
+    "UKR",
+    "RUS"
+   ]
+  },
+  {
+   "headline": "Oil’s War Premium Returns With a Vengeance",
+   "what": "",
+   "why": "",
+   "url": "https://oilprice.com/Energy/Oil-Prices/Oils-War-Premium-Returns-With-a-Vengeance.html",
+   "sources": [
+    "OilPrice.com"
+   ],
+   "n_sources": 1,
+   "desk": "blacksea",
+   "time": "2026-12-31T11:12:00Z",
+   "countries": [
+    "USA",
+    "CUB",
+    "YEM"
+   ]
+  },
+  {
+   "headline": "On the streets of Sudan, hopes of unity fade as war barrels into 2027",
+   "what": "",
+   "why": "",
+   "url": "https://www.aljazeera.com/news/2026/12/31/on-the-streets-of-sudan-hopes-of-unity-fade-as-war-barrels-into-2027?traffic_source=rss",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-31T07:14:10Z",
+   "countries": [
+    "SDN"
+   ]
+  },
+  {
    "headline": "Tanker hit at Saudi Arabian port",
    "what": "",
    "why": "",
@@ -747,21 +1321,48 @@
    ]
   },
   {
-   "headline": "Russian attacks on Ukraine kill at least one person, trap miners underground",
+   "headline": "Russian drone hits car in Kharkiv, killing driver",
    "what": "",
    "why": "",
-   "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss",
+   "url": "https://www.ukrinform.net/rubric-ato/4200676-russian-drone-hits-car-in-kharkiv-killing-driver.html",
    "sources": [
-    "Al Jazeera",
     "Ukrinform"
    ],
-   "n_sources": 2,
+   "n_sources": 1,
    "desk": "politics",
-   "time": "2026-12-30T20:48:00Z",
+   "time": "2026-12-31T12:41:00Z",
    "countries": [
-    "RUS",
-    "UKR"
+    "RUS"
    ]
+  },
+  {
+   "headline": "Malawi to Spend $90 Million on Corn Imports From Zambia",
+   "what": "",
+   "why": "",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-31/malawi-to-spend-90-million-on-corn-imports-from-zambia",
+   "sources": [
+    "Bloomberg"
+   ],
+   "n_sources": 1,
+   "desk": "markets",
+   "time": "2026-12-31T08:45:51Z",
+   "countries": [
+    "MWI",
+    "ZMB"
+   ]
+  },
+  {
+   "headline": "Oil prices seen easing in 2027 as supply set to grow: Reuters poll",
+   "what": "",
+   "why": "",
+   "url": "https://www.investing.com/news/commodities-news/oil-prices-seen-easing-in-2027-as-supply-set-to-grow--reuters-poll-5108631",
+   "sources": [
+    "Investing.com"
+   ],
+   "n_sources": 1,
+   "desk": "markets",
+   "time": "2026-12-31T11:36:20Z",
+   "countries": []
   },
   {
    "headline": "Indian Crew Refuses to Rejoin Sanctioned Tanker in Yemen After Saudi Attack",
@@ -826,6 +1427,22 @@
    ]
   },
   {
+   "headline": "Israel strikes Hezbollah weapons shipment, flydubai co-pilot faces trial and UAE to welcome 2027",
+   "what": "",
+   "why": "",
+   "url": "https://www.thenationalnews.com/podcasts/trending-middle-east/2026/12/31/israel-strikes-hezbollah-weapons-shipment-flydubai-co-pilot-faces-trial-and-uae-welcomes-2027/",
+   "sources": [
+    "The National"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-31T05:32:52Z",
+   "countries": [
+    "ISR",
+    "ARE"
+   ]
+  },
+  {
    "headline": "How much fertiliser stress will rising biofuel demand cause ?",
    "what": "",
    "why": "",
@@ -841,22 +1458,6 @@
    "desk": "markets",
    "time": "2026-12-30T22:45:00Z",
    "countries": []
-  },
-  {
-   "headline": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
-   "what": "",
-   "why": "",
-   "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-   "sources": [
-    "BBC"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-30T21:03:27Z",
-   "countries": [
-    "UKR",
-    "RUS"
-   ]
   },
   {
    "headline": "Russia’s attacks on energy infrastructure prove Putin has no intention of ending war, Zelensky says",
@@ -892,23 +1493,6 @@
    ]
   },
   {
-   "headline": "China’s LNG Imports Set For Eight-Year Low as War Curbs Demand",
-   "what": "",
-   "why": "",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-31/china-s-lng-imports-set-for-eight-year-low-as-war-curbs-demand",
-   "sources": [
-    "Bloomberg"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-31T02:12:25Z",
-   "countries": [
-    "CHN",
-    "USA",
-    "IRN"
-   ]
-  },
-  {
    "headline": "AI Weapons Warning : Ukraine Drone Chief Robert Brovdi Says Some Developers Admit Losing Control",
    "what": "",
    "why": "",
@@ -924,22 +1508,6 @@
    ]
   },
   {
-   "headline": "Trump reportedly mulling new attacks on Iran",
-   "what": "",
-   "why": "",
-   "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
-   "sources": [
-    "The Guardian"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-31T02:29:02Z",
-   "countries": [
-    "USA",
-    "IRN"
-   ]
-  },
-  {
    "headline": "From ₹1 . 8 trillion AI investment to higher food prices : Here what experts see coming in 2027",
    "what": "",
    "why": "",
@@ -951,6 +1519,21 @@
    "desk": "food",
    "time": "2026-12-31T01:30:00Z",
    "countries": []
+  },
+  {
+   "headline": "Russian drone attack on Kherson injures three adults and infant",
+   "what": "",
+   "why": "",
+   "url": "https://www.ukrinform.net/rubric-ato/4200482-russian-drone-attack-on-kherson-injures-three-adults-and-infant.html",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-30T20:48:00Z",
+   "countries": [
+    "RUS"
+   ]
   },
   {
    "headline": "Trump tracker: the latest data on US tariffs, trade and economy",
@@ -983,21 +1566,20 @@
    ]
   },
   {
-   "headline": "Widespread power cuts as Russia strikes ahead of truce",
+   "headline": "Chinese engines are powering new wave of Russian drones, experts say",
    "what": "",
    "why": "",
-   "url": "https://www.france24.com/en/widespread-power-cuts-as-russia-strikes-ahead-of-truce",
+   "url": "https://www.theguardian.com/world/2026/dec/31/russia-drones-engines-made-china-ukraine",
    "sources": [
-    "France 24",
-    "Ukrinform"
+    "The Guardian"
    ],
-   "n_sources": 2,
-   "desk": "blacksea",
-   "time": "2026-12-30T14:27:00Z",
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-31T05:00:43Z",
    "countries": [
+    "CHN",
     "RUS",
-    "UKR",
-    "FRA"
+    "UKR"
    ]
   },
   {
@@ -1013,21 +1595,6 @@
    "time": "2026-12-31T02:31:00Z",
    "countries": [
     "RUS"
-   ]
-  },
-  {
-   "headline": "Al Jazeera cameraman Eltayib Hassan killed in drone attack in Sudan",
-   "what": "",
-   "why": "",
-   "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-31T00:40:46Z",
-   "countries": [
-    "SDN"
    ]
   },
   {
@@ -1072,44 +1639,6 @@
    "desk": "blacksea",
    "time": "2026-12-30T22:00:55Z",
    "countries": []
-  },
-  {
-   "headline": "Putin pledges support for Cuba and condemns Trump strikes as  breach of law  in blow to US",
-   "what": "",
-   "why": "",
-   "url": "https://www.lbc.co.uk/article/russia-pledges-support-for-cuba-and-condemns-strikes-5Hjdq2t_2/",
-   "sources": [
-    "cyprus-mail.com",
-    "theadvocate.com.au",
-    "illawarramercury.com.au",
-    "examiner.com.au",
-    "dailyadvertiser.com.au"
-   ],
-   "n_sources": 10,
-   "desk": "politics",
-   "time": "2026-12-30T06:45:00Z",
-   "countries": [
-    "RUS",
-    "CUB",
-    "USA"
-   ]
-  },
-  {
-   "headline": "LNG Tankers Avoid Florida Straits After US Strikes Cuba",
-   "what": "",
-   "why": "",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-30/lng-tankers-avoid-florida-straits-after-us-strikes-cuba-video",
-   "sources": [
-    "Bloomberg",
-    "gCaptain"
-   ],
-   "n_sources": 2,
-   "desk": "blacksea",
-   "time": "2026-12-30T13:12:30Z",
-   "countries": [
-    "USA",
-    "CUB"
-   ]
   },
   {
    "headline": "New Piracy Warning Off Somalia After Fishing Vessel is Seized",
@@ -1191,24 +1720,6 @@
    ]
   },
   {
-   "headline": "Jet drone again strays into Moldova during Russian attacks on Ukraine",
-   "what": "",
-   "why": "",
-   "url": "https://www.ukrinform.net/rubric-ato/4200352-jet-drone-again-strays-into-moldova-during-russian-attacks-on-ukraine.html",
-   "sources": [
-    "Interfax-Ukraine",
-    "Ukrinform"
-   ],
-   "n_sources": 2,
-   "desk": "politics",
-   "time": "2026-12-30T13:58:00Z",
-   "countries": [
-    "MDA",
-    "RUS",
-    "UKR"
-   ]
-  },
-  {
    "headline": "WFP cuts food aid to 900 000 people in Sudan as funding crisis deepens",
    "what": "",
    "why": "",
@@ -1224,20 +1735,21 @@
    ]
   },
   {
-   "headline": "Ukraine News: Russia Launches Massive Air Strike Ahead of New Year Truce",
+   "headline": "Jet drone again strays into Moldova during Russian attacks on Ukraine",
    "what": "",
    "why": "",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-30/russia-launches-massive-air-strike-on-ukraine-ahead-of-new-year-truce",
+   "url": "https://www.ukrinform.net/rubric-ato/4200352-jet-drone-again-strays-into-moldova-during-russian-attacks-on-ukraine.html",
    "sources": [
-    "Bloomberg",
-    "Interfax-Ukraine"
+    "Interfax-Ukraine",
+    "Ukrinform"
    ],
    "n_sources": 2,
    "desk": "politics",
-   "time": "2026-12-30T10:56:38Z",
+   "time": "2026-12-30T13:58:00Z",
    "countries": [
-    "UKR",
-    "RUS"
+    "MDA",
+    "RUS",
+    "UKR"
    ]
   },
   {
@@ -1268,6 +1780,19 @@
    "n_sources": 1,
    "desk": "markets",
    "time": "2026-12-31T03:26:14Z",
+   "countries": []
+  },
+  {
+   "headline": "Sugar output rises 19%; Maharashtra accounts for bulk of increase",
+   "what": "",
+   "why": "",
+   "url": "https://economictimes.indiatimes.com/news/economy/agriculture/sugar-output-rises-19-maharashtra-accounts-for-bulk-of-increase/articleshow/137191245.cms",
+   "sources": [
+    "The Economic Times"
+   ],
+   "n_sources": 1,
+   "desk": "markets",
+   "time": "2026-12-31T06:53:36Z",
    "countries": []
   },
   {
@@ -1318,22 +1843,6 @@
    ]
   },
   {
-   "headline": "Zelensky says Russian attack aimed to disrupt electricity transmission between regions",
-   "what": "",
-   "why": "",
-   "url": "https://www.ukrinform.net/rubric-ato/4200358-zelensky-says-russian-attack-aimed-to-disrupt-electricity-transmission-between-regions.html",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-30T14:57:00Z",
-   "countries": [
-    "UKR",
-    "RUS"
-   ]
-  },
-  {
    "headline": "Taiwan Recovers Chinese Surveillance Drone on an Island in Taiwan Strait",
    "what": "",
    "why": "",
@@ -1350,16 +1859,16 @@
    ]
   },
   {
-   "headline": "Ukraine hit by huge missile and drone attack on eve of new year ceasefire",
+   "headline": "Zelensky says Russian attack aimed to disrupt electricity transmission between regions",
    "what": "",
    "why": "",
-   "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
+   "url": "https://www.ukrinform.net/rubric-ato/4200358-zelensky-says-russian-attack-aimed-to-disrupt-electricity-transmission-between-regions.html",
    "sources": [
-    "The Guardian"
+    "Ukrinform"
    ],
    "n_sources": 1,
    "desk": "politics",
-   "time": "2026-12-30T12:12:35Z",
+   "time": "2026-12-30T14:57:00Z",
    "countries": [
     "UKR",
     "RUS"
@@ -1507,20 +2016,18 @@
    ]
   },
   {
-   "headline": "Zelenskyy to Macron: strikes on transmission lines forced reduction of, among other things, nuclear plant generation",
+   "headline": "Power restored across Odesa region after widespread outage",
    "what": "",
    "why": "",
-   "url": "https://en.interfax.com.ua/news/general/1259838.html",
+   "url": "https://www.ukrinform.net/rubric-defense/4200355-power-restored-across-odesa-region-after-widespread-outage.html",
    "sources": [
-    "Interfax-Ukraine"
+    "Ukrinform"
    ],
    "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-30T11:42:50Z",
+   "desk": "blacksea",
+   "time": "2026-12-30T14:27:00Z",
    "countries": [
-    "UKR",
-    "FRA",
-    "RUS"
+    "UKR"
    ]
   },
   {
@@ -1536,22 +2043,6 @@
    "time": "2026-12-30T14:26:40Z",
    "countries": [
     "USA"
-   ]
-  },
-  {
-   "headline": "Seven injured as overnight Russian attack on Kyiv damages homes, stores, school, and day care center",
-   "what": "",
-   "why": "",
-   "url": "https://www.ukrinform.net/rubric-ato/4200312-seven-injured-as-overnight-russian-attack-on-kyiv-damages-homes-stores-school-and-day-care-center.html",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-30T12:15:00Z",
-   "countries": [
-    "RUS",
-    "UKR"
    ]
   },
   {
@@ -1582,32 +2073,6 @@
     "RUS",
     "UKR"
    ]
-  },
-  {
-   "headline": "Record sightings, fatal attacks, brutal culls: why 2026 was the year of the bear",
-   "what": "",
-   "why": "",
-   "url": "https://www.theguardian.com/environment/2026/dec/30/attacks-culls-sightings-2026-year-of-the-bear-aoe",
-   "sources": [
-    "The Guardian"
-   ],
-   "n_sources": 1,
-   "desk": "food",
-   "time": "2026-12-30T13:00:21Z",
-   "countries": []
-  },
-  {
-   "headline": "Brent, WTI set for biggest annual gains since 2021 despite December losses",
-   "what": "",
-   "why": "",
-   "url": "https://www.investing.com/news/commodities-news/oil-mixed-as-us-stockpile-surge-offsets-fresh-hormuz-shipping-attacks-5108403",
-   "sources": [
-    "Investing.com"
-   ],
-   "n_sources": 1,
-   "desk": "markets",
-   "time": "2026-12-31T01:04:49Z",
-   "countries": []
   },
   {
    "headline": "Trump Called Putin  My Friend  Just Weeks Before the Russian Leader Condemned US Military Strikes on Cuba",
@@ -1654,22 +2119,6 @@
    "desk": "markets",
    "time": "2026-12-30T21:45:00Z",
    "countries": []
-  },
-  {
-   "headline": "Ukraine’s nuclear power plants scale back generation following massive Russian attack",
-   "what": "",
-   "why": "",
-   "url": "https://www.ukrinform.net/rubric-economy/4200282-ukraines-nuclear-power-plants-scale-back-generation-following-massive-russian-attack.html",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-30T11:03:00Z",
-   "countries": [
-    "UKR",
-    "RUS"
-   ]
   },
   {
    "headline": "Featured Audio : Less Nitrogen , Same Yield – Exploring On - Farm Results",
@@ -1732,22 +2181,6 @@
    ]
   },
   {
-   "headline": "Iraq Tests Hormuz Bypass With Second Oil Cargo Through Syria",
-   "what": "",
-   "why": "",
-   "url": "https://gcaptain.com/iraq-tests-hormuz-bypass-with-second-oil-cargo-through-syria/",
-   "sources": [
-    "gCaptain"
-   ],
-   "n_sources": 1,
-   "desk": "blacksea",
-   "time": "2026-12-30T09:59:04Z",
-   "countries": [
-    "IRQ",
-    "SYR"
-   ]
-  },
-  {
    "headline": "Protein Craze Pumps Up Demand for a Once-Humble Dairy Product",
    "what": "",
    "why": "",
@@ -1759,68 +2192,6 @@
    "desk": "markets",
    "time": "2026-12-30T20:00:00Z",
    "countries": []
-  },
-  {
-   "headline": "Ukrainian anti-drone active protection system passes first combat test",
-   "what": "",
-   "why": "",
-   "url": "https://www.ukrinform.net/rubric-ato/4200338-ukrainian-antidrone-active-protection-system-passes-first-combat-test.html",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-30T12:57:00Z",
-   "countries": [
-    "UKR"
-   ]
-  },
-  {
-   "headline": "Private houses, infrastructure damaged in Russian attack on Odesa region, two people injured",
-   "what": "",
-   "why": "",
-   "url": "https://en.interfax.com.ua/news/general/1259692.html",
-   "sources": [
-    "Interfax-Ukraine"
-   ],
-   "n_sources": 1,
-   "desk": "blacksea",
-   "time": "2026-12-30T08:20:35Z",
-   "countries": [
-    "UKR",
-    "RUS"
-   ]
-  },
-  {
-   "headline": "Russia fires 7 more missiles at Ukraine after noon, all downed",
-   "what": "",
-   "why": "",
-   "url": "https://en.interfax.com.ua/news/general/1259886.html",
-   "sources": [
-    "Interfax-Ukraine"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-30T12:28:51Z",
-   "countries": [
-    "RUS",
-    "UKR"
-   ]
-  },
-  {
-   "headline": "Air defenses destroy four more cruise missiles and three Filin missiles over Ukraine",
-   "what": "",
-   "why": "",
-   "url": "https://www.ukrinform.net/rubric-ato/4200322-air-defenses-destroy-four-more-cruise-missiles-and-three-filin-missiles-over-ukraine.html",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-30T12:31:00Z",
-   "countries": [
-    "UKR"
-   ]
   },
   {
    "headline": "Encouraging , not guaranteed : Here what the new farm bill means for Illinois corn farmers",
@@ -1836,19 +2207,19 @@
    "countries": []
   },
   {
-   "headline": "Zelensky: Russia launched about 55 missiles and 350 drones at Ukraine’s energy infrastructure overnight",
+   "headline": "How Exxon and Chevron Could Rewrite Iraq’s Oil Future",
    "what": "",
    "why": "",
-   "url": "https://www.ukrinform.net/rubric-ato/4200266-zelensky-russia-launched-about-55-missiles-and-350-drones-at-ukraines-energy-infrastructure-overnight.html",
+   "url": "https://oilprice.com/Energy/Crude-Oil/How-Exxon-and-Chevron-Could-Rewrite-Iraqs-Oil-Future.html",
    "sources": [
-    "Ukrinform"
+    "OilPrice.com"
    ],
    "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-30T10:34:00Z",
+   "desk": "markets",
+   "time": "2026-12-31T00:00:00Z",
    "countries": [
-    "UKR",
-    "RUS"
+    "IRQ",
+    "USA"
    ]
   },
   {
@@ -1868,38 +2239,6 @@
    ]
   },
   {
-   "headline": "How Exxon and Chevron Could Rewrite Iraq’s Oil Future",
-   "what": "",
-   "why": "",
-   "url": "https://oilprice.com/Energy/Crude-Oil/How-Exxon-and-Chevron-Could-Rewrite-Iraqs-Oil-Future.html",
-   "sources": [
-    "OilPrice.com"
-   ],
-   "n_sources": 1,
-   "desk": "markets",
-   "time": "2026-12-31T00:00:00Z",
-   "countries": [
-    "IRQ",
-    "USA"
-   ]
-  },
-  {
-   "headline": "Ukrainian integrated unmanned complex featuring F-Drones and the Sargan-3000 wins defense technology competition in the US",
-   "what": "",
-   "why": "",
-   "url": "https://en.interfax.com.ua/news/press-release/1259951.html",
-   "sources": [
-    "Interfax-Ukraine"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-30T12:00:00Z",
-   "countries": [
-    "UKR",
-    "USA"
-   ]
-  },
-  {
    "headline": "‘Houthis of the Caribbean’: Could Cuba threaten shipping as the US claims?",
    "what": "",
    "why": "",
@@ -1913,38 +2252,6 @@
    "countries": [
     "CUB",
     "USA"
-   ]
-  },
-  {
-   "headline": "Russia launches around 55 missiles and 350 drones at Ukraine, Zelenskiy says",
-   "what": "",
-   "why": "",
-   "url": "https://www.investing.com/news/commodities-news/russia-launches-around-55-missiles-and-350-drones-at-ukraine-zelenskiy-says-5107156",
-   "sources": [
-    "Investing.com"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-30T11:36:19Z",
-   "countries": [
-    "RUS",
-    "UKR"
-   ]
-  },
-  {
-   "headline": "Injury toll in Russian attack on Kyiv rises to six",
-   "what": "",
-   "why": "",
-   "url": "https://www.ukrinform.net/rubric-ato/4200209-injury-toll-in-russian-attack-on-kyiv-rises-to-six.html",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-30T08:25:00Z",
-   "countries": [
-    "RUS",
-    "UKR"
    ]
   },
   {
@@ -1962,21 +2269,6 @@
    "countries": []
   },
   {
-   "headline": "El Nino drought hits kharif and rabi crops, but India unlikely to face foodgrain shortage: Shivraj Chouhan",
-   "what": "",
-   "why": "",
-   "url": "https://economictimes.indiatimes.com/news/economy/agriculture/el-nino-drought-hits-kharif-and-rabi-crops-but-india-unlikely-to-face-foodgrain-shortage-shivraj-chouhan/articleshow/137171711.cms",
-   "sources": [
-    "The Economic Times"
-   ],
-   "n_sources": 1,
-   "desk": "food",
-   "time": "2026-12-30T13:01:31Z",
-   "countries": [
-    "IND"
-   ]
-  },
-  {
    "headline": "Opening grain prices Wednesday , December 30",
    "what": "",
    "why": "",
@@ -1988,22 +2280,6 @@
    "desk": "markets",
    "time": "2026-12-30T20:00:00Z",
    "countries": []
-  },
-  {
-   "headline": "Russian attack again damages Comfort Town complex in Kyiv",
-   "what": "",
-   "why": "",
-   "url": "https://en.interfax.com.ua/news/general/1259661.html",
-   "sources": [
-    "Interfax-Ukraine"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-30T07:44:34Z",
-   "countries": [
-    "RUS",
-    "UKR"
-   ]
   },
   {
    "headline": "RSF steps up offensive with drone attacks in eastern and southern Sudan",
@@ -2021,19 +2297,6 @@
    ]
   },
   {
-   "headline": "Corn , cotton offer a bright spot in a tough year for Arkansas farmers",
-   "what": "",
-   "why": "",
-   "url": "https://www.magnoliareporter.com/news_and_business/regional_news/article_41d76200-25af-4b2e-8072-ca575a6b378f.html",
-   "sources": [
-    "magnoliareporter.com"
-   ],
-   "n_sources": 1,
-   "desk": "markets",
-   "time": "2026-12-30T10:15:00Z",
-   "countries": []
-  },
-  {
    "headline": "Russian LNG exports rise 12.5% in 2026 days before EU ban",
    "what": "",
    "why": "",
@@ -2049,70 +2312,6 @@
    ]
   },
   {
-   "headline": "Germany blames Russia for foiled arson attack on key defence supplier",
-   "what": "",
-   "why": "",
-   "url": "https://www.ft.com/content/057767b7-7e3d-4bc8-ad5b-579c58d4658d?syn-25a6b1a6=1",
-   "sources": [
-    "Financial Times"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-30T11:51:18Z",
-   "countries": [
-    "DEU",
-    "RUS"
-   ]
-  },
-  {
-   "headline": "Russia loses another 2,144 troops in war against Ukraine",
-   "what": "",
-   "why": "",
-   "url": "https://www.ukrinform.net/rubric-ato/4200167-russia-loses-another-2144-troops-in-war-against-ukraine.html",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-30T06:58:00Z",
-   "countries": [
-    "RUS",
-    "UKR"
-   ]
-  },
-  {
-   "headline": "Russian LNG Tankers Pile Up Off Norway as Sanctions Threaten Moscow’s Arctic Gas Exports",
-   "what": "",
-   "why": "",
-   "url": "https://gcaptain.com/russian-lng-tankers-pile-up-off-norway-as-sanctions-threaten-moscows-arctic-gas-exports/",
-   "sources": [
-    "gCaptain"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-30T10:06:55Z",
-   "countries": [
-    "RUS",
-    "NOR",
-    "GBR"
-   ]
-  },
-  {
-   "headline": "Tunisia Purchases Soft Wheat , Feed Barley , Durum",
-   "what": "",
-   "why": "",
-   "url": "http://www.maritimeprofessional.com/news/tunisia-purchases-soft-wheat-feed-425344",
-   "sources": [
-    "maritimeprofessional.com"
-   ],
-   "n_sources": 1,
-   "desk": "markets",
-   "time": "2026-12-30T13:15:00Z",
-   "countries": [
-    "TUN"
-   ]
-  },
-  {
    "headline": "Car crashes through Wheat Ridge Hobby Lobby , injuring 3",
    "what": "",
    "why": "",
@@ -2124,37 +2323,6 @@
    "desk": "markets",
    "time": "2026-12-30T17:15:00Z",
    "countries": []
-  },
-  {
-   "headline": "Europe struggles to secure place at talks on Russia-Ukraine war",
-   "what": "",
-   "why": "",
-   "url": "https://www.ft.com/content/d119bced-b325-4cf8-be99-5f53151d0abd?syn-25a6b1a6=1",
-   "sources": [
-    "Financial Times"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-30T05:00:04Z",
-   "countries": [
-    "RUS",
-    "UKR"
-   ]
-  },
-  {
-   "headline": "Tariff fears drive record traffic at critical US port for Asian imports",
-   "what": "",
-   "why": "",
-   "url": "https://www.ft.com/content/618538c1-015b-42b5-af32-dd4cd960082d?syn-25a6b1a6=1",
-   "sources": [
-    "Financial Times"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-30T05:00:13Z",
-   "countries": [
-    "USA"
-   ]
   },
   {
    "headline": "Israeli intelligence links Iran to alleged Cuban drone threat to US",
@@ -2188,40 +2356,6 @@
    "countries": []
   },
   {
-   "headline": "Xi Has Reasons to Wait on Taiwan Despite Trump Invasion Warning",
-   "what": "",
-   "why": "",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-30/xi-has-reasons-to-wait-on-taiwan-despite-trump-invasion-warning",
-   "sources": [
-    "Bloomberg"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-30T10:41:54Z",
-   "countries": [
-    "TWN",
-    "USA",
-    "CHN",
-    "CUB"
-   ]
-  },
-  {
-   "headline": "Tanker hit by projectile at Saudi Aramco refinery, UKMTO says",
-   "what": "",
-   "why": "",
-   "url": "https://www.investing.com/news/commodities-news/saudi-arabia-lifts-jazan-alert-ukmto-says-tanker-hit-at-refinery-5107086",
-   "sources": [
-    "The National",
-    "Investing.com"
-   ],
-   "n_sources": 2,
-   "desk": "blacksea",
-   "time": "2026-12-30T09:48:19Z",
-   "countries": [
-    "SAU"
-   ]
-  },
-  {
    "headline": "CM GB directs early completion of arrangements for wheat procurement plan",
    "what": "",
    "why": "",
@@ -2232,50 +2366,6 @@
    "n_sources": 1,
    "desk": "markets",
    "time": "2026-12-30T20:15:00Z",
-   "countries": []
-  },
-  {
-   "headline": "China export policy to steer global fertilizer trade in 2027",
-   "what": "",
-   "why": "",
-   "url": "https://www.hellenicshippingnews.com/china-export-policy-to-steer-global-fertilizer-trade-in-2027/",
-   "sources": [
-    "Hellenic Shipping News"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-30T11:00:41Z",
-   "countries": [
-    "CHN"
-   ]
-  },
-  {
-   "headline": "Turkey removes Russian missiles in bid to secure US F-35 jets",
-   "what": "",
-   "why": "",
-   "url": "https://www.ft.com/content/dbfcb8c8-cc6e-4e2b-8559-e4dfa7d7841e?syn-25a6b1a6=1",
-   "sources": [
-    "Financial Times"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-30T12:36:22Z",
-   "countries": [
-    "RUS",
-    "USA"
-   ]
-  },
-  {
-   "headline": "Fake fertilisers threaten food security",
-   "what": "",
-   "why": "",
-   "url": "https://mwnation.com/fake-fertilisers-threaten-food-security/",
-   "sources": [
-    "mwnation.com"
-   ],
-   "n_sources": 1,
-   "desk": "food",
-   "time": "2026-12-30T08:15:00Z",
    "countries": []
   },
   {
@@ -2307,37 +2397,6 @@
    "countries": []
   },
   {
-   "headline": "Russian attacks cut power links with Moldova",
-   "what": "",
-   "why": "",
-   "url": "https://en.interfax.com.ua/news/general/1259749.html",
-   "sources": [
-    "Interfax-Ukraine"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-30T09:55:29Z",
-   "countries": [
-    "RUS",
-    "MDA"
-   ]
-  },
-  {
-   "headline": "Explainer : The grain import levy is set to fix 2 , 700ha of irrigation , about 1 % of what Zimbabwe still needs",
-   "what": "",
-   "why": "",
-   "url": "https://newsday.co.zw/article/the-grain-import-levy-is-set-to-fix-2700ha-of-irrigation-about-1-of-what-zimbabwe-still-needs",
-   "sources": [
-    "newsday.co.zw"
-   ],
-   "n_sources": 1,
-   "desk": "markets",
-   "time": "2026-12-30T15:15:00Z",
-   "countries": [
-    "ZWE"
-   ]
-  },
-  {
    "headline": "Fish , post offices and DIY fertilizer are part of the solution in 2026",
    "what": "",
    "why": "",
@@ -2362,79 +2421,6 @@
    "desk": "markets",
    "time": "2026-12-30T19:00:00Z",
    "countries": []
-  },
-  {
-   "headline": "Thane Rationing Inspectors Threaten To Halt Grain Distribution Over Pending Demand For Pay Scale Revision",
-   "what": "",
-   "why": "",
-   "url": "https://www.freepressjournal.in/mumbai/thane-rationing-inspectors-threaten-to-halt-grain-distribution-over-pending-demand-for-pay-scale-revision",
-   "sources": [
-    "freepressjournal.in"
-   ],
-   "n_sources": 1,
-   "desk": "markets",
-   "time": "2026-12-30T13:45:00Z",
-   "countries": []
-  },
-  {
-   "headline": "Why Iran has warned South Korea over naval operations near Hormuz",
-   "what": "",
-   "why": "",
-   "url": "https://www.aljazeera.com/news/2026/12/30/why-iran-has-warned-south-korea-over-naval-operations-near-hormuz?traffic_source=rss",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "desk": "blacksea",
-   "time": "2026-12-30T10:49:17Z",
-   "countries": [
-    "IRN",
-    "KOR"
-   ]
-  },
-  {
-   "headline": "Oil Prices Slip as Massive U.S. Crude Build Overshadows Houthi Attacks",
-   "what": "",
-   "why": "",
-   "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slip-as-Massive-US-Crude-Build-Overshadows-Houthi-Attacks.html",
-   "sources": [
-    "OilPrice.com"
-   ],
-   "n_sources": 1,
-   "desk": "blacksea",
-   "time": "2026-12-30T06:00:00Z",
-   "countries": [
-    "USA"
-   ]
-  },
-  {
-   "headline": "Sindh approves 100 , 000 tonnes of wheat imports",
-   "what": "",
-   "why": "",
-   "url": "https://arynews.tv/sindh-approves-100000-tonnes-of-wheat-imports",
-   "sources": [
-    "arynews.tv"
-   ],
-   "n_sources": 1,
-   "desk": "markets",
-   "time": "2026-12-30T14:15:00Z",
-   "countries": []
-  },
-  {
-   "headline": "A7’s route to becoming the Kremlin’s favourite money launderer",
-   "what": "",
-   "why": "",
-   "url": "https://www.ft.com/content/70e3d1df-0d74-40a1-848f-1680c4747a46?syn-25a6b1a6=1",
-   "sources": [
-    "Financial Times"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-30T05:00:04Z",
-   "countries": [
-    "RUS",
-    "UKR"
-   ]
   }
  ],
  "page": "https://sand4313.github.io/grain-hunger-radar/news.html"

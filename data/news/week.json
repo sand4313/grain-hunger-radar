@@ -3,7 +3,7 @@
  "to": "2026-12-31",
  "top": [
   {
-   "id": "s19",
+   "id": "s23",
    "headline": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
    "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
@@ -19,9 +19,10 @@
     "France 24",
     "Sky News",
     "The National",
-    "Ukrinform"
+    "Ukrinform",
+    "NPR"
    ],
-   "n_sources": 7,
+   "n_sources": 8,
    "days": [
     "2026-12-29",
     "2026-12-30",
@@ -43,17 +44,19 @@
     "Al Jazeera",
     "France 24",
     "Ukrinform",
-    "Interfax-Ukraine"
+    "Interfax-Ukraine",
+    "Bloomberg"
    ],
-   "n_sources": 4,
+   "n_sources": 5,
    "days": [
     "2026-12-25",
     "2026-12-27",
+    "2026-12-28",
     "2026-12-29",
     "2026-12-30",
     "2026-12-31"
    ],
-   "weight": 20.4
+   "weight": 22.4
   },
   {
    "id": "s11",
@@ -79,7 +82,7 @@
    "weight": 19.94
   },
   {
-   "id": "s30",
+   "id": "s32",
    "headline": "Yemen’s Houthis attack Saudi ports, airport and power station",
    "url": "https://www.theguardian.com/world/2026/dec/30/yemens-houthis-attack-saudi-ports-airport-and-power-station",
    "source": "The Guardian",
@@ -126,28 +129,6 @@
    "weight": 16.72
   },
   {
-   "id": "s44",
-   "headline": "Russian forces attack civilian infrastructure in Odesa region",
-   "url": "https://www.ukrinform.net/rubric-ato/4199048-russian-forces-attack-civilian-infrastructure-in-odesa-region.html",
-   "source": "Ukrinform",
-   "desk": "blacksea",
-   "ai_headline": null,
-   "what": null,
-   "why": null,
-   "time": "2026-12-26T08:19:00Z",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "days": [
-    "2026-12-25",
-    "2026-12-26",
-    "2026-12-27",
-    "2026-12-28"
-   ],
-   "weight": 14.4
-  },
-  {
    "id": "s45",
    "headline": "Euronext wheat rises as euro hits 21-month low vs dollar",
    "url": "https://www.investing.com/news/commodities-news/euronext-wheat-rises-as-euro-hits-21month-low-vs-dollar-93CH-5106395",
@@ -172,7 +153,28 @@
    "weight": 12.76
   },
   {
-   "id": "s260",
+   "id": "s44",
+   "headline": "Russian forces attack civilian infrastructure in Odesa region",
+   "url": "https://www.ukrinform.net/rubric-ato/4199048-russian-forces-attack-civilian-infrastructure-in-odesa-region.html",
+   "source": "Ukrinform",
+   "desk": "blacksea",
+   "ai_headline": null,
+   "what": null,
+   "why": null,
+   "time": "2026-12-26T08:19:00Z",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "days": [
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "weight": 12.4
+  },
+  {
+   "id": "s225",
    "headline": "Corn and soybean futures dip as dollar firms , crude sags",
    "url": "https://www.livemint.com/market/corn-and-soybean-futures-dip-as-dollar-firms-crude-sags-11798658445210.html",
    "source": "livemint.com",
@@ -192,7 +194,7 @@
    "weight": 11.98
   },
   {
-   "id": "s278",
+   "id": "s241",
    "headline": "Holiday blahs: Grains about to end year with whimper",
    "url": "https://www.feedstuffs.com/grain-market-news/afternoon-market-recap",
    "source": "Feedstuffs",
@@ -256,7 +258,7 @@
     "weight": 11.7
    },
    {
-    "id": "s262",
+    "id": "s227",
     "headline": "Wheat Futures Gain in Range - Bound Trade Daily Grain Highlights",
     "url": "https://www.morningstar.com/news/dow-jones/202612304129/wheat-futures-gain-in-range-bound-trade-daily-grain-highlights",
     "source": "morningstar.com",
@@ -276,7 +278,7 @@
     "weight": 10.48
    },
    {
-    "id": "s251",
+    "id": "s216",
     "headline": "How much fertiliser stress will rising biofuel demand cause ?",
     "url": "https://www.queenslandcountrylife.com.au/story/9404877/how-much-fertiliser-stress-will-rising-biofuel-demand-cause/",
     "source": "queenslandcountrylife.com.au",
@@ -321,28 +323,6 @@
   ],
   "blacksea": [
    {
-    "id": "s6",
-    "headline": "LNG Tankers Avoid Florida Straits After US Strikes Cuba",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-30/lng-tankers-avoid-florida-straits-after-us-strikes-cuba-video",
-    "source": "Bloomberg",
-    "desk": "blacksea",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-30T13:12:30Z",
-    "sources": [
-     "Bloomberg",
-     "gCaptain"
-    ],
-    "n_sources": 2,
-    "days": [
-     "2026-12-29",
-     "2026-12-30",
-     "2026-12-31"
-    ],
-    "weight": 14.0
-   },
-   {
     "id": "s32",
     "headline": "Two Indian crew missing after tankers struck off Oman coast",
     "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
@@ -363,6 +343,27 @@
      "2026-12-25"
     ],
     "weight": 12.3
+   },
+   {
+    "id": "s9",
+    "headline": "LNG Tankers Avoid Florida Straits After US Strikes Cuba",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-30/lng-tankers-avoid-florida-straits-after-us-strikes-cuba-video",
+    "source": "Bloomberg",
+    "desk": "blacksea",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-30T13:12:30Z",
+    "sources": [
+     "Bloomberg",
+     "gCaptain"
+    ],
+    "n_sources": 2,
+    "days": [
+     "2026-12-29",
+     "2026-12-30"
+    ],
+    "weight": 12.0
    },
    {
     "id": "s7",
@@ -386,7 +387,7 @@
     "weight": 12.0
    },
    {
-    "id": "s116",
+    "id": "s101",
     "headline": "Indian Crew Refuses to Rejoin Sanctioned Tanker in Yemen After Saudi Attack",
     "url": "https://maritime-executive.com/article/indian-crew-refuses-to-rejoin-sanctioned-tanker-in-yemen-after-saudi-attack",
     "source": "The Maritime Executive",
@@ -437,7 +438,31 @@
     "weight": 19.9
    },
    {
-    "id": "s147",
+    "id": "s25",
+    "headline": "Ukraine strikes Russia with domestic ballistic missiles for first time",
+    "url": "https://www.dw.com/en/ukraine-strikes-russia-with-domestic-ballistic-missiles-for-first-time/a-80301714?maca=en-rss-en-all-1573-rdf",
+    "source": "DW",
+    "desk": "politics",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-27T17:38:00Z",
+    "sources": [
+     "DW",
+     "Ukrinform",
+     "Interfax-Ukraine",
+     "BBC"
+    ],
+    "n_sources": 4,
+    "days": [
+     "2026-12-26",
+     "2026-12-27",
+     "2026-12-28"
+    ],
+    "weight": 17.48
+   },
+   {
+    "id": "s159",
     "headline": "Putin pledges support for Cuba and condemns Trump strikes as  breach of law  in blow to US",
     "url": "https://www.lbc.co.uk/article/russia-pledges-support-for-cuba-and-condemns-strikes-5Hjdq2t_2/",
     "source": "lbc.co.uk",
@@ -465,37 +490,12 @@
     "days": [
      "2026-12-28",
      "2026-12-29",
-     "2026-12-30",
-     "2026-12-31"
+     "2026-12-30"
     ],
-    "weight": 19.34
+    "weight": 17.34
    },
    {
-    "id": "s25",
-    "headline": "Ukraine strikes Russia with domestic ballistic missiles for first time",
-    "url": "https://www.dw.com/en/ukraine-strikes-russia-with-domestic-ballistic-missiles-for-first-time/a-80301714?maca=en-rss-en-all-1573-rdf",
-    "source": "DW",
-    "desk": "politics",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-27T17:38:00Z",
-    "sources": [
-     "DW",
-     "Ukrinform",
-     "Interfax-Ukraine",
-     "BBC"
-    ],
-    "n_sources": 4,
-    "days": [
-     "2026-12-26",
-     "2026-12-27",
-     "2026-12-28"
-    ],
-    "weight": 17.48
-   },
-   {
-    "id": "s18",
+    "id": "s20",
     "headline": "Russia hits Ukraine’s power and water supply hours before two-day ceasefire",
     "url": "https://www.ft.com/content/dbae4c55-6e23-4605-9f81-a8155e555f5e",
     "source": "Financial Times",
@@ -521,47 +521,6 @@
   ],
   "food": [
    {
-    "id": "s252",
-    "headline": "WFP cuts food aid to 900 000 people in Sudan as funding crisis deepens",
-    "url": "https://www.channelafrica.co.za/channelafrica/news/wfp-cuts-food-aid-to-900-000-people-in-sudan-as-funding-crisis-deepens/",
-    "source": "channelafrica.co.za",
-    "desk": "food",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-30T19:00:00Z",
-    "sources": [
-     "channelafrica.co.za"
-    ],
-    "n_sources": 1,
-    "days": [
-     "2026-12-30",
-     "2026-12-31"
-    ],
-    "weight": 9.48
-   },
-   {
-    "id": "s247",
-    "headline": "November report : Food prices continued to climb",
-    "url": "https://www.guardian.co.tt/news/november-report-food-prices-continued-to-climb-6.2.2739935.bee502a86d",
-    "source": "guardian.co.tt",
-    "desk": "food",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-30T18:15:00Z",
-    "sources": [
-     "cnc3.co.tt",
-     "guardian.co.tt"
-    ],
-    "n_sources": 2,
-    "days": [
-     "2026-12-30",
-     "2026-12-31"
-    ],
-    "weight": 9.46
-   },
-   {
     "id": "s175",
     "headline": "Guy Ritchie £30m estate faces fresh bird flu investigation",
     "url": "https://www.stroudnewsandjournal.co.uk/news/26850064.guy-ritchies-30m-estate-faces-fresh-bird-flu-investigation/",
@@ -584,6 +543,45 @@
      "2026-12-29"
     ],
     "weight": 8.88
+   },
+   {
+    "id": "s264",
+    "headline": "WFP cuts food aid to 900 000 people in Sudan as funding crisis deepens",
+    "url": "https://www.channelafrica.co.za/channelafrica/news/wfp-cuts-food-aid-to-900-000-people-in-sudan-as-funding-crisis-deepens/",
+    "source": "channelafrica.co.za",
+    "desk": "food",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-30T19:00:00Z",
+    "sources": [
+     "channelafrica.co.za"
+    ],
+    "n_sources": 1,
+    "days": [
+     "2026-12-30"
+    ],
+    "weight": 7.48
+   },
+   {
+    "id": "s259",
+    "headline": "November report : Food prices continued to climb",
+    "url": "https://www.guardian.co.tt/news/november-report-food-prices-continued-to-climb-6.2.2739935.bee502a86d",
+    "source": "guardian.co.tt",
+    "desk": "food",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-30T18:15:00Z",
+    "sources": [
+     "cnc3.co.tt",
+     "guardian.co.tt"
+    ],
+    "n_sources": 2,
+    "days": [
+     "2026-12-30"
+    ],
+    "weight": 7.46
    },
    {
     "id": "s6",
