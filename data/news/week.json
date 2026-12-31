@@ -31,34 +31,6 @@
    "weight": 23.98
   },
   {
-   "id": "s26",
-   "headline": "Russian attacks on Ukraine kill at least one person, trap miners underground",
-   "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss",
-   "source": "Al Jazeera",
-   "desk": "politics",
-   "ai_headline": null,
-   "what": null,
-   "why": null,
-   "time": "2026-12-30T20:48:00Z",
-   "sources": [
-    "Al Jazeera",
-    "France 24",
-    "Ukrinform",
-    "Interfax-Ukraine",
-    "Bloomberg"
-   ],
-   "n_sources": 5,
-   "days": [
-    "2026-12-25",
-    "2026-12-27",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30",
-    "2026-12-31"
-   ],
-   "weight": 22.4
-  },
-  {
    "id": "s11",
    "headline": "Christmas Eve: U.S.-China Trade Truce & Ukraine Ceasefire",
    "url": "https://www.bloomberg.com/news/videos/2026-12-24/balance-of-power-12-24-2026-video",
@@ -82,32 +54,33 @@
    "weight": 19.94
   },
   {
-   "id": "s32",
-   "headline": "Yemen’s Houthis attack Saudi ports, airport and power station",
-   "url": "https://www.theguardian.com/world/2026/dec/30/yemens-houthis-attack-saudi-ports-airport-and-power-station",
-   "source": "The Guardian",
-   "desk": "blacksea",
+   "id": "s2",
+   "headline": "Putin Admits Russian Missile Strayed Into Finland in Stubb Call",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-28/finland-says-putin-admitted-missile-entered-country-due-to-fault",
+   "source": "Bloomberg",
+   "desk": "politics",
    "ai_headline": null,
    "what": null,
    "why": null,
-   "time": "2026-12-30T22:30:00Z",
+   "time": "2026-12-29T06:29:50Z",
    "sources": [
+    "Bloomberg",
+    "Financial Times",
+    "BBC",
+    "Sky News",
+    "NPR",
+    "Ukrinform",
+    "Interfax-Ukraine",
     "Al Jazeera",
-    "The Guardian",
-    "Splash247",
-    "OilPrice.com",
-    "France 24",
-    "The Maritime Executive",
-    "CNBC",
-    "The National"
+    "DW"
    ],
-   "n_sources": 8,
+   "n_sources": 9,
    "days": [
-    "2026-12-29",
-    "2026-12-30",
-    "2026-12-31"
+    "2026-12-25",
+    "2026-12-28",
+    "2026-12-29"
    ],
-   "weight": 18.66
+   "weight": 19.9
   },
   {
    "id": "s13",
@@ -131,6 +104,51 @@
     "2026-12-31"
    ],
    "weight": 16.72
+  },
+  {
+   "id": "s32",
+   "headline": "Yemen’s Houthis attack Saudi ports, airport and power station",
+   "url": "https://www.theguardian.com/world/2026/dec/30/yemens-houthis-attack-saudi-ports-airport-and-power-station",
+   "source": "The Guardian",
+   "desk": "blacksea",
+   "ai_headline": null,
+   "what": null,
+   "why": null,
+   "time": "2026-12-30T22:30:00Z",
+   "sources": [
+    "Al Jazeera",
+    "The Guardian",
+    "Splash247",
+    "OilPrice.com"
+   ],
+   "n_sources": 4,
+   "days": [
+    "2026-12-29",
+    "2026-12-30"
+   ],
+   "weight": 16.66
+  },
+  {
+   "id": "s44",
+   "headline": "Russian forces attack civilian infrastructure in Odesa region",
+   "url": "https://www.ukrinform.net/rubric-ato/4199048-russian-forces-attack-civilian-infrastructure-in-odesa-region.html",
+   "source": "Ukrinform",
+   "desk": "blacksea",
+   "ai_headline": null,
+   "what": null,
+   "why": null,
+   "time": "2026-12-26T08:19:00Z",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "days": [
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28"
+   ],
+   "weight": 14.4
   },
   {
    "id": "s45",
@@ -157,66 +175,23 @@
    "weight": 12.76
   },
   {
-   "id": "s44",
-   "headline": "Russian forces attack civilian infrastructure in Odesa region",
-   "url": "https://www.ukrinform.net/rubric-ato/4199048-russian-forces-attack-civilian-infrastructure-in-odesa-region.html",
-   "source": "Ukrinform",
-   "desk": "blacksea",
-   "ai_headline": null,
-   "what": null,
-   "why": null,
-   "time": "2026-12-26T08:19:00Z",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "days": [
-    "2026-12-25",
-    "2026-12-26",
-    "2026-12-27"
-   ],
-   "weight": 12.4
-  },
-  {
-   "id": "s226",
-   "headline": "Corn and soybean futures dip as dollar firms , crude sags",
-   "url": "https://www.livemint.com/market/corn-and-soybean-futures-dip-as-dollar-firms-crude-sags-11798658445210.html",
-   "source": "livemint.com",
+   "id": "s3",
+   "headline": "Soybeans, Grains Tumble as US Chip Curbs Risk China Retaliation",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-28/soybeans-grains-tumble-as-us-chip-curbs-risk-china-retaliation",
+   "source": "Bloomberg",
    "desk": "markets",
    "ai_headline": null,
    "what": null,
    "why": null,
-   "time": "2026-12-30T21:30:00Z",
+   "time": "2026-12-28T16:47:16Z",
    "sources": [
-    "livemint.com"
+    "Bloomberg"
    ],
    "n_sources": 1,
    "days": [
-    "2026-12-30",
-    "2026-12-31"
+    "2026-12-28"
    ],
-   "weight": 11.98
-  },
-  {
-   "id": "s242",
-   "headline": "Holiday blahs: Grains about to end year with whimper",
-   "url": "https://www.feedstuffs.com/grain-market-news/afternoon-market-recap",
-   "source": "Feedstuffs",
-   "desk": "markets",
-   "ai_headline": null,
-   "what": null,
-   "why": null,
-   "time": "2026-12-30T21:42:00Z",
-   "sources": [
-    "Feedstuffs",
-    "Farm Progress"
-   ],
-   "n_sources": 2,
-   "days": [
-    "2026-12-30",
-    "2026-12-31"
-   ],
-   "weight": 11.78
+   "weight": 11.7
   },
   {
    "id": "s174",
@@ -238,29 +213,29 @@
     "2026-12-29"
    ],
    "weight": 10.44
+  },
+  {
+   "id": "s272",
+   "headline": "Corn and soybean futures dip as dollar firms , crude sags",
+   "url": "https://www.livemint.com/market/corn-and-soybean-futures-dip-as-dollar-firms-crude-sags-11798658445210.html",
+   "source": "livemint.com",
+   "desk": "markets",
+   "ai_headline": null,
+   "what": null,
+   "why": null,
+   "time": "2026-12-30T21:30:00Z",
+   "sources": [
+    "livemint.com"
+   ],
+   "n_sources": 1,
+   "days": [
+    "2026-12-30"
+   ],
+   "weight": 9.98
   }
  ],
  "desks": {
   "markets": [
-   {
-    "id": "s3",
-    "headline": "Soybeans, Grains Tumble as US Chip Curbs Risk China Retaliation",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-28/soybeans-grains-tumble-as-us-chip-curbs-risk-china-retaliation",
-    "source": "Bloomberg",
-    "desk": "markets",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-28T16:47:16Z",
-    "sources": [
-     "Bloomberg"
-    ],
-    "n_sources": 1,
-    "days": [
-     "2026-12-28"
-    ],
-    "weight": 11.7
-   },
    {
     "id": "s141",
     "headline": "Winter wheat sinks; biofuels buoy corn, soy",
@@ -300,7 +275,27 @@
     "weight": 9.84
    },
    {
-    "id": "s13",
+    "id": "s286",
+    "headline": "Holiday blahs: Grains about to end year with whimper",
+    "url": "https://www.feedstuffs.com/grain-market-news/afternoon-market-recap",
+    "source": "Feedstuffs",
+    "desk": "markets",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-30T21:42:00Z",
+    "sources": [
+     "Feedstuffs",
+     "Farm Progress"
+    ],
+    "n_sources": 2,
+    "days": [
+     "2026-12-30"
+    ],
+    "weight": 9.78
+   },
+   {
+    "id": "s10",
     "headline": "Wheat Set for First Annual Gain Since 2022 on War Disruptions",
     "url": "https://www.bloomberg.com/news/articles/2026-12-31/wheat-set-for-first-annual-gain-since-2022-on-war-disruptions",
     "source": "Bloomberg",
@@ -386,7 +381,7 @@
     "weight": 12.0
    },
    {
-    "id": "s121",
+    "id": "s105",
     "headline": "New Year ceasefire to cover all of Ukraine and Black Sea",
     "url": "https://www.ukrinform.net/rubric-ato/4200525-new-year-ceasefire-to-cover-all-of-ukraine-and-black-sea.html",
     "source": "Ukrinform",
@@ -407,33 +402,29 @@
   ],
   "politics": [
    {
-    "id": "s2",
-    "headline": "Putin Admits Russian Missile Strayed Into Finland in Stubb Call",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-28/finland-says-putin-admitted-missile-entered-country-due-to-fault",
-    "source": "Bloomberg",
+    "id": "s26",
+    "headline": "Russian attacks on Ukraine kill at least one person, trap miners underground",
+    "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss",
+    "source": "Al Jazeera",
     "desk": "politics",
     "ai_headline": null,
     "what": null,
     "why": null,
-    "time": "2026-12-29T06:29:50Z",
+    "time": "2026-12-30T20:48:00Z",
     "sources": [
-     "Bloomberg",
-     "Financial Times",
-     "BBC",
-     "Sky News",
-     "NPR",
-     "Ukrinform",
-     "Interfax-Ukraine",
      "Al Jazeera",
-     "DW"
+     "France 24",
+     "Ukrinform",
+     "Interfax-Ukraine"
     ],
-    "n_sources": 9,
+    "n_sources": 4,
     "days": [
      "2026-12-25",
-     "2026-12-28",
-     "2026-12-29"
+     "2026-12-27",
+     "2026-12-29",
+     "2026-12-30"
     ],
-    "weight": 19.9
+    "weight": 18.4
    },
    {
     "id": "s25",
@@ -493,28 +484,26 @@
     "weight": 17.34
    },
    {
-    "id": "s20",
-    "headline": "Russia hits Ukraine’s power and water supply hours before two-day ceasefire",
-    "url": "https://www.ft.com/content/dbae4c55-6e23-4605-9f81-a8155e555f5e",
-    "source": "Financial Times",
+    "id": "s12",
+    "headline": "Russian attacks kill at least 13 across Ukraine",
+    "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss",
+    "source": "Al Jazeera",
     "desk": "politics",
     "ai_headline": null,
     "what": null,
     "why": null,
-    "time": "2026-12-30T20:00:00Z",
+    "time": "2026-12-28T17:07:01Z",
     "sources": [
-     "Financial Times",
-     "France 24",
-     "lhrtimes.com",
-     "Ukrinform"
+     "Al Jazeera",
+     "France 24"
     ],
-    "n_sources": 4,
+    "n_sources": 2,
     "days": [
      "2026-12-26",
-     "2026-12-30",
-     "2026-12-31"
+     "2026-12-27",
+     "2026-12-28"
     ],
-    "weight": 16.62
+    "weight": 16.5
    }
   ],
   "food": [
