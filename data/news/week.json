@@ -32,7 +32,7 @@
    "weight": 25.98
   },
   {
-   "id": "s15",
+   "id": "s12",
    "headline": "Trump Plans 35% Tariff on Canadian Vehicles and Parts",
    "url": "https://www.bloomberg.com/news/articles/2026-12-31/trump-plans-35-tariff-on-canadian-vehicles-and-parts",
    "source": "Bloomberg",
@@ -40,47 +40,50 @@
    "ai_headline": null,
    "what": null,
    "why": null,
-   "time": "2027-01-01T00:17:15Z",
+   "time": "2027-01-01T08:37:00Z",
    "sources": [
     "Bloomberg",
     "Financial Times",
     "The Guardian",
     "Al Jazeera",
+    "DW",
+    "Sky News",
     "BBC",
     "CNBC",
     "OilPrice.com"
    ],
-   "n_sources": 7,
+   "n_sources": 9,
    "days": [
     "2026-12-31",
     "2027-01-01"
    ],
-   "weight": 20.2
+   "weight": 23.42
   },
   {
-   "id": "s20",
-   "headline": "Russia hits Ukraine’s power and water supply hours before two-day ceasefire",
-   "url": "https://www.ft.com/content/dbae4c55-6e23-4605-9f81-a8155e555f5e",
-   "source": "Financial Times",
+   "id": "s26",
+   "headline": "Russian attacks on Ukraine kill at least one person, trap miners underground",
+   "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss",
+   "source": "Al Jazeera",
    "desk": "politics",
    "ai_headline": null,
    "what": null,
    "why": null,
-   "time": "2026-12-30T20:00:00Z",
+   "time": "2026-12-30T20:48:00Z",
    "sources": [
-    "Financial Times",
+    "Al Jazeera",
     "France 24",
-    "lhrtimes.com",
-    "Ukrinform"
+    "Ukrinform",
+    "Interfax-Ukraine",
+    "Bloomberg"
    ],
-   "n_sources": 4,
+   "n_sources": 5,
    "days": [
-    "2026-12-26",
-    "2026-12-30",
-    "2026-12-31",
-    "2027-01-01"
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30"
    ],
-   "weight": 18.62
+   "weight": 18.4
   },
   {
    "id": "s13",
@@ -129,26 +132,6 @@
    "weight": 16.66
   },
   {
-   "id": "s80",
-   "headline": "New Year ceasefire to cover all of Ukraine and Black Sea",
-   "url": "https://www.ukrinform.net/rubric-ato/4200525-new-year-ceasefire-to-cover-all-of-ukraine-and-black-sea.html",
-   "source": "Ukrinform",
-   "desk": "blacksea",
-   "ai_headline": null,
-   "what": null,
-   "why": null,
-   "time": "2026-12-31T05:22:00Z",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "days": [
-    "2026-12-31",
-    "2027-01-01"
-   ],
-   "weight": 13.4
-  },
-  {
    "id": "s45",
    "headline": "Euronext wheat rises as euro hits 21-month low vs dollar",
    "url": "https://www.investing.com/news/commodities-news/euronext-wheat-rises-as-euro-hits-21month-low-vs-dollar-93CH-5106395",
@@ -173,25 +156,25 @@
    "weight": 12.76
   },
   {
-   "id": "s8",
-   "headline": "Wheat Set for First Annual Gain Since 2022 on War Disruptions",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-31/wheat-set-for-first-annual-gain-since-2022-on-war-disruptions",
-   "source": "Bloomberg",
-   "desk": "markets",
+   "id": "s44",
+   "headline": "Russian forces attack civilian infrastructure in Odesa region",
+   "url": "https://www.ukrinform.net/rubric-ato/4199048-russian-forces-attack-civilian-infrastructure-in-odesa-region.html",
+   "source": "Ukrinform",
+   "desk": "blacksea",
    "ai_headline": null,
    "what": null,
    "why": null,
-   "time": "2026-12-31T05:06:41Z",
+   "time": "2026-12-26T08:19:00Z",
    "sources": [
-    "Bloomberg",
-    "Investing.com"
+    "Ukrinform"
    ],
-   "n_sources": 2,
+   "n_sources": 1,
    "days": [
-    "2026-12-31",
+    "2026-12-26",
+    "2026-12-27",
     "2027-01-01"
    ],
-   "weight": 11.75
+   "weight": 12.4
   },
   {
    "id": "s3",
@@ -232,6 +215,25 @@
     "2026-12-29"
    ],
    "weight": 10.44
+  },
+  {
+   "id": "s49",
+   "headline": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
+   "url": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
+   "source": "CNBC",
+   "desk": "food",
+   "ai_headline": null,
+   "what": null,
+   "why": null,
+   "time": "2027-01-01T05:01:01Z",
+   "sources": [
+    "CNBC"
+   ],
+   "n_sources": 1,
+   "days": [
+    "2027-01-01"
+   ],
+   "weight": 10.18
   }
  ],
  "desks": {
@@ -316,27 +318,6 @@
   ],
   "blacksea": [
    {
-    "id": "s44",
-    "headline": "Russian forces attack civilian infrastructure in Odesa region",
-    "url": "https://www.ukrinform.net/rubric-ato/4199048-russian-forces-attack-civilian-infrastructure-in-odesa-region.html",
-    "source": "Ukrinform",
-    "desk": "blacksea",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-26T08:19:00Z",
-    "sources": [
-     "Ukrinform"
-    ],
-    "n_sources": 1,
-    "days": [
-     "2026-12-26",
-     "2026-12-27",
-     "2026-12-28"
-    ],
-    "weight": 12.4
-   },
-   {
     "id": "s9",
     "headline": "LNG Tankers Avoid Florida Straits After US Strikes Cuba",
     "url": "https://www.bloomberg.com/news/videos/2026-12-30/lng-tankers-avoid-florida-straits-after-us-strikes-cuba-video",
@@ -379,6 +360,25 @@
     "weight": 12.0
    },
    {
+    "id": "s105",
+    "headline": "New Year ceasefire to cover all of Ukraine and Black Sea",
+    "url": "https://www.ukrinform.net/rubric-ato/4200525-new-year-ceasefire-to-cover-all-of-ukraine-and-black-sea.html",
+    "source": "Ukrinform",
+    "desk": "blacksea",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-31T05:22:00Z",
+    "sources": [
+     "Ukrinform"
+    ],
+    "n_sources": 1,
+    "days": [
+     "2026-12-31"
+    ],
+    "weight": 11.4
+   },
+   {
     "id": "s112",
     "headline": "Qatar’s LNG Fleet Comes Under Mounting Attack as Hormuz Shipping Crisis Deepens",
     "url": "https://gcaptain.com/qatars-lng-fleet-comes-under-mounting-attack-as-hormuz-shipping-crisis-deepens/",
@@ -400,7 +400,7 @@
   ],
   "politics": [
    {
-    "id": "s4",
+    "id": "s6",
     "headline": "Trump Weighs Additional Iran Strikes",
     "url": "https://www.bloomberg.com/news/videos/2026-12-31/trump-weighs-additional-iran-strikes-video",
     "source": "Bloomberg",
@@ -417,10 +417,9 @@
      "The National",
      "OilPrice.com",
      "CNBC",
-     "Al Jazeera",
      "Financial Times"
     ],
-    "n_sources": 9,
+    "n_sources": 8,
     "days": [
      "2026-12-31",
      "2027-01-01"
@@ -538,26 +537,6 @@
     "weight": 8.88
    },
    {
-    "id": "s36",
-    "headline": "Indian farmers ask for permission to kill themselves after El Niño ruins crops",
-    "url": "https://www.theguardian.com/environment/2026/dec/31/indian-farmers-el-nino-ruins-crops",
-    "source": "The Guardian",
-    "desk": "food",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-31T14:49:08Z",
-    "sources": [
-     "The Guardian"
-    ],
-    "n_sources": 1,
-    "days": [
-     "2026-12-31",
-     "2027-01-01"
-    ],
-    "weight": 7.82
-   },
-   {
     "id": "s264",
     "headline": "WFP cuts food aid to 900 000 people in Sudan as funding crisis deepens",
     "url": "https://www.channelafrica.co.za/channelafrica/news/wfp-cuts-food-aid-to-900-000-people-in-sudan-as-funding-crisis-deepens/",
@@ -593,6 +572,25 @@
     "n_sources": 2,
     "days": [
      "2026-12-30"
+    ],
+    "weight": 7.46
+   },
+   {
+    "id": "s6",
+    "headline": "Top trader raises alarm on ‘Balkanisation’ of food supply",
+    "url": "https://www.ft.com/content/c33093f5-6156-467f-97ab-842d99cb154c?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "desk": "food",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-27T05:00:11Z",
+    "sources": [
+     "Financial Times"
+    ],
+    "n_sources": 1,
+    "days": [
+     "2026-12-27"
     ],
     "weight": 7.46
    }
