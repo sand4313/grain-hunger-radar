@@ -1,0 +1,2437 @@
+{
+ "date": "2027-01-01",
+ "updated": "2027-01-01T03:53:30Z",
+ "lead": [],
+ "top": [
+  "s15",
+  "s21",
+  "s108",
+  "s41",
+  "s109"
+ ],
+ "desks": {
+  "markets": [
+   "s8",
+   "s143",
+   "s117"
+  ],
+  "blacksea": [
+   "s80",
+   "s87",
+   "s86"
+  ],
+  "politics": [
+   "s4",
+   "s17",
+   "s29",
+   "s107",
+   "s19",
+   "s111"
+  ],
+  "food": [
+   "s36"
+  ]
+ },
+ "stats": {
+  "read": 3190,
+  "relevant": 188,
+  "stories": 76,
+  "outlets": 19
+ },
+ "ranked": [
+  {
+   "id": "s15",
+   "headline": "Trump Plans 35% Tariff on Canadian Vehicles and Parts",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-31/trump-plans-35-tariff-on-canadian-vehicles-and-parts",
+   "source": "Bloomberg",
+   "sources": [
+    "Bloomberg",
+    "Financial Times",
+    "The Guardian",
+    "Al Jazeera"
+   ],
+   "n_sources": 4,
+   "time": "2027-01-01T00:17:15Z",
+   "first_seen": "2026-12-31T21:42:29Z",
+   "desk": "politics",
+   "score": 18.2,
+   "rank": 15.57,
+   "lang": "en",
+   "teaser": "President Donald Trump said he plans to increase tariffs on Canadian-made vehicles and auto parts to 35%, a major escalation in the trade battle between two allies that will upend supply chains in one of North America’s most important industries.",
+   "urls": [
+    "https://www.bloomberg.com/news/articles/2026-12-31/trump-plans-35-tariff-on-canadian-vehicles-and-parts",
+    "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1",
+    "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+    "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss"
+   ],
+   "tokens": [
+    "auto",
+    "canadian",
+    "car",
+    "hit",
+    "part",
+    "percent",
+    "plan",
+    "raise",
+    "reigniting",
+    "tariff",
+    "trade",
+    "trump",
+    "us",
+    "vehicle",
+    "war"
+   ]
+  },
+  {
+   "id": "s21",
+   "headline": "Trump raises US auto tariffs on Canada in trade war escalation",
+   "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "sources": [
+    "BBC",
+    "CNBC"
+   ],
+   "n_sources": 2,
+   "time": "2026-12-31T23:49:15Z",
+   "first_seen": "2026-12-31T22:42:42Z",
+   "desk": "politics",
+   "score": 13.64,
+   "rank": 11.43,
+   "lang": "en",
+   "teaser": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+   "urls": [
+    "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+    "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html"
+   ],
+   "tokens": [
+    "auto",
+    "canada",
+    "escalation",
+    "hike",
+    "raise",
+    "tariff",
+    "trade",
+    "trump",
+    "us",
+    "war"
+   ]
+  },
+  {
+   "id": "s4",
+   "headline": "Trump Weighs Additional Iran Strikes",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-31/trump-weighs-additional-iran-strikes-video",
+   "source": "Bloomberg",
+   "sources": [
+    "Bloomberg",
+    "BBC",
+    "The Guardian",
+    "France 24",
+    "The National",
+    "OilPrice.com"
+   ],
+   "n_sources": 6,
+   "time": "2026-12-31T19:30:40Z",
+   "first_seen": "2026-12-31T02:29:02Z",
+   "desk": "politics",
+   "score": 16.08,
+   "rank": 11.18,
+   "lang": "en",
+   "teaser": "President Donald Trump has repeatedly threatened to bomb Pickaxe Mountain, a heavily fortified underground complex in Iran suspected of housing nuclear-related facilities. While it’s not clear what the US or Israel might hit in the event of intensified hostilities, Pickaxe…",
+   "urls": [
+    "https://www.bloomberg.com/news/articles/2026-12-31/trump-weighs-fresh-round-of-major-strikes-on-iran-nyt-says",
+    "https://www.bloomberg.com/news/videos/2026-12-31/trump-said-to-weigh-fresh-round-of-major-iran-strikes-video",
+    "https://www.bloomberg.com/news/videos/2026-12-31/trump-weighs-additional-iran-strikes-video",
+    "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+    "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
+    "https://www.france24.com/en/video/20261231-iran-loaded-locked-as-trump-reportedly-mulls-new-strikes",
+    "https://www.thenationalnews.com/business/energy/2026/12/31/oil-rises-2-after-houthi-threat-to-riyadh-tower-on-final-trading-day-of-2026/",
+    "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Jump-45-as-Trump-Weighs-New-Iran-Strikes.html"
+   ],
+   "tokens": [
+    "5.7",
+    "additional",
+    "attack",
+    "final",
+    "fresh",
+    "iran",
+    "jump",
+    "loaded",
+    "locked",
+    "major",
+    "mull",
+    "mulling",
+    "nyt",
+    "oil",
+    "price",
+    "reportedly",
+    "round",
+    "strike",
+    "trading",
+    "trump",
+    "us",
+    "warn",
+    "weigh"
+   ]
+  },
+  {
+   "id": "s17",
+   "headline": "Trump Says Nothing Imminent on Iran Amid Worries of New Strikes",
+   "url": "https://www.bloomberg.com/news/articles/2027-01-01/trump-says-nothing-imminent-iran-worries-new-strikes-middle-east",
+   "source": "Bloomberg",
+   "sources": [
+    "Bloomberg",
+    "Al Jazeera"
+   ],
+   "n_sources": 2,
+   "time": "2027-01-01T02:21:49Z",
+   "first_seen": "2027-01-01T00:00:00Z",
+   "desk": "politics",
+   "score": 9.92,
+   "rank": 9.28,
+   "lang": "en",
+   "teaser": "President Donald Trump said there was “nothing imminent” planned when asked about the possibility of fresh US strikes on Iran, amid heightened fears of a new round of fighting in the Middle East.",
+   "urls": [
+    "https://www.bloomberg.com/news/articles/2027-01-01/trump-says-nothing-imminent-iran-worries-new-strikes-middle-east",
+    "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss"
+   ],
+   "tokens": [
+    "imminent",
+    "iran",
+    "nothing",
+    "option",
+    "strike",
+    "trump",
+    "us",
+    "war",
+    "weigh",
+    "worrie"
+   ]
+  },
+  {
+   "id": "s29",
+   "headline": "Russia-Ukraine brief ceasefire takes effect after prisoner swap",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/russia-ukraine-brief-ceasefire-takes-effect-after-prisoner-swap?traffic_source=rss",
+   "source": "Al Jazeera",
+   "sources": [
+    "Al Jazeera",
+    "France 24",
+    "NPR"
+   ],
+   "n_sources": 3,
+   "time": "2026-12-31T21:51:20Z",
+   "first_seen": "2026-12-31T02:25:41Z",
+   "desk": "politics",
+   "score": 11.54,
+   "rank": 8.88,
+   "lang": "en",
+   "teaser": "Russia-Ukraine brief ceasefire takes effect after prisoner swap",
+   "urls": [
+    "https://www.aljazeera.com/video/newsfeed/2026/12/31/russia-ukraine-brief-ceasefire-takes-effect-after-prisoner-swap?traffic_source=rss",
+    "https://www.france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire",
+    "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire"
+   ],
+   "tokens": [
+    "brief",
+    "ceasefire",
+    "effect",
+    "enter",
+    "hundred",
+    "prisoner",
+    "russia",
+    "swap",
+    "ukraine"
+   ]
+  },
+  {
+   "id": "s107",
+   "headline": "Zelenskyy discusses 23rd sanction package against Russia and bilateral drone agreement with Irish PM",
+   "url": "https://en.interfax.com.ua/news/general/1260663.html",
+   "source": "Interfax-Ukraine",
+   "sources": [
+    "Interfax-Ukraine"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-31T19:58:29Z",
+   "first_seen": "2026-12-31T19:58:29Z",
+   "desk": "politics",
+   "score": 11.4,
+   "rank": 8.09,
+   "lang": "en",
+   "teaser": "Ukrainian President Volodymyr Zelenskyy has held a phone conversation with the Prime Minister (Taoiseach) of Ireland, Micheál Martin.",
+   "urls": [
+    "https://en.interfax.com.ua/news/general/1260663.html"
+   ],
+   "tokens": [
+    "23rd",
+    "agreement",
+    "bilateral",
+    "discusse",
+    "drone",
+    "irish",
+    "package",
+    "russia",
+    "sanction",
+    "zelenskyy"
+   ]
+  },
+  {
+   "id": "s19",
+   "headline": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+   "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "sources": [
+    "BBC",
+    "Al Jazeera",
+    "The National"
+   ],
+   "n_sources": 3,
+   "time": "2026-12-31T21:17:56Z",
+   "first_seen": "2026-12-31T00:40:46Z",
+   "desk": "politics",
+   "score": 10.68,
+   "rank": 8.03,
+   "lang": "en",
+   "teaser": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+   "urls": [
+    "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+    "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/31/al-jazeera-mourns-cameraman-eltayib-hassan-killed-in-sudan-strike?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-al-jazeera-cameraman-killed-sudan-drone-strike?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
+    "https://www.thenationalnews.com/news/mena/2026/12/31/al-jazeera-cameraman-killed-in-drone-attack-on-hotel-in-sudan/"
+   ],
+   "tokens": [
+    "attack",
+    "cameraman",
+    "colleague",
+    "condemn",
+    "drone",
+    "eltayib",
+    "hassan",
+    "honour",
+    "hotel",
+    "jazeera",
+    "killed",
+    "mourn",
+    "staff",
+    "strike",
+    "sudan",
+    "un"
+   ]
+  },
+  {
+   "id": "s111",
+   "headline": "Budanov: Ukraine working on roadmap to end war, territory remains main sticking point",
+   "url": "https://www.ukrinform.net/rubric-ato/4200809-budanov-ukraine-working-on-roadmap-to-end-war-territory-remains-main-sticking-point.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-01T03:25:00Z",
+   "first_seen": "2027-01-01T03:25:00Z",
+   "desk": "politics",
+   "score": 7.9,
+   "rank": 7.74,
+   "lang": "en",
+   "teaser": "Ukraine is working on a step-by-step roadmap to end the war, but the territorial issue remains the most difficult one in negotiations with Russia.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-ato/4200809-budanov-ukraine-working-on-roadmap-to-end-war-territory-remains-main-sticking-point.html"
+   ],
+   "tokens": [
+    "budanov",
+    "end",
+    "main",
+    "point",
+    "remain",
+    "roadmap",
+    "sticking",
+    "territory",
+    "ukraine",
+    "war",
+    "working"
+   ]
+  },
+  {
+   "id": "s103",
+   "headline": "Zelensky, Irish PM discuss Drone Deal, agree to meet",
+   "url": "https://www.ukrinform.net/rubric-polytics/4200783-zelensky-irish-pm-discuss-drone-deal-agree-to-meet.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-31T17:39:00Z",
+   "first_seen": "2026-12-31T17:39:00Z",
+   "desk": "politics",
+   "score": 9.9,
+   "rank": 6.35,
+   "lang": "en",
+   "teaser": "Ukrainian President Volodymyr Zelensky and Irish Prime Minister Micheál Martin discussed continued Irish support for Ukraine and a potential bilateral drone cooperation agreement during a phone call.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-polytics/4200783-zelensky-irish-pm-discuss-drone-deal-agree-to-meet.html"
+   ],
+   "tokens": [
+    "agree",
+    "deal",
+    "discuss",
+    "drone",
+    "irish",
+    "meet",
+    "zelensky"
+   ]
+  },
+  {
+   "id": "s16",
+   "headline": "Trump Cuts Auto Tariff Rate For Firms That Expand US Production",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-31/trump-cuts-auto-tariff-rate-for-firms-that-expand-us-production",
+   "source": "Bloomberg",
+   "sources": [
+    "Bloomberg"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-31T22:13:08Z",
+   "first_seen": "2026-12-31T22:13:08Z",
+   "desk": "politics",
+   "score": 8.1,
+   "rank": 6.34,
+   "lang": "en",
+   "teaser": "President Donald Trump announced a plan to offer lower tariff rates for global auto manufacturers that build new plants in the US.",
+   "urls": [
+    "https://www.bloomberg.com/news/articles/2026-12-31/trump-cuts-auto-tariff-rate-for-firms-that-expand-us-production"
+   ],
+   "tokens": [
+    "auto",
+    "cut",
+    "expand",
+    "firm",
+    "production",
+    "rate",
+    "tariff",
+    "trump",
+    "us"
+   ]
+  },
+  {
+   "id": "s40",
+   "headline": "Trump signals no imminent Iran strikes as Tehran says it is ‘ready for war’",
+   "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss",
+   "source": "Al Jazeera",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-01T00:16:17Z",
+   "first_seen": "2027-01-01T00:16:17Z",
+   "desk": "politics",
+   "score": 7.32,
+   "rank": 6.26,
+   "lang": "en",
+   "teaser": "Regional diplomatic efforts are intensifying amid fears of renewed hostilities between the US and Iran.",
+   "urls": [
+    "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss"
+   ],
+   "tokens": [
+    "imminent",
+    "iran",
+    "ready",
+    "signal",
+    "strike",
+    "tehran",
+    "trump",
+    "war"
+   ]
+  },
+  {
+   "id": "s38",
+   "headline": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
+   "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
+   "source": "The Guardian",
+   "sources": [
+    "The Guardian",
+    "CNBC"
+   ],
+   "n_sources": 2,
+   "time": "2026-12-31T17:05:15Z",
+   "first_seen": "2026-12-31T13:02:21Z",
+   "desk": "politics",
+   "score": 9.5,
+   "rank": 5.95,
+   "lang": "en",
+   "teaser": "Brent crude on track to close year 45% higher than at start of 2026 after reports president met national security aides Donald Trump has caused a jump in global oil prices after reportedly meeting with US security officials to discuss the possibility of a large-scale assault on…",
+   "urls": [
+    "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
+    "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
+   ],
+   "tokens": [
+    "annual",
+    "biggest",
+    "fresh",
+    "gain",
+    "head",
+    "iran",
+    "jump",
+    "major",
+    "oil",
+    "price",
+    "strike",
+    "trump",
+    "weighing"
+   ]
+  },
+  {
+   "id": "s13",
+   "headline": "Mideast War Risk Spikes on Speculation Over New Iran Strikes",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-31/mideast-war-risk-spikes-video",
+   "source": "Bloomberg",
+   "sources": [
+    "Bloomberg"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-31T17:52:32Z",
+   "first_seen": "2026-12-31T17:52:32Z",
+   "desk": "politics",
+   "score": 9.1,
+   "rank": 5.9,
+   "lang": "en",
+   "teaser": "The Middle East is facing the risk of renewed war, with the US reported to be weighing fresh strikes on Iran, Israel convening its top security officials and Tehran vowing to retaliate against any new attack. Israeli Prime Minister Gadi Eisenkot chaired a security cabinet…",
+   "urls": [
+    "https://www.bloomberg.com/news/videos/2026-12-31/mideast-war-risk-spikes-video"
+   ],
+   "tokens": [
+    "iran",
+    "mideast",
+    "risk",
+    "speculation",
+    "spike",
+    "strike",
+    "war"
+   ]
+  },
+  {
+   "id": "s116",
+   "headline": "Trump’s Proposed 50% Tariffs Threaten North America’s Auto Industry",
+   "url": "https://oilprice.com/Energy/Energy-General/Trumps-Proposed-50-Tariffs-Threaten-North-Americas-Auto-Industry.html",
+   "source": "OilPrice.com",
+   "sources": [
+    "OilPrice.com"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-31T22:00:00Z",
+   "first_seen": "2026-12-31T22:00:00Z",
+   "desk": "politics",
+   "score": 7.12,
+   "rank": 5.52,
+   "lang": "en",
+   "teaser": "U.S. auto industry leaders are joining their Canadian counterparts in warning that President Donald Trump’s proposed tariff increases could severely disrupt manufacturing on both sides of the border, according to CBC. Trump threatened in August to double import duties on…",
+   "urls": [
+    "https://oilprice.com/Energy/Energy-General/Trumps-Proposed-50-Tariffs-Threaten-North-Americas-Auto-Industry.html"
+   ],
+   "tokens": [
+    "america",
+    "auto",
+    "industry",
+    "north",
+    "proposed",
+    "tariff",
+    "threaten",
+    "trump"
+   ]
+  },
+  {
+   "id": "s110",
+   "headline": "Iran responds to war threats, Al Zaidi welcomes militias' pledge and Dubai economy rebounds",
+   "url": "https://www.thenationalnews.com/podcasts/trending-middle-east/2027/01/01/iran-responds-to-war-threats-al-zaidi-welcomes-militias-pledge-and-dubai-economy-rebounds/",
+   "source": "The National",
+   "sources": [
+    "The National"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-01T01:55:00Z",
+   "first_seen": "2027-01-01T01:55:00Z",
+   "desk": "politics",
+   "score": 5.9,
+   "rank": 5.42,
+   "lang": "en",
+   "teaser": "",
+   "urls": [
+    "https://www.thenationalnews.com/podcasts/trending-middle-east/2027/01/01/iran-responds-to-war-threats-al-zaidi-welcomes-militias-pledge-and-dubai-economy-rebounds/"
+   ],
+   "tokens": [
+    "dubai",
+    "economy",
+    "iran",
+    "militia",
+    "pledge",
+    "rebound",
+    "respond",
+    "threat",
+    "war",
+    "welcome",
+    "zaidi"
+   ]
+  },
+  {
+   "id": "s52",
+   "headline": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
+   "url": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
+   "source": "CNBC",
+   "sources": [
+    "CNBC"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-31T21:18:13Z",
+   "first_seen": "2026-12-31T21:18:13Z",
+   "desk": "politics",
+   "score": 7.18,
+   "rank": 5.4,
+   "lang": "en",
+   "teaser": "The FAA announced on Thursday that it's struck a deal with an aviation AI firm to improve air travel and modernize current infrastructure.",
+   "urls": [
+    "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html"
+   ],
+   "tokens": [
+    "air",
+    "deal",
+    "faa",
+    "firm",
+    "intelligence",
+    "potential",
+    "space",
+    "stake",
+    "strike"
+   ]
+  },
+  {
+   "id": "s108",
+   "headline": "Suez Canal to Increase Transit Surcharges in 2027 as Ship Volumes Rise",
+   "url": "https://maritime-executive.com/article/suez-canal-to-increase-transit-surcharges-in-2027-as-ship-volumes-rise",
+   "source": "The Maritime Executive",
+   "sources": [
+    "The Maritime Executive"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-31T21:21:39Z",
+   "first_seen": "2026-12-31T21:21:39Z",
+   "desk": "blacksea",
+   "score": 6.9,
+   "rank": 5.2,
+   "lang": "en",
+   "teaser": "After three years of challenging operations as carriers diverted due to security concerns, the Suez Canal Authority announced increases in the surchar...",
+   "urls": [
+    "https://maritime-executive.com/article/suez-canal-to-increase-transit-surcharges-in-2027-as-ship-volumes-rise"
+   ],
+   "tokens": [
+    "canal",
+    "increase",
+    "rise",
+    "ship",
+    "suez",
+    "surcharge",
+    "transit",
+    "volume"
+   ]
+  },
+  {
+   "id": "s34",
+   "headline": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
+   "url": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends",
+   "source": "The Guardian",
+   "sources": [
+    "The Guardian"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-31T13:13:28Z",
+   "first_seen": "2026-12-31T13:13:28Z",
+   "desk": "politics",
+   "score": 9.32,
+   "rank": 4.94,
+   "lang": "en",
+   "teaser": "As conflict nears fifth anniversary there is little evidence that the end is in sight despite Trump’s claims Ukrainians prepared to mark a fifth New Year’s Day in the midst of conflict with widespread power outages and the prospect of yet more Russian attacks to come at the end…",
+   "urls": [
+    "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends"
+   ],
+   "tokens": [
+    "attack",
+    "ceasefire",
+    "end",
+    "enter",
+    "outage",
+    "power",
+    "threat",
+    "ukraine"
+   ]
+  },
+  {
+   "id": "s41",
+   "headline": "Kenya aid cuts deepen refugee hunger",
+   "url": "https://www.aljazeera.com/news/2027/1/1/kenya-aid-cuts-deepen-refugee-hunger?traffic_source=rss",
+   "source": "Al Jazeera",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-01T00:32:37Z",
+   "first_seen": "2027-01-01T00:32:37Z",
+   "desk": "food",
+   "score": 5.57,
+   "rank": 4.82,
+   "lang": "en",
+   "teaser": "More than 625,000 refugees risk losing food assistance as funding runs short.",
+   "urls": [
+    "https://www.aljazeera.com/news/2027/1/1/kenya-aid-cuts-deepen-refugee-hunger?traffic_source=rss"
+   ],
+   "tokens": [
+    "aid",
+    "cut",
+    "deepen",
+    "hunger",
+    "kenya",
+    "refugee"
+   ]
+  },
+  {
+   "id": "s109",
+   "headline": "Saudi Forces Accuse Houthis of Setting Mines Adrift in Red Sea",
+   "url": "https://maritime-executive.com/article/saudi-forces-accuse-houthis-of-setting-mines-adrift-in-red-sea",
+   "source": "The Maritime Executive",
+   "sources": [
+    "The Maritime Executive"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-01T01:15:00Z",
+   "first_seen": "2027-01-01T01:15:00Z",
+   "desk": "blacksea",
+   "score": 5.4,
+   "rank": 4.82,
+   "lang": "en",
+   "teaser": "Amidst a long exchange of strikes between Saudi and Houthi forces across the northern border of Yemen, the Saudi-led coalition claimed Thursday that H...",
+   "urls": [
+    "https://maritime-executive.com/article/saudi-forces-accuse-houthis-of-setting-mines-adrift-in-red-sea"
+   ],
+   "tokens": [
+    "accuse",
+    "adrift",
+    "force",
+    "houthi",
+    "mine",
+    "red",
+    "saudi",
+    "sea",
+    "setting"
+   ]
+  },
+  {
+   "id": "s14",
+   "headline": "Iran Warns It's Prepared for Renewed War",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-31/balance-of-power-12-31-2026-video",
+   "source": "Bloomberg",
+   "sources": [
+    "Bloomberg"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-31T20:21:17Z",
+   "first_seen": "2026-12-31T20:21:17Z",
+   "desk": "politics",
+   "score": 6.6,
+   "rank": 4.76,
+   "lang": "en",
+   "teaser": "On the early edition of Balance of Power, Bloomberg Washington Correspondent Kailey Leinz discusses the latest from DC. On today’s show, former US Ambassador to Iraq & Turkiye James Jeffrey, Morningstar Americas CIO Philip Straehl, Bully Pulpit International Managing Director…",
+   "urls": [
+    "https://www.bloomberg.com/news/videos/2026-12-31/balance-of-power-12-31-2026-video"
+   ],
+   "tokens": [
+    "iran",
+    "prepared",
+    "renewed",
+    "war",
+    "warn"
+   ]
+  },
+  {
+   "id": "s20",
+   "headline": "Oil rises as Trump considers new strikes on Iran",
+   "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "sources": [
+    "Financial Times",
+    "The National"
+   ],
+   "n_sources": 2,
+   "time": "2026-12-31T12:02:30Z",
+   "first_seen": "2026-12-31T03:47:00Z",
+   "desk": "politics",
+   "score": 9.36,
+   "rank": 4.71,
+   "lang": "en",
+   "teaser": "US president is weighing military action but has yet to make a final decision",
+   "urls": [
+    "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
+    "https://www.thenationalnews.com/news/mena/2026/12/31/live-iran-war-trump-hormuz-attacks/"
+   ],
+   "tokens": [
+    "araghchi",
+    "conflict",
+    "consider",
+    "east",
+    "iran",
+    "middle",
+    "oil",
+    "prepared",
+    "reportedly",
+    "rise",
+    "strike",
+    "trump",
+    "us",
+    "war"
+   ]
+  },
+  {
+   "id": "s35",
+   "headline": "Palestinian-American detained by Israel on hunger strike, says family",
+   "url": "https://www.aljazeera.com/news/2026/12/31/palestinian-american-detained-by-israel-on-hunger-strike-says-family?traffic_source=rss",
+   "source": "Al Jazeera",
+   "sources": [
+    "The Guardian",
+    "Al Jazeera"
+   ],
+   "n_sources": 2,
+   "time": "2026-12-31T15:44:30Z",
+   "first_seen": "2026-12-31T13:24:24Z",
+   "desk": "politics",
+   "score": 7.89,
+   "rank": 4.66,
+   "lang": "en",
+   "teaser": "Hatem Mohtaseb's family have had no contact with him since Sunday and say they have been left in the dark.",
+   "urls": [
+    "https://www.theguardian.com/world/2026/dec/31/palestinian-american-goes-on-hunger-strike-in-israeli-detention",
+    "https://www.aljazeera.com/news/2026/12/31/palestinian-american-detained-by-israel-on-hunger-strike-says-family?traffic_source=rss"
+   ],
+   "tokens": [
+    "detained",
+    "detention",
+    "family",
+    "goe",
+    "hunger",
+    "israel",
+    "palestinian",
+    "strike",
+    "us"
+   ]
+  },
+  {
+   "id": "s105",
+   "headline": "US sugar consumers worry about higher prices from proposed tariff increase",
+   "url": "https://www.investing.com/news/commodities-news/us-sugar-consumers-worry-about-higher-prices-from-proposed-tariff-increase-5109001",
+   "source": "Investing.com",
+   "sources": [
+    "Investing.com"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-31T18:06:56Z",
+   "first_seen": "2026-12-31T18:06:56Z",
+   "desk": "politics",
+   "score": 6.9,
+   "rank": 4.52,
+   "lang": "en",
+   "teaser": "",
+   "urls": [
+    "https://www.investing.com/news/commodities-news/us-sugar-consumers-worry-about-higher-prices-from-proposed-tariff-increase-5109001"
+   ],
+   "tokens": [
+    "consumer",
+    "higher",
+    "increase",
+    "price",
+    "proposed",
+    "sugar",
+    "tariff",
+    "us",
+    "worry"
+   ]
+  },
+  {
+   "id": "s104",
+   "headline": "Czechs raise funds for 250 generators for Ukrainian troops in three days, double fundraising goal",
+   "url": "https://www.ukrinform.net/rubric-society/4200787-czechs-raise-funds-for-250-generators-for-ukrainian-troops-in-three-days-double-fundraising-goal.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-31T17:51:00Z",
+   "first_seen": "2026-12-31T17:51:00Z",
+   "desk": "politics",
+   "score": 6.9,
+   "rank": 4.47,
+   "lang": "en",
+   "teaser": "The Czech civic initiative Gift for Putin, which raises money for weapons and other equipment for Ukraine’s defenders, received more donations in 2026 than in any previous year since its launch. In the final days of the year, it also raised millions of Czech crowns for power…",
+   "urls": [
+    "https://www.ukrinform.net/rubric-society/4200787-czechs-raise-funds-for-250-generators-for-ukrainian-troops-in-three-days-double-fundraising-goal.html"
+   ],
+   "tokens": [
+    "250",
+    "czech",
+    "double",
+    "fund",
+    "fundraising",
+    "generator",
+    "goal",
+    "raise",
+    "three",
+    "troop",
+    "ukraine"
+   ]
+  },
+  {
+   "id": "s37",
+   "headline": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
+   "url": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss",
+   "source": "Al Jazeera",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-31T16:05:31Z",
+   "first_seen": "2026-12-31T16:05:31Z",
+   "desk": "politics",
+   "score": 7.32,
+   "rank": 4.39,
+   "lang": "en",
+   "teaser": "Russia reports a reduction in fighting along the front line, but efforts to end the war remain stalled.",
+   "urls": [
+    "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss"
+   ],
+   "tokens": [
+    "700",
+    "accuse",
+    "breache",
+    "each",
+    "other",
+    "prisoner",
+    "russia",
+    "swap",
+    "truce",
+    "ukraine"
+   ]
+  },
+  {
+   "id": "s39",
+   "headline": "Could the war in Sudan spread beyond its borders?",
+   "url": "https://www.aljazeera.com/video/inside-story/2026/12/31/could-the-war-in-sudan-spread-beyond-its-borders?traffic_source=rss",
+   "source": "Al Jazeera",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-31T19:24:50Z",
+   "first_seen": "2026-12-31T19:24:50Z",
+   "desk": "politics",
+   "score": 6.32,
+   "rank": 4.38,
+   "lang": "en",
+   "teaser": "Tensions between Khartoum and Addis Ababa are surging.",
+   "urls": [
+    "https://www.aljazeera.com/video/inside-story/2026/12/31/could-the-war-in-sudan-spread-beyond-its-borders?traffic_source=rss"
+   ],
+   "tokens": [
+    "beyond",
+    "border",
+    "spread",
+    "sudan",
+    "war"
+   ]
+  },
+  {
+   "id": "s117",
+   "headline": "Libya’s Oil Revival Faces a Crisis of Confidence",
+   "url": "https://oilprice.com/Energy/Crude-Oil/Libyas-Oil-Revival-Faces-a-Crisis-of-Confidence.html",
+   "source": "OilPrice.com",
+   "sources": [
+    "OilPrice.com"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-01T00:00:00Z",
+   "first_seen": "2027-01-01T00:00:00Z",
+   "desk": "markets",
+   "score": 5.12,
+   "rank": 4.33,
+   "lang": "en",
+   "teaser": "With Africa’s largest proven crude reserves and vast areas still unexplored, Libya remains one of the continent’s most promising frontiers for oil and gas exploration. The February licensing round (launched in early 2025, the first one in 17 years), was a qualified success.…",
+   "urls": [
+    "https://oilprice.com/Energy/Crude-Oil/Libyas-Oil-Revival-Faces-a-Crisis-of-Confidence.html"
+   ],
+   "tokens": [
+    "confidence",
+    "crisi",
+    "face",
+    "libya",
+    "oil",
+    "revival"
+   ]
+  },
+  {
+   "id": "s80",
+   "headline": "New Year ceasefire to cover all of Ukraine and Black Sea",
+   "url": "https://www.ukrinform.net/rubric-ato/4200525-new-year-ceasefire-to-cover-all-of-ukraine-and-black-sea.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-31T05:22:00Z",
+   "first_seen": "2026-12-31T05:22:00Z",
+   "desk": "blacksea",
+   "score": 11.4,
+   "rank": 4.3,
+   "lang": "en",
+   "teaser": "The New Year ceasefire, which began at 23:01 Kyiv time on December 30, will cover the entire territory of Ukraine and the Black Sea.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-ato/4200525-new-year-ceasefire-to-cover-all-of-ukraine-and-black-sea.html"
+   ],
+   "tokens": [
+    "all",
+    "black",
+    "ceasefire",
+    "cover",
+    "sea",
+    "ukraine"
+   ]
+  },
+  {
+   "id": "s3",
+   "headline": "China’s LNG Imports Set For Eight-Year Low as War Curbs Demand",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-31/china-s-lng-imports-set-for-eight-year-low-as-war-curbs-demand",
+   "source": "Bloomberg",
+   "sources": [
+    "Bloomberg",
+    "gCaptain"
+   ],
+   "n_sources": 2,
+   "time": "2026-12-31T12:48:12Z",
+   "first_seen": "2026-12-31T02:12:25Z",
+   "desk": "politics",
+   "score": 8.0,
+   "rank": 4.16,
+   "lang": "en",
+   "teaser": "Chinese liquefied natural gas imports are poised to fall to the lowest in eight years, after elevated prices triggered by the US-Iran war curbed demand from one of the world’s biggest buyers.",
+   "urls": [
+    "https://www.bloomberg.com/news/articles/2026-12-31/china-s-lng-imports-set-for-eight-year-low-as-war-curbs-demand",
+    "https://gcaptain.com/chinas-lng-imports-set-for-eight-year-low-as-war-curbs-demand/"
+   ],
+   "tokens": [
+    "china",
+    "curb",
+    "demand",
+    "eight",
+    "import",
+    "lng",
+    "low",
+    "war"
+   ]
+  },
+  {
+   "id": "s49",
+   "headline": "Ukrainians welcome 48-hour New Year truce but fear what comes next",
+   "url": "https://www.france24.com/en/video/20261231-ukrainians-welcome-48-hour-new-year-truce-but-fear-what-comes-next",
+   "source": "France 24",
+   "sources": [
+    "France 24",
+    "lhrtimes.com"
+   ],
+   "n_sources": 2,
+   "time": "2026-12-31T12:03:23Z",
+   "first_seen": "2026-12-30T20:00:00Z",
+   "desk": "politics",
+   "score": 8.16,
+   "rank": 4.11,
+   "lang": "en",
+   "teaser": "As the sun rises over Kyiv, residents are waking up to something unusual: a morning without the sound of air raid sirens. This is the second of three holiday truces brokered by the US.",
+   "urls": [
+    "https://www.france24.com/en/video/20261231-ukrainians-welcome-48-hour-new-year-truce-but-fear-what-comes-next",
+    "https://www.lhrtimes.com/2026/12/30/ukraine-russia-new-year-truce-kursk-lgov-kyiv-strikes-december-30-2026/"
+   ],
+   "tokens": [
+    "come",
+    "eleven",
+    "fear",
+    "hour",
+    "killed",
+    "russia",
+    "truce",
+    "ukraine",
+    "welcome"
+   ]
+  },
+  {
+   "id": "s106",
+   "headline": "Russia has violated New Year ceasefire nearly 4,000 times",
+   "url": "https://www.ukrinform.net/rubric-ato/4200811-russia-has-violated-new-year-ceasefire-nearly-4000-times-general-staff.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-31T19:26:01Z",
+   "first_seen": "2026-12-31T19:26:01Z",
+   "desk": "politics",
+   "score": 5.9,
+   "rank": 4.09,
+   "lang": "en",
+   "teaser": "Russia has committed 3,940 ceasefire violations during the second phase of the truce, killing three civilians and injuring 11 others.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-ato/4200811-russia-has-violated-new-year-ceasefire-nearly-4000-times-general-staff.html"
+   ],
+   "tokens": [
+    "000",
+    "ceasefire",
+    "nearly",
+    "russia",
+    "time",
+    "violated"
+   ]
+  },
+  {
+   "id": "s100",
+   "headline": "Sanctioned Russian Cargo Ship Heads into the Med",
+   "url": "https://maritime-executive.com/article/sanctioned-russian-cargo-ship-heads-into-the-med",
+   "source": "The Maritime Executive",
+   "sources": [
+    "The Maritime Executive"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-31T15:18:11Z",
+   "first_seen": "2026-12-31T15:18:11Z",
+   "desk": "politics",
+   "score": 6.9,
+   "rank": 4.0,
+   "lang": "en",
+   "teaser": "The Russian military cargo vessel Mikhail Britnev (IMO 9081370), which is owned by Arkhangelsk-based Eko Shipping, has been sanctioned by the US, UK,...",
+   "urls": [
+    "https://maritime-executive.com/article/sanctioned-russian-cargo-ship-heads-into-the-med"
+   ],
+   "tokens": [
+    "cargo",
+    "head",
+    "med",
+    "russia",
+    "sanctioned",
+    "ship"
+   ]
+  },
+  {
+   "id": "s97",
+   "headline": "Iran Warns It Is Ready for Return to War as Trump Said to Mull Resuming Strikes",
+   "url": "https://gcaptain.com/iran-warns-it-is-ready-for-return-to-war-as-trump-said-to-mull-resuming-strikes/",
+   "source": "gCaptain",
+   "sources": [
+    "gCaptain"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-31T12:50:41Z",
+   "first_seen": "2026-12-31T12:50:41Z",
+   "desk": "politics",
+   "score": 7.4,
+   "rank": 3.86,
+   "lang": "en",
+   "teaser": "Iran said on Thursday that it was ready for a return to open warfare after US President Donald Trump reportedly met top security officials to discuss next steps in the conflict including a possible resumption of military action.",
+   "urls": [
+    "https://gcaptain.com/iran-warns-it-is-ready-for-return-to-war-as-trump-said-to-mull-resuming-strikes/"
+   ],
+   "tokens": [
+    "iran",
+    "mull",
+    "ready",
+    "resuming",
+    "return",
+    "strike",
+    "trump",
+    "war",
+    "warn"
+   ]
+  },
+  {
+   "id": "s94",
+   "headline": "Ombudsman: Ukraine has brought home nearly 11,700 people from Russian captivity since full-scale invasion",
+   "url": "https://en.interfax.com.ua/news/general/1260543.html",
+   "source": "Interfax-Ukraine",
+   "sources": [
+    "Interfax-Ukraine"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-31T12:36:33Z",
+   "first_seen": "2026-12-31T11:50:30Z",
+   "desk": "politics",
+   "score": 7.4,
+   "rank": 3.82,
+   "lang": "en",
+   "teaser": "The number of Ukrainian citizens returned from Russian captivity since the start of Russia's full-scale invasion reached 11,698 following the completion on Thursday of the fourth stage of the 78th combined prisoner exchange, Ukrainian Parliament Commissioner for Human Rights…",
+   "urls": [
+    "https://en.interfax.com.ua/news/general/1260517.html",
+    "https://en.interfax.com.ua/news/general/1260543.html"
+   ],
+   "tokens": [
+    "700",
+    "brought",
+    "captivity",
+    "full",
+    "home",
+    "invasion",
+    "nearly",
+    "ombudsman",
+    "people",
+    "russia",
+    "scale",
+    "since",
+    "ukraine"
+   ]
+  },
+  {
+   "id": "s46",
+   "headline": "Blocked GPS, arrests and cancelled dives: how the Russia-Ukraine war is interfering with scientific work at sea",
+   "url": "https://www.theguardian.com/environment/2026/dec/31/russia-scientists-baltic-sea-chemical-munitions-gps-interference",
+   "source": "The Guardian",
+   "sources": [
+    "The Guardian"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-31T10:00:48Z",
+   "first_seen": "2026-12-31T10:00:48Z",
+   "desk": "politics",
+   "score": 8.18,
+   "rank": 3.77,
+   "lang": "en",
+   "teaser": "Incidences of jamming and spoofing are increasingly impeding research in the Baltic, including into chemical munitions dumped during the second world war The Oceania is swaying gently on the Baltic Sea, off the Danish island of Bornholm. The crew and scientists onboard are…",
+   "urls": [
+    "https://www.theguardian.com/environment/2026/dec/31/russia-scientists-baltic-sea-chemical-munitions-gps-interference"
+   ],
+   "tokens": [
+    "arrest",
+    "blocked",
+    "cancelled",
+    "dive",
+    "gps",
+    "interfering",
+    "russia",
+    "scientific",
+    "sea",
+    "ukraine",
+    "war",
+    "work"
+   ]
+  },
+  {
+   "id": "s7",
+   "headline": "China Extends Tariff Relief on Canada Under Deal With Carney",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-31/china-extends-tariff-relief-on-canada-under-deal-with-carney",
+   "source": "Bloomberg",
+   "sources": [
+    "Bloomberg"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-31T04:52:25Z",
+   "first_seen": "2026-12-31T04:52:25Z",
+   "desk": "politics",
+   "score": 10.1,
+   "rank": 3.73,
+   "lang": "en",
+   "teaser": "China extended tariff relief on some Canadian agricultural imports for another two years, following through on a November agreement aimed at promoting trade between the two nations.",
+   "urls": [
+    "https://www.bloomberg.com/news/articles/2026-12-31/china-extends-tariff-relief-on-canada-under-deal-with-carney"
+   ],
+   "tokens": [
+    "canada",
+    "carney",
+    "china",
+    "deal",
+    "extend",
+    "relief",
+    "tariff",
+    "under"
+   ]
+  },
+  {
+   "id": "s45",
+   "headline": "Ten events that defined 2026: War in Iran, French student protests and the US midterms 'blunami'",
+   "url": "https://www.france24.com/en/americas/20261231-ten-events-that-defined-2026-war-in-iran-french-student-protests-and-the-us-midterms-blunami",
+   "source": "France 24",
+   "sources": [
+    "France 24"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-31T09:39:46Z",
+   "first_seen": "2026-12-31T09:39:46Z",
+   "desk": "politics",
+   "score": 8.18,
+   "rank": 3.71,
+   "lang": "en",
+   "teaser": "From the capture of Venezuela's Nicolas Maduro to the war in Iran and from the French student protests to the \"blunami\" that positioned Democrats to rein in US President Donald Trump, FRANCE 24 looks back at 10 key events that shaped 2026.",
+   "urls": [
+    "https://www.france24.com/en/americas/20261231-ten-events-that-defined-2026-war-in-iran-french-student-protests-and-the-us-midterms-blunami"
+   ],
+   "tokens": [
+    "blunami",
+    "defined",
+    "event",
+    "french",
+    "iran",
+    "midterm",
+    "protest",
+    "student",
+    "ten",
+    "us",
+    "war"
+   ]
+  },
+  {
+   "id": "s91",
+   "headline": "Kyiv to provide up to UAH 30,000 in aid to civilians injured in Russian attacks",
+   "url": "https://www.ukrinform.net/rubric-society/4200625-kyiv-to-provide-up-to-uah-30000-in-aid-to-civilians-injured-in-russian-attacks.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-31T10:24:00Z",
+   "first_seen": "2026-12-31T10:24:00Z",
+   "desk": "politics",
+   "score": 7.9,
+   "rank": 3.7,
+   "lang": "en",
+   "teaser": "Starting January 1, 2027, civilian residents of Kyiv injured in Russian attacks will be eligible for one-time financial assistance from the city, with payments ranging from UAH 10,000 to UAH 30,000 depending on the severity of their injuries.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-society/4200625-kyiv-to-provide-up-to-uah-30000-in-aid-to-civilians-injured-in-russian-attacks.html"
+   ],
+   "tokens": [
+    "000",
+    "aid",
+    "attack",
+    "civilian",
+    "injured",
+    "provide",
+    "russia",
+    "uah",
+    "ukraine"
+   ]
+  },
+  {
+   "id": "s8",
+   "headline": "Wheat Set for First Annual Gain Since 2022 on War Disruptions",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-31/wheat-set-for-first-annual-gain-since-2022-on-war-disruptions",
+   "source": "Bloomberg",
+   "sources": [
+    "Bloomberg",
+    "Investing.com"
+   ],
+   "n_sources": 2,
+   "time": "2026-12-31T05:06:41Z",
+   "first_seen": "2026-12-31T01:04:49Z",
+   "desk": "markets",
+   "score": 9.75,
+   "rank": 3.63,
+   "lang": "en",
+   "teaser": "Wheat futures are on track for their first annual gain since 2022 as conflicts in Europe and the Middle East disrupted supplies of the staple grain to buyers worldwide.",
+   "urls": [
+    "https://www.bloomberg.com/news/articles/2026-12-31/wheat-set-for-first-annual-gain-since-2022-on-war-disruptions",
+    "https://www.investing.com/news/commodities-news/oil-mixed-as-us-stockpile-surge-offsets-fresh-hormuz-shipping-attacks-5108403"
+   ],
+   "tokens": [
+    "annual",
+    "biggest",
+    "brent",
+    "december",
+    "despite",
+    "disruption",
+    "gain",
+    "losse",
+    "since",
+    "war",
+    "wheat",
+    "wti"
+   ]
+  },
+  {
+   "id": "s90",
+   "headline": "Europe gas jumps on fresh Iran strike reports, capping 130% annual surge",
+   "url": "https://www.investing.com/news/commodities-news/europe-gas-jumps-on-fresh-iran-strike-reports-capping-130-annual-surge-5108537",
+   "source": "Investing.com",
+   "sources": [
+    "Investing.com"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-31T09:54:47Z",
+   "first_seen": "2026-12-31T09:54:47Z",
+   "desk": "politics",
+   "score": 7.9,
+   "rank": 3.63,
+   "lang": "en",
+   "teaser": "",
+   "urls": [
+    "https://www.investing.com/news/commodities-news/europe-gas-jumps-on-fresh-iran-strike-reports-capping-130-annual-surge-5108537"
+   ],
+   "tokens": [
+    "130",
+    "annual",
+    "capping",
+    "europe",
+    "fresh",
+    "gas",
+    "iran",
+    "jump",
+    "strike",
+    "surge"
+   ]
+  },
+  {
+   "id": "s102",
+   "headline": "Russian strike on car in Kharkiv kills teenager, injures two",
+   "url": "https://www.ukrinform.net/rubric-ato/4200744-russian-strike-on-car-in-kharkiv-kills-teenager-injures-two.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-31T16:28:00Z",
+   "first_seen": "2026-12-31T16:28:00Z",
+   "desk": "politics",
+   "score": 5.9,
+   "rank": 3.6,
+   "lang": "en",
+   "teaser": "A Russian strike on a car in Kharkiv killed a teenager and injured a 17-year-old boy and a 24-year-old man.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-ato/4200744-russian-strike-on-car-in-kharkiv-kills-teenager-injures-two.html"
+   ],
+   "tokens": [
+    "car",
+    "injure",
+    "kharkiv",
+    "kill",
+    "russia",
+    "strike",
+    "teenager",
+    "two"
+   ]
+  },
+  {
+   "id": "s48",
+   "headline": "Russia-Ukraine New Year's truce appears to hold",
+   "url": "https://www.france24.com/en/video/20261231-russia-ukraine-new-year-s-truce-appears-to-hold",
+   "source": "France 24",
+   "sources": [
+    "France 24"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-31T11:51:23Z",
+   "first_seen": "2026-12-31T11:51:23Z",
+   "desk": "politics",
+   "score": 7.18,
+   "rank": 3.58,
+   "lang": "en",
+   "teaser": "A US-brokered, 48-hour New Year ceasefire between Russia and Ukraine began late Wednesday, after Moscow and Kyiv accused each other of deadly strikes that killed more than 20 people. The ceasefire began at 2101 GMT and will last until the same time on January 1, according to the…",
+   "urls": [
+    "https://www.france24.com/en/video/20261231-russia-ukraine-new-year-s-truce-appears-to-hold"
+   ],
+   "tokens": [
+    "appear",
+    "hold",
+    "russia",
+    "truce",
+    "ukraine"
+   ]
+  },
+  {
+   "id": "s88",
+   "headline": "Balaklava TPP in Sevastopol resumes operations on trial basis after Ukrainian strikes",
+   "url": "https://www.ukrinform.net/rubric-society/4200607-balaklava-tpp-in-sevastopol-resumes-operations-on-trial-basis-after-ukrainian-strikes.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-31T09:36:00Z",
+   "first_seen": "2026-12-31T09:36:00Z",
+   "desk": "politics",
+   "score": 7.9,
+   "rank": 3.58,
+   "lang": "en",
+   "teaser": "The Balaklava Thermal Power Plant (TPP) in temporarily occupied Sevastopol has reportedly resumed operations on a trial basis after being knocked out by Ukrainian strikes.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-society/4200607-balaklava-tpp-in-sevastopol-resumes-operations-on-trial-basis-after-ukrainian-strikes.html"
+   ],
+   "tokens": [
+    "balaklava",
+    "basi",
+    "operation",
+    "resume",
+    "sevastopol",
+    "strike",
+    "tpp",
+    "trial",
+    "ukraine"
+   ]
+  },
+  {
+   "id": "s12",
+   "headline": "Ethiopia, Sudan Trade Barbs Amid Concerns of Wider Instability",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-31/ethiopia-sudan-trade-barbs-amid-concerns-of-wider-instability",
+   "source": "Bloomberg",
+   "sources": [
+    "Bloomberg"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-31T15:08:49Z",
+   "first_seen": "2026-12-31T15:08:49Z",
+   "desk": "politics",
+   "score": 6.1,
+   "rank": 3.51,
+   "lang": "en",
+   "teaser": "Ethiopia and Sudan exchanged accusations over cross-border attacks, escalating tension between the two neighbors amid mounting concern over spillovers from Sudan’s ongoing civil war and wider regional instability.",
+   "urls": [
+    "https://www.bloomberg.com/news/articles/2026-12-31/ethiopia-sudan-trade-barbs-amid-concerns-of-wider-instability"
+   ],
+   "tokens": [
+    "barb",
+    "concern",
+    "ethiopia",
+    "instability",
+    "sudan",
+    "trade",
+    "wider"
+   ]
+  },
+  {
+   "id": "s92",
+   "headline": "Ukraine frees 350 more troops in 4th POW swap",
+   "url": "https://en.interfax.com.ua/news/general/1260451.html",
+   "source": "Interfax-Ukraine",
+   "sources": [
+    "Interfax-Ukraine"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-31T10:40:55Z",
+   "first_seen": "2026-12-31T10:40:55Z",
+   "desk": "politics",
+   "score": 7.4,
+   "rank": 3.51,
+   "lang": "en",
+   "teaser": "The fourth stage of a large-scale prisoner of war exchange between Ukraine and Russia took place on Thursday, December 31, resulting in the release of 350 Ukrainian servicemen from captivity, Ukrainian President Volodymyr Zelenskyy said.",
+   "urls": [
+    "https://en.interfax.com.ua/news/general/1260451.html"
+   ],
+   "tokens": [
+    "350",
+    "4th",
+    "free",
+    "pow",
+    "swap",
+    "troop",
+    "ukraine"
+   ]
+  },
+  {
+   "id": "s51",
+   "headline": "Why Putin finally admitted that a Russian cruise missile entered NATO territory",
+   "url": "https://www.france24.com/en/europe/20261231-why-putin-finally-admitted-that-a-russian-cruise-missile-entered-nato-territory",
+   "source": "France 24",
+   "sources": [
+    "France 24"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-31T16:26:03Z",
+   "first_seen": "2026-12-31T16:26:03Z",
+   "desk": "politics",
+   "score": 5.68,
+   "rank": 3.46,
+   "lang": "en",
+   "teaser": "Russian President Vladimir Putin admitted for the first time this week that a Russian missile entered NATO territory by crossing into Finland’s airspace. While he told Finnish President Alexander Stubb that the wayward missile had been caused by a “technical malfunction”, his…",
+   "urls": [
+    "https://www.france24.com/en/europe/20261231-why-putin-finally-admitted-that-a-russian-cruise-missile-entered-nato-territory"
+   ],
+   "tokens": [
+    "admitted",
+    "cruise",
+    "entered",
+    "finally",
+    "missile",
+    "nato",
+    "putin",
+    "russia",
+    "territory"
+   ]
+  },
+  {
+   "id": "s143",
+   "headline": "USDA Exports: Unknown buys soybeans",
+   "url": "https://www.farmprogress.com/marketing/flash-sales",
+   "source": "Farm Progress",
+   "sources": [
+    "Farm Progress"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-31T14:52:12Z",
+   "first_seen": "2026-12-31T14:52:12Z",
+   "desk": "markets",
+   "score": 6.04,
+   "rank": 3.44,
+   "lang": "en",
+   "teaser": "The 2026-27 marketing year for corn and soybeans began Sept. 1.",
+   "urls": [
+    "https://www.farmprogress.com/marketing/flash-sales"
+   ],
+   "tokens": [
+    "buy",
+    "export",
+    "soy",
+    "unknown",
+    "usda"
+   ]
+  },
+  {
+   "id": "s9",
+   "headline": "Treasuries Drop as Oil Jumps on Report US May Strike Iran",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-31/us-bonds-drop-as-oil-jumps-on-report-trump-may-strike-iran-again",
+   "source": "Bloomberg",
+   "sources": [
+    "Bloomberg"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-31T07:50:16Z",
+   "first_seen": "2026-12-31T07:50:16Z",
+   "desk": "politics",
+   "score": 8.1,
+   "rank": 3.4,
+   "lang": "en",
+   "teaser": "US Treasuries fell as a report that President Donald Trump was weighing renewed military strikes on Iran lifted oil prices and reignited inflation concerns.",
+   "urls": [
+    "https://www.bloomberg.com/news/articles/2026-12-31/us-bonds-drop-as-oil-jumps-on-report-trump-may-strike-iran-again"
+   ],
+   "tokens": [
+    "drop",
+    "iran",
+    "jump",
+    "oil",
+    "strike",
+    "treasurie",
+    "us"
+   ]
+  },
+  {
+   "id": "s47",
+   "headline": "Iran 'loaded, locked' against any renewed US strikes: foreign minister",
+   "url": "https://www.dw.com/en/iran-loaded-locked-against-any-renewed-us-strikes-foreign-minister/a-80324554?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "sources": [
+    "DW"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-31T10:23:00Z",
+   "first_seen": "2026-12-31T10:23:00Z",
+   "desk": "politics",
+   "score": 7.18,
+   "rank": 3.36,
+   "lang": "en",
+   "teaser": "Iranian Foreign Minister Abbas Araghchi has warned the US against further strikes following reports that President Donald Trump is weighing whether to resume major combat operations against Iran.",
+   "urls": [
+    "https://www.dw.com/en/iran-loaded-locked-against-any-renewed-us-strikes-foreign-minister/a-80324554?maca=en-rss-en-all-1573-rdf"
+   ],
+   "tokens": [
+    "any",
+    "foreign",
+    "iran",
+    "loaded",
+    "locked",
+    "minister",
+    "renewed",
+    "strike",
+    "us"
+   ]
+  },
+  {
+   "id": "s33",
+   "headline": "Yemeni parties demand UN action after Houthi attack kills two in Taiz",
+   "url": "https://www.aljazeera.com/news/2026/12/31/yemeni-parties-demand-un-action-after-houthi-attack-kills-two-in-taiz?traffic_source=rss",
+   "source": "Al Jazeera",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-31T12:59:41Z",
+   "first_seen": "2026-12-31T12:59:41Z",
+   "desk": "politics",
+   "score": 6.32,
+   "rank": 3.31,
+   "lang": "en",
+   "teaser": "Political bloc says Houthi attack hit residential areas in besieged Taiz, killing two and wounding at least 47.",
+   "urls": [
+    "https://www.aljazeera.com/news/2026/12/31/yemeni-parties-demand-un-action-after-houthi-attack-kills-two-in-taiz?traffic_source=rss"
+   ],
+   "tokens": [
+    "action",
+    "attack",
+    "demand",
+    "houthi",
+    "kill",
+    "partie",
+    "taiz",
+    "two",
+    "un",
+    "yemeni"
+   ]
+  },
+  {
+   "id": "s36",
+   "headline": "Indian farmers ask for permission to kill themselves after El Niño ruins crops",
+   "url": "https://www.theguardian.com/environment/2026/dec/31/indian-farmers-el-nino-ruins-crops",
+   "source": "The Guardian",
+   "sources": [
+    "The Guardian"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-31T14:49:08Z",
+   "first_seen": "2026-12-31T14:49:08Z",
+   "desk": "food",
+   "score": 5.82,
+   "rank": 3.3,
+   "lang": "en",
+   "teaser": "More than 50 Maharashtra farmers beg minister for help over failed soya, cotton and black gram More than 50 farmers in India have threatened to kill themselves as El Niño devastates crops. The record-breaking El Niño, a periodic climatic event in which the eastern reaches of the…",
+   "urls": [
+    "https://www.theguardian.com/environment/2026/dec/31/indian-farmers-el-nino-ruins-crops"
+   ],
+   "tokens": [
+    "ask",
+    "crop",
+    "farmer",
+    "india",
+    "kill",
+    "niño",
+    "permission",
+    "ruin",
+    "themselve"
+   ]
+  },
+  {
+   "id": "s85",
+   "headline": "New Year ceasefire begins: General Staff warns Ukrainians not to ignore air raid alerts",
+   "url": "https://en.interfax.com.ua/news/general/1260288.html",
+   "source": "Interfax-Ukraine",
+   "sources": [
+    "Interfax-Ukraine"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-31T07:17:21Z",
+   "first_seen": "2026-12-31T07:17:21Z",
+   "desk": "politics",
+   "score": 7.9,
+   "rank": 3.24,
+   "lang": "en",
+   "teaser": "The second 48-hour period of the ceasefire for the Christmas and New Year holidays began at 2301 Kyiv time on Wednesday, December 30, and Ukraine's Defense Forces will observe it strictly.",
+   "urls": [
+    "https://en.interfax.com.ua/news/general/1260288.html"
+   ],
+   "tokens": [
+    "air",
+    "alert",
+    "begin",
+    "ceasefire",
+    "general",
+    "ignore",
+    "raid",
+    "staff",
+    "ukraine",
+    "warn"
+   ]
+  },
+  {
+   "id": "s99",
+   "headline": "The Gulf’s tenacity was tested in 2026. The challenge now is to chart a path beyond the war",
+   "url": "https://www.thenationalnews.com/opinion/comment/2026/12/31/uae-iran-saudi-arabia-war/",
+   "source": "The National",
+   "sources": [
+    "The National"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-31T14:00:00Z",
+   "first_seen": "2026-12-31T14:00:00Z",
+   "desk": "politics",
+   "score": 5.9,
+   "rank": 3.23,
+   "lang": "en",
+   "teaser": "",
+   "urls": [
+    "https://www.thenationalnews.com/opinion/comment/2026/12/31/uae-iran-saudi-arabia-war/"
+   ],
+   "tokens": [
+    "beyond",
+    "challenge",
+    "chart",
+    "gulf",
+    "path",
+    "tenacity",
+    "tested",
+    "war"
+   ]
+  },
+  {
+   "id": "s98",
+   "headline": "Child killed in Russian drone strike on Kharkiv, two injured",
+   "url": "https://www.ukrinform.net/rubric-ato/4200695-child-killed-in-russian-drone-strike-on-kharkiv-two-injured.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-31T13:40:00Z",
+   "first_seen": "2026-12-31T13:40:00Z",
+   "desk": "politics",
+   "score": 5.9,
+   "rank": 3.19,
+   "lang": "en",
+   "teaser": "A child was killed and another child and their father were injured in a Russian drone strike on a car in Kharkiv.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-ato/4200695-child-killed-in-russian-drone-strike-on-kharkiv-two-injured.html"
+   ],
+   "tokens": [
+    "child",
+    "drone",
+    "injured",
+    "kharkiv",
+    "killed",
+    "russia",
+    "strike",
+    "two"
+   ]
+  },
+  {
+   "id": "s32",
+   "headline": "Oil prices spike after reports Trump considering new strikes on Iran",
+   "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss",
+   "source": "Al Jazeera",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-31T08:39:21Z",
+   "first_seen": "2026-12-31T08:39:21Z",
+   "desk": "politics",
+   "score": 7.32,
+   "rank": 3.18,
+   "lang": "en",
+   "teaser": "Brent crude rises more than 4 percent following reports the Trump administration could resume major combat operations.",
+   "urls": [
+    "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss"
+   ],
+   "tokens": [
+    "considering",
+    "iran",
+    "oil",
+    "price",
+    "spike",
+    "strike",
+    "trump"
+   ]
+  },
+  {
+   "id": "s114",
+   "headline": "Europe’s New Russia Sanctions Reveal a Deeper Security Fear",
+   "url": "https://oilprice.com/Geopolitics/Europe/Europes-New-Russia-Sanctions-Reveal-a-Deeper-Security-Fear.html",
+   "source": "OilPrice.com",
+   "sources": [
+    "OilPrice.com"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-31T10:36:51Z",
+   "first_seen": "2026-12-31T10:36:51Z",
+   "desk": "politics",
+   "score": 6.62,
+   "rank": 3.13,
+   "lang": "en",
+   "teaser": "Two key elements form the core view of the leadership of the ‘Five Eyes’ security collective (U.S., Great Britain, Canada, Australia and New Zealand) and the European Union (EU) of 27 member states regarding Russia. First, that the weak collective security response to Russia’s…",
+   "urls": [
+    "https://oilprice.com/Geopolitics/Europe/Europes-New-Russia-Sanctions-Reveal-a-Deeper-Security-Fear.html"
+   ],
+   "tokens": [
+    "deeper",
+    "europe",
+    "fear",
+    "reveal",
+    "russia",
+    "sanction",
+    "security"
+   ]
+  },
+  {
+   "id": "s82",
+   "headline": "Russia’s war casualty toll in Ukraine up by 1,933 over past day",
+   "url": "https://www.ukrinform.net/rubric-ato/4200530-russias-war-casualty-toll-in-ukraine-up-by-1933-over-past-day.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-31T06:10:00Z",
+   "first_seen": "2026-12-31T06:10:00Z",
+   "desk": "politics",
+   "score": 7.9,
+   "rank": 3.08,
+   "lang": "en",
+   "teaser": "Russia's total combat losses since the beginning of its full-scale invasion of Ukraine on February 24, 2022, stood at approximately 1,715,077 personnel as of December 31, 2026, including 1,933 over the past day.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-ato/4200530-russias-war-casualty-toll-in-ukraine-up-by-1933-over-past-day.html"
+   ],
+   "tokens": [
+    "933",
+    "casualty",
+    "past",
+    "russia",
+    "toll",
+    "ukraine",
+    "war"
+   ]
+  },
+  {
+   "id": "s11",
+   "headline": "Israel Convenes Security Cabinet Amid Fresh Iran Strike Risk",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-31/israel-convenes-security-cabinet-amid-risk-of-fresh-iran-strikes",
+   "source": "Bloomberg",
+   "sources": [
+    "Bloomberg"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-31T09:21:00Z",
+   "first_seen": "2026-12-31T09:21:00Z",
+   "desk": "politics",
+   "score": 6.6,
+   "rank": 2.96,
+   "lang": "en",
+   "teaser": "Israel’s top security officials will meet Thursday amid concerns over a possible resumption of fighting with Iran.",
+   "urls": [
+    "https://www.bloomberg.com/news/articles/2026-12-31/israel-convenes-security-cabinet-amid-risk-of-fresh-iran-strikes"
+   ],
+   "tokens": [
+    "cabinet",
+    "convene",
+    "fresh",
+    "iran",
+    "israel",
+    "risk",
+    "security",
+    "strike"
+   ]
+  },
+  {
+   "id": "s95",
+   "headline": "Shipping sees chokepoint straits as profitable and challenging",
+   "url": "https://www.thenationalnews.com/business/2026/12/31/shipping-sees-chokepoint-straits-as-profitable-and-challenging/",
+   "source": "The National",
+   "sources": [
+    "The National"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-31T11:56:37Z",
+   "first_seen": "2026-12-31T11:56:37Z",
+   "desk": "blacksea",
+   "score": 5.9,
+   "rank": 2.96,
+   "lang": "en",
+   "teaser": "",
+   "urls": [
+    "https://www.thenationalnews.com/business/2026/12/31/shipping-sees-chokepoint-straits-as-profitable-and-challenging/"
+   ],
+   "tokens": [
+    "challenging",
+    "chokepoint",
+    "profitable",
+    "see",
+    "shipping",
+    "strait"
+   ]
+  },
+  {
+   "id": "s5",
+   "headline": "Trump Signs Chinese Car Ban Bill in Fresh Risk to Trade Ties",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-31/trump-signs-chinese-car-ban-bill-in-fresh-threat-to-trade-ties",
+   "source": "Bloomberg",
+   "sources": [
+    "Bloomberg"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-31T04:01:50Z",
+   "first_seen": "2026-12-31T04:01:50Z",
+   "desk": "politics",
+   "score": 8.1,
+   "rank": 2.88,
+   "lang": "en",
+   "teaser": "President Donald Trump signed a bill banning Chinese cars from the US market, putting fresh pressure on economic ties with China even after the two economic superpowers agreed to a six-month extension of their trade truce.",
+   "urls": [
+    "https://www.bloomberg.com/news/articles/2026-12-31/trump-signs-chinese-car-ban-bill-in-fresh-threat-to-trade-ties"
+   ],
+   "tokens": [
+    "ban",
+    "bill",
+    "car",
+    "china",
+    "fresh",
+    "risk",
+    "sign",
+    "tie",
+    "trade",
+    "trump"
+   ]
+  },
+  {
+   "id": "s50",
+   "headline": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
+   "url": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html",
+   "source": "CNBC",
+   "sources": [
+    "CNBC"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-31T16:20:46Z",
+   "first_seen": "2026-12-31T16:20:46Z",
+   "desk": "blacksea",
+   "score": 4.68,
+   "rank": 2.84,
+   "lang": "en",
+   "teaser": "The Saudi-led coalition fighting the Houthis has discovered and removed 26 naval mines so far, said a spokesman for the coalition in a statement.",
+   "urls": [
+    "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html"
+   ],
+   "tokens": [
+    "chokepoint",
+    "deploy",
+    "houthi",
+    "military",
+    "mine",
+    "oil",
+    "red",
+    "saudi",
+    "sea",
+    "southern"
+   ]
+  },
+  {
+   "id": "s6",
+   "headline": "Trump Cuts Rwanda, South Africa From Duty-Free Trade Pact",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-31/trump-cuts-rwanda-south-africa-from-duty-free-trade-pact",
+   "source": "Bloomberg",
+   "sources": [
+    "Bloomberg"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-31T04:32:03Z",
+   "first_seen": "2026-12-31T04:32:03Z",
+   "desk": "politics",
+   "score": 7.6,
+   "rank": 2.76,
+   "lang": "en",
+   "teaser": "President Donald Trump is stripping Rwanda and South Africa of duty-free benefits the two nations had enjoyed under the African Growth and Opportunity Act.",
+   "urls": [
+    "https://www.bloomberg.com/news/articles/2026-12-31/trump-cuts-rwanda-south-africa-from-duty-free-trade-pact"
+   ],
+   "tokens": [
+    "africa",
+    "cut",
+    "duty",
+    "free",
+    "pact",
+    "rwanda",
+    "south",
+    "trade",
+    "trump"
+   ]
+  },
+  {
+   "id": "s87",
+   "headline": "Mykolaiv CHPP restores heat supply after power outage caused by Russian attacks",
+   "url": "https://www.ukrinform.net/rubric-economy/4200562-mykolaiv-chpp-restores-heat-supply-after-power-outage-caused-by-russian-attacks.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-31T08:10:00Z",
+   "first_seen": "2026-12-31T08:10:00Z",
+   "desk": "blacksea",
+   "score": 6.4,
+   "rank": 2.72,
+   "lang": "en",
+   "teaser": "Mykolaiv Combined Heat and Power Plant (CHPP) has restored heating services following an interruption caused by a power outage after Russian attacks on December 30.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-economy/4200562-mykolaiv-chpp-restores-heat-supply-after-power-outage-caused-by-russian-attacks.html"
+   ],
+   "tokens": [
+    "attack",
+    "caused",
+    "chpp",
+    "heat",
+    "mykolaiv",
+    "outage",
+    "power",
+    "restore",
+    "russia",
+    "supply"
+   ]
+  },
+  {
+   "id": "s89",
+   "headline": "Staycations a 'pillar of support' for UAE hotels hoping for New Year's boost after Iran war challenges",
+   "url": "https://www.thenationalnews.com/news/uae/2026/12/31/staycations-a-pillar-of-support-for-uae-hotels-after-iran-war-challenges/",
+   "source": "The National",
+   "sources": [
+    "The National"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-31T09:52:42Z",
+   "first_seen": "2026-12-31T09:52:42Z",
+   "desk": "politics",
+   "score": 5.9,
+   "rank": 2.7,
+   "lang": "en",
+   "teaser": "",
+   "urls": [
+    "https://www.thenationalnews.com/news/uae/2026/12/31/staycations-a-pillar-of-support-for-uae-hotels-after-iran-war-challenges/"
+   ],
+   "tokens": [
+    "boost",
+    "challenge",
+    "hoping",
+    "hotel",
+    "iran",
+    "pillar",
+    "staycation",
+    "support",
+    "uae",
+    "war"
+   ]
+  },
+  {
+   "id": "s86",
+   "headline": "Russian drone attacks damage school and house in Mykolaiv region",
+   "url": "https://www.ukrinform.net/rubric-ato/4200547-russian-drone-attacks-damage-school-and-house-in-mykolaiv-region.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-31T07:20:00Z",
+   "first_seen": "2026-12-31T07:20:00Z",
+   "desk": "blacksea",
+   "score": 6.4,
+   "rank": 2.63,
+   "lang": "en",
+   "teaser": "A private house and an educational institution were damaged in Russia's drone attacks on the Kutsurub community in the Mykolaiv region during the day and evening of December 30.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-ato/4200547-russian-drone-attacks-damage-school-and-house-in-mykolaiv-region.html"
+   ],
+   "tokens": [
+    "attack",
+    "damage",
+    "drone",
+    "house",
+    "mykolaiv",
+    "region",
+    "russia",
+    "school"
+   ]
+  },
+  {
+   "id": "s115",
+   "headline": "Oil’s War Premium Returns With a Vengeance",
+   "url": "https://oilprice.com/Energy/Oil-Prices/Oils-War-Premium-Returns-With-a-Vengeance.html",
+   "source": "OilPrice.com",
+   "sources": [
+    "OilPrice.com"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-31T11:12:00Z",
+   "first_seen": "2026-12-31T11:12:00Z",
+   "desk": "blacksea",
+   "score": 5.37,
+   "rank": 2.61,
+   "lang": "en",
+   "teaser": "Oil traders had several reasons to put a war premium into crude this week. Until Thursday, they had even more reason to take it back out. The U.S. strike on Cuba briefly brought in buyers, tanker attacks kept the Strait of Hormuz in focus, and Yemen’s Houthis claimed new strikes…",
+   "urls": [
+    "https://oilprice.com/Energy/Oil-Prices/Oils-War-Premium-Returns-With-a-Vengeance.html"
+   ],
+   "tokens": [
+    "oil",
+    "premium",
+    "return",
+    "vengeance",
+    "war"
+   ]
+  },
+  {
+   "id": "s31",
+   "headline": "On the streets of Sudan, hopes of unity fade as war barrels into 2027",
+   "url": "https://www.aljazeera.com/news/2026/12/31/on-the-streets-of-sudan-hopes-of-unity-fade-as-war-barrels-into-2027?traffic_source=rss",
+   "source": "Al Jazeera",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-31T07:14:10Z",
+   "first_seen": "2026-12-31T07:14:10Z",
+   "desk": "politics",
+   "score": 6.32,
+   "rank": 2.58,
+   "lang": "en",
+   "teaser": "Sudanese families want to return home, reopen businesses and get their children back to school.",
+   "urls": [
+    "https://www.aljazeera.com/news/2026/12/31/on-the-streets-of-sudan-hopes-of-unity-fade-as-war-barrels-into-2027?traffic_source=rss"
+   ],
+   "tokens": [
+    "barrel",
+    "fade",
+    "hope",
+    "street",
+    "sudan",
+    "unity",
+    "war"
+   ]
+  },
+  {
+   "id": "s101",
+   "headline": "Saudi-led coalition says Houthis have positioned naval mines in Red Sea",
+   "url": "https://www.thenationalnews.com/news/mena/2026/12/31/saudi-led-coalition-says-houthis-have-positioned-naval-mines-in-red-sea/",
+   "source": "The National",
+   "sources": [
+    "The National"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-31T15:21:28Z",
+   "first_seen": "2026-12-31T15:21:28Z",
+   "desk": "blacksea",
+   "score": 4.4,
+   "rank": 2.56,
+   "lang": "en",
+   "teaser": "",
+   "urls": [
+    "https://www.thenationalnews.com/news/mena/2026/12/31/saudi-led-coalition-says-houthis-have-positioned-naval-mines-in-red-sea/"
+   ],
+   "tokens": [
+    "coalition",
+    "houthi",
+    "led",
+    "mine",
+    "naval",
+    "positioned",
+    "red",
+    "saudi",
+    "sea"
+   ]
+  },
+  {
+   "id": "s96",
+   "headline": "Russian drone hits car in Kharkiv, killing driver",
+   "url": "https://www.ukrinform.net/rubric-ato/4200676-russian-drone-hits-car-in-kharkiv-killing-driver.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-31T12:41:00Z",
+   "first_seen": "2026-12-31T12:41:00Z",
+   "desk": "politics",
+   "score": 4.9,
+   "rank": 2.54,
+   "lang": "en",
+   "teaser": "A man was killed when a Russian Molniya drone struck a private vehicle in Kharkiv’s Nemyshlianskyi district.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-ato/4200676-russian-drone-hits-car-in-kharkiv-killing-driver.html"
+   ],
+   "tokens": [
+    "car",
+    "driver",
+    "drone",
+    "hit",
+    "kharkiv",
+    "killing",
+    "russia"
+   ]
+  },
+  {
+   "id": "s10",
+   "headline": "Malawi to Spend $90 Million on Corn Imports From Zambia",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-31/malawi-to-spend-90-million-on-corn-imports-from-zambia",
+   "source": "Bloomberg",
+   "sources": [
+    "Bloomberg"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-31T08:45:51Z",
+   "first_seen": "2026-12-31T08:45:51Z",
+   "desk": "markets",
+   "score": 5.8,
+   "rank": 2.53,
+   "lang": "en",
+   "teaser": "Malawi plans to buy 230,000 tons of corn from Zambia for $90 million to curb food shortages, National Food Reserve Agency Chief Executive Officer Bruce Munthali said.",
+   "urls": [
+    "https://www.bloomberg.com/news/articles/2026-12-31/malawi-to-spend-90-million-on-corn-imports-from-zambia"
+   ],
+   "tokens": [
+    "corn",
+    "import",
+    "malawi",
+    "million",
+    "spend",
+    "zambia"
+   ]
+  },
+  {
+   "id": "s93",
+   "headline": "Oil prices seen easing in 2027 as supply set to grow: Reuters poll",
+   "url": "https://www.investing.com/news/commodities-news/oil-prices-seen-easing-in-2027-as-supply-set-to-grow--reuters-poll-5108631",
+   "source": "Investing.com",
+   "sources": [
+    "Investing.com"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-31T11:36:20Z",
+   "first_seen": "2026-12-31T11:36:20Z",
+   "desk": "markets",
+   "score": 5.1,
+   "rank": 2.52,
+   "lang": "en",
+   "teaser": "",
+   "urls": [
+    "https://www.investing.com/news/commodities-news/oil-prices-seen-easing-in-2027-as-supply-set-to-grow--reuters-poll-5108631"
+   ],
+   "tokens": [
+    "easing",
+    "grow",
+    "oil",
+    "poll",
+    "price",
+    "reuter",
+    "seen",
+    "supply"
+   ]
+  },
+  {
+   "id": "s83",
+   "headline": "Russian FPV drone attacks on Dnipropetrovsk region kill one person",
+   "url": "https://www.ukrinform.net/rubric-ato/4200535-russian-fpv-drone-attacks-on-dnipropetrovsk-region-kill-one-person.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-31T06:33:00Z",
+   "first_seen": "2026-12-31T06:33:00Z",
+   "desk": "politics",
+   "score": 5.9,
+   "rank": 2.34,
+   "lang": "en",
+   "teaser": "On the evening of December 30, Russian forces attacked the Dnipropetrovsk region with 15 FPV drones, killing one person and injuring another.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-ato/4200535-russian-fpv-drone-attacks-on-dnipropetrovsk-region-kill-one-person.html"
+   ],
+   "tokens": [
+    "attack",
+    "dnipropetrovsk",
+    "drone",
+    "fpv",
+    "kill",
+    "one",
+    "person",
+    "region",
+    "russia"
+   ]
+  },
+  {
+   "id": "s81",
+   "headline": "Israel strikes Hezbollah weapons shipment, flydubai co-pilot faces trial and UAE to welcome 2027",
+   "url": "https://www.thenationalnews.com/podcasts/trending-middle-east/2026/12/31/israel-strikes-hezbollah-weapons-shipment-flydubai-co-pilot-faces-trial-and-uae-welcomes-2027/",
+   "source": "The National",
+   "sources": [
+    "The National"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-31T05:32:52Z",
+   "first_seen": "2026-12-31T05:32:52Z",
+   "desk": "politics",
+   "score": 5.9,
+   "rank": 2.24,
+   "lang": "en",
+   "teaser": "",
+   "urls": [
+    "https://www.thenationalnews.com/podcasts/trending-middle-east/2026/12/31/israel-strikes-hezbollah-weapons-shipment-flydubai-co-pilot-faces-trial-and-uae-welcomes-2027/"
+   ],
+   "tokens": [
+    "face",
+    "flydubai",
+    "hezbollah",
+    "israel",
+    "pilot",
+    "shipment",
+    "strike",
+    "trial",
+    "uae",
+    "weapon",
+    "welcome"
+   ]
+  },
+  {
+   "id": "s30",
+   "headline": "Chinese engines are powering new wave of Russian drones, experts say",
+   "url": "https://www.theguardian.com/world/2026/dec/31/russia-drones-engines-made-china-ukraine",
+   "source": "The Guardian",
+   "sources": [
+    "The Guardian"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-31T05:00:43Z",
+   "first_seen": "2026-12-31T05:00:43Z",
+   "desk": "politics",
+   "score": 5.32,
+   "rank": 1.97,
+   "lang": "en",
+   "teaser": "Many of latest jet-powered drones wreaking havoc in Ukraine appear to include Chinese dual-use technologies A new generation of jet-powered drones wreaking havoc on Ukraine are powered by engines that mostly come from China, according to experts. Russia’s latest model of attack…",
+   "urls": [
+    "https://www.theguardian.com/world/2026/dec/31/russia-drones-engines-made-china-ukraine"
+   ],
+   "tokens": [
+    "china",
+    "drone",
+    "engine",
+    "expert",
+    "powering",
+    "russia",
+    "wave"
+   ]
+  },
+  {
+   "id": "s84",
+   "headline": "Sugar output rises 19%; Maharashtra accounts for bulk of increase",
+   "url": "https://economictimes.indiatimes.com/news/economy/agriculture/sugar-output-rises-19-maharashtra-accounts-for-bulk-of-increase/articleshow/137191245.cms",
+   "source": "The Economic Times",
+   "sources": [
+    "The Economic Times"
+   ],
+   "n_sources": 1,
+   "time": "2026-12-31T06:53:36Z",
+   "first_seen": "2026-12-31T06:53:36Z",
+   "desk": "markets",
+   "score": 4.4,
+   "rank": 1.77,
+   "lang": "en",
+   "teaser": "Maharashtra continued to drive the increase in production, with output rising to 68.55 lakh tonnes from 48.61 lakh tonnes a year earlier, registering a growth of nearly 41%.",
+   "urls": [
+    "https://economictimes.indiatimes.com/news/economy/agriculture/sugar-output-rises-19-maharashtra-accounts-for-bulk-of-increase/articleshow/137191245.cms"
+   ],
+   "tokens": [
+    "account",
+    "bulk",
+    "increase",
+    "maharashtra",
+    "output",
+    "rise",
+    "sugar"
+   ]
+  }
+ ],
+ "feeds_ok": 44,
+ "feeds_total": 46
+}

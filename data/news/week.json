@@ -1,6 +1,6 @@
 {
- "from": "2026-12-25",
- "to": "2026-12-31",
+ "from": "2026-12-26",
+ "to": "2027-01-01",
  "top": [
   {
    "id": "s21",
@@ -26,61 +26,61 @@
    "days": [
     "2026-12-29",
     "2026-12-30",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01"
    ],
-   "weight": 23.98
+   "weight": 25.98
   },
   {
-   "id": "s11",
-   "headline": "Christmas Eve: U.S.-China Trade Truce & Ukraine Ceasefire",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-24/balance-of-power-12-24-2026-video",
+   "id": "s15",
+   "headline": "Trump Plans 35% Tariff on Canadian Vehicles and Parts",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-31/trump-plans-35-tariff-on-canadian-vehicles-and-parts",
    "source": "Bloomberg",
    "desk": "politics",
    "ai_headline": null,
    "what": null,
    "why": null,
-   "time": "2026-12-24T19:52:43Z",
-   "sources": [
-    "Bloomberg",
-    "NPR",
-    "Nikkei Asia",
-    "Daily Sabah"
-   ],
-   "n_sources": 4,
-   "days": [
-    "2026-12-25",
-    "2026-12-26"
-   ],
-   "weight": 19.94
-  },
-  {
-   "id": "s2",
-   "headline": "Putin Admits Russian Missile Strayed Into Finland in Stubb Call",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-28/finland-says-putin-admitted-missile-entered-country-due-to-fault",
-   "source": "Bloomberg",
-   "desk": "politics",
-   "ai_headline": null,
-   "what": null,
-   "why": null,
-   "time": "2026-12-29T06:29:50Z",
+   "time": "2027-01-01T00:17:15Z",
    "sources": [
     "Bloomberg",
     "Financial Times",
-    "BBC",
-    "Sky News",
-    "NPR",
-    "Ukrinform",
-    "Interfax-Ukraine",
+    "The Guardian",
     "Al Jazeera",
-    "DW"
+    "BBC",
+    "CNBC",
+    "OilPrice.com"
    ],
-   "n_sources": 9,
+   "n_sources": 7,
    "days": [
-    "2026-12-25",
-    "2026-12-28",
-    "2026-12-29"
+    "2026-12-31",
+    "2027-01-01"
    ],
-   "weight": 19.9
+   "weight": 20.2
+  },
+  {
+   "id": "s20",
+   "headline": "Russia hits Ukraine’s power and water supply hours before two-day ceasefire",
+   "url": "https://www.ft.com/content/dbae4c55-6e23-4605-9f81-a8155e555f5e",
+   "source": "Financial Times",
+   "desk": "politics",
+   "ai_headline": null,
+   "what": null,
+   "why": null,
+   "time": "2026-12-30T20:00:00Z",
+   "sources": [
+    "Financial Times",
+    "France 24",
+    "lhrtimes.com",
+    "Ukrinform"
+   ],
+   "n_sources": 4,
+   "days": [
+    "2026-12-26",
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-01"
+   ],
+   "weight": 18.62
   },
   {
    "id": "s13",
@@ -129,26 +129,24 @@
    "weight": 16.66
   },
   {
-   "id": "s44",
-   "headline": "Russian forces attack civilian infrastructure in Odesa region",
-   "url": "https://www.ukrinform.net/rubric-ato/4199048-russian-forces-attack-civilian-infrastructure-in-odesa-region.html",
+   "id": "s80",
+   "headline": "New Year ceasefire to cover all of Ukraine and Black Sea",
+   "url": "https://www.ukrinform.net/rubric-ato/4200525-new-year-ceasefire-to-cover-all-of-ukraine-and-black-sea.html",
    "source": "Ukrinform",
    "desk": "blacksea",
    "ai_headline": null,
    "what": null,
    "why": null,
-   "time": "2026-12-26T08:19:00Z",
+   "time": "2026-12-31T05:22:00Z",
    "sources": [
     "Ukrinform"
    ],
    "n_sources": 1,
    "days": [
-    "2026-12-25",
-    "2026-12-26",
-    "2026-12-27",
-    "2026-12-28"
+    "2026-12-31",
+    "2027-01-01"
    ],
-   "weight": 14.4
+   "weight": 13.4
   },
   {
    "id": "s45",
@@ -173,6 +171,27 @@
     "2026-12-29"
    ],
    "weight": 12.76
+  },
+  {
+   "id": "s8",
+   "headline": "Wheat Set for First Annual Gain Since 2022 on War Disruptions",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-31/wheat-set-for-first-annual-gain-since-2022-on-war-disruptions",
+   "source": "Bloomberg",
+   "desk": "markets",
+   "ai_headline": null,
+   "what": null,
+   "why": null,
+   "time": "2026-12-31T05:06:41Z",
+   "sources": [
+    "Bloomberg",
+    "Investing.com"
+   ],
+   "n_sources": 2,
+   "days": [
+    "2026-12-31",
+    "2027-01-01"
+   ],
+   "weight": 11.75
   },
   {
    "id": "s3",
@@ -213,29 +232,29 @@
     "2026-12-29"
    ],
    "weight": 10.44
-  },
-  {
-   "id": "s272",
-   "headline": "Corn and soybean futures dip as dollar firms , crude sags",
-   "url": "https://www.livemint.com/market/corn-and-soybean-futures-dip-as-dollar-firms-crude-sags-11798658445210.html",
-   "source": "livemint.com",
-   "desk": "markets",
-   "ai_headline": null,
-   "what": null,
-   "why": null,
-   "time": "2026-12-30T21:30:00Z",
-   "sources": [
-    "livemint.com"
-   ],
-   "n_sources": 1,
-   "days": [
-    "2026-12-30"
-   ],
-   "weight": 9.98
   }
  ],
  "desks": {
   "markets": [
+   {
+    "id": "s272",
+    "headline": "Corn and soybean futures dip as dollar firms , crude sags",
+    "url": "https://www.livemint.com/market/corn-and-soybean-futures-dip-as-dollar-firms-crude-sags-11798658445210.html",
+    "source": "livemint.com",
+    "desk": "markets",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-30T21:30:00Z",
+    "sources": [
+     "livemint.com"
+    ],
+    "n_sources": 1,
+    "days": [
+     "2026-12-30"
+    ],
+    "weight": 9.98
+   },
    {
     "id": "s141",
     "headline": "Winter wheat sinks; biofuels buoy corn, soy",
@@ -293,50 +312,29 @@
      "2026-12-30"
     ],
     "weight": 9.78
-   },
-   {
-    "id": "s10",
-    "headline": "Wheat Set for First Annual Gain Since 2022 on War Disruptions",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-31/wheat-set-for-first-annual-gain-since-2022-on-war-disruptions",
-    "source": "Bloomberg",
-    "desk": "markets",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-31T05:06:41Z",
-    "sources": [
-     "Bloomberg",
-     "Investing.com"
-    ],
-    "n_sources": 2,
-    "days": [
-     "2026-12-31"
-    ],
-    "weight": 9.75
    }
   ],
   "blacksea": [
    {
-    "id": "s32",
-    "headline": "Two Indian crew missing after tankers struck off Oman coast",
-    "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
-    "source": "Al Jazeera",
+    "id": "s44",
+    "headline": "Russian forces attack civilian infrastructure in Odesa region",
+    "url": "https://www.ukrinform.net/rubric-ato/4199048-russian-forces-attack-civilian-infrastructure-in-odesa-region.html",
+    "source": "Ukrinform",
     "desk": "blacksea",
     "ai_headline": null,
     "what": null,
     "why": null,
-    "time": "2026-12-25T05:52:42Z",
+    "time": "2026-12-26T08:19:00Z",
     "sources": [
-     "Al Jazeera",
-     "DW",
-     "gCaptain",
-     "The National"
+     "Ukrinform"
     ],
-    "n_sources": 4,
+    "n_sources": 1,
     "days": [
-     "2026-12-25"
+     "2026-12-26",
+     "2026-12-27",
+     "2026-12-28"
     ],
-    "weight": 12.3
+    "weight": 12.4
    },
    {
     "id": "s9",
@@ -381,50 +379,80 @@
     "weight": 12.0
    },
    {
-    "id": "s105",
-    "headline": "New Year ceasefire to cover all of Ukraine and Black Sea",
-    "url": "https://www.ukrinform.net/rubric-ato/4200525-new-year-ceasefire-to-cover-all-of-ukraine-and-black-sea.html",
-    "source": "Ukrinform",
+    "id": "s112",
+    "headline": "Qatar’s LNG Fleet Comes Under Mounting Attack as Hormuz Shipping Crisis Deepens",
+    "url": "https://gcaptain.com/qatars-lng-fleet-comes-under-mounting-attack-as-hormuz-shipping-crisis-deepens/",
+    "source": "gCaptain",
     "desk": "blacksea",
     "ai_headline": null,
     "what": null,
     "why": null,
-    "time": "2026-12-31T05:22:00Z",
+    "time": "2026-12-29T16:08:35Z",
     "sources": [
-     "Ukrinform"
+     "gCaptain"
     ],
     "n_sources": 1,
     "days": [
-     "2026-12-31"
+     "2026-12-29"
     ],
-    "weight": 11.4
+    "weight": 10.9
    }
   ],
   "politics": [
    {
-    "id": "s26",
-    "headline": "Russian attacks on Ukraine kill at least one person, trap miners underground",
-    "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss",
-    "source": "Al Jazeera",
+    "id": "s4",
+    "headline": "Trump Weighs Additional Iran Strikes",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-31/trump-weighs-additional-iran-strikes-video",
+    "source": "Bloomberg",
     "desk": "politics",
     "ai_headline": null,
     "what": null,
     "why": null,
-    "time": "2026-12-30T20:48:00Z",
+    "time": "2026-12-31T19:30:40Z",
     "sources": [
-     "Al Jazeera",
+     "Bloomberg",
+     "BBC",
+     "The Guardian",
      "France 24",
-     "Ukrinform",
-     "Interfax-Ukraine"
+     "The National",
+     "OilPrice.com",
+     "CNBC",
+     "Al Jazeera",
+     "Financial Times"
     ],
-    "n_sources": 4,
+    "n_sources": 9,
     "days": [
-     "2026-12-25",
-     "2026-12-27",
-     "2026-12-29",
-     "2026-12-30"
+     "2026-12-31",
+     "2027-01-01"
     ],
-    "weight": 18.4
+    "weight": 18.08
+   },
+   {
+    "id": "s2",
+    "headline": "Putin Admits Russian Missile Strayed Into Finland in Stubb Call",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-28/finland-says-putin-admitted-missile-entered-country-due-to-fault",
+    "source": "Bloomberg",
+    "desk": "politics",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-29T06:29:50Z",
+    "sources": [
+     "Bloomberg",
+     "Financial Times",
+     "BBC",
+     "Sky News",
+     "NPR",
+     "Ukrinform",
+     "Interfax-Ukraine",
+     "Al Jazeera"
+    ],
+    "n_sources": 8,
+    "days": [
+     "2026-12-28",
+     "2026-12-29"
+    ],
+    "weight": 17.9
    },
    {
     "id": "s25",
@@ -482,28 +510,6 @@
      "2026-12-30"
     ],
     "weight": 17.34
-   },
-   {
-    "id": "s12",
-    "headline": "Russian attacks kill at least 13 across Ukraine",
-    "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss",
-    "source": "Al Jazeera",
-    "desk": "politics",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-28T17:07:01Z",
-    "sources": [
-     "Al Jazeera",
-     "France 24"
-    ],
-    "n_sources": 2,
-    "days": [
-     "2026-12-26",
-     "2026-12-27",
-     "2026-12-28"
-    ],
-    "weight": 16.5
    }
   ],
   "food": [
@@ -530,6 +536,26 @@
      "2026-12-29"
     ],
     "weight": 8.88
+   },
+   {
+    "id": "s36",
+    "headline": "Indian farmers ask for permission to kill themselves after El Niño ruins crops",
+    "url": "https://www.theguardian.com/environment/2026/dec/31/indian-farmers-el-nino-ruins-crops",
+    "source": "The Guardian",
+    "desk": "food",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-31T14:49:08Z",
+    "sources": [
+     "The Guardian"
+    ],
+    "n_sources": 1,
+    "days": [
+     "2026-12-31",
+     "2027-01-01"
+    ],
+    "weight": 7.82
    },
    {
     "id": "s264",
@@ -567,25 +593,6 @@
     "n_sources": 2,
     "days": [
      "2026-12-30"
-    ],
-    "weight": 7.46
-   },
-   {
-    "id": "s6",
-    "headline": "Top trader raises alarm on ‘Balkanisation’ of food supply",
-    "url": "https://www.ft.com/content/c33093f5-6156-467f-97ab-842d99cb154c?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "desk": "food",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-27T05:00:11Z",
-    "sources": [
-     "Financial Times"
-    ],
-    "n_sources": 1,
-    "days": [
-     "2026-12-27"
     ],
     "weight": 7.46
    }

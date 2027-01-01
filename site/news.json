@@ -1,47 +1,43 @@
 {
- "date": "2026-12-31",
- "updated": "2026-12-31T22:45:17Z",
+ "date": "2027-01-01",
+ "updated": "2027-01-01T03:53:30Z",
  "lead": [],
  "top": [
   {
-   "headline": "Russia-Ukraine brief ceasefire takes effect after prisoner swap",
+   "headline": "Trump Plans 35% Tariff on Canadian Vehicles and Parts",
    "what": "",
    "why": "",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/russia-ukraine-brief-ceasefire-takes-effect-after-prisoner-swap?traffic_source=rss",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-31/trump-plans-35-tariff-on-canadian-vehicles-and-parts",
    "sources": [
-    "Al Jazeera",
-    "France 24",
-    "DW",
-    "Sky News",
-    "NPR"
+    "Bloomberg",
+    "Financial Times",
+    "The Guardian",
+    "Al Jazeera"
    ],
-   "n_sources": 6,
+   "n_sources": 4,
    "desk": "politics",
-   "time": "2026-12-31T21:51:20Z",
+   "time": "2027-01-01T00:17:15Z",
    "countries": [
-    "RUS",
-    "UKR"
+    "USA",
+    "CAN"
    ]
   },
   {
-   "headline": "Trump Weighs Additional Iran Strikes",
+   "headline": "Trump raises US auto tariffs on Canada in trade war escalation",
    "what": "",
    "why": "",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-31/trump-weighs-additional-iran-strikes-video",
+   "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
    "sources": [
-    "Bloomberg",
     "BBC",
-    "The Guardian",
-    "France 24",
-    "The National"
+    "CNBC"
    ],
-   "n_sources": 6,
+   "n_sources": 2,
    "desk": "politics",
-   "time": "2026-12-31T19:30:40Z",
+   "time": "2026-12-31T23:49:15Z",
    "countries": [
     "USA",
-    "IRN",
-    "ISR"
+    "CAN",
+    "CHN"
    ]
   },
   {
@@ -60,37 +56,53 @@
    ]
   },
   {
-   "headline": "New Year ceasefire to cover all of Ukraine and Black Sea",
+   "headline": "Kenya aid cuts deepen refugee hunger",
    "what": "",
    "why": "",
-   "url": "https://www.ukrinform.net/rubric-ato/4200525-new-year-ceasefire-to-cover-all-of-ukraine-and-black-sea.html",
+   "url": "https://www.aljazeera.com/news/2027/1/1/kenya-aid-cuts-deepen-refugee-hunger?traffic_source=rss",
    "sources": [
-    "Ukrinform"
+    "Al Jazeera"
    ],
    "n_sources": 1,
-   "desk": "blacksea",
-   "time": "2026-12-31T05:22:00Z",
+   "desk": "food",
+   "time": "2027-01-01T00:32:37Z",
    "countries": [
-    "UKR"
+    "KEN"
    ]
   },
   {
-   "headline": "Wheat Set for First Annual Gain Since 2022 on War Disruptions",
+   "headline": "Saudi Forces Accuse Houthis of Setting Mines Adrift in Red Sea",
    "what": "",
    "why": "",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-31/wheat-set-for-first-annual-gain-since-2022-on-war-disruptions",
+   "url": "https://maritime-executive.com/article/saudi-forces-accuse-houthis-of-setting-mines-adrift-in-red-sea",
    "sources": [
-    "Bloomberg",
-    "Investing.com"
+    "The Maritime Executive"
    ],
-   "n_sources": 2,
-   "desk": "markets",
-   "time": "2026-12-31T05:06:41Z",
-   "countries": []
+   "n_sources": 1,
+   "desk": "blacksea",
+   "time": "2027-01-01T01:15:00Z",
+   "countries": [
+    "SAU",
+    "YEM"
+   ]
   }
  ],
  "desks": {
   "markets": [
+   {
+    "headline": "Wheat Set for First Annual Gain Since 2022 on War Disruptions",
+    "what": "",
+    "why": "",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-31/wheat-set-for-first-annual-gain-since-2022-on-war-disruptions",
+    "sources": [
+     "Bloomberg",
+     "Investing.com"
+    ],
+    "n_sources": 2,
+    "desk": "markets",
+    "time": "2026-12-31T05:06:41Z",
+    "countries": []
+   },
    {
     "headline": "USDA Exports: Unknown buys soybeans",
     "what": "",
@@ -107,52 +119,35 @@
     ]
    },
    {
-    "headline": "Oil prices rise more than 2% after fresh Houthi strikes on Riyadh",
+    "headline": "Libya’s Oil Revival Faces a Crisis of Confidence",
     "what": "",
     "why": "",
-    "url": "https://www.investing.com/news/commodities-news/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-on-riyadh-5108417",
+    "url": "https://oilprice.com/Energy/Crude-Oil/Libyas-Oil-Revival-Faces-a-Crisis-of-Confidence.html",
     "sources": [
-     "Investing.com"
+     "OilPrice.com"
     ],
     "n_sources": 1,
     "desk": "markets",
-    "time": "2026-12-31T02:06:21Z",
+    "time": "2027-01-01T00:00:00Z",
     "countries": [
-     "SAU"
-    ]
-   },
-   {
-    "headline": "Malawi to Spend $90 Million on Corn Imports From Zambia",
-    "what": "",
-    "why": "",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-31/malawi-to-spend-90-million-on-corn-imports-from-zambia",
-    "sources": [
-     "Bloomberg"
-    ],
-    "n_sources": 1,
-    "desk": "markets",
-    "time": "2026-12-31T08:45:51Z",
-    "countries": [
-     "MWI",
-     "ZMB"
+     "LBY"
     ]
    }
   ],
   "blacksea": [
    {
-    "headline": "Iran war live: More tankers catch fire after hitting Strait of Hormuz mines",
+    "headline": "New Year ceasefire to cover all of Ukraine and Black Sea",
     "what": "",
     "why": "",
-    "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss",
+    "url": "https://www.ukrinform.net/rubric-ato/4200525-new-year-ceasefire-to-cover-all-of-ukraine-and-black-sea.html",
     "sources": [
-     "Al Jazeera"
+     "Ukrinform"
     ],
     "n_sources": 1,
     "desk": "blacksea",
-    "time": "2026-12-31T00:00:00Z",
+    "time": "2026-12-31T05:22:00Z",
     "countries": [
-     "IRN",
-     "USA"
+     "UKR"
     ]
    },
    {
@@ -190,37 +185,59 @@
   ],
   "politics": [
    {
-    "headline": "Trump Cuts Auto Tariff Rate For Firms That Expand US Production",
+    "headline": "Trump Weighs Additional Iran Strikes",
     "what": "",
     "why": "",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-31/trump-cuts-auto-tariff-rate-for-firms-that-expand-us-production",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-31/trump-weighs-additional-iran-strikes-video",
     "sources": [
      "Bloomberg",
-     "CNBC",
-     "OilPrice.com"
+     "BBC",
+     "The Guardian",
+     "France 24",
+     "The National"
     ],
-    "n_sources": 3,
+    "n_sources": 6,
     "desk": "politics",
-    "time": "2026-12-31T22:42:42Z",
+    "time": "2026-12-31T19:30:40Z",
     "countries": [
-     "USA"
+     "USA",
+     "IRN",
+     "ISR"
     ]
    },
    {
-    "headline": "Trump Plans 35% Tariff on Canadian Vehicles and Parts",
+    "headline": "Trump Says Nothing Imminent on Iran Amid Worries of New Strikes",
     "what": "",
     "why": "",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-31/trump-plans-35-tariff-on-canadian-vehicles-and-parts",
+    "url": "https://www.bloomberg.com/news/articles/2027-01-01/trump-says-nothing-imminent-iran-worries-new-strikes-middle-east",
     "sources": [
      "Bloomberg",
-     "Financial Times"
+     "Al Jazeera"
     ],
     "n_sources": 2,
     "desk": "politics",
-    "time": "2026-12-31T22:40:48Z",
+    "time": "2027-01-01T02:21:49Z",
     "countries": [
      "USA",
-     "CAN"
+     "IRN"
+    ]
+   },
+   {
+    "headline": "Russia-Ukraine brief ceasefire takes effect after prisoner swap",
+    "what": "",
+    "why": "",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/russia-ukraine-brief-ceasefire-takes-effect-after-prisoner-swap?traffic_source=rss",
+    "sources": [
+     "Al Jazeera",
+     "France 24",
+     "NPR"
+    ],
+    "n_sources": 3,
+    "desk": "politics",
+    "time": "2026-12-31T21:51:20Z",
+    "countries": [
+     "RUS",
+     "UKR"
     ]
    },
    {
@@ -258,57 +275,23 @@
     ]
    },
    {
-    "headline": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
+    "headline": "Budanov: Ukraine working on roadmap to end war, territory remains main sticking point",
     "what": "",
     "why": "",
-    "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
+    "url": "https://www.ukrinform.net/rubric-ato/4200809-budanov-ukraine-working-on-roadmap-to-end-war-territory-remains-main-sticking-point.html",
     "sources": [
-     "Al Jazeera",
-     "The Guardian",
-     "CNBC"
+     "Ukrinform"
     ],
-    "n_sources": 3,
+    "n_sources": 1,
     "desk": "politics",
-    "time": "2026-12-31T17:05:15Z",
+    "time": "2027-01-01T03:25:00Z",
     "countries": [
-     "USA",
-     "IRN"
-    ]
-   },
-   {
-    "headline": "Iran Warns It's Prepared for Renewed War",
-    "what": "",
-    "why": "",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-31/balance-of-power-12-31-2026-video",
-    "sources": [
-     "Bloomberg",
-     "The National"
-    ],
-    "n_sources": 2,
-    "desk": "politics",
-    "time": "2026-12-31T20:21:17Z",
-    "countries": [
-     "IRN",
-     "USA",
-     "IRQ",
-     "TUR"
+     "UKR",
+     "RUS"
     ]
    }
   ],
   "food": [
-   {
-    "headline": "From ₹1 . 8 trillion AI investment to higher food prices : Here what experts see coming in 2027",
-    "what": "",
-    "why": "",
-    "url": "https://www.businesstoday.in/world/story/from-rs1-8-trillion-ai-investment-to-higher-food-prices-heres-what-experts-see-coming-in-2027-576495-2026-12-30",
-    "sources": [
-     "businesstoday.in"
-    ],
-    "n_sources": 1,
-    "desk": "food",
-    "time": "2026-12-31T01:30:00Z",
-    "countries": []
-   },
    {
     "headline": "Indian farmers ask for permission to kill themselves after El Niño ruins crops",
     "what": "",
@@ -331,7 +314,7 @@
    "headline": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
    "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
    "desk": "politics",
-   "days": 3,
+   "days": 4,
    "sources": [
     "BBC",
     "Al Jazeera",
@@ -341,28 +324,28 @@
    ]
   },
   {
-   "headline": "Christmas Eve: U.S.-China Trade Truce & Ukraine Ceasefire",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-24/balance-of-power-12-24-2026-video",
+   "headline": "Trump Plans 35% Tariff on Canadian Vehicles and Parts",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-31/trump-plans-35-tariff-on-canadian-vehicles-and-parts",
    "desk": "politics",
    "days": 2,
    "sources": [
     "Bloomberg",
-    "NPR",
-    "Nikkei Asia",
-    "Daily Sabah"
+    "Financial Times",
+    "The Guardian",
+    "Al Jazeera",
+    "BBC"
    ]
   },
   {
-   "headline": "Putin Admits Russian Missile Strayed Into Finland in Stubb Call",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-28/finland-says-putin-admitted-missile-entered-country-due-to-fault",
+   "headline": "Russia hits Ukraine’s power and water supply hours before two-day ceasefire",
+   "url": "https://www.ft.com/content/dbae4c55-6e23-4605-9f81-a8155e555f5e",
    "desk": "politics",
-   "days": 3,
+   "days": 4,
    "sources": [
-    "Bloomberg",
     "Financial Times",
-    "BBC",
-    "Sky News",
-    "NPR"
+    "France 24",
+    "lhrtimes.com",
+    "Ukrinform"
    ]
   },
   {
@@ -388,10 +371,10 @@
    ]
   },
   {
-   "headline": "Russian forces attack civilian infrastructure in Odesa region",
-   "url": "https://www.ukrinform.net/rubric-ato/4199048-russian-forces-attack-civilian-infrastructure-in-odesa-region.html",
+   "headline": "New Year ceasefire to cover all of Ukraine and Black Sea",
+   "url": "https://www.ukrinform.net/rubric-ato/4200525-new-year-ceasefire-to-cover-all-of-ukraine-and-black-sea.html",
    "desk": "blacksea",
-   "days": 4,
+   "days": 2,
    "sources": [
     "Ukrinform"
    ]
@@ -407,6 +390,16 @@
     "riotimesonline.com",
     "hellenicshippingnews.com",
     "pakistantoday.com.pk"
+   ]
+  },
+  {
+   "headline": "Wheat Set for First Annual Gain Since 2022 on War Disruptions",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-31/wheat-set-for-first-annual-gain-since-2022-on-war-disruptions",
+   "desk": "markets",
+   "days": 2,
+   "sources": [
+    "Bloomberg",
+    "Investing.com"
    ]
   },
   {
@@ -428,36 +421,44 @@
     "business-standard.com",
     "retail.economictimes.indiatimes.com"
    ]
-  },
-  {
-   "headline": "Corn and soybean futures dip as dollar firms , crude sags",
-   "url": "https://www.livemint.com/market/corn-and-soybean-futures-dip-as-dollar-firms-crude-sags-11798658445210.html",
-   "desk": "markets",
-   "days": 1,
-   "sources": [
-    "livemint.com"
-   ]
   }
  ],
  "stories": [
   {
-   "headline": "Russia-Ukraine brief ceasefire takes effect after prisoner swap",
+   "headline": "Trump Plans 35% Tariff on Canadian Vehicles and Parts",
    "what": "",
    "why": "",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/russia-ukraine-brief-ceasefire-takes-effect-after-prisoner-swap?traffic_source=rss",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-31/trump-plans-35-tariff-on-canadian-vehicles-and-parts",
    "sources": [
-    "Al Jazeera",
-    "France 24",
-    "DW",
-    "Sky News",
-    "NPR"
+    "Bloomberg",
+    "Financial Times",
+    "The Guardian",
+    "Al Jazeera"
    ],
-   "n_sources": 6,
+   "n_sources": 4,
    "desk": "politics",
-   "time": "2026-12-31T21:51:20Z",
+   "time": "2027-01-01T00:17:15Z",
    "countries": [
-    "RUS",
-    "UKR"
+    "USA",
+    "CAN"
+   ]
+  },
+  {
+   "headline": "Trump raises US auto tariffs on Canada in trade war escalation",
+   "what": "",
+   "why": "",
+   "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+   "sources": [
+    "BBC",
+    "CNBC"
+   ],
+   "n_sources": 2,
+   "desk": "politics",
+   "time": "2026-12-31T23:49:15Z",
+   "countries": [
+    "USA",
+    "CAN",
+    "CHN"
    ]
   },
   {
@@ -482,37 +483,38 @@
    ]
   },
   {
-   "headline": "Trump Cuts Auto Tariff Rate For Firms That Expand US Production",
+   "headline": "Trump Says Nothing Imminent on Iran Amid Worries of New Strikes",
    "what": "",
    "why": "",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-31/trump-cuts-auto-tariff-rate-for-firms-that-expand-us-production",
+   "url": "https://www.bloomberg.com/news/articles/2027-01-01/trump-says-nothing-imminent-iran-worries-new-strikes-middle-east",
    "sources": [
     "Bloomberg",
-    "CNBC",
-    "OilPrice.com"
-   ],
-   "n_sources": 3,
-   "desk": "politics",
-   "time": "2026-12-31T22:42:42Z",
-   "countries": [
-    "USA"
-   ]
-  },
-  {
-   "headline": "Trump Plans 35% Tariff on Canadian Vehicles and Parts",
-   "what": "",
-   "why": "",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-31/trump-plans-35-tariff-on-canadian-vehicles-and-parts",
-   "sources": [
-    "Bloomberg",
-    "Financial Times"
+    "Al Jazeera"
    ],
    "n_sources": 2,
    "desk": "politics",
-   "time": "2026-12-31T22:40:48Z",
+   "time": "2027-01-01T02:21:49Z",
    "countries": [
     "USA",
-    "CAN"
+    "IRN"
+   ]
+  },
+  {
+   "headline": "Russia-Ukraine brief ceasefire takes effect after prisoner swap",
+   "what": "",
+   "why": "",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/russia-ukraine-brief-ceasefire-takes-effect-after-prisoner-swap?traffic_source=rss",
+   "sources": [
+    "Al Jazeera",
+    "France 24",
+    "NPR"
+   ],
+   "n_sources": 3,
+   "desk": "politics",
+   "time": "2026-12-31T21:51:20Z",
+   "countries": [
+    "RUS",
+    "UKR"
    ]
   },
   {
@@ -550,40 +552,19 @@
    ]
   },
   {
-   "headline": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
+   "headline": "Budanov: Ukraine working on roadmap to end war, territory remains main sticking point",
    "what": "",
    "why": "",
-   "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
+   "url": "https://www.ukrinform.net/rubric-ato/4200809-budanov-ukraine-working-on-roadmap-to-end-war-territory-remains-main-sticking-point.html",
    "sources": [
-    "Al Jazeera",
-    "The Guardian",
-    "CNBC"
+    "Ukrinform"
    ],
-   "n_sources": 3,
+   "n_sources": 1,
    "desk": "politics",
-   "time": "2026-12-31T17:05:15Z",
+   "time": "2027-01-01T03:25:00Z",
    "countries": [
-    "USA",
-    "IRN"
-   ]
-  },
-  {
-   "headline": "Iran Warns It's Prepared for Renewed War",
-   "what": "",
-   "why": "",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-31/balance-of-power-12-31-2026-video",
-   "sources": [
-    "Bloomberg",
-    "The National"
-   ],
-   "n_sources": 2,
-   "desk": "politics",
-   "time": "2026-12-31T20:21:17Z",
-   "countries": [
-    "IRN",
-    "USA",
-    "IRQ",
-    "TUR"
+    "UKR",
+    "RUS"
    ]
   },
   {
@@ -602,6 +583,54 @@
    ]
   },
   {
+   "headline": "Trump Cuts Auto Tariff Rate For Firms That Expand US Production",
+   "what": "",
+   "why": "",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-31/trump-cuts-auto-tariff-rate-for-firms-that-expand-us-production",
+   "sources": [
+    "Bloomberg"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-31T22:13:08Z",
+   "countries": [
+    "USA"
+   ]
+  },
+  {
+   "headline": "Trump signals no imminent Iran strikes as Tehran says it is ‘ready for war’",
+   "what": "",
+   "why": "",
+   "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2027-01-01T00:16:17Z",
+   "countries": [
+    "USA",
+    "IRN"
+   ]
+  },
+  {
+   "headline": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
+   "what": "",
+   "why": "",
+   "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
+   "sources": [
+    "The Guardian",
+    "CNBC"
+   ],
+   "n_sources": 2,
+   "desk": "politics",
+   "time": "2026-12-31T17:05:15Z",
+   "countries": [
+    "USA",
+    "IRN"
+   ]
+  },
+  {
    "headline": "Mideast War Risk Spikes on Speculation Over New Iran Strikes",
    "what": "",
    "why": "",
@@ -616,6 +645,37 @@
     "IRN",
     "USA",
     "ISR"
+   ]
+  },
+  {
+   "headline": "Trump’s Proposed 50% Tariffs Threaten North America’s Auto Industry",
+   "what": "",
+   "why": "",
+   "url": "https://oilprice.com/Energy/Energy-General/Trumps-Proposed-50-Tariffs-Threaten-North-Americas-Auto-Industry.html",
+   "sources": [
+    "OilPrice.com"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-31T22:00:00Z",
+   "countries": [
+    "USA",
+    "CAN"
+   ]
+  },
+  {
+   "headline": "Iran responds to war threats, Al Zaidi welcomes militias' pledge and Dubai economy rebounds",
+   "what": "",
+   "why": "",
+   "url": "https://www.thenationalnews.com/podcasts/trending-middle-east/2027/01/01/iran-responds-to-war-threats-al-zaidi-welcomes-militias-pledge-and-dubai-economy-rebounds/",
+   "sources": [
+    "The National"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2027-01-01T01:55:00Z",
+   "countries": [
+    "IRN"
    ]
   },
   {
@@ -661,6 +721,72 @@
     "UKR",
     "USA",
     "RUS"
+   ]
+  },
+  {
+   "headline": "Kenya aid cuts deepen refugee hunger",
+   "what": "",
+   "why": "",
+   "url": "https://www.aljazeera.com/news/2027/1/1/kenya-aid-cuts-deepen-refugee-hunger?traffic_source=rss",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "desk": "food",
+   "time": "2027-01-01T00:32:37Z",
+   "countries": [
+    "KEN"
+   ]
+  },
+  {
+   "headline": "Saudi Forces Accuse Houthis of Setting Mines Adrift in Red Sea",
+   "what": "",
+   "why": "",
+   "url": "https://maritime-executive.com/article/saudi-forces-accuse-houthis-of-setting-mines-adrift-in-red-sea",
+   "sources": [
+    "The Maritime Executive"
+   ],
+   "n_sources": 1,
+   "desk": "blacksea",
+   "time": "2027-01-01T01:15:00Z",
+   "countries": [
+    "SAU",
+    "YEM"
+   ]
+  },
+  {
+   "headline": "Iran Warns It's Prepared for Renewed War",
+   "what": "",
+   "why": "",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-31/balance-of-power-12-31-2026-video",
+   "sources": [
+    "Bloomberg"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-31T20:21:17Z",
+   "countries": [
+    "IRN",
+    "USA",
+    "IRQ",
+    "TUR"
+   ]
+  },
+  {
+   "headline": "Oil rises as Trump considers new strikes on Iran",
+   "what": "",
+   "why": "",
+   "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
+   "sources": [
+    "Financial Times",
+    "The National"
+   ],
+   "n_sources": 2,
+   "desk": "politics",
+   "time": "2026-12-31T12:02:30Z",
+   "countries": [
+    "USA",
+    "IRN"
    ]
   },
   {
@@ -744,6 +870,21 @@
    ]
   },
   {
+   "headline": "Libya’s Oil Revival Faces a Crisis of Confidence",
+   "what": "",
+   "why": "",
+   "url": "https://oilprice.com/Energy/Crude-Oil/Libyas-Oil-Revival-Faces-a-Crisis-of-Confidence.html",
+   "sources": [
+    "OilPrice.com"
+   ],
+   "n_sources": 1,
+   "desk": "markets",
+   "time": "2027-01-01T00:00:00Z",
+   "countries": [
+    "LBY"
+   ]
+  },
+  {
    "headline": "New Year ceasefire to cover all of Ukraine and Black Sea",
    "what": "",
    "why": "",
@@ -774,6 +915,23 @@
     "CHN",
     "USA",
     "IRN"
+   ]
+  },
+  {
+   "headline": "Ukrainians welcome 48-hour New Year truce but fear what comes next",
+   "what": "",
+   "why": "",
+   "url": "https://www.france24.com/en/video/20261231-ukrainians-welcome-48-hour-new-year-truce-but-fear-what-comes-next",
+   "sources": [
+    "France 24",
+    "lhrtimes.com"
+   ],
+   "n_sources": 2,
+   "desk": "politics",
+   "time": "2026-12-31T12:03:23Z",
+   "countries": [
+    "UKR",
+    "USA"
    ]
   },
   {
@@ -936,22 +1094,6 @@
    ]
   },
   {
-   "headline": "Ukrainians welcome 48-hour New Year truce but fear what comes next",
-   "what": "",
-   "why": "",
-   "url": "https://www.france24.com/en/video/20261231-ukrainians-welcome-48-hour-new-year-truce-but-fear-what-comes-next",
-   "sources": [
-    "France 24"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-31T12:03:23Z",
-   "countries": [
-    "UKR",
-    "USA"
-   ]
-  },
-  {
    "headline": "Russian strike on car in Kharkiv kills teenager, injures two",
    "what": "",
    "why": "",
@@ -1028,22 +1170,6 @@
    "countries": [
     "UKR",
     "RUS"
-   ]
-  },
-  {
-   "headline": "Oil rises as Trump considers new strikes on Iran",
-   "what": "",
-   "why": "",
-   "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
-   "sources": [
-    "Financial Times"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-31T12:02:30Z",
-   "countries": [
-    "USA",
-    "IRN"
    ]
   },
   {
@@ -1140,23 +1266,6 @@
    ]
   },
   {
-   "headline": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
-   "what": "",
-   "why": "",
-   "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-   "sources": [
-    "BBC",
-    "Sky News"
-   ],
-   "n_sources": 2,
-   "desk": "politics",
-   "time": "2026-12-31T02:02:00Z",
-   "countries": [
-    "UKR",
-    "RUS"
-   ]
-  },
-  {
    "headline": "New Year ceasefire begins: General Staff warns Ukrainians not to ignore air raid alerts",
    "what": "",
    "why": "",
@@ -1197,6 +1306,22 @@
    "time": "2026-12-31T13:40:00Z",
    "countries": [
     "RUS"
+   ]
+  },
+  {
+   "headline": "Oil prices spike after reports Trump considering new strikes on Iran",
+   "what": "",
+   "why": "",
+   "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2026-12-31T08:39:21Z",
+   "countries": [
+    "USA",
+    "IRN"
    ]
   },
   {
@@ -1296,22 +1421,6 @@
    ]
   },
   {
-   "headline": "Iran war live: More tankers catch fire after hitting Strait of Hormuz mines",
-   "what": "",
-   "why": "",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "desk": "blacksea",
-   "time": "2026-12-31T00:00:00Z",
-   "countries": [
-    "IRN",
-    "USA"
-   ]
-  },
-  {
    "headline": "Trump Cuts Rwanda, South Africa From Duty-Free Trade Pact",
    "what": "",
    "why": "",
@@ -1326,25 +1435,6 @@
     "USA",
     "RWA",
     "ZAF"
-   ]
-  },
-  {
-   "headline": "Will the US strike on Cuba bolster China’s claim on Taiwan?",
-   "what": "",
-   "why": "",
-   "url": "https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan?traffic_source=rss",
-   "sources": [
-    "Al Jazeera",
-    "Nikkei Asia"
-   ],
-   "n_sources": 2,
-   "desk": "politics",
-   "time": "2026-12-31T03:46:46Z",
-   "countries": [
-    "USA",
-    "CUB",
-    "CHN",
-    "TWN"
    ]
   },
   {
@@ -1518,65 +1608,6 @@
    ]
   },
   {
-   "headline": "Ukraine’s intelligence reveals components and manufacturers of Russian Kh-69 missile",
-   "what": "",
-   "why": "",
-   "url": "https://www.ukrinform.net/rubric-ato/4200298-ukraines-intelligence-reveals-components-and-manufacturers-of-russian-kh69-missile.html",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-31T01:42:00Z",
-   "countries": [
-    "UKR",
-    "RUS"
-   ]
-  },
-  {
-   "headline": "AI Weapons Warning : Ukraine Drone Chief Robert Brovdi Says Some Developers Admit Losing Control",
-   "what": "",
-   "why": "",
-   "url": "https://www.techtimes.com/articles/333150/20261230/ai-weapons-warning-ukraine-drone-chief-robert-brovdi-says-some-developers-admit-losing-control.htm",
-   "sources": [
-    "techtimes.com"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-31T02:00:00Z",
-   "countries": [
-    "UKR"
-   ]
-  },
-  {
-   "headline": "From ₹1 . 8 trillion AI investment to higher food prices : Here what experts see coming in 2027",
-   "what": "",
-   "why": "",
-   "url": "https://www.businesstoday.in/world/story/from-rs1-8-trillion-ai-investment-to-higher-food-prices-heres-what-experts-see-coming-in-2027-576495-2026-12-30",
-   "sources": [
-    "businesstoday.in"
-   ],
-   "n_sources": 1,
-   "desk": "food",
-   "time": "2026-12-31T01:30:00Z",
-   "countries": []
-  },
-  {
-   "headline": "Oil prices rise more than 2% after fresh Houthi strikes on Riyadh",
-   "what": "",
-   "why": "",
-   "url": "https://www.investing.com/news/commodities-news/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-on-riyadh-5108417",
-   "sources": [
-    "Investing.com"
-   ],
-   "n_sources": 1,
-   "desk": "markets",
-   "time": "2026-12-31T02:06:21Z",
-   "countries": [
-    "SAU"
-   ]
-  },
-  {
    "headline": "Chinese engines are powering new wave of Russian drones, experts say",
    "what": "",
    "why": "",
@@ -1594,49 +1625,6 @@
    ]
   },
   {
-   "headline": "Double terrorist attack foiled in Dnipro; Russian agent killed and 12 people injured",
-   "what": "",
-   "why": "",
-   "url": "https://www.ukrinform.net/rubric-crime/4200357-double-terrorist-attack-foiled-in-dnipro-russian-agent-killed-and-12-people-injured.html",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-31T02:31:00Z",
-   "countries": [
-    "RUS"
-   ]
-  },
-  {
-   "headline": "Why does Gadarif matter in Sudan’s war?",
-   "what": "",
-   "why": "",
-   "url": "https://www.aljazeera.com/news/2026/12/31/why-does-gadarif-matter-in-sudans-war?traffic_source=rss",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2026-12-31T00:06:23Z",
-   "countries": [
-    "SDN"
-   ]
-  },
-  {
-   "headline": "Centre waives customs duty on raw sugar imports till July 31, 2027",
-   "what": "",
-   "why": "",
-   "url": "https://economictimes.indiatimes.com/news/economy/agriculture/centre-exempts-raw-sugar-imports-from-customs-duty-till-july-2027/articleshow/137186985.cms",
-   "sources": [
-    "The Economic Times"
-   ],
-   "n_sources": 1,
-   "desk": "markets",
-   "time": "2026-12-31T03:26:14Z",
-   "countries": []
-  },
-  {
    "headline": "Sugar output rises 19%; Maharashtra accounts for bulk of increase",
    "what": "",
    "why": "",
@@ -1648,51 +1636,6 @@
    "desk": "markets",
    "time": "2026-12-31T06:53:36Z",
    "countries": []
-  },
-  {
-   "headline": "Taiwan Recovers Chinese Surveillance Drone on an Island in Taiwan Strait",
-   "what": "",
-   "why": "",
-   "url": "https://maritime-executive.com/article/taiwan-recovers-chinese-surveillance-drone-on-an-island-in-taiwan-strait",
-   "sources": [
-    "The Maritime Executive"
-   ],
-   "n_sources": 1,
-   "desk": "blacksea",
-   "time": "2026-12-31T01:10:33Z",
-   "countries": [
-    "TWN",
-    "CHN"
-   ]
-  },
-  {
-   "headline": "Soybean export inspections continue to outpace last year",
-   "what": "",
-   "why": "",
-   "url": "https://kxel.com:443/news/2026/12/30/soybean-export-inspections-continue-to-outpace-last-year",
-   "sources": [
-    "kxel.com"
-   ],
-   "n_sources": 1,
-   "desk": "markets",
-   "time": "2026-12-31T00:00:00Z",
-   "countries": []
-  },
-  {
-   "headline": "How Exxon and Chevron Could Rewrite Iraq’s Oil Future",
-   "what": "",
-   "why": "",
-   "url": "https://oilprice.com/Energy/Crude-Oil/How-Exxon-and-Chevron-Could-Rewrite-Iraqs-Oil-Future.html",
-   "sources": [
-    "OilPrice.com"
-   ],
-   "n_sources": 1,
-   "desk": "markets",
-   "time": "2026-12-31T00:00:00Z",
-   "countries": [
-    "IRQ",
-    "USA"
-   ]
   }
  ],
  "page": "https://sand4313.github.io/grain-hunger-radar/news.html"
