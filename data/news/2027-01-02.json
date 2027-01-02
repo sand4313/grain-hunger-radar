@@ -1,0 +1,3066 @@
+{
+ "date": "2027-01-02",
+ "updated": "2027-01-02T03:34:28Z",
+ "lead": [],
+ "top": [
+  "s17",
+  "s1",
+  "s88",
+  "s120",
+  "s122"
+ ],
+ "desks": {
+  "markets": [
+   "s109",
+   "s115",
+   "s118"
+  ],
+  "blacksea": [
+   "s86",
+   "s74",
+   "s80",
+   "s66"
+  ],
+  "politics": [
+   "s13",
+   "s3",
+   "s10",
+   "s19",
+   "s36",
+   "s16"
+  ],
+  "food": [
+   "s44"
+  ]
+ },
+ "stats": {
+  "read": 2839,
+  "relevant": 165,
+  "stories": 96,
+  "outlets": 41
+ },
+ "ranked": [
+  {
+   "id": "s17",
+   "headline": "US and Israel launch new strikes on Iran as Middle East war reignites",
+   "url": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b",
+   "source": "Financial Times",
+   "sources": [
+    "Financial Times",
+    "The Guardian",
+    "The National"
+   ],
+   "n_sources": 3,
+   "time": "2027-01-02T03:10:07Z",
+   "first_seen": "2027-01-01T23:14:46Z",
+   "desk": "politics",
+   "score": 12.18,
+   "rank": 11.97,
+   "lang": "en",
+   "teaser": "Iranian Supreme Leader Mojtaba Khamenei was targeted in attacks that plunged the region into turmoil",
+   "urls": [
+    "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b",
+    "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+    "https://www.thenationalnews.com/news/mena/2027/01/02/live-iran-war-resumes-us-israel-launch-strikes/"
+   ],
+   "tokens": [
+    "conducting",
+    "conflict",
+    "crisi",
+    "east",
+    "iran",
+    "israel",
+    "khamenei",
+    "launch",
+    "leader",
+    "major",
+    "middle",
+    "mojtaba",
+    "reignite",
+    "reportedly",
+    "resume",
+    "strike",
+    "supreme",
+    "targeted",
+    "trump",
+    "us",
+    "war"
+   ]
+  },
+  {
+   "id": "s1",
+   "headline": "Trump Weighs Additional Iran Strikes",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-31/trump-weighs-additional-iran-strikes-video",
+   "source": "Bloomberg",
+   "sources": [
+    "Bloomberg",
+    "CNBC",
+    "NPR",
+    "Investing.com"
+   ],
+   "n_sources": 4,
+   "time": "2027-01-01T21:01:48Z",
+   "first_seen": "2026-12-31T19:30:40Z",
+   "desk": "politics",
+   "score": 13.72,
+   "rank": 10.33,
+   "lang": "en",
+   "teaser": "President Donald Trump has repeatedly threatened to bomb Pickaxe Mountain, a heavily fortified underground complex in Iran suspected of housing nuclear-related facilities. While it’s not clear what the US or Israel might hit in the event of intensified hostilities, Pickaxe…",
+   "urls": [
+    "https://www.bloomberg.com/news/videos/2026-12-31/trump-weighs-additional-iran-strikes-video",
+    "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
+    "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
+    "https://www.investing.com/news/commodities-news/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-on-riyadh-5108417"
+   ],
+   "tokens": [
+    "additional",
+    "ahead",
+    "attack",
+    "embassy",
+    "expect",
+    "iran",
+    "major",
+    "military",
+    "oil",
+    "resuming",
+    "staff",
+    "strike",
+    "surge",
+    "trump",
+    "uk",
+    "weigh",
+    "withdraw",
+    "world"
+   ]
+  },
+  {
+   "id": "s13",
+   "headline": "Trump raises US auto tariffs on Canada in trade war escalation",
+   "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "sources": [
+    "BBC",
+    "Al Jazeera",
+    "CNBC",
+    "France 24"
+   ],
+   "n_sources": 4,
+   "time": "2027-01-01T15:07:29Z",
+   "first_seen": "2026-12-31T22:42:42Z",
+   "desk": "politics",
+   "score": 17.64,
+   "rank": 10.29,
+   "lang": "en",
+   "teaser": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+   "urls": [
+    "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+    "https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war?traffic_source=rss",
+    "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+    "https://www.france24.com/en/trump-escalates-trade-war-with-canada-over-vehicle-tariffs"
+   ],
+   "tokens": [
+    "auto",
+    "canada",
+    "car",
+    "escalate",
+    "escalation",
+    "hike",
+    "major",
+    "raise",
+    "tariff",
+    "trade",
+    "trump",
+    "us",
+    "vehicle",
+    "war"
+   ]
+  },
+  {
+   "id": "s3",
+   "headline": "Trump Plans 35% Tariff on Canadian Vehicles and Parts",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-31/trump-plans-35-tariff-on-canadian-vehicles-and-parts",
+   "source": "Bloomberg",
+   "sources": [
+    "Bloomberg",
+    "Financial Times",
+    "The Guardian",
+    "Al Jazeera",
+    "DW",
+    "Sky News"
+   ],
+   "n_sources": 6,
+   "time": "2027-01-01T08:37:00Z",
+   "first_seen": "2026-12-31T21:42:29Z",
+   "desk": "politics",
+   "score": 21.42,
+   "rank": 9.42,
+   "lang": "en",
+   "teaser": "President Donald Trump said he plans to increase tariffs on Canadian-made vehicles and auto parts to 35%, a major escalation in the trade battle between two allies that will upend supply chains in one of North America’s most important industries.",
+   "urls": [
+    "https://www.bloomberg.com/news/articles/2026-12-31/trump-plans-35-tariff-on-canadian-vehicles-and-parts",
+    "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1",
+    "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+    "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss",
+    "https://www.dw.com/en/us-raises-tariffs-on-canadian-vehicles-auto-parts/a-80329986?maca=en-rss-en-all-1573-rdf",
+    "https://news.sky.com/story/donald-trump-reignites-trade-war-by-raising-tariffs-on-canadian-cars-and-auto-parts-13629038"
+   ],
+   "tokens": [
+    "auto",
+    "canadian",
+    "car",
+    "hit",
+    "part",
+    "percent",
+    "plan",
+    "raise",
+    "raising",
+    "reignite",
+    "reigniting",
+    "tariff",
+    "trade",
+    "trump",
+    "us",
+    "vehicle",
+    "war"
+   ]
+  },
+  {
+   "id": "s10",
+   "headline": "US and Israel Reignite Iran Conflict With Wave of Attacks",
+   "url": "https://www.bloomberg.com/news/articles/2027-01-01/us-israel-launch-major-strikes-against-iran-axios",
+   "source": "Bloomberg",
+   "sources": [
+    "Bloomberg",
+    "The Guardian"
+   ],
+   "n_sources": 2,
+   "time": "2027-01-02T02:14:50Z",
+   "first_seen": "2027-01-01T22:49:36Z",
+   "desk": "politics",
+   "score": 9.92,
+   "rank": 9.37,
+   "lang": "en",
+   "teaser": "The US and Israel launched fresh airstrikes across Iran, plunging the region back into turmoil and reigniting a conflict that had failed to force the government in Tehran to capitulate after nearly a year.",
+   "urls": [
+    "https://www.bloomberg.com/news/articles/2027-01-01/us-israel-launch-major-strikes-against-iran-axios",
+    "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump"
+   ],
+   "tokens": [
+    "airstrike",
+    "attack",
+    "conflict",
+    "iran",
+    "israel",
+    "launch",
+    "reignite",
+    "trump",
+    "us",
+    "wave"
+   ]
+  },
+  {
+   "id": "s19",
+   "headline": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
+   "url": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss",
+   "source": "Al Jazeera",
+   "sources": [
+    "Al Jazeera",
+    "France 24",
+    "Sky News"
+   ],
+   "n_sources": 3,
+   "time": "2027-01-01T21:59:01Z",
+   "first_seen": "2026-12-31T16:05:31Z",
+   "desk": "politics",
+   "score": 11.54,
+   "rank": 9.06,
+   "lang": "en",
+   "teaser": "Russia reports a reduction in fighting along the front line, but efforts to end the war remain stalled.",
+   "urls": [
+    "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss",
+    "https://www.france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire",
+    "https://www.france24.com/en/russia-ukraine-accuse-each-other-of-ceasefire-violations",
+    "https://www.france24.com/en/europe/20270101-russia-ukraine-accuse-each-other-violations-fragile-new-year-ceasefire-ends",
+    "https://news.sky.com/story/ukraine-and-russia-accuse-each-other-of-thousands-of-new-year-truce-violations-13629101"
+   ],
+   "tokens": [
+    "700",
+    "accuse",
+    "breache",
+    "ceasefire",
+    "each",
+    "end",
+    "fragile",
+    "hundred",
+    "other",
+    "prisoner",
+    "russia",
+    "swap",
+    "thousand",
+    "truce",
+    "ukraine",
+    "violation"
+   ]
+  },
+  {
+   "id": "s36",
+   "headline": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss",
+   "source": "Al Jazeera",
+   "sources": [
+    "Al Jazeera",
+    "France 24"
+   ],
+   "n_sources": 2,
+   "time": "2027-01-02T02:04:40Z",
+   "first_seen": "2027-01-01T23:14:56Z",
+   "desk": "politics",
+   "score": 9.5,
+   "rank": 8.9,
+   "lang": "en",
+   "teaser": "Iran has fired missiles towards Israel as US-Israeli strikes resume on Iran.",
+   "urls": [
+    "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss",
+    "https://www.france24.com/en/middle-east/20270102-us-and-israel-launch-strikes-on-iran-tehran-responds-with-missiles"
+   ],
+   "tokens": [
+    "attack",
+    "fire",
+    "iran",
+    "israel",
+    "joint",
+    "launch",
+    "missile",
+    "respond",
+    "retaliation",
+    "strike",
+    "tehran",
+    "us"
+   ]
+  },
+  {
+   "id": "s16",
+   "headline": "UK withdraws diplomats from Iran as fears rise of new US military strikes",
+   "url": "https://www.ft.com/content/fa0f9e88-429f-482d-9386-7221529e1506?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "sources": [
+    "Financial Times",
+    "DW",
+    "finchannel.com"
+   ],
+   "n_sources": 3,
+   "time": "2027-01-02T00:15:00Z",
+   "first_seen": "2027-01-01T18:47:19Z",
+   "desk": "politics",
+   "score": 9.12,
+   "rank": 7.9,
+   "lang": "en",
+   "teaser": "Donald Trump has been weighing renewed attacks against the Islamic republic",
+   "urls": [
+    "https://www.ft.com/content/fa0f9e88-429f-482d-9386-7221529e1506?syn-25a6b1a6=1",
+    "https://www.dw.com/en/us-israel-launch-strikes-on-iran-trump-and-israeli-military-say/a-80333203?maca=en-rss-en-all-1573-rdf",
+    "https://finchannel.com/trump-opens-a-new-front-in-the-iran-war-as-israel-targets-the-countrys-supreme-leader/146610/world-2/2027/01/"
+   ],
+   "tokens": [
+    "diplomat",
+    "fear",
+    "iran",
+    "israel",
+    "launch",
+    "launche",
+    "military",
+    "rise",
+    "seo",
+    "stalemate",
+    "strike",
+    "title",
+    "trump",
+    "uk",
+    "us",
+    "withdraw"
+   ]
+  },
+  {
+   "id": "s48",
+   "headline": "Trump says the U.S. has launched airstrikes against Iran",
+   "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+   "source": "CNBC",
+   "sources": [
+    "CNBC",
+    "NPR"
+   ],
+   "n_sources": 2,
+   "time": "2027-01-02T01:47:44Z",
+   "first_seen": "2027-01-01T23:48:46Z",
+   "desk": "politics",
+   "score": 8.22,
+   "rank": 7.61,
+   "lang": "en",
+   "teaser": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
+   "urls": [
+    "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+    "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran"
+   ],
+   "tokens": [
+    "airstrike",
+    "iran",
+    "israel",
+    "launched",
+    "strike",
+    "trump",
+    "u.s"
+   ]
+  },
+  {
+   "id": "s119",
+   "headline": "Himes :  Right Out of the Box  Dems Will Eliminate Tariffs , End Iran War",
+   "url": "https://www.breitbart.com/clips/2027/01/01/himes-right-out-of-the-box-dems-will-eliminate-tariffs-end-iran-war/",
+   "source": "breitbart.com",
+   "sources": [
+    "breitbart.com"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-01T21:15:00Z",
+   "first_seen": "2027-01-01T21:15:00Z",
+   "desk": "politics",
+   "score": 9.48,
+   "rank": 7.21,
+   "lang": "en",
+   "teaser": "",
+   "urls": [
+    "https://www.breitbart.com/clips/2027/01/01/himes-right-out-of-the-box-dems-will-eliminate-tariffs-end-iran-war/"
+   ],
+   "tokens": [
+    "box",
+    "dem",
+    "eliminate",
+    "end",
+    "hime",
+    "iran",
+    "right",
+    "tariff",
+    "war"
+   ]
+  },
+  {
+   "id": "s37",
+   "headline": "Missile alerts issued across Ukraine after New Year ceasefire ends",
+   "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss",
+   "source": "Al Jazeera",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-01T23:37:25Z",
+   "first_seen": "2027-01-01T23:37:25Z",
+   "desk": "politics",
+   "score": 8.32,
+   "rank": 7.01,
+   "lang": "en",
+   "teaser": "Both Russia and Ukraine have accused each other of thousands of violations of the US-brokered ceasefire.",
+   "urls": [
+    "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss"
+   ],
+   "tokens": [
+    "across",
+    "alert",
+    "ceasefire",
+    "end",
+    "issued",
+    "missile",
+    "ukraine"
+   ]
+  },
+  {
+   "id": "s108",
+   "headline": "Trump Signs Farm Bill and U . S . and China Extend Trade Truce - AG INFORMATION NETWORK OF THE WEST",
+   "url": "https://www.aginfo.net/report/66721/20/Trump-Signs-Farm-Bill-and-U-S-and-China-Extend-Trade-Truce",
+   "source": "aginfo.net",
+   "sources": [
+    "aginfo.net"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-01T17:15:00Z",
+   "first_seen": "2027-01-01T12:15:00Z",
+   "desk": "politics",
+   "score": 9.98,
+   "rank": 6.38,
+   "lang": "en",
+   "teaser": "",
+   "urls": [
+    "https://www.aginfo.net/report/66724/The-Agribusiness-Update/Fertilizer-Price-Investigation-and-U-S-China-Trade-Progress",
+    "https://www.aginfo.net/report/66721/20/Trump-Signs-Farm-Bill-and-U-S-and-China-Extend-Trade-Truce"
+   ],
+   "tokens": [
+    "bill",
+    "china",
+    "extend",
+    "farm",
+    "fertilizer",
+    "information",
+    "investigation",
+    "network",
+    "price",
+    "progress",
+    "sign",
+    "trade",
+    "truce",
+    "trump",
+    "west"
+   ]
+  },
+  {
+   "id": "s39",
+   "headline": "Iran war live: US, Israel launch air strikes as blasts rock Iran",
+   "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
+   "source": "Al Jazeera",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-02T00:00:00Z",
+   "first_seen": "2027-01-02T00:00:00Z",
+   "desk": "politics",
+   "score": 7.32,
+   "rank": 6.27,
+   "lang": "en",
+   "teaser": "The US and Israel launch air strikes on Iran as explosions rock cities across the country, including Tehran.",
+   "urls": [
+    "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss"
+   ],
+   "tokens": [
+    "air",
+    "blast",
+    "iran",
+    "israel",
+    "launch",
+    "rock",
+    "strike",
+    "us",
+    "war"
+   ]
+  },
+  {
+   "id": "s49",
+   "headline": "US and Israel launch strikes on Iran",
+   "url": "https://www.france24.com/en/video/20270102-us-and-israel-launch-strikes-on-iran",
+   "source": "France 24",
+   "sources": [
+    "France 24"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-02T02:29:23Z",
+   "first_seen": "2027-01-02T02:29:23Z",
+   "desk": "politics",
+   "score": 6.18,
+   "rank": 5.9,
+   "lang": "en",
+   "teaser": "The United States and Israel have launched major new strikes against Iran, and Tehran says it has responded.",
+   "urls": [
+    "https://www.france24.com/en/video/20270102-us-and-israel-launch-strikes-on-iran"
+   ],
+   "tokens": [
+    "iran",
+    "israel",
+    "launch",
+    "strike",
+    "us"
+   ]
+  },
+  {
+   "id": "s33",
+   "headline": "Government accuses Houthis of shelling mosque in Yemen’s Taiz",
+   "url": "https://www.aljazeera.com/news/2027/1/1/government-accuses-houthis-of-shelling-mosque-in-yemens-taiz?traffic_source=rss",
+   "source": "Al Jazeera",
+   "sources": [
+    "Al Jazeera",
+    "The National"
+   ],
+   "n_sources": 2,
+   "time": "2027-01-01T18:19:04Z",
+   "first_seen": "2027-01-01T12:58:10Z",
+   "desk": "politics",
+   "score": 8.72,
+   "rank": 5.84,
+   "lang": "en",
+   "teaser": "Yemen’s army says it has launched a counterattack in Mashraa and Hadnan, in the mountains overlooking Taiz.",
+   "urls": [
+    "https://www.aljazeera.com/news/2027/1/1/government-accuses-houthis-of-shelling-mosque-in-yemens-taiz?traffic_source=rss",
+    "https://www.thenationalnews.com/news/mena/2027/01/01/dozens-hurt-as-houthis-strike-taiz-mosque-during-friday-prayers-yemen-government-says/"
+   ],
+   "tokens": [
+    "accuse",
+    "dozen",
+    "during",
+    "friday",
+    "government",
+    "houthi",
+    "hurt",
+    "mosque",
+    "prayer",
+    "shelling",
+    "strike",
+    "taiz",
+    "yemen"
+   ]
+  },
+  {
+   "id": "s38",
+   "headline": "Trump says US and Israel have resumed strikes on Iran",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss",
+   "source": "Al Jazeera",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-01T23:42:40Z",
+   "first_seen": "2027-01-01T23:42:40Z",
+   "desk": "politics",
+   "score": 6.82,
+   "rank": 5.77,
+   "lang": "en",
+   "teaser": "US President Donald Trump says the US and Israel have resumed strikes on Iran.",
+   "urls": [
+    "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss"
+   ],
+   "tokens": [
+    "iran",
+    "israel",
+    "resumed",
+    "strike",
+    "trump",
+    "us"
+   ]
+  },
+  {
+   "id": "s26",
+   "headline": "Ukraine reports six civilians killed during new year truce with Russia",
+   "url": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia?traffic_source=rss",
+   "source": "Al Jazeera",
+   "sources": [
+    "Al Jazeera",
+    "France 24",
+    "Interfax-Ukraine"
+   ],
+   "n_sources": 3,
+   "time": "2027-01-01T11:44:04Z",
+   "first_seen": "2027-01-01T07:59:55Z",
+   "desk": "politics",
+   "score": 11.4,
+   "rank": 5.74,
+   "lang": "en",
+   "teaser": "Fighting continued on parts of the front line, but the truce largely held for civilians in Ukrainian and Russian cities.",
+   "urls": [
+    "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia?traffic_source=rss",
+    "https://www.france24.com/en/six-civilians-killed-in-ukraine-truce",
+    "https://en.interfax.com.ua/news/general/1260735.html"
+   ],
+   "tokens": [
+    "726",
+    "ceasefire",
+    "civilian",
+    "during",
+    "injured",
+    "killed",
+    "russia",
+    "six",
+    "time",
+    "truce",
+    "ukraine",
+    "violate"
+   ]
+  },
+  {
+   "id": "s88",
+   "headline": "Ukraine, Türkiye, Bulgaria and Romania to discuss Black Sea security on Jan 7",
+   "url": "https://www.ukrinform.net/rubric-polytics/4200845-ukraine-turkiye-bulgaria-and-romania-to-discuss-black-sea-security-on-jan-7.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-01T21:40:00Z",
+   "first_seen": "2027-01-01T21:40:00Z",
+   "desk": "blacksea",
+   "score": 7.4,
+   "rank": 5.73,
+   "lang": "en",
+   "teaser": "A meeting on Black Sea security involving the naval commanders of Ukraine, Türkiye, Bulgaria and Romania will take place in Istanbul on January 7.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-polytics/4200845-ukraine-turkiye-bulgaria-and-romania-to-discuss-black-sea-security-on-jan-7.html"
+   ],
+   "tokens": [
+    "black",
+    "bulgaria",
+    "discuss",
+    "jan",
+    "romania",
+    "sea",
+    "security",
+    "turkey",
+    "ukraine"
+   ]
+  },
+  {
+   "id": "s5",
+   "headline": "Trump Says Nothing Imminent on Iran Amid Worries of New Strikes",
+   "url": "https://www.bloomberg.com/news/articles/2027-01-01/trump-says-nothing-imminent-iran-worries-new-strikes-middle-east",
+   "source": "Bloomberg",
+   "sources": [
+    "Bloomberg",
+    "BBC",
+    "Al Jazeera",
+    "The National"
+   ],
+   "n_sources": 4,
+   "time": "2027-01-01T07:52:16Z",
+   "first_seen": "2027-01-01T00:00:00Z",
+   "desk": "politics",
+   "score": 13.28,
+   "rank": 5.66,
+   "lang": "en",
+   "teaser": "President Donald Trump said there was “nothing imminent” planned when asked about the possibility of fresh US strikes on Iran, amid heightened fears of a new round of fighting in the Middle East.",
+   "urls": [
+    "https://www.bloomberg.com/news/articles/2027-01-01/trump-says-nothing-imminent-iran-worries-new-strikes-middle-east",
+    "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+    "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss",
+    "https://www.thenationalnews.com/news/mena/2027/01/01/nothing-imminent-trump-coy-about-renewed-strikes-on-misbehaving-iran/"
+   ],
+   "tokens": [
+    "coy",
+    "imminent",
+    "iran",
+    "misbehaving",
+    "nothing",
+    "option",
+    "planned",
+    "renewed",
+    "strike",
+    "trump",
+    "us",
+    "war",
+    "weigh",
+    "weighing",
+    "worrie"
+   ]
+  },
+  {
+   "id": "s89",
+   "headline": "Ukraine's Defense Forces neutralize over 560,000 Russian drones in 2026",
+   "url": "https://www.ukrinform.net/rubric-ato/4200847-ukraines-defense-forces-neutralize-over-560000-russian-drones-in-2026.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-01T22:36:00Z",
+   "first_seen": "2027-01-01T22:36:00Z",
+   "desk": "politics",
+   "score": 6.9,
+   "rank": 5.56,
+   "lang": "en",
+   "teaser": "Ukraine's Defense Forces neutralized 561,116 Russian drones over the course of 2026.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-ato/4200847-ukraines-defense-forces-neutralize-over-560000-russian-drones-in-2026.html"
+   ],
+   "tokens": [
+    "000",
+    "560",
+    "defense",
+    "drone",
+    "force",
+    "neutralize",
+    "russia",
+    "ukraine"
+   ]
+  },
+  {
+   "id": "s40",
+   "headline": "Democrats denounce latest US attack on Iran: ‘a pathetic exercise in political distraction’",
+   "url": "https://www.theguardian.com/world/2027/jan/01/iran-attack-democrats-reaction",
+   "source": "The Guardian",
+   "sources": [
+    "The Guardian"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-02T00:30:16Z",
+   "first_seen": "2027-01-02T00:30:16Z",
+   "desk": "politics",
+   "score": 6.32,
+   "rank": 5.53,
+   "lang": "en",
+   "teaser": "Former Trump ally Marjorie Taylor Greene joins criticism: ‘Americans voted to end war’ Middle East crisis – latest updates Reaction to a new round of US-Israel joint strikes on Iran poured in from US lawmakers on both sides of the aisle on Friday night, as Donald Trump confirmed…",
+   "urls": [
+    "https://www.theguardian.com/world/2027/jan/01/iran-attack-democrats-reaction"
+   ],
+   "tokens": [
+    "attack",
+    "democrat",
+    "denounce",
+    "distraction",
+    "exercise",
+    "iran",
+    "pathetic",
+    "political",
+    "us"
+   ]
+  },
+  {
+   "id": "s8",
+   "headline": "Donald Trump’s Auto Parts Tariffs Create Multibillion Dollar Problem for Carney",
+   "url": "https://www.bloomberg.com/news/articles/2027-01-01/donald-trump-s-auto-parts-tariffs-create-multibillion-dollar-problem-for-carney",
+   "source": "Bloomberg",
+   "sources": [
+    "Bloomberg"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-01T16:30:07Z",
+   "first_seen": "2027-01-01T16:30:07Z",
+   "desk": "politics",
+   "score": 8.85,
+   "rank": 5.48,
+   "lang": "en",
+   "teaser": "Canadian Prime Minister Mark Carney faces another decision about whether he should retaliate against US tariffs after the White House opened up a new front in the trade battle between the two countries.",
+   "urls": [
+    "https://www.bloomberg.com/news/articles/2027-01-01/donald-trump-s-auto-parts-tariffs-create-multibillion-dollar-problem-for-carney"
+   ],
+   "tokens": [
+    "auto",
+    "carney",
+    "create",
+    "dollar",
+    "donald",
+    "multibillion",
+    "part",
+    "problem",
+    "tariff",
+    "trump"
+   ]
+  },
+  {
+   "id": "s11",
+   "headline": "Live Updates: US, Israel Launch New Strikes Against Iran",
+   "url": "https://www.bloomberg.com/news/live-blog/2027-01-01/us-israel-launch-strikes-against-iran",
+   "source": "Bloomberg",
+   "sources": [
+    "Bloomberg"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-01T23:07:59Z",
+   "first_seen": "2027-01-01T23:07:59Z",
+   "desk": "politics",
+   "score": 6.6,
+   "rank": 5.44,
+   "lang": "en",
+   "teaser": "",
+   "urls": [
+    "https://www.bloomberg.com/news/live-blog/2027-01-01/us-israel-launch-strikes-against-iran"
+   ],
+   "tokens": [
+    "iran",
+    "israel",
+    "launch",
+    "strike",
+    "us"
+   ]
+  },
+  {
+   "id": "s87",
+   "headline": "Ukraine’s energy sector withstood over 10,000 Russian attacks in 2026",
+   "url": "https://www.ukrinform.net/rubric-economy/4201037-ukraines-energy-sector-withstood-over-10000-russian-attacks-in-2026.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-01T18:57:00Z",
+   "first_seen": "2027-01-01T18:57:00Z",
+   "desk": "politics",
+   "score": 7.9,
+   "rank": 5.44,
+   "lang": "en",
+   "teaser": "Ukraine’s power system maintained its integrity and functionality in 2026 despite withstanding more than 10,000 Russian attacks.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-economy/4201037-ukraines-energy-sector-withstood-over-10000-russian-attacks-in-2026.html"
+   ],
+   "tokens": [
+    "000",
+    "attack",
+    "energy",
+    "russia",
+    "sector",
+    "ukraine",
+    "withstood"
+   ]
+  },
+  {
+   "id": "s91",
+   "headline": "Russian attacks on Naftogaz facilities more than doubled in 2026",
+   "url": "https://www.ukrinform.net/rubric-economy/4200919-russian-attacks-on-naftogaz-facilities-more-than-doubled-in-2026.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-02T01:41:00Z",
+   "first_seen": "2027-01-02T01:41:00Z",
+   "desk": "politics",
+   "score": 5.9,
+   "rank": 5.44,
+   "lang": "en",
+   "teaser": "Russian forces attacked Naftogaz Group facilities 506 times in 2026, more than twice the number of attacks recorded in 2025.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-economy/4200919-russian-attacks-on-naftogaz-facilities-more-than-doubled-in-2026.html"
+   ],
+   "tokens": [
+    "attack",
+    "doubled",
+    "facilitie",
+    "naftogaz",
+    "russia"
+   ]
+  },
+  {
+   "id": "s120",
+   "headline": "A Year Later : Euro Support in Bulgaria Falls to 49 % as Food Prices Rise 4 %",
+   "url": "https://www.novinite.com/view_news.php?id=242264",
+   "source": "novinite.com",
+   "sources": [
+    "novinite.com"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-01T23:00:00Z",
+   "first_seen": "2027-01-01T23:00:00Z",
+   "desk": "food",
+   "score": 6.48,
+   "rank": 5.32,
+   "lang": "en",
+   "teaser": "",
+   "urls": [
+    "https://www.novinite.com/view_news.php?id=242264"
+   ],
+   "tokens": [
+    "bulgaria",
+    "euro",
+    "fall",
+    "food",
+    "later",
+    "price",
+    "rise",
+    "support"
+   ]
+  },
+  {
+   "id": "s124",
+   "headline": "U . S . and Israel launch new attacks on Iran",
+   "url": "https://nationalpost.com/news/world/u-s-launches-missile-and-drone-strikes-in-iran-trump-says/",
+   "source": "nationalpost.com",
+   "sources": [
+    "nationalpost.com"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-02T02:45:00Z",
+   "first_seen": "2027-01-02T02:45:00Z",
+   "desk": "politics",
+   "score": 5.48,
+   "rank": 5.29,
+   "lang": "en",
+   "teaser": "",
+   "urls": [
+    "https://nationalpost.com/news/world/u-s-launches-missile-and-drone-strikes-in-iran-trump-says/"
+   ],
+   "tokens": [
+    "attack",
+    "iran",
+    "israel",
+    "launch"
+   ]
+  },
+  {
+   "id": "s47",
+   "headline": "US, Israel launch new strikes on Iran",
+   "url": "https://www.dw.com/en/us-israel-launch-new-strikes-on-iran/live-80333504?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "sources": [
+    "DW"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-01T23:52:00Z",
+   "first_seen": "2027-01-01T23:52:00Z",
+   "desk": "politics",
+   "score": 6.18,
+   "rank": 5.26,
+   "lang": "en",
+   "teaser": "Iranian state media reported explosions across the country, including in Tehran, amid rising tensions with the US. Iran has fired missiles at Israel and countries across the Gulf in retaliation.",
+   "urls": [
+    "https://www.dw.com/en/us-israel-launch-new-strikes-on-iran/live-80333504?maca=en-rss-en-all-1573-rdf"
+   ],
+   "tokens": [
+    "iran",
+    "israel",
+    "launch",
+    "strike",
+    "us"
+   ]
+  },
+  {
+   "id": "s90",
+   "headline": "Iran war resumes as US and Israel launch new bombing campaign",
+   "url": "https://www.thenationalnews.com/news/mena/2027/01/02/iran-war-resumes-as-us-and-israel-launch-new-bombing-campaign/",
+   "source": "The National",
+   "sources": [
+    "The National"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-02T00:23:23Z",
+   "first_seen": "2027-01-02T00:23:23Z",
+   "desk": "politics",
+   "score": 5.9,
+   "rank": 5.14,
+   "lang": "en",
+   "teaser": "",
+   "urls": [
+    "https://www.thenationalnews.com/news/mena/2027/01/02/iran-war-resumes-as-us-and-israel-launch-new-bombing-campaign/"
+   ],
+   "tokens": [
+    "bombing",
+    "campaign",
+    "iran",
+    "israel",
+    "launch",
+    "resume",
+    "us",
+    "war"
+   ]
+  },
+  {
+   "id": "s122",
+   "headline": "Record El Niño Threatens Global Food , Trade and Supply Chains Through 2027",
+   "url": "https://slguardian.org/record-el-nino-threatens-global-food-trade-and-supply-chains-through-2027/",
+   "source": "slguardian.org",
+   "sources": [
+    "slguardian.org"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-02T01:45:00Z",
+   "first_seen": "2027-01-02T01:45:00Z",
+   "desk": "food",
+   "score": 5.48,
+   "rank": 5.06,
+   "lang": "en",
+   "teaser": "",
+   "urls": [
+    "https://slguardian.org/record-el-nino-threatens-global-food-trade-and-supply-chains-through-2027/"
+   ],
+   "tokens": [
+    "chain",
+    "food",
+    "global",
+    "niño",
+    "record",
+    "supply",
+    "threaten",
+    "through",
+    "trade"
+   ]
+  },
+  {
+   "id": "s83",
+   "headline": "Stubb sees no prospect of Russia-Ukraine war ending soon",
+   "url": "https://www.ukrinform.net/rubric-polytics/4201002-stubb-sees-no-prospect-of-russiaukraine-war-ending-soon.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-01T15:37:00Z",
+   "first_seen": "2027-01-01T15:37:00Z",
+   "desk": "politics",
+   "score": 8.4,
+   "rank": 5.0,
+   "lang": "en",
+   "teaser": "Finnish President Alexander Stubb does not expect Russia’s war against Ukraine to end soon, despite efforts to achieve peace.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-polytics/4201002-stubb-sees-no-prospect-of-russiaukraine-war-ending-soon.html"
+   ],
+   "tokens": [
+    "ending",
+    "prospect",
+    "russia",
+    "see",
+    "soon",
+    "stubb",
+    "ukraine",
+    "war"
+   ]
+  },
+  {
+   "id": "s35",
+   "headline": "Burst of diplomatic activity on Iran as US reportedly mulling renewed strikes",
+   "url": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
+   "source": "The Guardian",
+   "sources": [
+    "The Guardian"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-01T21:56:51Z",
+   "first_seen": "2027-01-01T21:56:51Z",
+   "desk": "politics",
+   "score": 6.32,
+   "rank": 4.95,
+   "lang": "en",
+   "teaser": "Britain withdraws diplomatic staff and Israeli military on high alert as Tehran holds talks with neighbours A flurry of diplomatic moves unfurled on Friday amid rising fears that the US may be about to unleash new military strikes on Iran following reports that Donald Trump and…",
+   "urls": [
+    "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel"
+   ],
+   "tokens": [
+    "activity",
+    "burst",
+    "diplomatic",
+    "iran",
+    "mulling",
+    "renewed",
+    "reportedly",
+    "strike",
+    "us"
+   ]
+  },
+  {
+   "id": "s28",
+   "headline": "Russia bookends ceasefires with attacks so Ukraine gets no respite",
+   "url": "https://www.aljazeera.com/news/2027/1/1/russia-bookends-ceasefires-with-attacks-so-ukraine-gets-no-respite?traffic_source=rss",
+   "source": "Al Jazeera",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-01T12:52:59Z",
+   "first_seen": "2027-01-01T12:52:59Z",
+   "desk": "politics",
+   "score": 9.32,
+   "rank": 4.93,
+   "lang": "en",
+   "teaser": "Russia chooses its targets strategically to ensure that civilians and soldiers get no relief, Ukrainian authorities say.",
+   "urls": [
+    "https://www.aljazeera.com/news/2027/1/1/russia-bookends-ceasefires-with-attacks-so-ukraine-gets-no-respite?traffic_source=rss"
+   ],
+   "tokens": [
+    "attack",
+    "bookend",
+    "ceasefire",
+    "respite",
+    "russia",
+    "ukraine"
+   ]
+  },
+  {
+   "id": "s84",
+   "headline": "Both sides allege breaches, but no major attacks in Ukraine-Russia truce",
+   "url": "https://www.thenationalnews.com/news/europe/2027/01/01/both-sides-allege-breaches-but-no-major-attacks-in-ukraine-russia-truce/",
+   "source": "The National",
+   "sources": [
+    "The National"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-01T16:34:03Z",
+   "first_seen": "2027-01-01T16:34:03Z",
+   "desk": "politics",
+   "score": 7.9,
+   "rank": 4.9,
+   "lang": "en",
+   "teaser": "",
+   "urls": [
+    "https://www.thenationalnews.com/news/europe/2027/01/01/both-sides-allege-breaches-but-no-major-attacks-in-ukraine-russia-truce/"
+   ],
+   "tokens": [
+    "allege",
+    "attack",
+    "both",
+    "breache",
+    "major",
+    "russia",
+    "side",
+    "truce",
+    "ukraine"
+   ]
+  },
+  {
+   "id": "s77",
+   "headline": "Zelenskyy: Putin uses ceasefire pauses to keep Trump onside; pressure is key to ending war",
+   "url": "https://en.interfax.com.ua/news/general/1260870.html",
+   "source": "Interfax-Ukraine",
+   "sources": [
+    "Interfax-Ukraine"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-01T12:18:08Z",
+   "first_seen": "2027-01-01T12:18:08Z",
+   "desk": "politics",
+   "score": 9.4,
+   "rank": 4.85,
+   "lang": "en",
+   "teaser": "Ukrainian President Volodymyr Zelenskyy believes the Russian leadership is using Christmas and New Year ceasefires to avoid losing U.S.",
+   "urls": [
+    "https://en.interfax.com.ua/news/general/1260870.html"
+   ],
+   "tokens": [
+    "ceasefire",
+    "ending",
+    "keep",
+    "key",
+    "onside",
+    "pause",
+    "pressure",
+    "putin",
+    "trump",
+    "use",
+    "war",
+    "zelenskyy"
+   ]
+  },
+  {
+   "id": "s81",
+   "headline": "Putin unlikely to enter talks to end Ukraine war before spring 2027",
+   "url": "https://www.ukrinform.net/rubric-polytics/4200990-putin-unlikely-to-enter-talks-to-end-ukraine-war-before-spring-2027-isw.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-01T14:30:00Z",
+   "first_seen": "2027-01-01T14:30:00Z",
+   "desk": "politics",
+   "score": 8.4,
+   "rank": 4.77,
+   "lang": "en",
+   "teaser": "Russian President Vladimir Putin is unlikely to engage in meaningful peace negotiations to end Moscow's war against Ukraine until at least spring 2027, as he expects his troops to break Ukrainian resistance through the winter, the US-based Institute for the Study of War (ISW)…",
+   "urls": [
+    "https://www.ukrinform.net/rubric-polytics/4200990-putin-unlikely-to-enter-talks-to-end-ukraine-war-before-spring-2027-isw.html"
+   ],
+   "tokens": [
+    "end",
+    "enter",
+    "putin",
+    "spring",
+    "talk",
+    "ukraine",
+    "unlikely",
+    "war"
+   ]
+  },
+  {
+   "id": "s85",
+   "headline": "Zelensky discusses development of Freyja anti-ballistic missile system with Frederiksen",
+   "url": "https://www.ukrinform.net/rubric-polytics/4201021-zelensky-discusses-development-of-freyja-antiballistic-missile-system-with-frederiksen.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-01T16:56:00Z",
+   "first_seen": "2027-01-01T16:56:00Z",
+   "desk": "politics",
+   "score": 7.4,
+   "rank": 4.67,
+   "lang": "en",
+   "teaser": "President of Ukraine Volodymyr Zelensky coordinated this year’s priorities with Danish Prime Minister Mette Frederiksen during a phone call and agreed to hold talks with partners in the near future.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-polytics/4201021-zelensky-discusses-development-of-freyja-antiballistic-missile-system-with-frederiksen.html"
+   ],
+   "tokens": [
+    "anti",
+    "ballistic",
+    "development",
+    "discusse",
+    "frederiksen",
+    "freyja",
+    "missile",
+    "system",
+    "zelensky"
+   ]
+  },
+  {
+   "id": "s34",
+   "headline": "Ethiopia’s PM accuses unnamed ‘external parties’ of exploiting Sudan war",
+   "url": "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war?traffic_source=rss",
+   "source": "Al Jazeera",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-01T19:59:05Z",
+   "first_seen": "2027-01-01T19:59:05Z",
+   "desk": "politics",
+   "score": 6.32,
+   "rank": 4.55,
+   "lang": "en",
+   "teaser": "Khartoum has accused Ethiopia of attacking Sudan through the paramilitary RSF - an accusation Addis Ababa rejects.",
+   "urls": [
+    "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war?traffic_source=rss"
+   ],
+   "tokens": [
+    "accuse",
+    "ethiopia",
+    "exploiting",
+    "external",
+    "partie",
+    "sudan",
+    "unnamed",
+    "war"
+   ]
+  },
+  {
+   "id": "s30",
+   "headline": "Russia violated New Year ceasefire killing six people, says Ukraine",
+   "url": "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine",
+   "source": "The Guardian",
+   "sources": [
+    "The Guardian"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-01T13:26:36Z",
+   "first_seen": "2027-01-01T13:26:36Z",
+   "desk": "politics",
+   "score": 8.32,
+   "rank": 4.51,
+   "lang": "en",
+   "teaser": "Army reports local attacks across frontline, as Zelenskyy praises Ukrainian resolve despite ‘betrayal’ by ‘some people’ Russia has violated a new year ceasefire and killed six people, Ukraine has said, as Volodymyr Zelenskyy praised his country’s resolve in the face of Russian…",
+   "urls": [
+    "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine"
+   ],
+   "tokens": [
+    "ceasefire",
+    "killing",
+    "people",
+    "russia",
+    "six",
+    "ukraine",
+    "violated"
+   ]
+  },
+  {
+   "id": "s86",
+   "headline": "Iran Ends 2026 With Spate of Claims of Attacks on Tankers",
+   "url": "https://maritime-executive.com/article/iran-ends-2026-with-spate-of-claims-of-attacks-on-tankers",
+   "source": "The Maritime Executive",
+   "sources": [
+    "The Maritime Executive"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-01T17:14:04Z",
+   "first_seen": "2027-01-01T17:14:04Z",
+   "desk": "blacksea",
+   "score": 6.9,
+   "rank": 4.41,
+   "lang": "en",
+   "teaser": "Iranian officials ended 2026 and began 2027 with fresh claims of attacks, as December became the worst month since the start of the war. The pace of a...",
+   "urls": [
+    "https://maritime-executive.com/article/iran-ends-2026-with-spate-of-claims-of-attacks-on-tankers"
+   ],
+   "tokens": [
+    "attack",
+    "claim",
+    "end",
+    "iran",
+    "spate",
+    "tanker"
+   ]
+  },
+  {
+   "id": "s74",
+   "headline": "Indian consulate in Dubai monitoring as search continues for sailors after tanker attack in Strait of Hormuz",
+   "url": "https://www.thenationalnews.com/news/uae/2027/01/01/indian-consulate-in-dubai-focuses-on-safety-of-sailors-after-tanker-attack-in-strait-of-hormuz/",
+   "source": "The National",
+   "sources": [
+    "The National"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-01T11:16:27Z",
+   "first_seen": "2027-01-01T11:16:27Z",
+   "desk": "blacksea",
+   "score": 8.9,
+   "rank": 4.39,
+   "lang": "en",
+   "teaser": "",
+   "urls": [
+    "https://www.thenationalnews.com/news/uae/2027/01/01/indian-consulate-in-dubai-focuses-on-safety-of-sailors-after-tanker-attack-in-strait-of-hormuz/"
+   ],
+   "tokens": [
+    "attack",
+    "consulate",
+    "continue",
+    "dubai",
+    "hormuz",
+    "india",
+    "monitoring",
+    "sailor",
+    "search",
+    "strait",
+    "tanker"
+   ]
+  },
+  {
+   "id": "s117",
+   "headline": "DA slaps additional tariff on rice imports",
+   "url": "https://www.philstar.com/business/2027/01/02/2580382/da-slaps-additional-tariff-rice-imports",
+   "source": "philstar.com",
+   "sources": [
+    "philstar.com"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-01T18:30:00Z",
+   "first_seen": "2027-01-01T18:30:00Z",
+   "desk": "politics",
+   "score": 6.48,
+   "rank": 4.37,
+   "lang": "en",
+   "teaser": "",
+   "urls": [
+    "https://www.philstar.com/business/2027/01/02/2580382/da-slaps-additional-tariff-rice-imports"
+   ],
+   "tokens": [
+    "additional",
+    "import",
+    "rice",
+    "slap",
+    "tariff"
+   ]
+  },
+  {
+   "id": "s32",
+   "headline": "Did Iran supply Cuba with drones? What we know about US claims",
+   "url": "https://www.aljazeera.com/news-analysis/2027/1/1/did-iran-supply-cuba-with-drones-what-we-know-about-us-claims?traffic_source=rss",
+   "source": "Al Jazeera",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-01T22:32:50Z",
+   "first_seen": "2027-01-01T17:42:13Z",
+   "desk": "politics",
+   "score": 5.32,
+   "rank": 4.28,
+   "lang": "en",
+   "teaser": "The claims linking Iran to a Cuban drone programme date back to a July 2025 State Department report.",
+   "urls": [
+    "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss",
+    "https://www.aljazeera.com/news-analysis/2027/1/1/did-iran-supply-cuba-with-drones-what-we-know-about-us-claims?traffic_source=rss"
+   ],
+   "tokens": [
+    "assessment",
+    "china",
+    "claim",
+    "cuba",
+    "develop",
+    "drone",
+    "intel",
+    "iran",
+    "know",
+    "relying",
+    "supply",
+    "us"
+   ]
+  },
+  {
+   "id": "s9",
+   "headline": "Burnham Holds Iran Meeting as UK Government Evacuates Diplomats",
+   "url": "https://www.bloomberg.com/news/articles/2027-01-01/burnham-holds-iran-meeting-as-uk-government-evacuates-diplomats",
+   "source": "Bloomberg",
+   "sources": [
+    "Bloomberg"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-01T21:17:38Z",
+   "first_seen": "2027-01-01T21:17:38Z",
+   "desk": "politics",
+   "score": 5.6,
+   "rank": 4.27,
+   "lang": "en",
+   "teaser": "UK Prime Minister Andy Burnham held an unscheduled meeting with senior ministers and officials to discuss the security situation in Iran as Britain evacuated its diplomatic staff from the country as concerns about US resuming airstrikes grow.",
+   "urls": [
+    "https://www.bloomberg.com/news/articles/2027-01-01/burnham-holds-iran-meeting-as-uk-government-evacuates-diplomats"
+   ],
+   "tokens": [
+    "burnham",
+    "diplomat",
+    "evacuate",
+    "government",
+    "hold",
+    "iran",
+    "meeting",
+    "uk"
+   ]
+  },
+  {
+   "id": "s31",
+   "headline": "‘Sunshine Saturday’: Britons’ holiday plans clouded by Iran war, AI and climate crisis",
+   "url": "https://www.theguardian.com/business/2027/jan/01/sunshine-saturday-britons-holiday-plans-iran-war-ai-prices",
+   "source": "The Guardian",
+   "sources": [
+    "The Guardian"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-01T15:00:22Z",
+   "first_seen": "2027-01-01T15:00:22Z",
+   "desk": "politics",
+   "score": 7.32,
+   "rank": 4.25,
+   "lang": "en",
+   "teaser": "Dubai bookings plummet and prices cut for Turkey, Egypt and the Middle East – but almost a quarter of people plan no holiday this year, study finds British holidaymakers will find world events increasingly hard to leave behind this year, industry figures suggest, as the Iran…",
+   "urls": [
+    "https://www.theguardian.com/business/2027/jan/01/sunshine-saturday-britons-holiday-plans-iran-war-ai-prices"
+   ],
+   "tokens": [
+    "briton",
+    "climate",
+    "clouded",
+    "crisi",
+    "holiday",
+    "iran",
+    "plan",
+    "saturday",
+    "sunshine",
+    "war"
+   ]
+  },
+  {
+   "id": "s75",
+   "headline": "Zelenskyy: Ukraine ready for ceasefire along current front line, Russia is not",
+   "url": "https://en.interfax.com.ua/news/general/1260856.html",
+   "source": "Interfax-Ukraine",
+   "sources": [
+    "Interfax-Ukraine"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-01T11:30:47Z",
+   "first_seen": "2027-01-01T11:30:47Z",
+   "desk": "politics",
+   "score": 8.4,
+   "rank": 4.19,
+   "lang": "en",
+   "teaser": "Ukraine is ready for a genuine ceasefire along the current front line, but Russia's leadership is not, President Volodymyr Zelenskyy said.",
+   "urls": [
+    "https://en.interfax.com.ua/news/general/1260856.html"
+   ],
+   "tokens": [
+    "along",
+    "ceasefire",
+    "current",
+    "front",
+    "line",
+    "ready",
+    "russia",
+    "ukraine",
+    "zelenskyy"
+   ]
+  },
+  {
+   "id": "s73",
+   "headline": "Zelensky: Putin uses holiday ceasefires to influence Trump",
+   "url": "https://www.ukrinform.net/rubric-polytics/4200922-zelensky-putin-uses-holiday-ceasefires-to-influence-trump.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-01T11:15:00Z",
+   "first_seen": "2027-01-01T11:15:00Z",
+   "desk": "politics",
+   "score": 8.4,
+   "rank": 4.14,
+   "lang": "en",
+   "teaser": "Russian leader Vladimir Putin agrees to holiday ceasefires in an effort to influence U.S. President Donald Trump and his special envoys, Steve Witkoff and Jared Kushner.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-polytics/4200922-zelensky-putin-uses-holiday-ceasefires-to-influence-trump.html"
+   ],
+   "tokens": [
+    "ceasefire",
+    "holiday",
+    "influence",
+    "putin",
+    "trump",
+    "use",
+    "zelensky"
+   ]
+  },
+  {
+   "id": "s80",
+   "headline": "Ukraine and Türkiye establishing direct communication channels to prevent incidents in Black Sea",
+   "url": "https://www.ukrinform.net/rubric-polytics/4200987-ukraine-and-turkiye-establishing-direct-communication-channels-to-prevent-incidents-in-black-sea-fm-sybiha.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-01T14:08:00Z",
+   "first_seen": "2027-01-01T14:08:00Z",
+   "desk": "blacksea",
+   "score": 7.4,
+   "rank": 4.13,
+   "lang": "en",
+   "teaser": "Ukraine and Türkiye are establishing direct communication channels between relevant agencies to prevent incidents in the Black Sea and ensure the necessary exchange of information.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-polytics/4200987-ukraine-and-turkiye-establishing-direct-communication-channels-to-prevent-incidents-in-black-sea-fm-sybiha.html"
+   ],
+   "tokens": [
+    "black",
+    "channel",
+    "communication",
+    "direct",
+    "establishing",
+    "incident",
+    "prevent",
+    "sea",
+    "turkey",
+    "ukraine"
+   ]
+  },
+  {
+   "id": "s29",
+   "headline": "The new year brings new wages, healthcare cuts and tariffs to the US",
+   "url": "https://www.aljazeera.com/economy/2027/1/1/new-year-new-wages-healthcare-cuts-and-tariffs-in-the-us?traffic_source=rss",
+   "source": "Al Jazeera",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-01T13:22:14Z",
+   "first_seen": "2027-01-01T13:22:14Z",
+   "desk": "politics",
+   "score": 7.32,
+   "rank": 3.96,
+   "lang": "en",
+   "teaser": "Millions of Americans are in line for higher wages and tax relief, while others face new healthcare restrictions.",
+   "urls": [
+    "https://www.aljazeera.com/economy/2027/1/1/new-year-new-wages-healthcare-cuts-and-tariffs-in-the-us?traffic_source=rss"
+   ],
+   "tokens": [
+    "bring",
+    "cut",
+    "healthcare",
+    "tariff",
+    "us",
+    "wage"
+   ]
+  },
+  {
+   "id": "s104",
+   "headline": "From trade tensions to trade war : How the Canada - U . S . relationship blew up in 2026",
+   "url": "https://www.wellandtribune.ca/business/from-trade-tensions-to-trade-war-how-the-canada-u-s-relationship-blew-up-in-2026/article_3ff9820d-7538-5b2a-8c99-940febbeaf64.html",
+   "source": "wellandtribune.ca",
+   "sources": [
+    "wellandtribune.ca"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-01T10:00:00Z",
+   "first_seen": "2027-01-01T10:00:00Z",
+   "desk": "politics",
+   "score": 8.48,
+   "rank": 3.96,
+   "lang": "en",
+   "teaser": "",
+   "urls": [
+    "https://www.wellandtribune.ca/business/from-trade-tensions-to-trade-war-how-the-canada-u-s-relationship-blew-up-in-2026/article_3ff9820d-7538-5b2a-8c99-940febbeaf64.html"
+   ],
+   "tokens": [
+    "blew",
+    "canada",
+    "relationship",
+    "tension",
+    "trade",
+    "war"
+   ]
+  },
+  {
+   "id": "s14",
+   "headline": "US auto suppliers seek a future beyond the car industry as Trump tariffs bite",
+   "url": "https://www.ft.com/content/a39a715b-f113-4e21-9c59-83eb1c817cea?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "sources": [
+    "Financial Times"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-01T11:00:09Z",
+   "first_seen": "2027-01-01T11:00:09Z",
+   "desk": "politics",
+   "score": 7.96,
+   "rank": 3.88,
+   "lang": "en",
+   "teaser": "Rising costs and fears of weak demand undermine the president’s drive to revive manufacturing",
+   "urls": [
+    "https://www.ft.com/content/a39a715b-f113-4e21-9c59-83eb1c817cea?syn-25a6b1a6=1"
+   ],
+   "tokens": [
+    "auto",
+    "beyond",
+    "bite",
+    "car",
+    "future",
+    "industry",
+    "seek",
+    "supplier",
+    "tariff",
+    "trump",
+    "us"
+   ]
+  },
+  {
+   "id": "s44",
+   "headline": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
+   "url": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
+   "source": "CNBC",
+   "sources": [
+    "CNBC"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-01T05:01:01Z",
+   "first_seen": "2027-01-01T05:01:01Z",
+   "desk": "food",
+   "score": 10.18,
+   "rank": 3.83,
+   "lang": "en",
+   "teaser": "The strongest El Niño since 1950 could raise shipping costs and food prices in 2027 as weather disrupts crop production and complicates freight routes.",
+   "urls": [
+    "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html"
+   ],
+   "tokens": [
+    "decade",
+    "food",
+    "niño",
+    "price",
+    "push",
+    "shipping",
+    "strongest"
+   ]
+  },
+  {
+   "id": "s72",
+   "headline": "Ukraine ready to help Baltic states in case of Russian attack",
+   "url": "https://www.ukrinform.net/rubric-polytics/4200915-ukraine-ready-to-help-baltic-states-in-case-of-russian-attack-zelensky.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-01T10:53:00Z",
+   "first_seen": "2027-01-01T10:53:00Z",
+   "desk": "politics",
+   "score": 7.9,
+   "rank": 3.83,
+   "lang": "en",
+   "teaser": "Ukraine will be ready to provide assistance if Russia attacks the Baltic states or any other European country.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-polytics/4200915-ukraine-ready-to-help-baltic-states-in-case-of-russian-attack-zelensky.html"
+   ],
+   "tokens": [
+    "attack",
+    "baltic",
+    "case",
+    "help",
+    "ready",
+    "russia",
+    "state",
+    "ukraine"
+   ]
+  },
+  {
+   "id": "s109",
+   "headline": "A Dietitian Easy Hack to Add Protein to Grains like Rice or Quinoa",
+   "url": "https://www.tasteofhome.com/article/bone-broth-to-add-protein-to-grains/",
+   "source": "tasteofhome.com",
+   "sources": [
+    "tasteofhome.com"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-01T13:15:00Z",
+   "first_seen": "2027-01-01T13:15:00Z",
+   "desk": "markets",
+   "score": 6.98,
+   "rank": 3.75,
+   "lang": "en",
+   "teaser": "",
+   "urls": [
+    "https://www.tasteofhome.com/article/bone-broth-to-add-protein-to-grains/"
+   ],
+   "tokens": [
+    "add",
+    "dietitian",
+    "easy",
+    "grain",
+    "hack",
+    "like",
+    "protein",
+    "quinoa",
+    "rice"
+   ]
+  },
+  {
+   "id": "s110",
+   "headline": "President Trump Signs Farm Bill Into Law , Delivering Historic Victory for American Farmers , Ranchers , and Agriculture",
+   "url": "https://wncy.com/2027/01/01/president-trump-signs-farm-bill-into-law-delivering-historic-victory-for-american-farmers-ranchers-and-agriculture/",
+   "source": "wncy.com",
+   "sources": [
+    "wtaq.com",
+    "943jackfm.com",
+    "wncy.com"
+   ],
+   "n_sources": 3,
+   "time": "2027-01-01T16:45:00Z",
+   "first_seen": "2027-01-01T13:45:00Z",
+   "desk": "politics",
+   "score": 5.94,
+   "rank": 3.72,
+   "lang": "en",
+   "teaser": "",
+   "urls": [
+    "https://wtaq.com/2027/01/01/president-trump-signs-farm-bill-into-law-delivering-historic-victory-for-american-farmers-ranchers-and-agriculture/",
+    "https://943jackfm.com/2027/01/01/president-trump-signs-farm-bill-into-law-delivering-historic-victory-for-american-farmers-ranchers-and-agriculture/",
+    "https://wncy.com/2027/01/01/president-trump-signs-farm-bill-into-law-delivering-historic-victory-for-american-farmers-ranchers-and-agriculture/"
+   ],
+   "tokens": [
+    "agriculture",
+    "bill",
+    "delivering",
+    "farm",
+    "farmer",
+    "historic",
+    "law",
+    "president",
+    "rancher",
+    "sign",
+    "trump",
+    "us",
+    "victory"
+   ]
+  },
+  {
+   "id": "s123",
+   "headline": "Gensource Potash Corporation : Gensource Announces Appointment of Chief Financial Officer",
+   "url": "https://www.finanznachrichten.de/nachrichten-2027-01/70501834-gensource-potash-corporation-gensource-announces-appointment-of-chief-financial-officer-296.htm",
+   "source": "finanznachrichten.de",
+   "sources": [
+    "finanznachrichten.de"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-02T02:00:00Z",
+   "first_seen": "2027-01-02T02:00:00Z",
+   "desk": "markets",
+   "score": 3.98,
+   "rank": 3.72,
+   "lang": "en",
+   "teaser": "",
+   "urls": [
+    "https://www.finanznachrichten.de/nachrichten-2027-01/70501834-gensource-potash-corporation-gensource-announces-appointment-of-chief-financial-officer-296.htm"
+   ],
+   "tokens": [
+    "announce",
+    "appointment",
+    "chief",
+    "corporation",
+    "financial",
+    "gensource",
+    "officer",
+    "potash"
+   ]
+  },
+  {
+   "id": "s15",
+   "headline": "As war drags on, what are Russians' hopes and fears for 2027?",
+   "url": "https://www.bbc.co.uk/news/videos/cwj0092nq370o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "sources": [
+    "BBC"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-01T14:39:55Z",
+   "first_seen": "2027-01-01T14:39:55Z",
+   "desk": "politics",
+   "score": 6.46,
+   "rank": 3.69,
+   "lang": "en",
+   "teaser": "The BBC's Steve Rosenberg speaks to people in Moscow to get their thoughts on the year ahead.",
+   "urls": [
+    "https://www.bbc.co.uk/news/videos/cwj0092nq370o?at_medium=RSS&at_campaign=rss"
+   ],
+   "tokens": [
+    "drag",
+    "fear",
+    "hope",
+    "russia",
+    "war"
+   ]
+  },
+  {
+   "id": "s46",
+   "headline": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
+   "url": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
+   "source": "CNBC",
+   "sources": [
+    "CNBC"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-01T08:05:30Z",
+   "first_seen": "2027-01-01T08:05:30Z",
+   "desk": "politics",
+   "score": 8.43,
+   "rank": 3.62,
+   "lang": "en",
+   "teaser": "A June deal unraveled. The U.S. and Iran are at odds over sanctions and a naval blockade, and analysts differ on the prospects for a ceasefire in 2027",
+   "urls": [
+    "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html"
+   ],
+   "tokens": [
+    "end",
+    "expert",
+    "iran",
+    "prolonged",
+    "see",
+    "standoff",
+    "war"
+   ]
+  },
+  {
+   "id": "s65",
+   "headline": "Russian attacks injure four people in Kherson region over past day",
+   "url": "https://www.ukrinform.net/rubric-ato/4200865-russian-attacks-injure-four-people-in-kherson-region-over-past-day.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Interfax-Ukraine",
+    "Ukrinform"
+   ],
+   "n_sources": 2,
+   "time": "2027-01-01T08:03:00Z",
+   "first_seen": "2027-01-01T07:59:06Z",
+   "desk": "politics",
+   "score": 8.3,
+   "rank": 3.56,
+   "lang": "en",
+   "teaser": "Four people were injured in the Kherson region over the past day as a result of Russian aggression.",
+   "urls": [
+    "https://en.interfax.com.ua/news/general/1260734.html",
+    "https://www.ukrinform.net/rubric-ato/4200865-russian-attacks-injure-four-people-in-kherson-region-over-past-day.html"
+   ],
+   "tokens": [
+    "attack",
+    "community",
+    "four",
+    "injure",
+    "injured",
+    "kherson",
+    "past",
+    "people",
+    "region",
+    "russia",
+    "strike"
+   ]
+  },
+  {
+   "id": "s121",
+   "headline": "New Perspectives on the U . S . Corn Belt",
+   "url": "https://science20.com/david_lepoire/new_perspectives_on_the_us_corn_belt-225145",
+   "source": "science20.com",
+   "sources": [
+    "science20.com"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-02T00:45:00Z",
+   "first_seen": "2027-01-02T00:45:00Z",
+   "desk": "markets",
+   "score": 3.98,
+   "rank": 3.52,
+   "lang": "en",
+   "teaser": "",
+   "urls": [
+    "https://science20.com/david_lepoire/new_perspectives_on_the_us_corn_belt-225145"
+   ],
+   "tokens": [
+    "belt",
+    "corn",
+    "perspective"
+   ]
+  },
+  {
+   "id": "s76",
+   "headline": "Zelensky: Russia loses over 50,000 troops a month but mobilizes more than 40,000",
+   "url": "https://www.ukrinform.net/rubric-ato/4200934-zelensky-russia-loses-over-50000-troops-a-month-but-mobilizes-more-than-40000.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-01T12:00:00Z",
+   "first_seen": "2027-01-01T12:00:00Z",
+   "desk": "politics",
+   "score": 6.9,
+   "rank": 3.51,
+   "lang": "en",
+   "teaser": "Russian forces are losing more than 50,000 troops per month while mobilizing over 40,000.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-ato/4200934-zelensky-russia-loses-over-50000-troops-a-month-but-mobilizes-more-than-40000.html"
+   ],
+   "tokens": [
+    "000",
+    "lose",
+    "mobilize",
+    "russia",
+    "troop",
+    "zelensky"
+   ]
+  },
+  {
+   "id": "s82",
+   "headline": "Russia seeking to drag other countries into war by using their infrastructure",
+   "url": "https://www.ukrinform.net/rubric-polytics/4200999-russia-seeking-to-drag-other-countries-into-war-by-using-their-infrastructure-fm-sybiha.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-01T15:15:00Z",
+   "first_seen": "2027-01-01T15:15:00Z",
+   "desk": "politics",
+   "score": 5.9,
+   "rank": 3.46,
+   "lang": "en",
+   "teaser": "Russia is trying to drag other countries into the war by misusing their infrastructure, spread tensions to other regions, and illegally transport weapons aboard civilian vessels.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-polytics/4200999-russia-seeking-to-drag-other-countries-into-war-by-using-their-infrastructure-fm-sybiha.html"
+   ],
+   "tokens": [
+    "countrie",
+    "drag",
+    "infrastructure",
+    "other",
+    "russia",
+    "seeking",
+    "using",
+    "war"
+   ]
+  },
+  {
+   "id": "s67",
+   "headline": "EUCOM assesses Ukraine-Russia New Year’s Ceasefire",
+   "url": "https://www.ukrinform.net/rubric-ato/4200868-eucom-assesses-ukrainerussia-new-years-ceasefire.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-01T08:29:00Z",
+   "first_seen": "2027-01-01T08:29:00Z",
+   "desk": "politics",
+   "score": 7.9,
+   "rank": 3.45,
+   "lang": "en",
+   "teaser": "The U.S. European Command (EUCOM) says the ceasefire between Ukraine and Russia remains in effect, although periods of activity have been observed along the line of contact.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-ato/4200868-eucom-assesses-ukrainerussia-new-years-ceasefire.html"
+   ],
+   "tokens": [
+    "assesse",
+    "ceasefire",
+    "eucom",
+    "russia",
+    "ukraine"
+   ]
+  },
+  {
+   "id": "s62",
+   "headline": "UAE-Sierra Leone trade deal comes into force as bilateral trade nears $153m",
+   "url": "https://www.thenationalnews.com/business/economy/2027/01/01/uae-sierra-leone-trade-deal-comes-into-force-as-bilateral-trade-nears-153m/",
+   "source": "The National",
+   "sources": [
+    "The National"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-01T06:50:05Z",
+   "first_seen": "2027-01-01T06:50:05Z",
+   "desk": "politics",
+   "score": 8.4,
+   "rank": 3.42,
+   "lang": "en",
+   "teaser": "",
+   "urls": [
+    "https://www.thenationalnews.com/business/economy/2027/01/01/uae-sierra-leone-trade-deal-comes-into-force-as-bilateral-trade-nears-153m/"
+   ],
+   "tokens": [
+    "153m",
+    "bilateral",
+    "come",
+    "deal",
+    "force",
+    "leone",
+    "near",
+    "sierra",
+    "trade",
+    "uae"
+   ]
+  },
+  {
+   "id": "s115",
+   "headline": "Flour prices hit record high despite wheat imports",
+   "url": "https://en.dailypakistan.com.pk/01-Jan-2027/flour-prices-hit-record-high-despite-wheat-imports",
+   "source": "en.dailypakistan.com.pk",
+   "sources": [
+    "en.dailypakistan.com.pk"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-01T15:45:00Z",
+   "first_seen": "2027-01-01T15:45:00Z",
+   "desk": "markets",
+   "score": 5.68,
+   "rank": 3.4,
+   "lang": "en",
+   "teaser": "",
+   "urls": [
+    "https://en.dailypakistan.com.pk/01-Jan-2027/flour-prices-hit-record-high-despite-wheat-imports"
+   ],
+   "tokens": [
+    "despite",
+    "flour",
+    "high",
+    "hit",
+    "import",
+    "price",
+    "record",
+    "wheat"
+   ]
+  },
+  {
+   "id": "s116",
+   "headline": "Sudan War Reaches the Refugees Who Fled Ethiopia",
+   "url": "https://fpif.org/sudans-war-reaches-the-refugees-who-fled-ethiopia/",
+   "source": "fpif.org",
+   "sources": [
+    "fpif.org"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-01T16:30:00Z",
+   "first_seen": "2027-01-01T16:30:00Z",
+   "desk": "politics",
+   "score": 5.48,
+   "rank": 3.39,
+   "lang": "en",
+   "teaser": "",
+   "urls": [
+    "https://fpif.org/sudans-war-reaches-the-refugees-who-fled-ethiopia/"
+   ],
+   "tokens": [
+    "ethiopia",
+    "fled",
+    "reache",
+    "refugee",
+    "sudan",
+    "war"
+   ]
+  },
+  {
+   "id": "s118",
+   "headline": "Growing demand to push up wheat imports in 2027",
+   "url": "https://www.philstar.com/business/2027/01/02/2580375/growing-demand-push-wheat-imports-2027",
+   "source": "philstar.com",
+   "sources": [
+    "philstar.com"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-01T19:15:00Z",
+   "first_seen": "2027-01-01T19:15:00Z",
+   "desk": "markets",
+   "score": 4.68,
+   "rank": 3.26,
+   "lang": "en",
+   "teaser": "",
+   "urls": [
+    "https://www.philstar.com/business/2027/01/02/2580375/growing-demand-push-wheat-imports-2027"
+   ],
+   "tokens": [
+    "demand",
+    "growing",
+    "import",
+    "push",
+    "wheat"
+   ]
+  },
+  {
+   "id": "s68",
+   "headline": "Zelenskyy: Ukraine to begin regular use of ballistic missiles in 2027",
+   "url": "https://en.interfax.com.ua/news/general/1260766.html",
+   "source": "Interfax-Ukraine",
+   "sources": [
+    "Interfax-Ukraine"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-01T08:34:50Z",
+   "first_seen": "2027-01-01T08:34:50Z",
+   "desk": "politics",
+   "score": 7.4,
+   "rank": 3.25,
+   "lang": "en",
+   "teaser": "Ukraine developed its own ballistic missile in 2026, which is already striking targets, and the country will move to its regular use next year, Ukrainian President Volodymyr Zelenskyy said.",
+   "urls": [
+    "https://en.interfax.com.ua/news/general/1260766.html"
+   ],
+   "tokens": [
+    "ballistic",
+    "begin",
+    "missile",
+    "regular",
+    "ukraine",
+    "use",
+    "zelenskyy"
+   ]
+  },
+  {
+   "id": "s23",
+   "headline": "Trump signals no imminent Iran strikes as Tehran says it is ‘ready for war’",
+   "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss",
+   "source": "Al Jazeera",
+   "sources": [
+    "Al Jazeera",
+    "The National"
+   ],
+   "n_sources": 2,
+   "time": "2027-01-01T04:39:31Z",
+   "first_seen": "2027-01-01T00:16:17Z",
+   "desk": "politics",
+   "score": 8.72,
+   "rank": 3.23,
+   "lang": "en",
+   "teaser": "Regional diplomatic efforts are intensifying amid fears of renewed hostilities between the US and Iran.",
+   "urls": [
+    "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss",
+    "https://www.thenationalnews.com/news/mena/2027/01/01/live-iran-war-trump-us-strikes-araghchi/"
+   ],
+   "tokens": [
+    "araghchi",
+    "conflict",
+    "east",
+    "imminent",
+    "iran",
+    "middle",
+    "nation",
+    "ready",
+    "signal",
+    "strike",
+    "tehran",
+    "trump",
+    "war"
+   ]
+  },
+  {
+   "id": "s66",
+   "headline": "Ukraine to take part in four-way Black Sea security meeting on January 7",
+   "url": "https://en.interfax.com.ua/news/general/1260739.html",
+   "source": "Interfax-Ukraine",
+   "sources": [
+    "Interfax-Ukraine"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-01T08:18:42Z",
+   "first_seen": "2027-01-01T08:18:42Z",
+   "desk": "blacksea",
+   "score": 7.4,
+   "rank": 3.21,
+   "lang": "en",
+   "teaser": "Ukraine, Turkey, Bulgaria and Romania will hold a coordination meeting in Istanbul on Black Sea security, Turkish Ministry of National Defense spokesman Zeki Akturk said.",
+   "urls": [
+    "https://en.interfax.com.ua/news/general/1260739.html"
+   ],
+   "tokens": [
+    "black",
+    "four",
+    "january",
+    "meeting",
+    "part",
+    "sea",
+    "security",
+    "ukraine",
+    "way"
+   ]
+  },
+  {
+   "id": "s61",
+   "headline": "Russia’s war casualty toll in Ukraine up by 759 over past day",
+   "url": "https://www.ukrinform.net/rubric-ato/4200848-russias-war-casualty-toll-in-ukraine-up-by-759-over-past-day.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-01T06:27:00Z",
+   "first_seen": "2027-01-01T06:27:00Z",
+   "desk": "politics",
+   "score": 7.9,
+   "rank": 3.16,
+   "lang": "en",
+   "teaser": "The total combat losses of Russian forces from February 24, 2022, to January 1, 2027, have reached approximately 1,715,836 personnel, including 759 troops killed or wounded over the past day.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-ato/4200848-russias-war-casualty-toll-in-ukraine-up-by-759-over-past-day.html"
+   ],
+   "tokens": [
+    "759",
+    "casualty",
+    "past",
+    "russia",
+    "toll",
+    "ukraine",
+    "war"
+   ]
+  },
+  {
+   "id": "s27",
+   "headline": "Stolen cars, lost livelihoods: Sudanese pledge to recover losses from war",
+   "url": "https://www.aljazeera.com/features/2027/1/1/stolen-cars-lost-livelihoods-sudanese-pledge-to-recover-losses-from-war?traffic_source=rss",
+   "source": "Al Jazeera",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-01T11:15:34Z",
+   "first_seen": "2027-01-01T11:15:34Z",
+   "desk": "politics",
+   "score": 6.32,
+   "rank": 3.12,
+   "lang": "en",
+   "teaser": "War-displaced owners face fraud and extortion while trying to recover stolen vehicles in Sudan.",
+   "urls": [
+    "https://www.aljazeera.com/features/2027/1/1/stolen-cars-lost-livelihoods-sudanese-pledge-to-recover-losses-from-war?traffic_source=rss"
+   ],
+   "tokens": [
+    "car",
+    "livelihood",
+    "losse",
+    "lost",
+    "pledge",
+    "recover",
+    "stolen",
+    "sudanese",
+    "war"
+   ]
+  },
+  {
+   "id": "s78",
+   "headline": "German police hunt Russian hackers who claimed supermarket freezer attacks",
+   "url": "https://www.thenationalnews.com/news/europe/2027/01/01/german-police-hunt-russian-hackers-who-claimed-supermarket-freezer-attacks/",
+   "source": "The National",
+   "sources": [
+    "The National"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-01T12:47:06Z",
+   "first_seen": "2027-01-01T12:47:06Z",
+   "desk": "politics",
+   "score": 5.9,
+   "rank": 3.11,
+   "lang": "en",
+   "teaser": "",
+   "urls": [
+    "https://www.thenationalnews.com/news/europe/2027/01/01/german-police-hunt-russian-hackers-who-claimed-supermarket-freezer-attacks/"
+   ],
+   "tokens": [
+    "attack",
+    "claimed",
+    "freezer",
+    "german",
+    "hacker",
+    "hunt",
+    "police",
+    "russia",
+    "supermarket"
+   ]
+  },
+  {
+   "id": "s69",
+   "headline": "SCM businesses invest $4.6 bln in Ukraine since invasion",
+   "url": "https://en.interfax.com.ua/news/investments/1260784.html",
+   "source": "Interfax-Ukraine",
+   "sources": [
+    "Interfax-Ukraine"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-01T09:01:50Z",
+   "first_seen": "2027-01-01T09:01:50Z",
+   "desk": "politics",
+   "score": 6.9,
+   "rank": 3.09,
+   "lang": "en",
+   "teaser": "Businesses belonging to System Capital Management (SCM) have invested more than $4.6 billion in rebuilding and developing Ukraine since the start of Russia's full-scale invasion, the company said in a Facebook post.",
+   "urls": [
+    "https://en.interfax.com.ua/news/investments/1260784.html"
+   ],
+   "tokens": [
+    "4.6",
+    "bln",
+    "businesse",
+    "invasion",
+    "invest",
+    "scm",
+    "since",
+    "ukraine"
+   ]
+  },
+  {
+   "id": "s70",
+   "headline": "War will end when Trump and other influential leaders realize Putin does not want to end it",
+   "url": "https://www.ukrinform.net/rubric-polytics/4200907-war-will-end-when-trump-and-other-influential-leaders-realize-putin-does-not-want-to-end-it-zelensky.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-01T10:10:00Z",
+   "first_seen": "2027-01-01T10:10:00Z",
+   "desk": "politics",
+   "score": 6.4,
+   "rank": 3.01,
+   "lang": "en",
+   "teaser": "The Russia-Ukraine war will end when U.S. President Donald Trump and other influential leaders realize that Kremlin leader Vladimir Putin has no intention of ending it.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-polytics/4200907-war-will-end-when-trump-and-other-influential-leaders-realize-putin-does-not-want-to-end-it-zelensky.html"
+   ],
+   "tokens": [
+    "doe",
+    "end",
+    "influential",
+    "leader",
+    "other",
+    "putin",
+    "realize",
+    "trump",
+    "want",
+    "war"
+   ]
+  },
+  {
+   "id": "s6",
+   "headline": "Trump Set to Double Kitchen Cabinet and Vanity Tariffs to 50%",
+   "url": "https://www.bloomberg.com/news/articles/2027-01-01/trump-double-kitchen-cabinet-bathroom-vanities-tariffs",
+   "source": "Bloomberg",
+   "sources": [
+    "Bloomberg"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-01T05:04:42Z",
+   "first_seen": "2027-01-01T05:04:42Z",
+   "desk": "politics",
+   "score": 7.6,
+   "rank": 2.87,
+   "lang": "en",
+   "teaser": "Import duties on kitchen cabinets and bathroom vanities were set to double to 50% on Jan. 1, one year after the higher rate was initially scheduled to take effect.",
+   "urls": [
+    "https://www.bloomberg.com/news/articles/2027-01-01/trump-double-kitchen-cabinet-bathroom-vanities-tariffs"
+   ],
+   "tokens": [
+    "cabinet",
+    "double",
+    "kitchen",
+    "tariff",
+    "trump",
+    "vanity"
+   ]
+  },
+  {
+   "id": "s79",
+   "headline": "Car arson, poisoning of military personnel on Russia's orders: 19-year-old woman charged in Mykolaiv",
+   "url": "https://www.ukrinform.net/rubric-crime/4200957-car-arson-poisoning-of-military-personnel-on-russias-orders-19yearold-woman-charged-in-mykolaiv.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-01T13:00:00Z",
+   "first_seen": "2027-01-01T13:00:00Z",
+   "desk": "blacksea",
+   "score": 5.4,
+   "rank": 2.87,
+   "lang": "en",
+   "teaser": "Law enforcement officers have notified a 19-year-old resident of Mykolaiv of suspicion after she set fire to a military serviceman's car on orders from Russia.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-crime/4200957-car-arson-poisoning-of-military-personnel-on-russias-orders-19yearold-woman-charged-in-mykolaiv.html"
+   ],
+   "tokens": [
+    "arson",
+    "car",
+    "charged",
+    "military",
+    "mykolaiv",
+    "old",
+    "order",
+    "personnel",
+    "poisoning",
+    "russia",
+    "woman"
+   ]
+  },
+  {
+   "id": "s45",
+   "headline": "Live: Russia and Ukraine mark New Year as truce appears to hold",
+   "url": "https://www.france24.com/en/europe/20270101-live-russia-and-ukraine-mark-new-year-as-truce-appears-to-hold",
+   "source": "France 24",
+   "sources": [
+    "France 24"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-01T06:10:28Z",
+   "first_seen": "2027-01-01T06:10:28Z",
+   "desk": "politics",
+   "score": 7.18,
+   "rank": 2.84,
+   "lang": "en",
+   "teaser": "A 48-hour truce between Russia and Ukraine largely appeared to hold overnight on Thursday as both countries marked the New Year, despite some reports of violations on both sides. Follow our liveblog for the latest updates.",
+   "urls": [
+    "https://www.france24.com/en/europe/20270101-live-russia-and-ukraine-mark-new-year-as-truce-appears-to-hold"
+   ],
+   "tokens": [
+    "appear",
+    "hold",
+    "mark",
+    "russia",
+    "truce",
+    "ukraine"
+   ]
+  },
+  {
+   "id": "s71",
+   "headline": "Russians attack rescuers in Zaporizhzhia, Donetsk regions, one injured",
+   "url": "https://www.ukrinform.net/rubric-ato/4200913-russians-attack-rescuers-in-zaporizhzhia-donetsk-regions-one-injured.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-01T10:33:00Z",
+   "first_seen": "2027-01-01T10:33:00Z",
+   "desk": "politics",
+   "score": 5.9,
+   "rank": 2.82,
+   "lang": "en",
+   "teaser": "Russian forces have attacked emergency workers in the Zaporizhzhia and Donetsk regions, injuring one rescuer.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-ato/4200913-russians-attack-rescuers-in-zaporizhzhia-donetsk-regions-one-injured.html"
+   ],
+   "tokens": [
+    "attack",
+    "donetsk",
+    "injured",
+    "one",
+    "region",
+    "rescuer",
+    "russia",
+    "zaporizhzhia"
+   ]
+  },
+  {
+   "id": "s112",
+   "headline": "Oil the top gainer among commodities in 2026 as precious metals take a beating",
+   "url": "https://www.irishtimes.com/business/markets/2027/01/01/oil-the-top-gainer-among-commodities-in-2026-as-precious-metals-take-a-beating/",
+   "source": "irishtimes.com",
+   "sources": [
+    "irishtimes.com"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-01T14:00:00Z",
+   "first_seen": "2027-01-01T14:00:00Z",
+   "desk": "markets",
+   "score": 4.98,
+   "rank": 2.77,
+   "lang": "en",
+   "teaser": "",
+   "urls": [
+    "https://www.irishtimes.com/business/markets/2027/01/01/oil-the-top-gainer-among-commodities-in-2026-as-precious-metals-take-a-beating/"
+   ],
+   "tokens": [
+    "among",
+    "beating",
+    "commoditie",
+    "gainer",
+    "metal",
+    "oil",
+    "preciou",
+    "top"
+   ]
+  },
+  {
+   "id": "s54",
+   "headline": "Russian army violated ceasefire, shelled border guard positions about 140 times over past day",
+   "url": "https://www.ukrinform.net/rubric-ato/4200904-russian-army-violated-ceasefire-shelled-border-guard-positions-about-140-times-over-past-day-demchenko.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-01T09:46:00Z",
+   "first_seen": "2026-12-31T19:26:01Z",
+   "desk": "politics",
+   "score": 5.9,
+   "rank": 2.73,
+   "lang": "en",
+   "teaser": "Russian troops, as on the previous occasion, failed to observe the ceasefire and shelled the positions of Ukraine's State Border Guard Service (SBGS) units about 140 times over the past 24 hours.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-ato/4200811-russia-has-violated-new-year-ceasefire-nearly-4000-times-general-staff.html",
+    "https://www.ukrinform.net/rubric-ato/4200904-russian-army-violated-ceasefire-shelled-border-guard-positions-about-140-times-over-past-day-demchenko.html"
+   ],
+   "tokens": [
+    "000",
+    "140",
+    "army",
+    "border",
+    "ceasefire",
+    "guard",
+    "nearly",
+    "past",
+    "position",
+    "russia",
+    "shelled",
+    "time",
+    "violated"
+   ]
+  },
+  {
+   "id": "s94",
+   "headline": "Mexico Bets Billions on Renewables After Years of Oil and Gas Dominance",
+   "url": "https://oilprice.com/Alternative-Energy/Renewable-Energy/Mexico-Bets-Billions-on-Renewables-After-Years-of-Oil-and-Gas-Dominance.html",
+   "source": "OilPrice.com",
+   "sources": [
+    "OilPrice.com"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-01T18:00:00Z",
+   "first_seen": "2027-01-01T18:00:00Z",
+   "desk": "markets",
+   "score": 4.12,
+   "rank": 2.72,
+   "lang": "en",
+   "teaser": "Mexico is getting on track to expand its renewable energy capacity, but after spending the last few years focusing mainly on oil and gas development, the Latin American country is now playing catch-up with several other states in clean energy. However, recent policy changes and…",
+   "urls": [
+    "https://oilprice.com/Alternative-Energy/Renewable-Energy/Mexico-Bets-Billions-on-Renewables-After-Years-of-Oil-and-Gas-Dominance.html"
+   ],
+   "tokens": [
+    "bet",
+    "billion",
+    "dominance",
+    "gas",
+    "mexico",
+    "oil",
+    "renewable"
+   ]
+  },
+  {
+   "id": "s25",
+   "headline": "As Sudan war shifts to Ethiopian border, fears of a wider conflict mount",
+   "url": "https://www.aljazeera.com/news/2027/1/1/as-sudan-war-shifts-to-ethiopian-border-fears-of-a-wider-conflict-mount?traffic_source=rss",
+   "source": "Al Jazeera",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-01T07:10:27Z",
+   "first_seen": "2027-01-01T07:10:27Z",
+   "desk": "politics",
+   "score": 6.32,
+   "rank": 2.61,
+   "lang": "en",
+   "teaser": "Sudan said it has evidence of the RSF launching drone attacks from Ethiopia, raising fears of a larger conflict.",
+   "urls": [
+    "https://www.aljazeera.com/news/2027/1/1/as-sudan-war-shifts-to-ethiopian-border-fears-of-a-wider-conflict-mount?traffic_source=rss"
+   ],
+   "tokens": [
+    "border",
+    "conflict",
+    "ethiopian",
+    "fear",
+    "mount",
+    "shift",
+    "sudan",
+    "war",
+    "wider"
+   ]
+  },
+  {
+   "id": "s7",
+   "headline": "Indonesia Launches New Export System to Boost Trade Oversight",
+   "url": "https://www.bloomberg.com/news/articles/2027-01-01/indonesia-launches-new-export-system-to-boost-trade-oversight",
+   "source": "Bloomberg",
+   "sources": [
+    "Bloomberg"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-01T10:06:54Z",
+   "first_seen": "2027-01-01T10:06:54Z",
+   "desk": "markets",
+   "score": 5.3,
+   "rank": 2.49,
+   "lang": "en",
+   "teaser": "Indonesia launched a new monitoring system for shipments of palm oil, coal and ferroalloys on Friday as it seeks to strengthen oversight of key commodity exports and capture more revenue.",
+   "urls": [
+    "https://www.bloomberg.com/news/articles/2027-01-01/indonesia-launches-new-export-system-to-boost-trade-oversight"
+   ],
+   "tokens": [
+    "boost",
+    "export",
+    "indonesia",
+    "launche",
+    "oversight",
+    "system",
+    "trade"
+   ]
+  },
+  {
+   "id": "s64",
+   "headline": "AFU General Staff reports 5,726 ceasefire violations by Russian forces, including 55 assaults",
+   "url": "https://www.ukrinform.net/rubric-ato/4200861-afu-general-staff-reports-5726-ceasefire-violations-by-russian-forces-including-55-assaults.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-01T07:38:00Z",
+   "first_seen": "2027-01-01T07:38:00Z",
+   "desk": "politics",
+   "score": 5.9,
+   "rank": 2.49,
+   "lang": "en",
+   "teaser": "A total of 5,726 violations by Russian forces have been recorded since the start of the second phase of the ceasefire, including 4,681 drone strikes, 990 shelling attacks and 55 assault actions.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-ato/4200861-afu-general-staff-reports-5726-ceasefire-violations-by-russian-forces-including-55-assaults.html"
+   ],
+   "tokens": [
+    "726",
+    "afu",
+    "assault",
+    "ceasefire",
+    "force",
+    "general",
+    "including",
+    "russia",
+    "staff",
+    "violation"
+   ]
+  },
+  {
+   "id": "s63",
+   "headline": "Russian attacks kill three civilians, injure six in Donetsk region",
+   "url": "https://www.ukrinform.net/rubric-ato/4200855-russian-attacks-kill-three-civilians-injure-six-in-donetsk-region.html",
+   "source": "Ukrinform",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-01T07:14:00Z",
+   "first_seen": "2027-01-01T07:14:00Z",
+   "desk": "politics",
+   "score": 5.9,
+   "rank": 2.44,
+   "lang": "en",
+   "teaser": "Russian forces killed three residents and wounded six others in the Donetsk region on December 31, 2026.",
+   "urls": [
+    "https://www.ukrinform.net/rubric-ato/4200855-russian-attacks-kill-three-civilians-injure-six-in-donetsk-region.html"
+   ],
+   "tokens": [
+    "attack",
+    "civilian",
+    "donetsk",
+    "injure",
+    "kill",
+    "region",
+    "russia",
+    "six",
+    "three"
+   ]
+  },
+  {
+   "id": "s105",
+   "headline": "Gabon reaches deadline for planned chicken import ban",
+   "url": "https://www.ghanamma.com/2027/01/01/gabon-reaches-deadline-for-planned-chicken-import-ban/",
+   "source": "ghanamma.com",
+   "sources": [
+    "ghanamma.com"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-01T10:00:00Z",
+   "first_seen": "2027-01-01T10:00:00Z",
+   "desk": "politics",
+   "score": 4.98,
+   "rank": 2.33,
+   "lang": "en",
+   "teaser": "",
+   "urls": [
+    "https://www.ghanamma.com/2027/01/01/gabon-reaches-deadline-for-planned-chicken-import-ban/"
+   ],
+   "tokens": [
+    "ban",
+    "chicken",
+    "deadline",
+    "gabon",
+    "import",
+    "planned",
+    "reache"
+   ]
+  },
+  {
+   "id": "s60",
+   "headline": "Europe fears cold winter of Iranian cyber attacks on energy networks",
+   "url": "https://www.thenationalnews.com/news/europe/2027/01/01/europe-faces-cold-winter-of-iranian-cyber-attacks/",
+   "source": "The National",
+   "sources": [
+    "The National"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-01T06:00:01Z",
+   "first_seen": "2027-01-01T06:00:01Z",
+   "desk": "politics",
+   "score": 5.9,
+   "rank": 2.32,
+   "lang": "en",
+   "teaser": "",
+   "urls": [
+    "https://www.thenationalnews.com/news/europe/2027/01/01/europe-faces-cold-winter-of-iranian-cyber-attacks/"
+   ],
+   "tokens": [
+    "attack",
+    "cold",
+    "cyber",
+    "energy",
+    "europe",
+    "fear",
+    "iran",
+    "network",
+    "winter"
+   ]
+  },
+  {
+   "id": "s113",
+   "headline": "Top 10 grain marketing resolutions of 2027",
+   "url": "https://www.agweek.com/business/markets/top-10-grain-marketing-resolutions-of-2027",
+   "source": "agweek.com",
+   "sources": [
+    "agweek.com"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-01T15:00:00Z",
+   "first_seen": "2027-01-01T15:00:00Z",
+   "desk": "markets",
+   "score": 3.98,
+   "rank": 2.31,
+   "lang": "en",
+   "teaser": "",
+   "urls": [
+    "https://www.agweek.com/business/markets/top-10-grain-marketing-resolutions-of-2027"
+   ],
+   "tokens": [
+    "grain",
+    "marketing",
+    "resolution",
+    "top"
+   ]
+  },
+  {
+   "id": "s114",
+   "headline": "Nigeria election : Tinubu and rivals trade New Year claims",
+   "url": "https://www.newdelhitimes.com/nigeria-presidential-election-16-january-2027-tinubu-atiku-obi-new-year/",
+   "source": "newdelhitimes.com",
+   "sources": [
+    "newdelhitimes.com"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-01T15:00:00Z",
+   "first_seen": "2027-01-01T15:00:00Z",
+   "desk": "politics",
+   "score": 3.98,
+   "rank": 2.31,
+   "lang": "en",
+   "teaser": "",
+   "urls": [
+    "https://www.newdelhitimes.com/nigeria-presidential-election-16-january-2027-tinubu-atiku-obi-new-year/"
+   ],
+   "tokens": [
+    "claim",
+    "election",
+    "nigeria",
+    "rival",
+    "tinubu",
+    "trade"
+   ]
+  },
+  {
+   "id": "s111",
+   "headline": "UK grain contract review remains stalled after consultation",
+   "url": "https://www.thescottishfarmer.co.uk/arable/26850541.uk-grain-contract-review-remains-stalled-consultation/",
+   "source": "thescottishfarmer.co.uk",
+   "sources": [
+    "thescottishfarmer.co.uk"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-01T13:45:00Z",
+   "first_seen": "2027-01-01T13:45:00Z",
+   "desk": "markets",
+   "score": 3.98,
+   "rank": 2.19,
+   "lang": "en",
+   "teaser": "",
+   "urls": [
+    "https://www.thescottishfarmer.co.uk/arable/26850541.uk-grain-contract-review-remains-stalled-consultation/"
+   ],
+   "tokens": [
+    "consultation",
+    "contract",
+    "grain",
+    "remain",
+    "review",
+    "stalled",
+    "uk"
+   ]
+  },
+  {
+   "id": "s107",
+   "headline": "Edo ADC PCC Coordinator Urges Nigerians To Vote Atiku To End Hunger , Poverty",
+   "url": "https://www.thisdaylive.com/2027/01/01/edo-adc-pcc-coordinator-urges-nigerians-to-vote-atiku-to-end-hunger-poverty/",
+   "source": "thisdaylive.com",
+   "sources": [
+    "thisdaylive.com"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-01T12:15:00Z",
+   "first_seen": "2027-01-01T12:15:00Z",
+   "desk": "food",
+   "score": 3.98,
+   "rank": 2.05,
+   "lang": "en",
+   "teaser": "",
+   "urls": [
+    "https://www.thisdaylive.com/2027/01/01/edo-adc-pcc-coordinator-urges-nigerians-to-vote-atiku-to-end-hunger-poverty/"
+   ],
+   "tokens": [
+    "adc",
+    "atiku",
+    "coordinator",
+    "edo",
+    "end",
+    "hunger",
+    "nigerian",
+    "pcc",
+    "poverty",
+    "urge",
+    "vote"
+   ]
+  },
+  {
+   "id": "s106",
+   "headline": "Minnesota Wheat : The Innovation That Changed Flour Milling",
+   "url": "https://southeastagnet.com/2027/01/01/minnesota-wheat-history-flour-milling/",
+   "source": "southeastagnet.com",
+   "sources": [
+    "southeastagnet.com"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-01T11:45:00Z",
+   "first_seen": "2027-01-01T11:45:00Z",
+   "desk": "markets",
+   "score": 3.98,
+   "rank": 2.01,
+   "lang": "en",
+   "teaser": "",
+   "urls": [
+    "https://southeastagnet.com/2027/01/01/minnesota-wheat-history-flour-milling/"
+   ],
+   "tokens": [
+    "changed",
+    "flour",
+    "innovation",
+    "milling",
+    "minnesota",
+    "wheat"
+   ]
+  },
+  {
+   "id": "s59",
+   "headline": "Egypt’s killer roads: Motorists and ministers trade blame over deadly accidents",
+   "url": "https://www.thenationalnews.com/news/mena/2027/01/01/egypts-killer-roads-motorists-and-ministers-trade-blame-over-deadly-accidents/",
+   "source": "The National",
+   "sources": [
+    "The National"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-01T04:00:00Z",
+   "first_seen": "2027-01-01T04:00:00Z",
+   "desk": "politics",
+   "score": 5.4,
+   "rank": 1.94,
+   "lang": "en",
+   "teaser": "",
+   "urls": [
+    "https://www.thenationalnews.com/news/mena/2027/01/01/egypts-killer-roads-motorists-and-ministers-trade-blame-over-deadly-accidents/"
+   ],
+   "tokens": [
+    "accident",
+    "blame",
+    "deadly",
+    "egypt",
+    "killer",
+    "minister",
+    "motorist",
+    "road",
+    "trade"
+   ]
+  },
+  {
+   "id": "s103",
+   "headline": "2016 NCGA Corn Contest Winners Announced",
+   "url": "https://agwired.com/2016/12/21/2016-ncga-corn-contest-winners-announced/",
+   "source": "agwired.com",
+   "sources": [
+    "agwired.com"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-01T09:30:00Z",
+   "first_seen": "2027-01-01T09:30:00Z",
+   "desk": "markets",
+   "score": 3.98,
+   "rank": 1.82,
+   "lang": "en",
+   "teaser": "",
+   "urls": [
+    "https://agwired.com/2016/12/21/2016-ncga-corn-contest-winners-announced/"
+   ],
+   "tokens": [
+    "announced",
+    "contest",
+    "corn",
+    "ncga",
+    "winner"
+   ]
+  },
+  {
+   "id": "s102",
+   "headline": "Tanveer stresses timely availability of fertilizers at reasonable prices",
+   "url": "https://www.radio.gov.pk/01-01-2027/tanveer-stresses-timely-availability-of-fertilizers-at-reasonable-prices",
+   "source": "radio.gov.pk",
+   "sources": [
+    "radio.gov.pk"
+   ],
+   "n_sources": 1,
+   "time": "2027-01-01T05:30:00Z",
+   "first_seen": "2027-01-01T05:30:00Z",
+   "desk": "markets",
+   "score": 4.68,
+   "rank": 1.8,
+   "lang": "en",
+   "teaser": "",
+   "urls": [
+    "https://www.radio.gov.pk/01-01-2027/tanveer-stresses-timely-availability-of-fertilizers-at-reasonable-prices"
+   ],
+   "tokens": [
+    "availability",
+    "fertilizer",
+    "price",
+    "reasonable",
+    "stresse",
+    "tanveer",
+    "timely"
+   ]
+  }
+ ],
+ "feeds_ok": 44,
+ "feeds_total": 46
+}

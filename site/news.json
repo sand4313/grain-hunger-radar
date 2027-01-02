@@ -1,8 +1,27 @@
 {
- "date": "2027-01-01",
- "updated": "2027-01-01T22:49:49Z",
+ "date": "2027-01-02",
+ "updated": "2027-01-02T03:34:28Z",
  "lead": [],
  "top": [
+  {
+   "headline": "US and Israel launch new strikes on Iran as Middle East war reignites",
+   "what": "",
+   "why": "",
+   "url": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b",
+   "sources": [
+    "Financial Times",
+    "The Guardian",
+    "The National"
+   ],
+   "n_sources": 3,
+   "desk": "politics",
+   "time": "2027-01-02T03:10:07Z",
+   "countries": [
+    "USA",
+    "ISR",
+    "IRN"
+   ]
+  },
   {
    "headline": "Trump Weighs Additional Iran Strikes",
    "what": "",
@@ -10,38 +29,17 @@
    "url": "https://www.bloomberg.com/news/videos/2026-12-31/trump-weighs-additional-iran-strikes-video",
    "sources": [
     "Bloomberg",
-    "BBC",
-    "France 24",
     "CNBC",
-    "NPR"
+    "NPR",
+    "Investing.com"
    ],
-   "n_sources": 5,
+   "n_sources": 4,
    "desk": "politics",
    "time": "2027-01-01T21:01:48Z",
    "countries": [
     "USA",
     "IRN",
     "ISR"
-   ]
-  },
-  {
-   "headline": "Trump raises US auto tariffs on Canada in trade war escalation",
-   "what": "",
-   "why": "",
-   "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-   "sources": [
-    "BBC",
-    "Al Jazeera",
-    "CNBC",
-    "France 24"
-   ],
-   "n_sources": 4,
-   "desk": "politics",
-   "time": "2027-01-01T15:07:29Z",
-   "countries": [
-    "USA",
-    "CAN",
-    "CHN"
    ]
   },
   {
@@ -63,31 +61,31 @@
    ]
   },
   {
-   "headline": "Iran Ends 2026 With Spate of Claims of Attacks on Tankers",
+   "headline": "A Year Later : Euro Support in Bulgaria Falls to 49 % as Food Prices Rise 4 %",
    "what": "",
    "why": "",
-   "url": "https://maritime-executive.com/article/iran-ends-2026-with-spate-of-claims-of-attacks-on-tankers",
+   "url": "https://www.novinite.com/view_news.php?id=242264",
    "sources": [
-    "The Maritime Executive"
-   ],
-   "n_sources": 1,
-   "desk": "blacksea",
-   "time": "2027-01-01T17:14:04Z",
-   "countries": [
-    "IRN"
-   ]
-  },
-  {
-   "headline": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
-   "what": "",
-   "why": "",
-   "url": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
-   "sources": [
-    "CNBC"
+    "novinite.com"
    ],
    "n_sources": 1,
    "desk": "food",
-   "time": "2027-01-01T05:01:01Z",
+   "time": "2027-01-01T23:00:00Z",
+   "countries": [
+    "BGR"
+   ]
+  },
+  {
+   "headline": "Record El Niño Threatens Global Food , Trade and Supply Chains Through 2027",
+   "what": "",
+   "why": "",
+   "url": "https://slguardian.org/record-el-nino-threatens-global-food-trade-and-supply-chains-through-2027/",
+   "sources": [
+    "slguardian.org"
+   ],
+   "n_sources": 1,
+   "desk": "food",
+   "time": "2027-01-02T01:45:00Z",
    "countries": []
   }
  ],
@@ -120,20 +118,35 @@
     "countries": []
    },
    {
-    "headline": "Oil the top gainer among commodities in 2026 as precious metals take a beating",
+    "headline": "Growing demand to push up wheat imports in 2027",
     "what": "",
     "why": "",
-    "url": "https://www.irishtimes.com/business/markets/2027/01/01/oil-the-top-gainer-among-commodities-in-2026-as-precious-metals-take-a-beating/",
+    "url": "https://www.philstar.com/business/2027/01/02/2580375/growing-demand-push-wheat-imports-2027",
     "sources": [
-     "irishtimes.com"
+     "philstar.com"
     ],
     "n_sources": 1,
     "desk": "markets",
-    "time": "2027-01-01T14:00:00Z",
+    "time": "2027-01-01T19:15:00Z",
     "countries": []
    }
   ],
   "blacksea": [
+   {
+    "headline": "Iran Ends 2026 With Spate of Claims of Attacks on Tankers",
+    "what": "",
+    "why": "",
+    "url": "https://maritime-executive.com/article/iran-ends-2026-with-spate-of-claims-of-attacks-on-tankers",
+    "sources": [
+     "The Maritime Executive"
+    ],
+    "n_sources": 1,
+    "desk": "blacksea",
+    "time": "2027-01-01T17:14:04Z",
+    "countries": [
+     "IRN"
+    ]
+   },
    {
     "headline": "Indian consulate in Dubai monitoring as search continues for sailors after tanker attack in Strait of Hormuz",
     "what": "",
@@ -182,26 +195,29 @@
      "ROU",
      "TUR"
     ]
-   },
-   {
-    "headline": "Saudi Forces Accuse Houthis of Setting Mines Adrift in Red Sea",
-    "what": "",
-    "why": "",
-    "url": "https://maritime-executive.com/article/saudi-forces-accuse-houthis-of-setting-mines-adrift-in-red-sea",
-    "sources": [
-     "The National",
-     "The Maritime Executive"
-    ],
-    "n_sources": 2,
-    "desk": "blacksea",
-    "time": "2027-01-01T01:15:00Z",
-    "countries": [
-     "SAU",
-     "YEM"
-    ]
    }
   ],
   "politics": [
+   {
+    "headline": "Trump raises US auto tariffs on Canada in trade war escalation",
+    "what": "",
+    "why": "",
+    "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+    "sources": [
+     "BBC",
+     "Al Jazeera",
+     "CNBC",
+     "France 24"
+    ],
+    "n_sources": 4,
+    "desk": "politics",
+    "time": "2027-01-01T15:07:29Z",
+    "countries": [
+     "USA",
+     "CAN",
+     "CHN"
+    ]
+   },
    {
     "headline": "Trump Plans 35% Tariff on Canadian Vehicles and Parts",
     "what": "",
@@ -223,6 +239,24 @@
     ]
    },
    {
+    "headline": "US and Israel Reignite Iran Conflict With Wave of Attacks",
+    "what": "",
+    "why": "",
+    "url": "https://www.bloomberg.com/news/articles/2027-01-01/us-israel-launch-major-strikes-against-iran-axios",
+    "sources": [
+     "Bloomberg",
+     "The Guardian"
+    ],
+    "n_sources": 2,
+    "desk": "politics",
+    "time": "2027-01-02T02:14:50Z",
+    "countries": [
+     "USA",
+     "ISR",
+     "IRN"
+    ]
+   },
+   {
     "headline": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
     "what": "",
     "why": "",
@@ -241,90 +275,56 @@
     ]
    },
    {
-    "headline": "Government accuses Houthis of shelling mosque in Yemen’s Taiz",
+    "headline": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
     "what": "",
     "why": "",
-    "url": "https://www.aljazeera.com/news/2027/1/1/government-accuses-houthis-of-shelling-mosque-in-yemens-taiz?traffic_source=rss",
+    "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss",
     "sources": [
      "Al Jazeera",
-     "The National"
+     "France 24"
     ],
     "n_sources": 2,
     "desk": "politics",
-    "time": "2027-01-01T18:19:04Z",
+    "time": "2027-01-02T02:04:40Z",
     "countries": [
-     "YEM"
+     "IRN",
+     "ISR",
+     "USA"
     ]
    },
    {
-    "headline": "Ukraine reports six civilians killed during new year truce with Russia",
+    "headline": "UK withdraws diplomats from Iran as fears rise of new US military strikes",
     "what": "",
     "why": "",
-    "url": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia?traffic_source=rss",
+    "url": "https://www.ft.com/content/fa0f9e88-429f-482d-9386-7221529e1506?syn-25a6b1a6=1",
     "sources": [
-     "Al Jazeera",
-     "France 24",
-     "Interfax-Ukraine"
+     "Financial Times",
+     "DW",
+     "finchannel.com"
     ],
     "n_sources": 3,
     "desk": "politics",
-    "time": "2027-01-01T11:44:04Z",
+    "time": "2027-01-02T00:15:00Z",
     "countries": [
-     "UKR",
-     "RUS"
-    ]
-   },
-   {
-    "headline": "Trump Says Nothing Imminent on Iran Amid Worries of New Strikes",
-    "what": "",
-    "why": "",
-    "url": "https://www.bloomberg.com/news/articles/2027-01-01/trump-says-nothing-imminent-iran-worries-new-strikes-middle-east",
-    "sources": [
-     "Bloomberg",
-     "BBC",
-     "Al Jazeera",
-     "The National"
-    ],
-    "n_sources": 4,
-    "desk": "politics",
-    "time": "2027-01-01T07:52:16Z",
-    "countries": [
-     "USA",
-     "IRN"
-    ]
-   },
-   {
-    "headline": "Donald Trump’s Auto Parts Tariffs Create Multibillion Dollar Problem for Carney",
-    "what": "",
-    "why": "",
-    "url": "https://www.bloomberg.com/news/articles/2027-01-01/donald-trump-s-auto-parts-tariffs-create-multibillion-dollar-problem-for-carney",
-    "sources": [
-     "Bloomberg"
-    ],
-    "n_sources": 1,
-    "desk": "politics",
-    "time": "2027-01-01T16:30:07Z",
-    "countries": [
-     "USA",
-     "CAN"
+     "GBR",
+     "IRN",
+     "USA"
     ]
    }
   ],
   "food": [
    {
-    "headline": "Kenya aid cuts deepen refugee hunger",
+    "headline": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
     "what": "",
     "why": "",
-    "url": "https://www.aljazeera.com/news/2027/1/1/kenya-aid-cuts-deepen-refugee-hunger?traffic_source=rss",
+    "url": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
     "sources": [
-     "Al Jazeera"
+     "CNBC"
     ],
     "n_sources": 1,
     "desk": "food",
-    "time": "2027-01-01T00:32:37Z",
-    "countries": [
-     "KEN"
-    ]
+    "time": "2027-01-01T05:01:01Z",
+    "countries": []
    }
   ]
  },
@@ -333,7 +333,7 @@
    "headline": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
    "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
    "desk": "politics",
-   "days": 4,
+   "days": 5,
    "sources": [
     "BBC",
     "Al Jazeera",
@@ -346,7 +346,7 @@
    "headline": "Trump Plans 35% Tariff on Canadian Vehicles and Parts",
    "url": "https://www.bloomberg.com/news/articles/2026-12-31/trump-plans-35-tariff-on-canadian-vehicles-and-parts",
    "desk": "politics",
-   "days": 2,
+   "days": 3,
    "sources": [
     "Bloomberg",
     "Financial Times",
@@ -356,26 +356,16 @@
    ]
   },
   {
-   "headline": "Russian attacks on Ukraine kill at least one person, trap miners underground",
-   "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss",
+   "headline": "Trump Weighs Additional Iran Strikes",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-31/trump-weighs-additional-iran-strikes-video",
    "desk": "politics",
-   "days": 4,
+   "days": 3,
    "sources": [
-    "Al Jazeera",
+    "Bloomberg",
+    "BBC",
+    "The Guardian",
     "France 24",
-    "Ukrinform",
-    "Interfax-Ukraine",
-    "Bloomberg"
-   ]
-  },
-  {
-   "headline": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
-   "desk": "blacksea",
-   "days": 4,
-   "sources": [
-    "Al Jazeera",
-    "Hellenic Shipping News"
+    "The National"
    ]
   },
   {
@@ -388,6 +378,26 @@
     "The Guardian",
     "Splash247",
     "OilPrice.com"
+   ]
+  },
+  {
+   "headline": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
+   "desk": "blacksea",
+   "days": 3,
+   "sources": [
+    "Al Jazeera",
+    "Hellenic Shipping News"
+   ]
+  },
+  {
+   "headline": "Indian consulate in Dubai monitoring as search continues for sailors after tanker attack in Strait of Hormuz",
+   "url": "https://www.thenationalnews.com/news/uae/2027/01/01/indian-consulate-in-dubai-focuses-on-safety-of-sailors-after-tanker-attack-in-strait-of-hormuz/",
+   "desk": "blacksea",
+   "days": 3,
+   "sources": [
+    "The National",
+    "gCaptain"
    ]
   },
   {
@@ -404,12 +414,12 @@
    ]
   },
   {
-   "headline": "Russian forces attack civilian infrastructure in Odesa region",
-   "url": "https://www.ukrinform.net/rubric-ato/4199048-russian-forces-attack-civilian-infrastructure-in-odesa-region.html",
-   "desk": "blacksea",
-   "days": 3,
+   "headline": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
+   "url": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
+   "desk": "food",
+   "days": 2,
    "sources": [
-    "Ukrinform"
+    "CNBC"
    ]
   },
   {
@@ -431,18 +441,28 @@
     "business-standard.com",
     "retail.economictimes.indiatimes.com"
    ]
-  },
-  {
-   "headline": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
-   "url": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
-   "desk": "food",
-   "days": 1,
-   "sources": [
-    "CNBC"
-   ]
   }
  ],
  "stories": [
+  {
+   "headline": "US and Israel launch new strikes on Iran as Middle East war reignites",
+   "what": "",
+   "why": "",
+   "url": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b",
+   "sources": [
+    "Financial Times",
+    "The Guardian",
+    "The National"
+   ],
+   "n_sources": 3,
+   "desk": "politics",
+   "time": "2027-01-02T03:10:07Z",
+   "countries": [
+    "USA",
+    "ISR",
+    "IRN"
+   ]
+  },
   {
    "headline": "Trump Weighs Additional Iran Strikes",
    "what": "",
@@ -450,12 +470,11 @@
    "url": "https://www.bloomberg.com/news/videos/2026-12-31/trump-weighs-additional-iran-strikes-video",
    "sources": [
     "Bloomberg",
-    "BBC",
-    "France 24",
     "CNBC",
-    "NPR"
+    "NPR",
+    "Investing.com"
    ],
-   "n_sources": 5,
+   "n_sources": 4,
    "desk": "politics",
    "time": "2027-01-01T21:01:48Z",
    "countries": [
@@ -505,6 +524,24 @@
    ]
   },
   {
+   "headline": "US and Israel Reignite Iran Conflict With Wave of Attacks",
+   "what": "",
+   "why": "",
+   "url": "https://www.bloomberg.com/news/articles/2027-01-01/us-israel-launch-major-strikes-against-iran-axios",
+   "sources": [
+    "Bloomberg",
+    "The Guardian"
+   ],
+   "n_sources": 2,
+   "desk": "politics",
+   "time": "2027-01-02T02:14:50Z",
+   "countries": [
+    "USA",
+    "ISR",
+    "IRN"
+   ]
+  },
+  {
    "headline": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
    "what": "",
    "why": "",
@@ -523,6 +560,142 @@
    ]
   },
   {
+   "headline": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
+   "what": "",
+   "why": "",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss",
+   "sources": [
+    "Al Jazeera",
+    "France 24"
+   ],
+   "n_sources": 2,
+   "desk": "politics",
+   "time": "2027-01-02T02:04:40Z",
+   "countries": [
+    "IRN",
+    "ISR",
+    "USA"
+   ]
+  },
+  {
+   "headline": "UK withdraws diplomats from Iran as fears rise of new US military strikes",
+   "what": "",
+   "why": "",
+   "url": "https://www.ft.com/content/fa0f9e88-429f-482d-9386-7221529e1506?syn-25a6b1a6=1",
+   "sources": [
+    "Financial Times",
+    "DW",
+    "finchannel.com"
+   ],
+   "n_sources": 3,
+   "desk": "politics",
+   "time": "2027-01-02T00:15:00Z",
+   "countries": [
+    "GBR",
+    "IRN",
+    "USA"
+   ]
+  },
+  {
+   "headline": "Trump says the U.S. has launched airstrikes against Iran",
+   "what": "",
+   "why": "",
+   "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+   "sources": [
+    "CNBC",
+    "NPR"
+   ],
+   "n_sources": 2,
+   "desk": "politics",
+   "time": "2027-01-02T01:47:44Z",
+   "countries": [
+    "USA",
+    "IRN"
+   ]
+  },
+  {
+   "headline": "Himes :  Right Out of the Box  Dems Will Eliminate Tariffs , End Iran War",
+   "what": "",
+   "why": "",
+   "url": "https://www.breitbart.com/clips/2027/01/01/himes-right-out-of-the-box-dems-will-eliminate-tariffs-end-iran-war/",
+   "sources": [
+    "breitbart.com"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2027-01-01T21:15:00Z",
+   "countries": [
+    "IRN"
+   ]
+  },
+  {
+   "headline": "Missile alerts issued across Ukraine after New Year ceasefire ends",
+   "what": "",
+   "why": "",
+   "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2027-01-01T23:37:25Z",
+   "countries": [
+    "UKR",
+    "RUS",
+    "USA"
+   ]
+  },
+  {
+   "headline": "Trump Signs Farm Bill and U . S . and China Extend Trade Truce - AG INFORMATION NETWORK OF THE WEST",
+   "what": "",
+   "why": "",
+   "url": "https://www.aginfo.net/report/66721/20/Trump-Signs-Farm-Bill-and-U-S-and-China-Extend-Trade-Truce",
+   "sources": [
+    "aginfo.net"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2027-01-01T17:15:00Z",
+   "countries": [
+    "USA",
+    "CHN"
+   ]
+  },
+  {
+   "headline": "Iran war live: US, Israel launch air strikes as blasts rock Iran",
+   "what": "",
+   "why": "",
+   "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2027-01-02T00:00:00Z",
+   "countries": [
+    "IRN",
+    "USA",
+    "ISR"
+   ]
+  },
+  {
+   "headline": "US and Israel launch strikes on Iran",
+   "what": "",
+   "why": "",
+   "url": "https://www.france24.com/en/video/20270102-us-and-israel-launch-strikes-on-iran",
+   "sources": [
+    "France 24"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2027-01-02T02:29:23Z",
+   "countries": [
+    "USA",
+    "ISR",
+    "IRN"
+   ]
+  },
+  {
    "headline": "Government accuses Houthis of shelling mosque in Yemen’s Taiz",
    "what": "",
    "why": "",
@@ -536,6 +709,23 @@
    "time": "2027-01-01T18:19:04Z",
    "countries": [
     "YEM"
+   ]
+  },
+  {
+   "headline": "Trump says US and Israel have resumed strikes on Iran",
+   "what": "",
+   "why": "",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2027-01-01T23:42:40Z",
+   "countries": [
+    "USA",
+    "ISR",
+    "IRN"
    ]
   },
   {
@@ -594,6 +784,39 @@
    ]
   },
   {
+   "headline": "Ukraine's Defense Forces neutralize over 560,000 Russian drones in 2026",
+   "what": "",
+   "why": "",
+   "url": "https://www.ukrinform.net/rubric-ato/4200847-ukraines-defense-forces-neutralize-over-560000-russian-drones-in-2026.html",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2027-01-01T22:36:00Z",
+   "countries": [
+    "UKR",
+    "RUS"
+   ]
+  },
+  {
+   "headline": "Democrats denounce latest US attack on Iran: ‘a pathetic exercise in political distraction’",
+   "what": "",
+   "why": "",
+   "url": "https://www.theguardian.com/world/2027/jan/01/iran-attack-democrats-reaction",
+   "sources": [
+    "The Guardian"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2027-01-02T00:30:16Z",
+   "countries": [
+    "USA",
+    "IRN",
+    "ISR"
+   ]
+  },
+  {
    "headline": "Donald Trump’s Auto Parts Tariffs Create Multibillion Dollar Problem for Carney",
    "what": "",
    "why": "",
@@ -607,6 +830,23 @@
    "countries": [
     "USA",
     "CAN"
+   ]
+  },
+  {
+   "headline": "Live Updates: US, Israel Launch New Strikes Against Iran",
+   "what": "",
+   "why": "",
+   "url": "https://www.bloomberg.com/news/live-blog/2027-01-01/us-israel-launch-strikes-against-iran",
+   "sources": [
+    "Bloomberg"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2027-01-01T23:07:59Z",
+   "countries": [
+    "USA",
+    "ISR",
+    "IRN"
    ]
   },
   {
@@ -624,6 +864,99 @@
     "UKR",
     "RUS"
    ]
+  },
+  {
+   "headline": "Russian attacks on Naftogaz facilities more than doubled in 2026",
+   "what": "",
+   "why": "",
+   "url": "https://www.ukrinform.net/rubric-economy/4200919-russian-attacks-on-naftogaz-facilities-more-than-doubled-in-2026.html",
+   "sources": [
+    "Ukrinform"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2027-01-02T01:41:00Z",
+   "countries": [
+    "RUS"
+   ]
+  },
+  {
+   "headline": "A Year Later : Euro Support in Bulgaria Falls to 49 % as Food Prices Rise 4 %",
+   "what": "",
+   "why": "",
+   "url": "https://www.novinite.com/view_news.php?id=242264",
+   "sources": [
+    "novinite.com"
+   ],
+   "n_sources": 1,
+   "desk": "food",
+   "time": "2027-01-01T23:00:00Z",
+   "countries": [
+    "BGR"
+   ]
+  },
+  {
+   "headline": "U . S . and Israel launch new attacks on Iran",
+   "what": "",
+   "why": "",
+   "url": "https://nationalpost.com/news/world/u-s-launches-missile-and-drone-strikes-in-iran-trump-says/",
+   "sources": [
+    "nationalpost.com"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2027-01-02T02:45:00Z",
+   "countries": [
+    "ISR",
+    "IRN"
+   ]
+  },
+  {
+   "headline": "US, Israel launch new strikes on Iran",
+   "what": "",
+   "why": "",
+   "url": "https://www.dw.com/en/us-israel-launch-new-strikes-on-iran/live-80333504?maca=en-rss-en-all-1573-rdf",
+   "sources": [
+    "DW"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2027-01-01T23:52:00Z",
+   "countries": [
+    "USA",
+    "ISR",
+    "IRN"
+   ]
+  },
+  {
+   "headline": "Iran war resumes as US and Israel launch new bombing campaign",
+   "what": "",
+   "why": "",
+   "url": "https://www.thenationalnews.com/news/mena/2027/01/02/iran-war-resumes-as-us-and-israel-launch-new-bombing-campaign/",
+   "sources": [
+    "The National"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2027-01-02T00:23:23Z",
+   "countries": [
+    "IRN",
+    "USA",
+    "ISR"
+   ]
+  },
+  {
+   "headline": "Record El Niño Threatens Global Food , Trade and Supply Chains Through 2027",
+   "what": "",
+   "why": "",
+   "url": "https://slguardian.org/record-el-nino-threatens-global-food-trade-and-supply-chains-through-2027/",
+   "sources": [
+    "slguardian.org"
+   ],
+   "n_sources": 1,
+   "desk": "food",
+   "time": "2027-01-02T01:45:00Z",
+   "countries": []
   },
   {
    "headline": "Stubb sees no prospect of Russia-Ukraine war ending soon",
@@ -773,23 +1106,6 @@
    ]
   },
   {
-   "headline": "UK withdraws diplomats from Iran as fears rise of new US military strikes",
-   "what": "",
-   "why": "",
-   "url": "https://www.ft.com/content/fa0f9e88-429f-482d-9386-7221529e1506?syn-25a6b1a6=1",
-   "sources": [
-    "Financial Times"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2027-01-01T18:47:19Z",
-   "countries": [
-    "GBR",
-    "IRN",
-    "USA"
-   ]
-  },
-  {
    "headline": "Iran Ends 2026 With Spate of Claims of Attacks on Tankers",
    "what": "",
    "why": "",
@@ -818,6 +1134,19 @@
    "countries": [
     "IND"
    ]
+  },
+  {
+   "headline": "DA slaps additional tariff on rice imports",
+   "what": "",
+   "why": "",
+   "url": "https://www.philstar.com/business/2027/01/02/2580382/da-slaps-additional-tariff-rice-imports",
+   "sources": [
+    "philstar.com"
+   ],
+   "n_sources": 1,
+   "desk": "politics",
+   "time": "2027-01-01T18:30:00Z",
+   "countries": []
   },
   {
    "headline": "Did Iran supply Cuba with drones? What we know about US claims",
@@ -1007,6 +1336,36 @@
    "countries": []
   },
   {
+   "headline": "President Trump Signs Farm Bill Into Law , Delivering Historic Victory for American Farmers , Ranchers , and Agriculture",
+   "what": "",
+   "why": "",
+   "url": "https://wncy.com/2027/01/01/president-trump-signs-farm-bill-into-law-delivering-historic-victory-for-american-farmers-ranchers-and-agriculture/",
+   "sources": [
+    "wtaq.com",
+    "943jackfm.com",
+    "wncy.com"
+   ],
+   "n_sources": 3,
+   "desk": "politics",
+   "time": "2027-01-01T16:45:00Z",
+   "countries": [
+    "USA"
+   ]
+  },
+  {
+   "headline": "Gensource Potash Corporation : Gensource Announces Appointment of Chief Financial Officer",
+   "what": "",
+   "why": "",
+   "url": "https://www.finanznachrichten.de/nachrichten-2027-01/70501834-gensource-potash-corporation-gensource-announces-appointment-of-chief-financial-officer-296.htm",
+   "sources": [
+    "finanznachrichten.de"
+   ],
+   "n_sources": 1,
+   "desk": "markets",
+   "time": "2027-01-02T02:00:00Z",
+   "countries": []
+  },
+  {
    "headline": "As war drags on, what are Russians' hopes and fears for 2027?",
    "what": "",
    "why": "",
@@ -1052,6 +1411,19 @@
    "countries": [
     "RUS"
    ]
+  },
+  {
+   "headline": "New Perspectives on the U . S . Corn Belt",
+   "what": "",
+   "why": "",
+   "url": "https://science20.com/david_lepoire/new_perspectives_on_the_us_corn_belt-225145",
+   "sources": [
+    "science20.com"
+   ],
+   "n_sources": 1,
+   "desk": "markets",
+   "time": "2027-01-02T00:45:00Z",
+   "countries": []
   },
   {
    "headline": "Zelensky: Russia loses over 50,000 troops a month but mobilizes more than 40,000",
@@ -1147,6 +1519,19 @@
    ]
   },
   {
+   "headline": "Growing demand to push up wheat imports in 2027",
+   "what": "",
+   "why": "",
+   "url": "https://www.philstar.com/business/2027/01/02/2580375/growing-demand-push-wheat-imports-2027",
+   "sources": [
+    "philstar.com"
+   ],
+   "n_sources": 1,
+   "desk": "markets",
+   "time": "2027-01-01T19:15:00Z",
+   "countries": []
+  },
+  {
    "headline": "Zelenskyy: Ukraine to begin regular use of ballistic missiles in 2027",
    "what": "",
    "why": "",
@@ -1159,6 +1544,23 @@
    "time": "2027-01-01T08:34:50Z",
    "countries": [
     "UKR"
+   ]
+  },
+  {
+   "headline": "Trump signals no imminent Iran strikes as Tehran says it is ‘ready for war’",
+   "what": "",
+   "why": "",
+   "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss",
+   "sources": [
+    "Al Jazeera",
+    "The National"
+   ],
+   "n_sources": 2,
+   "desk": "politics",
+   "time": "2027-01-01T04:39:31Z",
+   "countries": [
+    "USA",
+    "IRN"
    ]
   },
   {
@@ -1260,17 +1662,16 @@
    ]
   },
   {
-   "headline": "President Trump Signs Farm Bill Into Law , Delivering Historic Victory for American Farmers , Ranchers , and Agriculture",
+   "headline": "Trump Set to Double Kitchen Cabinet and Vanity Tariffs to 50%",
    "what": "",
    "why": "",
-   "url": "https://943jackfm.com/2027/01/01/president-trump-signs-farm-bill-into-law-delivering-historic-victory-for-american-farmers-ranchers-and-agriculture/",
+   "url": "https://www.bloomberg.com/news/articles/2027-01-01/trump-double-kitchen-cabinet-bathroom-vanities-tariffs",
    "sources": [
-    "wtaq.com",
-    "943jackfm.com"
+    "Bloomberg"
    ],
-   "n_sources": 2,
+   "n_sources": 1,
    "desk": "politics",
-   "time": "2027-01-01T16:00:00Z",
+   "time": "2027-01-01T05:04:42Z",
    "countries": [
     "USA"
    ]
@@ -1289,21 +1690,6 @@
    "countries": [
     "UKR",
     "RUS"
-   ]
-  },
-  {
-   "headline": "Trump Set to Double Kitchen Cabinet and Vanity Tariffs to 50%",
-   "what": "",
-   "why": "",
-   "url": "https://www.bloomberg.com/news/articles/2027-01-01/trump-double-kitchen-cabinet-bathroom-vanities-tariffs",
-   "sources": [
-    "Bloomberg"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2027-01-01T05:04:42Z",
-   "countries": [
-    "USA"
    ]
   },
   {
@@ -1334,22 +1720,6 @@
    "desk": "politics",
    "time": "2027-01-01T10:33:00Z",
    "countries": [
-    "RUS"
-   ]
-  },
-  {
-   "headline": "Budanov: Ukraine working on roadmap to end war, territory remains main sticking point",
-   "what": "",
-   "why": "",
-   "url": "https://www.ukrinform.net/rubric-ato/4200809-budanov-ukraine-working-on-roadmap-to-end-war-territory-remains-main-sticking-point.html",
-   "sources": [
-    "Ukrinform"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2027-01-01T03:25:00Z",
-   "countries": [
-    "UKR",
     "RUS"
    ]
   },
@@ -1459,21 +1829,6 @@
    ]
   },
   {
-   "headline": "Fertilizer Price Investigation and U . S .- China Trade Progress - AG INFORMATION NETWORK OF THE WEST",
-   "what": "",
-   "why": "",
-   "url": "https://www.aginfo.net/report/66724/The-Agribusiness-Update/Fertilizer-Price-Investigation-and-U-S-China-Trade-Progress",
-   "sources": [
-    "aginfo.net"
-   ],
-   "n_sources": 1,
-   "desk": "markets",
-   "time": "2027-01-01T12:15:00Z",
-   "countries": [
-    "CHN"
-   ]
-  },
-  {
    "headline": "Gabon reaches deadline for planned chicken import ban",
    "what": "",
    "why": "",
@@ -1547,23 +1902,6 @@
    ]
   },
   {
-   "headline": "Saudi Forces Accuse Houthis of Setting Mines Adrift in Red Sea",
-   "what": "",
-   "why": "",
-   "url": "https://maritime-executive.com/article/saudi-forces-accuse-houthis-of-setting-mines-adrift-in-red-sea",
-   "sources": [
-    "The National",
-    "The Maritime Executive"
-   ],
-   "n_sources": 2,
-   "desk": "blacksea",
-   "time": "2027-01-01T01:15:00Z",
-   "countries": [
-    "SAU",
-    "YEM"
-   ]
-  },
-  {
    "headline": "Edo ADC PCC Coordinator Urges Nigerians To Vote Atiku To End Hunger , Poverty",
    "what": "",
    "why": "",
@@ -1605,21 +1943,6 @@
    ]
   },
   {
-   "headline": "Iran responds to war threats, Al Zaidi welcomes militias' pledge and Dubai economy rebounds",
-   "what": "",
-   "why": "",
-   "url": "https://www.thenationalnews.com/podcasts/trending-middle-east/2027/01/01/iran-responds-to-war-threats-al-zaidi-welcomes-militias-pledge-and-dubai-economy-rebounds/",
-   "sources": [
-    "The National"
-   ],
-   "n_sources": 1,
-   "desk": "politics",
-   "time": "2027-01-01T01:55:00Z",
-   "countries": [
-    "IRN"
-   ]
-  },
-  {
    "headline": "2016 NCGA Corn Contest Winners Announced",
    "what": "",
    "why": "",
@@ -1644,77 +1967,6 @@
    "desk": "markets",
    "time": "2027-01-01T05:30:00Z",
    "countries": []
-  },
-  {
-   "headline": "Kenya aid cuts deepen refugee hunger",
-   "what": "",
-   "why": "",
-   "url": "https://www.aljazeera.com/news/2027/1/1/kenya-aid-cuts-deepen-refugee-hunger?traffic_source=rss",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "desk": "food",
-   "time": "2027-01-01T00:32:37Z",
-   "countries": [
-    "KEN"
-   ]
-  },
-  {
-   "headline": "Indiana dairy operation creates new market for local soybean growers",
-   "what": "",
-   "why": "",
-   "url": "https://www.insideindianabusiness.com/articles/indiana-dairy-operation-creates-new-market-for-local-soybean-growers",
-   "sources": [
-    "insideindianabusiness.com"
-   ],
-   "n_sources": 1,
-   "desk": "markets",
-   "time": "2027-01-01T00:45:00Z",
-   "countries": []
-  },
-  {
-   "headline": "Libya’s Oil Revival Faces a Crisis of Confidence",
-   "what": "",
-   "why": "",
-   "url": "https://oilprice.com/Energy/Crude-Oil/Libyas-Oil-Revival-Faces-a-Crisis-of-Confidence.html",
-   "sources": [
-    "OilPrice.com"
-   ],
-   "n_sources": 1,
-   "desk": "markets",
-   "time": "2027-01-01T00:00:00Z",
-   "countries": [
-    "LBY"
-   ]
-  },
-  {
-   "headline": "Closing grain prices Thursday , December 31",
-   "what": "",
-   "why": "",
-   "url": "https://www.620ckrm.com/2026/12/31/closing-grain-prices-thursday-december-31/",
-   "sources": [
-    "620ckrm.com"
-   ],
-   "n_sources": 1,
-   "desk": "markets",
-   "time": "2027-01-01T01:00:00Z",
-   "countries": []
-  },
-  {
-   "headline": "China makes major new purchase of U . S . soybeans",
-   "what": "",
-   "why": "",
-   "url": "https://kxel.com:443/news/2026/12/31/china-makes-major-new-purchase-of-us-soybeans",
-   "sources": [
-    "kxel.com"
-   ],
-   "n_sources": 1,
-   "desk": "markets",
-   "time": "2027-01-01T00:15:00Z",
-   "countries": [
-    "CHN"
-   ]
   }
  ],
  "page": "https://sand4313.github.io/grain-hunger-radar/news.html"

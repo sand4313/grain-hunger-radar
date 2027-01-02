@@ -1,6 +1,6 @@
 {
- "from": "2026-12-26",
- "to": "2027-01-01",
+ "from": "2026-12-27",
+ "to": "2027-01-02",
  "top": [
   {
    "id": "s21",
@@ -27,12 +27,13 @@
     "2026-12-29",
     "2026-12-30",
     "2026-12-31",
-    "2027-01-01"
+    "2027-01-01",
+    "2027-01-02"
    ],
-   "weight": 25.98
+   "weight": 27.98
   },
   {
-   "id": "s4",
+   "id": "s3",
    "headline": "Trump Plans 35% Tariff on Canadian Vehicles and Parts",
    "url": "https://www.bloomberg.com/news/articles/2026-12-31/trump-plans-35-tariff-on-canadian-vehicles-and-parts",
    "source": "Bloomberg",
@@ -56,58 +57,39 @@
    "n_sources": 10,
    "days": [
     "2026-12-31",
-    "2027-01-01"
+    "2027-01-01",
+    "2027-01-02"
    ],
-   "weight": 23.42
+   "weight": 25.42
   },
   {
-   "id": "s26",
-   "headline": "Russian attacks on Ukraine kill at least one person, trap miners underground",
-   "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss",
-   "source": "Al Jazeera",
+   "id": "s6",
+   "headline": "Trump Weighs Additional Iran Strikes",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-31/trump-weighs-additional-iran-strikes-video",
+   "source": "Bloomberg",
    "desk": "politics",
    "ai_headline": null,
    "what": null,
    "why": null,
-   "time": "2026-12-30T20:48:00Z",
+   "time": "2026-12-31T19:30:40Z",
    "sources": [
-    "Al Jazeera",
+    "Bloomberg",
+    "BBC",
+    "The Guardian",
     "France 24",
-    "Ukrinform",
-    "Interfax-Ukraine",
-    "Bloomberg"
+    "The National",
+    "OilPrice.com",
+    "CNBC",
+    "NPR",
+    "Investing.com"
    ],
-   "n_sources": 5,
+   "n_sources": 9,
    "days": [
-    "2026-12-27",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30"
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-02"
    ],
-   "weight": 18.4
-  },
-  {
-   "id": "s13",
-   "headline": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
-   "source": "Al Jazeera",
-   "desk": "blacksea",
-   "ai_headline": null,
-   "what": null,
-   "why": null,
-   "time": "2026-12-27T18:00:56Z",
-   "sources": [
-    "Al Jazeera",
-    "Hellenic Shipping News"
-   ],
-   "n_sources": 2,
-   "days": [
-    "2026-12-26",
-    "2026-12-27",
-    "2026-12-29",
-    "2026-12-31"
-   ],
-   "weight": 16.72
+   "weight": 20.08
   },
   {
    "id": "s32",
@@ -131,6 +113,50 @@
     "2026-12-30"
    ],
    "weight": 16.66
+  },
+  {
+   "id": "s13",
+   "headline": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
+   "source": "Al Jazeera",
+   "desk": "blacksea",
+   "ai_headline": null,
+   "what": null,
+   "why": null,
+   "time": "2026-12-27T18:00:56Z",
+   "sources": [
+    "Al Jazeera",
+    "Hellenic Shipping News"
+   ],
+   "n_sources": 2,
+   "days": [
+    "2026-12-27",
+    "2026-12-29",
+    "2026-12-31"
+   ],
+   "weight": 14.72
+  },
+  {
+   "id": "s74",
+   "headline": "Indian consulate in Dubai monitoring as search continues for sailors after tanker attack in Strait of Hormuz",
+   "url": "https://www.thenationalnews.com/news/uae/2027/01/01/indian-consulate-in-dubai-focuses-on-safety-of-sailors-after-tanker-attack-in-strait-of-hormuz/",
+   "source": "The National",
+   "desk": "blacksea",
+   "ai_headline": null,
+   "what": null,
+   "why": null,
+   "time": "2027-01-01T11:16:27Z",
+   "sources": [
+    "The National",
+    "gCaptain"
+   ],
+   "n_sources": 2,
+   "days": [
+    "2026-12-29",
+    "2027-01-01",
+    "2027-01-02"
+   ],
+   "weight": 12.9
   },
   {
    "id": "s45",
@@ -158,24 +184,23 @@
   },
   {
    "id": "s44",
-   "headline": "Russian forces attack civilian infrastructure in Odesa region",
-   "url": "https://www.ukrinform.net/rubric-ato/4199048-russian-forces-attack-civilian-infrastructure-in-odesa-region.html",
-   "source": "Ukrinform",
-   "desk": "blacksea",
+   "headline": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
+   "url": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
+   "source": "CNBC",
+   "desk": "food",
    "ai_headline": null,
    "what": null,
    "why": null,
-   "time": "2026-12-26T08:19:00Z",
+   "time": "2027-01-01T05:01:01Z",
    "sources": [
-    "Ukrinform"
+    "CNBC"
    ],
    "n_sources": 1,
    "days": [
-    "2026-12-26",
-    "2026-12-27",
-    "2027-01-01"
+    "2027-01-01",
+    "2027-01-02"
    ],
-   "weight": 12.4
+   "weight": 12.18
   },
   {
    "id": "s3",
@@ -216,25 +241,6 @@
     "2026-12-29"
    ],
    "weight": 10.44
-  },
-  {
-   "id": "s42",
-   "headline": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
-   "url": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
-   "source": "CNBC",
-   "desk": "food",
-   "ai_headline": null,
-   "what": null,
-   "why": null,
-   "time": "2027-01-01T05:01:01Z",
-   "sources": [
-    "CNBC"
-   ],
-   "n_sources": 1,
-   "days": [
-    "2027-01-01"
-   ],
-   "weight": 10.18
   }
  ],
  "desks": {
@@ -401,34 +407,6 @@
   ],
   "politics": [
    {
-    "id": "s6",
-    "headline": "Trump Weighs Additional Iran Strikes",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-31/trump-weighs-additional-iran-strikes-video",
-    "source": "Bloomberg",
-    "desk": "politics",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-31T19:30:40Z",
-    "sources": [
-     "Bloomberg",
-     "BBC",
-     "The Guardian",
-     "France 24",
-     "The National",
-     "OilPrice.com",
-     "CNBC",
-     "NPR",
-     "Financial Times"
-    ],
-    "n_sources": 9,
-    "days": [
-     "2026-12-31",
-     "2027-01-01"
-    ],
-    "weight": 18.08
-   },
-   {
     "id": "s2",
     "headline": "Putin Admits Russian Missile Strayed Into Finland in Stubb Call",
     "url": "https://www.bloomberg.com/news/articles/2026-12-28/finland-says-putin-admitted-missile-entered-country-due-to-fault",
@@ -454,30 +432,6 @@
      "2026-12-29"
     ],
     "weight": 17.9
-   },
-   {
-    "id": "s25",
-    "headline": "Ukraine strikes Russia with domestic ballistic missiles for first time",
-    "url": "https://www.dw.com/en/ukraine-strikes-russia-with-domestic-ballistic-missiles-for-first-time/a-80301714?maca=en-rss-en-all-1573-rdf",
-    "source": "DW",
-    "desk": "politics",
-    "ai_headline": null,
-    "what": null,
-    "why": null,
-    "time": "2026-12-27T17:38:00Z",
-    "sources": [
-     "DW",
-     "Ukrinform",
-     "Interfax-Ukraine",
-     "BBC"
-    ],
-    "n_sources": 4,
-    "days": [
-     "2026-12-26",
-     "2026-12-27",
-     "2026-12-28"
-    ],
-    "weight": 17.48
    },
    {
     "id": "s159",
@@ -511,6 +465,54 @@
      "2026-12-30"
     ],
     "weight": 17.34
+   },
+   {
+    "id": "s26",
+    "headline": "Russian attacks on Ukraine kill at least one person, trap miners underground",
+    "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss",
+    "source": "Al Jazeera",
+    "desk": "politics",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-30T20:48:00Z",
+    "sources": [
+     "Al Jazeera",
+     "France 24",
+     "Ukrinform",
+     "Interfax-Ukraine",
+     "Bloomberg"
+    ],
+    "n_sources": 5,
+    "days": [
+     "2026-12-27",
+     "2026-12-29",
+     "2026-12-30"
+    ],
+    "weight": 16.4
+   },
+   {
+    "id": "s25",
+    "headline": "Ukraine strikes Russia with domestic ballistic missiles for first time",
+    "url": "https://www.dw.com/en/ukraine-strikes-russia-with-domestic-ballistic-missiles-for-first-time/a-80301714?maca=en-rss-en-all-1573-rdf",
+    "source": "DW",
+    "desk": "politics",
+    "ai_headline": null,
+    "what": null,
+    "why": null,
+    "time": "2026-12-27T17:38:00Z",
+    "sources": [
+     "DW",
+     "Ukrinform",
+     "Interfax-Ukraine",
+     "BBC"
+    ],
+    "n_sources": 4,
+    "days": [
+     "2026-12-27",
+     "2026-12-28"
+    ],
+    "weight": 15.48
    }
   ],
   "food": [
